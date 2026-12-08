@@ -1,0 +1,79 @@
+{
+  "checked_on": "2026-10-16",
+  "scope": "synthetic_final_response_validation_not_stock_prediction_performance",
+  "policy_version": "maps_final_response_v1",
+  "full_regression": {
+    "tests": 95,
+    "failures": 0,
+    "new_final_response_tests_included": 11,
+    "basic_metric_tests_included": 9,
+    "statistics_tests_included": 9,
+    "log": "outputs/final_response_regression_final_20261016.log",
+    "command": "python -B -X utf8 -m unittest discover -s tests -v"
+  },
+  "targeted_regression": {
+    "tests": 11,
+    "failures": 0,
+    "command": "python -B -X utf8 -m unittest discover -s tests -p test_final_response.py -v"
+  },
+  "checks": [
+    "Same final schema/semantic failure results for S1/M0/M1",
+    "Only malformed/missing/rejected horizons fail in a completed valid envelope",
+    "Ambiguous envelope, duplicate JSON keys, unsupported periods and incomplete transport fail all horizons",
+    "Citation binding changes are logged; direction/prose and raw response remain intact",
+    "Valid abstention differs from failed validation, including invalid abstentions",
+    "Required initial analysis failure stops the panel and preserves completed prefix",
+    "No retry, unsupported policy/nonzero retry configuration rejected before callbacks",
+    "Truncation/refusal/non-object transport preserved without salvage or accounting crash",
+    "Deterministic per-horizon failure and finite-return/sign validation",
+    "Scorer keeps each horizon denominator and rejects contradictory new validation metadata; legacy normalized records remain readable"
+  ],
+  "clean_mock_cli": {
+    "conditions": 10,
+    "mock_callbacks": 20,
+    "whole_failures": 0,
+    "partial_failures": 0,
+    "directory": "outputs/final_response_mock_20261016",
+    "scope": "legacy_diagnostic_suite_not_primary_evaluation"
+  },
+  "partial_failure_cli": {
+    "cases": 1,
+    "conditions": [
+      "single_llm",
+      "generic_panel",
+      "specialist_panel",
+      "hold_price"
+    ],
+    "mock_callbacks": 11,
+    "whole_failures": 0,
+    "partial_failures": 3,
+    "intentionally_failed_horizon": "7",
+    "valid_horizons_retained": [
+      "1",
+      "30"
+    ],
+    "denominator_per_condition_per_horizon": 1,
+    "raw_final_preserved": true,
+    "directory": "outputs/final_response_cases_20261016",
+    "scoring": "basic_metrics_only_synthetic"
+  },
+  "project_model_calls": 0,
+  "external_data_calls": 0,
+  "project_cost_usd": 0,
+  "human_performance_reviews": 0,
+  "reuse_scope": "Standalone runs use synthetic fixture inputs and mock callbacks, with zero declared response reuse. Regression tests also read preserved fixtures; no real experiment or forecasting-performance reuse.",
+  "protocol_change_scope": "Added maps_final_response_v1 and implementation-status text; statistical/date/stock rules and generation.retries=0 unchanged. execution_enabled remains false.",
+  "limitations": [
+    "Injected transport/SDK internals and monetary cap are not verified by this adapter.",
+    "Existing grounding checks do not establish complete factual/causal correctness.",
+    "Partial final contains accepted rows only; normalized predictions always retains three horizons.",
+    "No ARIMA adapter, gold-price generation, historical-data approval or real stock performance evaluation."
+  ],
+  "sha256": {
+    "benchmarks/contribution.py": "a9620861d119657b203343e7a460da7f1767d3baa57fb96cd9b199ba2be23dcc",
+    "benchmarks/score_forecasts.py": "f123e16d1f2f22cc7edbad9143d4ed80736c4bb98c74b6829a00b8b1c9db3261",
+    "benchmarks/contribution_protocol_v2.json": "68724a8169b685c6162f7c891707aae0d4d12b062d8368ba010ba177f05d5ae3",
+    "tests/test_final_response.py": "c07f8ef691cb49e65494be631ceb9b972cc2941eb555ab42894406f54c8450ca",
+    "tests/test_score_forecasts.py": "ca7a0ba2452073a01794bd5a88fa93702cbee6e5eba424b3ccbf1bfefbe18383"
+  }
+}

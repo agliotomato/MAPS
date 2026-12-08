@@ -1,0 +1,4239 @@
+{
+  "audit_date_kst": "2026-10-17",
+  "status": "ledger_prepared_not_historical_input_approval",
+  "is_model_input": false,
+  "execution_enabled": false,
+  "eligible_packets": 0,
+  "human_reviews": 0,
+  "new_model_api_calls": 0,
+  "new_network_calls": 0,
+  "new_experiment_cost_usd": 0,
+  "new_labels_generated": 0,
+  "model_responses_reused": 0,
+  "arima_fits": 0,
+  "source_selection_rule": "Audit reapplication of preserved earnings/guidance/FOMC scope, to v2 09:00 strict cutoff. Not a frozen v2 model packet or adoption of old 60-day price window / old question.",
+  "counts": {
+    "cases": 40,
+    "dates": 20,
+    "documents": 13,
+    "selected_document_links": 85,
+    "selected_document_case_counts": {
+      "samsung_q3": 9,
+      "fed_oct_statement": 8,
+      "sk_q3": 9,
+      "fed_dec25": 10,
+      "samsung_q4_guidance": 2,
+      "samsung_fy25": 9,
+      "fed_jan26": 8,
+      "sk_fy25": 8,
+      "fed_mar26": 10,
+      "samsung_q1_guidance": 3,
+      "sk_q1_26": 3,
+      "samsung_q1_26": 2,
+      "fed_apr26": 4
+    },
+    "changed_document_selections": 0,
+    "cases_with_document_and_mock_exposure": 40,
+    "cases_with_retrospective_price_audit_exposure": 40,
+    "cases_in_scanned_domestic_live_results": 0
+  },
+  "documents": [
+    {
+      "id": "samsung_q3",
+      "title": "삼성전자 2025년 3분기 실적 발표",
+      "company_codes": [
+        "005930"
+      ],
+      "domains": [
+        "news",
+        "semiconductor"
+      ],
+      "family": "earnings",
+      "published_at": "2025-10-30",
+      "publication_precision": "day",
+      "publication_timezone": "Asia/Seoul",
+      "data_as_of": "2025-09-30",
+      "date_basis": "공식 뉴스룸의 Korea on October 30, 2025 표시. 원문 HTTP 저장 2회 실패 후 공식 페이지 웹 추출본 보존. 시각은 추정하지 않음.",
+      "retrieved_at": "2026-10-08T01:32:22+00:00",
+      "raw_format": "web_tool_extract_not_origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+      "publication_interval_kst": {
+        "start_inclusive": "2025-10-30T00:00:00+09:00",
+        "end_exclusive": "2025-10-31T00:00:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/samsung_q3.web.json",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+          "anchors": [
+            "Korea on October 30, 2025",
+            "86.1",
+            "12.2",
+            "33.1",
+            "7.0",
+            "HBM3E",
+            "HBM4"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "0c42f1c1093034e4d94f8b87b956cb6c86c2f8b7e5b6591b23a8e687afb3fc6a",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    },
+    {
+      "id": "sk_q3",
+      "title": "SK하이닉스 2025년 3분기 실적 발표",
+      "company_codes": [
+        "000660"
+      ],
+      "domains": [
+        "news",
+        "semiconductor"
+      ],
+      "family": "earnings",
+      "published_at": "2025-10-29",
+      "publication_precision": "day",
+      "publication_timezone": "Asia/Seoul",
+      "data_as_of": "2025-09-30",
+      "date_basis": "본문 Seoul, October 29, 2025와 잠정 실적 기준일을 대조. 현재 페이지의 별도 AI Summary·추천 기사·탐색 메뉴는 추출에서 제외.",
+      "retrieved_at": "2026-10-08T01:30:25.128852+00:00",
+      "raw_format": "origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://news.skhynix.com/en/sk-hynix-announces-3q25-financial-results/",
+      "publication_interval_kst": {
+        "start_inclusive": "2025-10-29T00:00:00+09:00",
+        "end_exclusive": "2025-10-30T00:00:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/sk_q3.html",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+          "anchors": [
+            "Seoul, October 29, 2025",
+            "24.4489",
+            "11.3834",
+            "12.5975",
+            "preliminary",
+            "fourth quarter"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "1b82dd091b903e1e08955ac7ce784422702ca91dfea3a30dcdd0226618a31527",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    },
+    {
+      "id": "fed_oct_statement",
+      "title": "2025년 10월 FOMC 정책 성명",
+      "company_codes": [],
+      "domains": [
+        "economy"
+      ],
+      "family": "fomc",
+      "published_at": "2025-10-29T14:00:00-04:00",
+      "publication_precision": "minute",
+      "publication_timezone": "America/New_York",
+      "data_as_of": "2025-10-29",
+      "date_basis": "성명의 October 29, 2025 / For release at 2:00 p.m. EDT 표시. 회의 의사록과 구분.",
+      "retrieved_at": "2026-10-08T01:30:25.129852+00:00",
+      "raw_format": "origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "publication_interval_kst": {
+        "start_inclusive": "2025-10-30T03:00:00+09:00",
+        "end_exclusive": "2025-10-30T03:01:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/fed_oct_statement.html",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+          "anchors": [
+            "October 29, 2025",
+            "For release at 2:00 p.m. EDT",
+            "3-3/4 to 4",
+            "December 1"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "b957f84c3f0cce12d17fa1a373355126a2942064fafa524b8da41eacea412eb2",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    },
+    {
+      "id": "samsung_fy25",
+      "title": "삼성전자 2025년 4분기 및 연간 실적",
+      "company_codes": [
+        "005930"
+      ],
+      "domains": [
+        "news",
+        "semiconductor"
+      ],
+      "family": "earnings",
+      "published_at": "2026-01-29",
+      "publication_precision": "day",
+      "publication_timezone": "Asia/Seoul",
+      "data_as_of": "2025-12-31",
+      "date_basis": "공식 뉴스룸 Korea on 날짜 표시. 웹 도구 추출 보존 시각을 retrieved_at으로 기록. 공개 시각은 추정하지 않음.",
+      "retrieved_at": "2026-10-08T02:19:08.413500+00:00",
+      "raw_format": "web_tool_extract_not_origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results",
+      "publication_interval_kst": {
+        "start_inclusive": "2026-01-29T00:00:00+09:00",
+        "end_exclusive": "2026-01-30T00:00:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+          "anchors": [
+            "January 29, 2026",
+            "93.8",
+            "20.1",
+            "333.6",
+            "43.6",
+            "44.0",
+            "16.4"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "d906b1f97e503de6969d4ad9bfc52438e5e3aba1da4dd1998d8bfef3b27c9fdd",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    },
+    {
+      "id": "samsung_q1_26",
+      "title": "삼성전자 2026년 1분기 실적",
+      "company_codes": [
+        "005930"
+      ],
+      "domains": [
+        "news",
+        "semiconductor"
+      ],
+      "family": "earnings",
+      "published_at": "2026-04-30",
+      "publication_precision": "day",
+      "publication_timezone": "Asia/Seoul",
+      "data_as_of": "2026-03-31",
+      "date_basis": "공식 HTML NewsArticle 게시 일시와 본문. 필터에는 보수적인 한국 날짜 단위를 적용.",
+      "retrieved_at": "2026-10-08T02:14:17.101919+00:00",
+      "raw_format": "origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://news.samsung.com/global/samsung-electronics-announces-first-quarter-2026-results",
+      "publication_interval_kst": {
+        "start_inclusive": "2026-04-30T00:00:00+09:00",
+        "end_exclusive": "2026-05-01T00:00:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/samsung_q1_26.raw",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+          "anchors": [
+            "2026-04-30T08:55:00+09:00",
+            "133.9",
+            "57.2",
+            "81.7",
+            "53.7",
+            "HBM4"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "0bfb2c41aa83a9d24ff2f8b420b63f6dfc29fbb6e4104b713dc527f50063c2e8",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    },
+    {
+      "id": "samsung_q4_guidance",
+      "title": "삼성전자 2025년 4분기 잠정 실적 가이던스",
+      "company_codes": [
+        "005930"
+      ],
+      "domains": [
+        "news",
+        "semiconductor"
+      ],
+      "family": "guidance",
+      "published_at": "2026-01-08",
+      "publication_precision": "day",
+      "publication_timezone": "Asia/Seoul",
+      "data_as_of": "2025-12-31",
+      "date_basis": "공식 뉴스룸 Korea on 날짜 표시. 웹 도구 추출 보존 시각을 retrieved_at으로 기록. 공개 시각은 추정하지 않음.",
+      "retrieved_at": "2026-10-08T02:19:25.140826+00:00",
+      "raw_format": "web_tool_extract_not_origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-fourth-quarter-2025",
+      "publication_interval_kst": {
+        "start_inclusive": "2026-01-08T00:00:00+09:00",
+        "end_exclusive": "2026-01-09T00:00:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_q4_guidance.web.json",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+          "anchors": [
+            "January 8, 2026",
+            "Approximately 93",
+            "Approximately 20",
+            "92 trillion to 94",
+            "19.9 trillion to 20.1"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "0ee34aa58c1ab4e0e2ef6be98d529f1d3fe1ebeba8979390bb3d4f3ebd2187f6",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    },
+    {
+      "id": "samsung_q1_guidance",
+      "title": "삼성전자 2026년 1분기 잠정 실적 가이던스",
+      "company_codes": [
+        "005930"
+      ],
+      "domains": [
+        "news",
+        "semiconductor"
+      ],
+      "family": "guidance",
+      "published_at": "2026-04-07",
+      "publication_precision": "day",
+      "publication_timezone": "Asia/Seoul",
+      "data_as_of": "2026-03-31",
+      "date_basis": "공식 뉴스룸 Korea on 날짜 표시. 웹 도구 추출 보존 시각을 retrieved_at으로 기록. 공개 시각은 추정하지 않음.",
+      "retrieved_at": "2026-10-08T02:19:08.413500+00:00",
+      "raw_format": "web_tool_extract_not_origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-first-quarter-2026",
+      "publication_interval_kst": {
+        "start_inclusive": "2026-04-07T00:00:00+09:00",
+        "end_exclusive": "2026-04-08T00:00:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+          "anchors": [
+            "April 7, 2026",
+            "133",
+            "57.2",
+            "132 trillion to 134",
+            "57.1 trillion to 57.3"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "b61fb37464db775dec165582f5fff377f9eab66aab502efb42e0b53fcddde79a",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    },
+    {
+      "id": "sk_fy25",
+      "title": "SK하이닉스 2025년 4분기 및 연간 실적",
+      "company_codes": [
+        "000660"
+      ],
+      "domains": [
+        "news",
+        "semiconductor"
+      ],
+      "family": "earnings",
+      "published_at": "2026-01-28",
+      "publication_precision": "day",
+      "publication_timezone": "Asia/Seoul",
+      "data_as_of": "2025-12-31",
+      "date_basis": "공식 발표 본문의 날짜 확인. 현재 별도 AI Summary·추천 기사·탐색 메뉴를 요약에 사용하지 않음.",
+      "retrieved_at": "2026-10-08T02:14:37.102996+00:00",
+      "raw_format": "origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/",
+      "publication_interval_kst": {
+        "start_inclusive": "2026-01-28T00:00:00+09:00",
+        "end_exclusive": "2026-01-29T00:00:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_fy25.raw",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+          "anchors": [
+            "Seoul, January 28, 2026",
+            "97.1467",
+            "47.2063",
+            "42.9479",
+            "32.8267",
+            "19.1696",
+            "15.2460"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "6d4ba1a7924bb7488b2d9854292eb28a3c8114c8beb9e91f24f26355181485d2",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    },
+    {
+      "id": "sk_q1_26",
+      "title": "SK하이닉스 2026년 1분기 실적",
+      "company_codes": [
+        "000660"
+      ],
+      "domains": [
+        "news",
+        "semiconductor"
+      ],
+      "family": "earnings",
+      "published_at": "2026-04-23",
+      "publication_precision": "day",
+      "publication_timezone": "Asia/Seoul",
+      "data_as_of": "2026-03-31",
+      "date_basis": "공식 발표 본문의 날짜 확인. 현재 별도 AI Summary·추천 기사·탐색 메뉴를 요약에 사용하지 않음. 목록 4/22와 본문 4/23이 달라 더 늦은 본문 4/23의 하루가 지난 뒤에만 허용. 정확한 최초 공개 시각은 미확인.",
+      "retrieved_at": "2026-10-08T02:14:37.585305+00:00",
+      "raw_format": "origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://news.skhynix.com/en/q1-2026-business-results/",
+      "publication_interval_kst": {
+        "start_inclusive": "2026-04-23T00:00:00+09:00",
+        "end_exclusive": "2026-04-24T00:00:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_q1_26.raw",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+          "anchors": [
+            "Seoul, April 23, 2026",
+            "52.5763",
+            "37.6103",
+            "40.3459"
+          ]
+        },
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/discovery/sk_release_index.raw",
+          "anchors": [
+            "q1-2026-business-results",
+            "April 22, 2026"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "ae694ef6bf5b144df71786f269558a6bcab9da74e8b7dce15e2f1ab602ca9b8c",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": {
+        "index_date": "2026-04-22",
+        "body_date": "2026-04-23",
+        "resolved_exact_publication_time": false
+      },
+      "eligible": false
+    },
+    {
+      "id": "fed_dec25",
+      "title": "2025년 12월 FOMC 정책 성명",
+      "company_codes": [],
+      "domains": [
+        "economy"
+      ],
+      "family": "fomc",
+      "published_at": "2025-12-10T14:00:00-05:00",
+      "publication_precision": "minute",
+      "publication_timezone": "America/New_York",
+      "data_as_of": "2025-12-10",
+      "date_basis": "성명 본문 날짜 및 2:00 p.m. EST/EDT 표기 확인. 미국 동부 표준시·서머타임 오프셋 구분.",
+      "retrieved_at": "2026-10-08T02:14:37.663594+00:00",
+      "raw_format": "origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+      "publication_interval_kst": {
+        "start_inclusive": "2025-12-11T04:00:00+09:00",
+        "end_exclusive": "2025-12-11T04:01:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_dec25.raw",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+          "anchors": [
+            "December 10, 2025",
+            "For release at 2:00 p.m. EST",
+            "lower the target range",
+            "3-1/2 to 3‑3/4"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "487908dfeca231c7ac7b90def65f43b7e2d7f3d6d27dc2c3a51e998fb9c8a2a5",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    },
+    {
+      "id": "fed_jan26",
+      "title": "2026년 1월 FOMC 정책 성명",
+      "company_codes": [],
+      "domains": [
+        "economy"
+      ],
+      "family": "fomc",
+      "published_at": "2026-01-28T14:00:00-05:00",
+      "publication_precision": "minute",
+      "publication_timezone": "America/New_York",
+      "data_as_of": "2026-01-28",
+      "date_basis": "성명 본문 날짜 및 2:00 p.m. EST/EDT 표기 확인. 미국 동부 표준시·서머타임 오프셋 구분.",
+      "retrieved_at": "2026-10-08T02:14:38.264561+00:00",
+      "raw_format": "origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+      "publication_interval_kst": {
+        "start_inclusive": "2026-01-29T04:00:00+09:00",
+        "end_exclusive": "2026-01-29T04:01:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_jan26.raw",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+          "anchors": [
+            "January 28, 2026",
+            "For release at 2:00 p.m. EST",
+            "maintain the target range",
+            "3‑1/2 to 3‑3/4"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "e60cb4c47d540e5f3be10b3dbdfdc773d8c2a88d4ddab9e1672c023937d7b998",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    },
+    {
+      "id": "fed_mar26",
+      "title": "2026년 3월 FOMC 정책 성명",
+      "company_codes": [],
+      "domains": [
+        "economy"
+      ],
+      "family": "fomc",
+      "published_at": "2026-03-18T14:00:00-04:00",
+      "publication_precision": "minute",
+      "publication_timezone": "America/New_York",
+      "data_as_of": "2026-03-18",
+      "date_basis": "성명 본문 날짜 및 2:00 p.m. EST/EDT 표기 확인. 미국 동부 표준시·서머타임 오프셋 구분.",
+      "retrieved_at": "2026-10-08T02:14:38.645052+00:00",
+      "raw_format": "origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+      "publication_interval_kst": {
+        "start_inclusive": "2026-03-19T03:00:00+09:00",
+        "end_exclusive": "2026-03-19T03:01:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_mar26.raw",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+          "anchors": [
+            "March 18, 2026",
+            "For release at 2:00 p.m. EDT",
+            "maintain the target range",
+            "3‑1/2 to 3‑3/4",
+            "Middle East"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "08e734dcd2b2eea4b0438351663b4e3b5b7170a03ef00bb3c1bd3b9fcea6e51e",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    },
+    {
+      "id": "fed_apr26",
+      "title": "2026년 4월 FOMC 정책 성명",
+      "company_codes": [],
+      "domains": [
+        "economy"
+      ],
+      "family": "fomc",
+      "published_at": "2026-04-29T14:00:00-04:00",
+      "publication_precision": "minute",
+      "publication_timezone": "America/New_York",
+      "data_as_of": "2026-04-29",
+      "date_basis": "성명 본문 날짜 및 2:00 p.m. EST/EDT 표기 확인. 미국 동부 표준시·서머타임 오프셋 구분.",
+      "retrieved_at": "2026-10-08T02:14:38.737820+00:00",
+      "raw_format": "origin_html",
+      "content_kind": "ai_curated_paraphrase",
+      "source_url_or_original_path": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+      "publication_interval_kst": {
+        "start_inclusive": "2026-04-30T03:00:00+09:00",
+        "end_exclusive": "2026-04-30T03:01:00+09:00"
+      },
+      "raw_file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_apr26.raw",
+      "verification_files": [
+        {
+          "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+          "anchors": [
+            "April 29, 2026",
+            "For release at 2:00 p.m. EDT",
+            "maintain the target range",
+            "3‑1/2 to 3‑3/4",
+            "global energy prices"
+          ]
+        }
+      ],
+      "summary_utf8_sha256": "fb9763929c89028e432fd1c48ef5ba810b97cdaafd65e097b3a6c79d36e6c62d",
+      "snapshot_preserved": true,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "date_conflict": null,
+      "eligible": false
+    }
+  ],
+  "price_sources": [
+    {
+      "code": "005930",
+      "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+      "retrieved_at": "2026-10-16T17:10:59.869082+00:00",
+      "source_url": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+      "adjusted": false,
+      "available_at": null,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false
+    },
+    {
+      "code": "000660",
+      "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+      "retrieved_at": "2026-10-16T17:10:59.871269+00:00",
+      "source_url": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+      "adjusted": false,
+      "available_at": null,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false
+    }
+  ],
+  "calendars": [
+    {
+      "year": 2024,
+      "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+      "retrieved_at": "2026-10-16T17:05:24.855423+00:00",
+      "available_at": null,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false
+    },
+    {
+      "year": 2025,
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+      "retrieved_at": "2026-10-06T01:11:17.681544+00:00",
+      "available_at": null,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false
+    },
+    {
+      "year": 2026,
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json",
+      "retrieved_at": "2026-10-07T07:36:30.221059+00:00",
+      "available_at": null,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false
+    }
+  ],
+  "exposure_events": [
+    {
+      "id": "E01",
+      "record_date": "2026-10-08",
+      "exact_exposure_time": null,
+      "date_basis": "preserved dated audit/run record; not file mtime or an invented first-view timestamp",
+      "category": "document_selection_and_preprocessing_development",
+      "evidence_files": [
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/manifest.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/selection_audit.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/inputs.document_draft.json"
+      ],
+      "description": "40/40 are a subset of 60 historical draft cases. AI-curated summaries and selection/order rules inspected; not a live forecast."
+    },
+    {
+      "id": "E02",
+      "record_date": "2026-10-08",
+      "exact_exposure_time": null,
+      "date_basis": "preserved dated audit/run record; not file mtime or an invented first-view timestamp",
+      "category": "execution_mock_development",
+      "evidence_files": [
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_execution_prep_20261008_v2/manifest.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_execution_prep_20261008_v2/summary.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_execution_prep_20261008_v2/inputs.mock.json"
+      ],
+      "description": "60 old cases / 180 workflows / 660 mock positions; current cohort is 40 of those cases. Zero real model calls. Old horizons/cutoff are not v2 predictions."
+    },
+    {
+      "id": "E03",
+      "record_date": "2026-10-10",
+      "exact_exposure_time": null,
+      "date_basis": "preserved dated audit/run record; not file mtime or an invented first-view timestamp",
+      "category": "synthetic_scoring_development",
+      "evidence_files": [
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scoring_prep_20261010_v1/manifest.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scoring_prep_20261010_v1/summary.json"
+      ],
+      "description": "Saved mocks and index-based synthetic labels tested scorer/statistics. Not observed stock outcomes or live forecasting performance."
+    },
+    {
+      "id": "E04",
+      "record_date": "2026-10-08",
+      "exact_exposure_time": null,
+      "date_basis": "preserved dated audit/run record; not file mtime or an invented first-view timestamp",
+      "category": "retrospective_price_audit",
+      "evidence_files": [
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_prices_20261008_v1/audit_summary.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_prices_20261008_v1/methodology.json"
+      ],
+      "description": "Historical and future endpoint price values were processed/available in data review. This does not prove every value was consciously viewed or used to tune a model."
+    },
+    {
+      "id": "E05",
+      "record_date": "2026-10-16",
+      "exact_exposure_time": null,
+      "date_basis": "preserved dated audit/run record; not file mtime or an invented first-view timestamp",
+      "category": "retrospective_v2_endpoint_audit",
+      "evidence_files": [
+        "docs/results/evaluation_data_audit_20261016.json"
+      ],
+      "description": "V2 prior-close and 1/7/30-day endpoints numerically compared; price-outcome data review exposure, not a generated forecast/label score."
+    },
+    {
+      "id": "E06",
+      "record_date": "2026-10-17",
+      "exact_exposure_time": null,
+      "date_basis": "preserved dated audit/run record; not file mtime or an invented first-view timestamp",
+      "category": "retrospective_price_calendar_corporate_action_audit",
+      "evidence_files": [
+        "docs/results/evaluation_input_audit_20261017.json",
+        "docs/results/corporate_action_effective_audit_20261017.json",
+        "docs/results/hynix_february_dates_audit_20261017.json"
+      ],
+      "description": "40 price windows / 120 endpoints checked with later KRX downloads. Corporate-action findings are audit-only; occurrence before cutoff does not make a later disclosure available then."
+    },
+    {
+      "id": "E07",
+      "record_date": "2026-10-17",
+      "exact_exposure_time": null,
+      "date_basis": "preserved dated audit/run record; not file mtime or an invented first-view timestamp",
+      "category": "provenance_ledger_review",
+      "evidence_files": [
+        "scripts/audit_input_provenance_20261017.py"
+      ],
+      "description": "This ledger rechecks metadata/hashes and date selection; no price values, labels, model responses or outcome-conditioned case selection generated."
+    }
+  ],
+  "domestic_live_inventory": [
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v1/results.json",
+      "recorded_case_ids": [
+        "KR-DEVELOPMENT-20250801-000660",
+        "KR-DEVELOPMENT-20250801-005930",
+        "KR-DEVELOPMENT-20250801-042700",
+        "KR-DEVELOPMENT-20250812-000660",
+        "KR-DEVELOPMENT-20250812-005930",
+        "KR-DEVELOPMENT-20250812-042700",
+        "KR-DEVELOPMENT-20250822-000660",
+        "KR-DEVELOPMENT-20250822-005930",
+        "KR-DEVELOPMENT-20250822-042700"
+      ],
+      "recorded_workflows": 27
+    },
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v2/results.json",
+      "recorded_case_ids": [
+        "KR-DEVELOPMENT-20250801-000660",
+        "KR-DEVELOPMENT-20250801-005930",
+        "KR-DEVELOPMENT-20250801-042700",
+        "KR-DEVELOPMENT-20250812-000660",
+        "KR-DEVELOPMENT-20250812-005930",
+        "KR-DEVELOPMENT-20250812-042700",
+        "KR-DEVELOPMENT-20250822-000660",
+        "KR-DEVELOPMENT-20250822-005930",
+        "KR-DEVELOPMENT-20250822-042700"
+      ],
+      "recorded_workflows": 27
+    },
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v3/results.json",
+      "recorded_case_ids": [
+        "KR-DEVELOPMENT-20250801-000660",
+        "KR-DEVELOPMENT-20250801-005930",
+        "KR-DEVELOPMENT-20250801-042700",
+        "KR-DEVELOPMENT-20250812-005930"
+      ],
+      "recorded_workflows": 12
+    },
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v4_canary/results.json",
+      "recorded_case_ids": [
+        "KR-DEVELOPMENT-20250801-000660",
+        "KR-DEVELOPMENT-20250801-005930",
+        "KR-DEVELOPMENT-20250801-042700"
+      ],
+      "recorded_workflows": 9
+    },
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v5/results.json",
+      "recorded_case_ids": [
+        "KR-DEVELOPMENT-20250801-000660",
+        "KR-DEVELOPMENT-20250801-005930",
+        "KR-DEVELOPMENT-20250801-042700",
+        "KR-DEVELOPMENT-20250812-000660",
+        "KR-DEVELOPMENT-20250812-005930",
+        "KR-DEVELOPMENT-20250812-042700",
+        "KR-DEVELOPMENT-20250822-000660",
+        "KR-DEVELOPMENT-20250822-005930",
+        "KR-DEVELOPMENT-20250822-042700"
+      ],
+      "recorded_workflows": 27
+    },
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v5_canary/results.json",
+      "recorded_case_ids": [
+        "KR-DEVELOPMENT-20250801-005930"
+      ],
+      "recorded_workflows": 3
+    },
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v6_canary/results.json",
+      "recorded_case_ids": [
+        "KR-DEVELOPMENT-20250801-000660",
+        "KR-DEVELOPMENT-20250801-005930",
+        "KR-DEVELOPMENT-20250801-042700"
+      ],
+      "recorded_workflows": 9
+    },
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v7_canary/results.json",
+      "recorded_case_ids": [
+        "KR-DEVELOPMENT-20250801-000660",
+        "KR-DEVELOPMENT-20250801-005930",
+        "KR-DEVELOPMENT-20250801-042700"
+      ],
+      "recorded_workflows": 9
+    }
+  ],
+  "later_diagnostic_inputs": [
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/contribution_live_prepare_20261015_v2/inputs.json",
+      "kind": "prepared_input_not_proof_of_every_execution",
+      "case_metadata": [
+        {
+          "id": "CONTRIBUTION-DEVELOPMENT-20250804-005930",
+          "company_code": "005930",
+          "as_of": "2025-08-04T00:00:00+00:00"
+        },
+        {
+          "id": "CONTRIBUTION-DEVELOPMENT-20250804-000660",
+          "company_code": "000660",
+          "as_of": "2025-08-04T00:00:00+00:00"
+        },
+        {
+          "id": "CONTRIBUTION-DEVELOPMENT-20250804-042700",
+          "company_code": "042700",
+          "as_of": "2025-08-04T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/peer_review_20261016_prepare_v2/inputs.json",
+      "kind": "prepared_input_not_proof_of_every_execution",
+      "case_metadata": [
+        {
+          "id": "PRICE-CHRONOLOGY-2025-08-04-005930",
+          "company_code": "005930",
+          "as_of": "2025-08-04T00:00:00+00:00"
+        },
+        {
+          "id": "PRICE-CHRONOLOGY-2025-08-04-000660",
+          "company_code": "000660",
+          "as_of": "2025-08-04T00:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/price_chronology_20261016_prepare_v1/plan.json",
+      "kind": "retrospective_price_diagnostic_plan",
+      "case_count": 189,
+      "analysis_dates": [
+        "2025-05-09",
+        "2025-05-12",
+        "2025-05-13",
+        "2025-05-14",
+        "2025-05-15",
+        "2025-05-16",
+        "2025-05-19",
+        "2025-05-20",
+        "2025-05-21",
+        "2025-05-22",
+        "2025-05-23",
+        "2025-05-26",
+        "2025-05-27",
+        "2025-05-28",
+        "2025-05-29",
+        "2025-05-30",
+        "2025-06-02",
+        "2025-06-04",
+        "2025-06-05",
+        "2025-06-09",
+        "2025-06-10",
+        "2025-06-11",
+        "2025-06-12",
+        "2025-06-13",
+        "2025-06-16",
+        "2025-06-17",
+        "2025-06-18",
+        "2025-06-19",
+        "2025-06-20",
+        "2025-06-23",
+        "2025-06-24",
+        "2025-06-25",
+        "2025-06-26",
+        "2025-06-27",
+        "2025-06-30",
+        "2025-08-01",
+        "2025-08-04",
+        "2025-08-05",
+        "2025-08-06",
+        "2025-08-07",
+        "2025-08-08",
+        "2025-08-11",
+        "2025-08-12",
+        "2025-08-13",
+        "2025-08-14",
+        "2025-08-18",
+        "2025-08-19",
+        "2025-08-20",
+        "2025-08-21",
+        "2025-08-22",
+        "2025-08-25",
+        "2025-08-26",
+        "2025-08-27",
+        "2025-08-28",
+        "2025-08-29",
+        "2025-09-01",
+        "2025-09-02",
+        "2025-09-03",
+        "2025-09-04",
+        "2025-09-05",
+        "2025-09-08",
+        "2025-09-09",
+        "2025-09-10"
+      ],
+      "development_last_outcome": "2025-07-30"
+    },
+    {
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/independent_reasoning_20261015_prepared_v1/stored_real/input.json",
+      "kind": "stored_real_tool_input",
+      "context": {
+        "target": "삼성전자",
+        "as_of": "2026-10-13",
+        "horizon_unit": "calendar_days",
+        "method": "independent_hypotheses_v1",
+        "input_sha256": "2ee49872b1a1111970afedb82238430e2f5ee6db7c48f79e047e774e61584b4b"
+      },
+      "limits": "2026-10-13 current-information development, after all planned cutoffs; not a historical evaluation packet."
+    }
+  ],
+  "cases": [
+    {
+      "ledger_case_id": "MAPS-V2-20251103-005930",
+      "legacy_case_id": "KR-EVALUATION-20251103-005930",
+      "analysis_date": "2025-11-03",
+      "company_code": "005930",
+      "cutoff": "2025-11-03T09:00:00+09:00",
+      "legacy_cutoff": "2025-11-04T00:00:00+09:00",
+      "base_session": "2025-10-31",
+      "arima_window": {
+        "start": "2024-10-18",
+        "end": "2025-10-31",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "c7212931800a94242d7fa80c5aa32b44d7dab557006809693c439d4814be039e"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "observation_after_cutoff",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "observation_after_cutoff",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "observation_after_cutoff",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20251103-000660",
+      "legacy_case_id": "KR-EVALUATION-20251103-000660",
+      "analysis_date": "2025-11-03",
+      "company_code": "000660",
+      "cutoff": "2025-11-03T09:00:00+09:00",
+      "legacy_cutoff": "2025-11-04T00:00:00+09:00",
+      "base_session": "2025-10-31",
+      "arima_window": {
+        "start": "2024-10-18",
+        "end": "2025-10-31",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "ec7e11a0811c525f5705972bd1041ed332a5571bbba997926d387e50feccfdaf"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "observation_after_cutoff",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "observation_after_cutoff",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20251112-005930",
+      "legacy_case_id": "KR-EVALUATION-20251112-005930",
+      "analysis_date": "2025-11-12",
+      "company_code": "005930",
+      "cutoff": "2025-11-12T09:00:00+09:00",
+      "legacy_cutoff": "2025-11-13T00:00:00+09:00",
+      "base_session": "2025-11-11",
+      "arima_window": {
+        "start": "2024-10-29",
+        "end": "2025-11-11",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "8ba43c43a310e41d69c4948625ce12cb27174f4f803a2e1101dde4eea1320450"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "observation_after_cutoff",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "observation_after_cutoff",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "observation_after_cutoff",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20251112-000660",
+      "legacy_case_id": "KR-EVALUATION-20251112-000660",
+      "analysis_date": "2025-11-12",
+      "company_code": "000660",
+      "cutoff": "2025-11-12T09:00:00+09:00",
+      "legacy_cutoff": "2025-11-13T00:00:00+09:00",
+      "base_session": "2025-11-11",
+      "arima_window": {
+        "start": "2024-10-29",
+        "end": "2025-11-11",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "aae8da5d2c59ac677cf7f2975f9eceabb41351988cf2cc1689d7821062eeb046"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "observation_after_cutoff",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "observation_after_cutoff",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20251121-005930",
+      "legacy_case_id": "KR-EVALUATION-20251121-005930",
+      "analysis_date": "2025-11-21",
+      "company_code": "005930",
+      "cutoff": "2025-11-21T09:00:00+09:00",
+      "legacy_cutoff": "2025-11-22T00:00:00+09:00",
+      "base_session": "2025-11-20",
+      "arima_window": {
+        "start": "2024-11-07",
+        "end": "2025-11-20",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "9fdd42461f4d757837c51cc9a73ce1a2cd1cdf7e94c04e6adb9bdd3563c6d08a"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "observation_after_cutoff",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "observation_after_cutoff",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "observation_after_cutoff",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20251121-000660",
+      "legacy_case_id": "KR-EVALUATION-20251121-000660",
+      "analysis_date": "2025-11-21",
+      "company_code": "000660",
+      "cutoff": "2025-11-21T09:00:00+09:00",
+      "legacy_cutoff": "2025-11-22T00:00:00+09:00",
+      "base_session": "2025-11-20",
+      "arima_window": {
+        "start": "2024-11-07",
+        "end": "2025-11-20",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "35b3955597c0502f7e086eba5d45e9355cc00bee2dce9f12923f61d9f005db9f"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "observation_after_cutoff",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "observation_after_cutoff",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20251202-005930",
+      "legacy_case_id": "KR-EVALUATION-20251202-005930",
+      "analysis_date": "2025-12-02",
+      "company_code": "005930",
+      "cutoff": "2025-12-02T09:00:00+09:00",
+      "legacy_cutoff": "2025-12-03T00:00:00+09:00",
+      "base_session": "2025-12-01",
+      "arima_window": {
+        "start": "2024-11-18",
+        "end": "2025-12-01",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "da7ee883ce82d977ac3a50d6993b258599a699e5b25a1c66dea7432350402393"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "observation_after_cutoff",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "observation_after_cutoff",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "observation_after_cutoff",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20251202-000660",
+      "legacy_case_id": "KR-EVALUATION-20251202-000660",
+      "analysis_date": "2025-12-02",
+      "company_code": "000660",
+      "cutoff": "2025-12-02T09:00:00+09:00",
+      "legacy_cutoff": "2025-12-03T00:00:00+09:00",
+      "base_session": "2025-12-01",
+      "arima_window": {
+        "start": "2024-11-18",
+        "end": "2025-12-01",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "659738c75b0b41d2822d5999086e30bfa8883863216c40b719b73bcca5494d8b"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "observation_after_cutoff",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "observation_after_cutoff",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20251211-005930",
+      "legacy_case_id": "KR-EVALUATION-20251211-005930",
+      "analysis_date": "2025-12-11",
+      "company_code": "005930",
+      "cutoff": "2025-12-11T09:00:00+09:00",
+      "legacy_cutoff": "2025-12-12T00:00:00+09:00",
+      "base_session": "2025-12-10",
+      "arima_window": {
+        "start": "2024-11-27",
+        "end": "2025-12-10",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "a4cdfa2de3135c2f819c08e658ada0d5f05693a0b378f603b913c7a7535a27a4"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_dec25"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_q3",
+        "fed_dec25"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "observation_after_cutoff",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "observation_after_cutoff",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20251211-000660",
+      "legacy_case_id": "KR-EVALUATION-20251211-000660",
+      "analysis_date": "2025-12-11",
+      "company_code": "000660",
+      "cutoff": "2025-12-11T09:00:00+09:00",
+      "legacy_cutoff": "2025-12-12T00:00:00+09:00",
+      "base_session": "2025-12-10",
+      "arima_window": {
+        "start": "2024-11-27",
+        "end": "2025-12-10",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "2992973d6f0ba88277df1f5a203e2788fa02c785a99ba1089b4579a5ba594042"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "observation_after_cutoff",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20251222-005930",
+      "legacy_case_id": "KR-EVALUATION-20251222-005930",
+      "analysis_date": "2025-12-22",
+      "company_code": "005930",
+      "cutoff": "2025-12-22T09:00:00+09:00",
+      "legacy_cutoff": "2025-12-23T00:00:00+09:00",
+      "base_session": "2025-12-19",
+      "arima_window": {
+        "start": "2024-12-06",
+        "end": "2025-12-19",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "b32283cdd02fc8607657bc679d1fa23e6c994b9b3dc20040ea543a9dfe4188b2"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_dec25"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_q3",
+        "fed_dec25"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "observation_after_cutoff",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "observation_after_cutoff",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20251222-000660",
+      "legacy_case_id": "KR-EVALUATION-20251222-000660",
+      "analysis_date": "2025-12-22",
+      "company_code": "000660",
+      "cutoff": "2025-12-22T09:00:00+09:00",
+      "legacy_cutoff": "2025-12-23T00:00:00+09:00",
+      "base_session": "2025-12-19",
+      "arima_window": {
+        "start": "2024-12-06",
+        "end": "2025-12-19",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "22a693fbb162be72c7011c745055f55712e773cb058b4533dd3f4b2aa23f15c4"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "observation_after_cutoff",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260105-005930",
+      "legacy_case_id": "KR-EVALUATION-20260105-005930",
+      "analysis_date": "2026-01-05",
+      "company_code": "005930",
+      "cutoff": "2026-01-05T09:00:00+09:00",
+      "legacy_cutoff": "2026-01-06T00:00:00+09:00",
+      "base_session": "2026-01-02",
+      "arima_window": {
+        "start": "2024-12-17",
+        "end": "2026-01-02",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "c62c02f0e93d2452f73eda41278b8b0e8c3b893c63962043fbd2735a41d8b654"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_dec25"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_q3",
+        "fed_dec25"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "not_proven_strictly_before_cutoff",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "not_proven_strictly_before_cutoff",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260105-000660",
+      "legacy_case_id": "KR-EVALUATION-20260105-000660",
+      "analysis_date": "2026-01-05",
+      "company_code": "000660",
+      "cutoff": "2026-01-05T09:00:00+09:00",
+      "legacy_cutoff": "2026-01-06T00:00:00+09:00",
+      "base_session": "2026-01-02",
+      "arima_window": {
+        "start": "2024-12-17",
+        "end": "2026-01-02",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "1c5cedbf369a8aa7a4a92eb0d3bcf9be691af6a584b3bcd8846ab4bc6ea6955c"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "not_proven_strictly_before_cutoff",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260114-005930",
+      "legacy_case_id": "KR-EVALUATION-20260114-005930",
+      "analysis_date": "2026-01-14",
+      "company_code": "005930",
+      "cutoff": "2026-01-14T09:00:00+09:00",
+      "legacy_cutoff": "2026-01-15T00:00:00+09:00",
+      "base_session": "2026-01-13",
+      "arima_window": {
+        "start": "2024-12-27",
+        "end": "2026-01-13",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "4ea6e12c79eef4a12f7a3d9eaf2be3cfb6058eac8113c47056ad3a255514a142"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "samsung_q4_guidance",
+        "fed_dec25"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_q3",
+        "samsung_q4_guidance",
+        "fed_dec25"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "not_proven_strictly_before_cutoff",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260114-000660",
+      "legacy_case_id": "KR-EVALUATION-20260114-000660",
+      "analysis_date": "2026-01-14",
+      "company_code": "000660",
+      "cutoff": "2026-01-14T09:00:00+09:00",
+      "legacy_cutoff": "2026-01-15T00:00:00+09:00",
+      "base_session": "2026-01-13",
+      "arima_window": {
+        "start": "2024-12-27",
+        "end": "2026-01-13",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "6122704a683f996513343b955fb10bc3dcb64ac8ed4b6096eeaa66fe424f2020"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "not_proven_strictly_before_cutoff",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260123-005930",
+      "legacy_case_id": "KR-EVALUATION-20260123-005930",
+      "analysis_date": "2026-01-23",
+      "company_code": "005930",
+      "cutoff": "2026-01-23T09:00:00+09:00",
+      "legacy_cutoff": "2026-01-24T00:00:00+09:00",
+      "base_session": "2026-01-22",
+      "arima_window": {
+        "start": "2025-01-09",
+        "end": "2026-01-22",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "6b4e3c1dc994f872ed4f185e014d253a5ec28080c89405200a48da0dca91150d"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "samsung_q4_guidance",
+        "fed_dec25"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_q3",
+        "samsung_q4_guidance",
+        "fed_dec25"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "not_proven_strictly_before_cutoff",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260123-000660",
+      "legacy_case_id": "KR-EVALUATION-20260123-000660",
+      "analysis_date": "2026-01-23",
+      "company_code": "000660",
+      "cutoff": "2026-01-23T09:00:00+09:00",
+      "legacy_cutoff": "2026-01-24T00:00:00+09:00",
+      "base_session": "2026-01-22",
+      "arima_window": {
+        "start": "2025-01-09",
+        "end": "2026-01-22",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "ea7573988d84b6fe3eb1195013d3e13ca4f52319a30752b68743b151a3f96003"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "not_proven_strictly_before_cutoff",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "observation_after_cutoff",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260203-005930",
+      "legacy_case_id": "KR-EVALUATION-20260203-005930",
+      "analysis_date": "2026-02-03",
+      "company_code": "005930",
+      "cutoff": "2026-02-03T09:00:00+09:00",
+      "legacy_cutoff": "2026-02-04T00:00:00+09:00",
+      "base_session": "2026-02-02",
+      "arima_window": {
+        "start": "2025-01-20",
+        "end": "2026-02-02",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "7bffc47827c33b0e7b832265cca6e67397f9fedabdcf3572649aa8fb1cfea54b"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "recorded_time_only_pass",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260203-000660",
+      "legacy_case_id": "KR-EVALUATION-20260203-000660",
+      "analysis_date": "2026-02-03",
+      "company_code": "000660",
+      "cutoff": "2026-02-03T09:00:00+09:00",
+      "legacy_cutoff": "2026-02-04T00:00:00+09:00",
+      "base_session": "2026-02-02",
+      "arima_window": {
+        "start": "2025-01-20",
+        "end": "2026-02-02",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "28c0b50ebe9655dd8d79fe11e815d86dd3c12246638c48cf3662b3b1e0678e92"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "recorded_time_only_pass",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260212-005930",
+      "legacy_case_id": "KR-EVALUATION-20260212-005930",
+      "analysis_date": "2026-02-12",
+      "company_code": "005930",
+      "cutoff": "2026-02-12T09:00:00+09:00",
+      "legacy_cutoff": "2026-02-13T00:00:00+09:00",
+      "base_session": "2026-02-11",
+      "arima_window": {
+        "start": "2025-02-04",
+        "end": "2026-02-11",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "2226e643b08166f8d18086f5c9f8d0f3a2ab56a78c10fe9287b386633cb75719"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "recorded_time_only_pass",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260212-000660",
+      "legacy_case_id": "KR-EVALUATION-20260212-000660",
+      "analysis_date": "2026-02-12",
+      "company_code": "000660",
+      "cutoff": "2026-02-12T09:00:00+09:00",
+      "legacy_cutoff": "2026-02-13T00:00:00+09:00",
+      "base_session": "2026-02-11",
+      "arima_window": {
+        "start": "2025-02-04",
+        "end": "2026-02-11",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "ecc17f08f4db918a700a3999cc074d2e2eb5d4e122fd8b3d5d72c62818157c14"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "recorded_time_only_pass",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260226-005930",
+      "legacy_case_id": "KR-EVALUATION-20260226-005930",
+      "analysis_date": "2026-02-26",
+      "company_code": "005930",
+      "cutoff": "2026-02-26T09:00:00+09:00",
+      "legacy_cutoff": "2026-02-27T00:00:00+09:00",
+      "base_session": "2026-02-25",
+      "arima_window": {
+        "start": "2025-02-13",
+        "end": "2026-02-25",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "c6939a61c03a9f38b9ceabd10b3f60c33132f8abdb022ea5ead926bd2b4d8b71"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "recorded_time_only_pass",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260226-000660",
+      "legacy_case_id": "KR-EVALUATION-20260226-000660",
+      "analysis_date": "2026-02-26",
+      "company_code": "000660",
+      "cutoff": "2026-02-26T09:00:00+09:00",
+      "legacy_cutoff": "2026-02-27T00:00:00+09:00",
+      "base_session": "2026-02-25",
+      "arima_window": {
+        "start": "2025-02-13",
+        "end": "2026-02-25",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "7ea8f7de4f92a57dab344cc4e2bcbac11470077feff88052cbc8153425af0803"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "recorded_time_only_pass",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260310-005930",
+      "legacy_case_id": "KR-EVALUATION-20260310-005930",
+      "analysis_date": "2026-03-10",
+      "company_code": "005930",
+      "cutoff": "2026-03-10T09:00:00+09:00",
+      "legacy_cutoff": "2026-03-11T00:00:00+09:00",
+      "base_session": "2026-03-09",
+      "arima_window": {
+        "start": "2025-02-24",
+        "end": "2026-03-09",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "88e1385a19c9f2202adccab3c8354ad410e411c588b0aeba59cb2b4cab1530c9"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "recorded_time_only_pass",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260310-000660",
+      "legacy_case_id": "KR-EVALUATION-20260310-000660",
+      "analysis_date": "2026-03-10",
+      "company_code": "000660",
+      "cutoff": "2026-03-10T09:00:00+09:00",
+      "legacy_cutoff": "2026-03-11T00:00:00+09:00",
+      "base_session": "2026-03-09",
+      "arima_window": {
+        "start": "2025-02-24",
+        "end": "2026-03-09",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "9b1d285a0e3c981dc45f96e91b3a091645fbc379b54d43d706fdbd7da731e585"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "recorded_time_only_pass",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "observation_after_cutoff",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260319-005930",
+      "legacy_case_id": "KR-EVALUATION-20260319-005930",
+      "analysis_date": "2026-03-19",
+      "company_code": "005930",
+      "cutoff": "2026-03-19T09:00:00+09:00",
+      "legacy_cutoff": "2026-03-20T00:00:00+09:00",
+      "base_session": "2026-03-18",
+      "arima_window": {
+        "start": "2025-03-06",
+        "end": "2026-03-18",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "df3825cce620b8a076fe4b6ba7a3a0e9d6c68756dc3aa9c185a42a26d86f6035"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_mar26"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_fy25",
+        "fed_mar26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "recorded_time_only_pass",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260319-000660",
+      "legacy_case_id": "KR-EVALUATION-20260319-000660",
+      "analysis_date": "2026-03-19",
+      "company_code": "000660",
+      "cutoff": "2026-03-19T09:00:00+09:00",
+      "legacy_cutoff": "2026-03-20T00:00:00+09:00",
+      "base_session": "2026-03-18",
+      "arima_window": {
+        "start": "2025-03-06",
+        "end": "2026-03-18",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "e69ce12636f44dfed3a6ba338855d36d3f7d12ff40b6cd79efe30de639f8fa74"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "recorded_time_only_pass",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260330-005930",
+      "legacy_case_id": "KR-EVALUATION-20260330-005930",
+      "analysis_date": "2026-03-30",
+      "company_code": "005930",
+      "cutoff": "2026-03-30T09:00:00+09:00",
+      "legacy_cutoff": "2026-03-31T00:00:00+09:00",
+      "base_session": "2026-03-27",
+      "arima_window": {
+        "start": "2025-03-17",
+        "end": "2026-03-27",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "48f0f66e43db79678e03d8de58e8c8dc82a4a11b367930804add9bea9057a64a"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_mar26"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_fy25",
+        "fed_mar26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "recorded_time_only_pass",
+        "samsung_q1_26": "observation_after_cutoff",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260330-000660",
+      "legacy_case_id": "KR-EVALUATION-20260330-000660",
+      "analysis_date": "2026-03-30",
+      "company_code": "000660",
+      "cutoff": "2026-03-30T09:00:00+09:00",
+      "legacy_cutoff": "2026-03-31T00:00:00+09:00",
+      "base_session": "2026-03-27",
+      "arima_window": {
+        "start": "2025-03-17",
+        "end": "2026-03-27",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "f572ceca4191ba0eeec9e69ec2e953a79e866a91cf765b27f1c3ea3e7cf7fd59"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "recorded_time_only_pass",
+        "sk_q1_26": "observation_after_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260408-005930",
+      "legacy_case_id": "KR-EVALUATION-20260408-005930",
+      "analysis_date": "2026-04-08",
+      "company_code": "005930",
+      "cutoff": "2026-04-08T09:00:00+09:00",
+      "legacy_cutoff": "2026-04-09T00:00:00+09:00",
+      "base_session": "2026-04-07",
+      "arima_window": {
+        "start": "2025-03-26",
+        "end": "2026-04-07",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "aac8dd2801e26a81320b7332fdbeb12b00c4571326c295ef5eb31531ef0d6937"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "samsung_q1_guidance",
+        "fed_mar26"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_fy25",
+        "samsung_q1_guidance",
+        "fed_mar26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "recorded_time_only_pass",
+        "samsung_q1_26": "not_proven_strictly_before_cutoff",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "recorded_time_only_pass",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260408-000660",
+      "legacy_case_id": "KR-EVALUATION-20260408-000660",
+      "analysis_date": "2026-04-08",
+      "company_code": "000660",
+      "cutoff": "2026-04-08T09:00:00+09:00",
+      "legacy_cutoff": "2026-04-09T00:00:00+09:00",
+      "base_session": "2026-04-07",
+      "arima_window": {
+        "start": "2025-03-26",
+        "end": "2026-04-07",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "c3a7977015b25473275e1cad80e61e25ae89aa6132e60a2eedc0c600a028ca36"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "recorded_time_only_pass",
+        "sk_q1_26": "not_proven_strictly_before_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260417-005930",
+      "legacy_case_id": "KR-EVALUATION-20260417-005930",
+      "analysis_date": "2026-04-17",
+      "company_code": "005930",
+      "cutoff": "2026-04-17T09:00:00+09:00",
+      "legacy_cutoff": "2026-04-18T00:00:00+09:00",
+      "base_session": "2026-04-16",
+      "arima_window": {
+        "start": "2025-04-04",
+        "end": "2026-04-16",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "37b73a9a8205f04827fcc724078ab17b7412938fa6f2b40fd1ef16db404d1513"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "samsung_q1_guidance",
+        "fed_mar26"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_fy25",
+        "samsung_q1_guidance",
+        "fed_mar26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "recorded_time_only_pass",
+        "samsung_q1_26": "not_proven_strictly_before_cutoff",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "recorded_time_only_pass",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260417-000660",
+      "legacy_case_id": "KR-EVALUATION-20260417-000660",
+      "analysis_date": "2026-04-17",
+      "company_code": "000660",
+      "cutoff": "2026-04-17T09:00:00+09:00",
+      "legacy_cutoff": "2026-04-18T00:00:00+09:00",
+      "base_session": "2026-04-16",
+      "arima_window": {
+        "start": "2025-04-04",
+        "end": "2026-04-16",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "8c0cfd5dfdd9a187f33a48705c99b83d6f130a1f5388ff246e294057bf87914d"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "recorded_time_only_pass",
+        "sk_q1_26": "not_proven_strictly_before_cutoff",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260428-005930",
+      "legacy_case_id": "KR-EVALUATION-20260428-005930",
+      "analysis_date": "2026-04-28",
+      "company_code": "005930",
+      "cutoff": "2026-04-28T09:00:00+09:00",
+      "legacy_cutoff": "2026-04-29T00:00:00+09:00",
+      "base_session": "2026-04-27",
+      "arima_window": {
+        "start": "2025-04-15",
+        "end": "2026-04-27",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "34a22d8d68cf8e3210edff0d9e1e73aa66af826843cb2826183f5330da840532"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "samsung_q1_guidance",
+        "fed_mar26"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_fy25",
+        "samsung_q1_guidance",
+        "fed_mar26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "recorded_time_only_pass",
+        "samsung_q1_26": "not_proven_strictly_before_cutoff",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "recorded_time_only_pass",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260428-000660",
+      "legacy_case_id": "KR-EVALUATION-20260428-000660",
+      "analysis_date": "2026-04-28",
+      "company_code": "000660",
+      "cutoff": "2026-04-28T09:00:00+09:00",
+      "legacy_cutoff": "2026-04-29T00:00:00+09:00",
+      "base_session": "2026-04-27",
+      "arima_window": {
+        "start": "2025-04-15",
+        "end": "2026-04-27",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "5858d14253cc244c57c18a80354eba8721582171a5964406ab457c59fe067df8"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q1_26",
+        "fed_mar26"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q1_26",
+        "fed_mar26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "recorded_time_only_pass",
+        "sk_q1_26": "recorded_time_only_pass",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "observation_after_cutoff"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260511-005930",
+      "legacy_case_id": "KR-EVALUATION-20260511-005930",
+      "analysis_date": "2026-05-11",
+      "company_code": "005930",
+      "cutoff": "2026-05-11T09:00:00+09:00",
+      "legacy_cutoff": "2026-05-12T00:00:00+09:00",
+      "base_session": "2026-05-08",
+      "arima_window": {
+        "start": "2025-04-24",
+        "end": "2026-05-08",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "fac81a02177ee03cb8c81842e392adbea640827fac73a4cacce0c316d2055154"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_q1_26",
+        "fed_apr26"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_q1_26",
+        "fed_apr26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "recorded_time_only_pass",
+        "samsung_q1_26": "recorded_time_only_pass",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "recorded_time_only_pass",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "recorded_time_only_pass"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260511-000660",
+      "legacy_case_id": "KR-EVALUATION-20260511-000660",
+      "analysis_date": "2026-05-11",
+      "company_code": "000660",
+      "cutoff": "2026-05-11T09:00:00+09:00",
+      "legacy_cutoff": "2026-05-12T00:00:00+09:00",
+      "base_session": "2026-05-08",
+      "arima_window": {
+        "start": "2025-04-24",
+        "end": "2026-05-08",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "d43afee6fc8e3ee6a54f8e1e41df12ec455bff544ec862c7d395d2e11d0d8387"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q1_26",
+        "fed_apr26"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q1_26",
+        "fed_apr26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "recorded_time_only_pass",
+        "sk_q1_26": "recorded_time_only_pass",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "recorded_time_only_pass"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260520-005930",
+      "legacy_case_id": "KR-EVALUATION-20260520-005930",
+      "analysis_date": "2026-05-20",
+      "company_code": "005930",
+      "cutoff": "2026-05-20T09:00:00+09:00",
+      "legacy_cutoff": "2026-05-21T00:00:00+09:00",
+      "base_session": "2026-05-19",
+      "arima_window": {
+        "start": "2025-05-08",
+        "end": "2026-05-19",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "ced4ad24db90b2d93ff525bf5e37048ea6deb2043dfab0468b8bfd1cf1e594cf"
+      },
+      "price_source_code": "005930",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "samsung_q1_26",
+        "fed_apr26"
+      ],
+      "legacy_selected_document_ids": [
+        "samsung_q1_26",
+        "fed_apr26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "samsung_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "samsung_fy25": "recorded_time_only_pass",
+        "samsung_q1_26": "recorded_time_only_pass",
+        "samsung_q4_guidance": "recorded_time_only_pass",
+        "samsung_q1_guidance": "recorded_time_only_pass",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "recorded_time_only_pass"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "ledger_case_id": "MAPS-V2-20260520-000660",
+      "legacy_case_id": "KR-EVALUATION-20260520-000660",
+      "analysis_date": "2026-05-20",
+      "company_code": "000660",
+      "cutoff": "2026-05-20T09:00:00+09:00",
+      "legacy_cutoff": "2026-05-21T00:00:00+09:00",
+      "base_session": "2026-05-19",
+      "arima_window": {
+        "start": "2025-05-08",
+        "end": "2026-05-19",
+        "expected": 252,
+        "observed": 252,
+        "raw_date_close_sha256": "5724d2612871377a0c08e6c1b534d053f1bd3b727b5083423b636e83587afd77"
+      },
+      "price_source_code": "000660",
+      "calendar_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "selected_document_ids": [
+        "sk_q1_26",
+        "fed_apr26"
+      ],
+      "legacy_selected_document_ids": [
+        "sk_q1_26",
+        "fed_apr26"
+      ],
+      "document_selection_changed": false,
+      "publication_checks": {
+        "sk_q3": "recorded_time_only_pass",
+        "fed_oct_statement": "recorded_time_only_pass",
+        "sk_fy25": "recorded_time_only_pass",
+        "sk_q1_26": "recorded_time_only_pass",
+        "fed_dec25": "recorded_time_only_pass",
+        "fed_jan26": "recorded_time_only_pass",
+        "fed_mar26": "recorded_time_only_pass",
+        "fed_apr26": "recorded_time_only_pass"
+      },
+      "exposure_event_ids": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "exact_case_in_scanned_domestic_live_results": false,
+      "unlogged_team_exposure": "unknown_requires_declaration",
+      "outcome_conditioned_tuning": "not_established_by_these_records",
+      "unseen_holdout_certified": false,
+      "common_packet_sha256": null,
+      "eligible": false,
+      "blocking_issue_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "id": "P01",
+      "item": "Prices/calendar: original availability and contemporary revision history, not October retrieval timestamps.",
+      "dependency": "external_version_evidence"
+    },
+    {
+      "id": "P02",
+      "item": "13 document originals/contemporary versions and human summary checks; macro observation periods are not release dates.",
+      "dependency": "external_version_evidence_and_human_review"
+    },
+    {
+      "id": "P03",
+      "item": "Exposure adjudication: teammate/manual/other logs and outcome-conditioned tuning unknown. These 40 cases cannot be certified unseen. Retrospective diagnostic scope or a fresh cohort requires an explicit protocol revision before forecasts; never silently delete cases.",
+      "dependency": "team_declaration_and_protocol_decision"
+    },
+    {
+      "id": "P04",
+      "item": "Corporate-action/market-status completeness plus deferred official explanations. 2/6 label reason, remaining deliveries, 73 shares/settlement and Samsung four ex-dividend dates stay waiting.",
+      "dependency": "external_official_material"
+    },
+    {
+      "id": "P05",
+      "item": "Build and human-review identical v2 common packets only after source approval. No packet hash exists; old questions/cutoff/horizons/price windows must not be reused.",
+      "dependency": "P01_P02_P03_P04"
+    },
+    {
+      "id": "P06",
+      "item": "Production time filter currently allows an exact timestamp equal to cutoff. This audit excludes equality; no selected real document hits it. Add strict-before behavior and boundary checks in the packet build path before freezing.",
+      "dependency": "independent_implementation_work"
+    }
+  ],
+  "limitations": [
+    "Hashes certify preserved bytes, not historical availability or source truth.",
+    "Publication interval pass is necessary, not sufficient, for input eligibility.",
+    "No fresh held-out claim: mock/preprocessing and retrospective price review exposure are recorded separately from actual response tuning.",
+    "Eight domestic live result archives are a bounded exact-case check. Later input metadata is not a complete audit of every live request, alias, human view or external tool.",
+    "Later diagnostics include 2026-10-13 current information, after this cohort. Absence of exact case overlap cannot remove broader knowledge or pretrained-model contamination.",
+    "No new labels or price values are emitted. Existing audits contain outcome prices and must stay outside generation.",
+    "Shared earnings documents for news and semiconductor roles are one source, not independent evidence.",
+    "Only the recorded price-window hashes are reused; completed numerical 252-session checks were not rerun."
+  ],
+  "source_files": [
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "evidence_time.py",
+      "sha256": "6b339a3ce628d44a9f54effc9fe89a45aa2337011beced1ffb5540c82232c431",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "docs/results/evaluation_data_audit_20261016.json",
+      "sha256": "a0562276bce5becbc3470700d29e3007c3088aabee6672817f7d5ed4be5fd685",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "docs/results/evaluation_input_audit_20261017.json",
+      "sha256": "7b4e1402c1fb68819509dc9c3fb2239e55c1eb28fe594ddc0555f740e4ba432c",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/manifest.json",
+      "sha256": "2958517005517c1bb9357dc800db25b7a6881395127c17ba2abc0c5cb8292955",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e",
+      "prior_record_sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/inputs.document_draft.json",
+      "sha256": "92d2be06d7abd99bbd1e1c8f09a63476d948eae795494167e1a8638d29ae113a",
+      "prior_record_sha256": "92d2be06d7abd99bbd1e1c8f09a63476d948eae795494167e1a8638d29ae113a"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/selection_audit.json",
+      "sha256": "dc31af4332dfb73bcde640547a139291bdc5beb875db37a78a91916cfda0dce4",
+      "prior_record_sha256": "dc31af4332dfb73bcde640547a139291bdc5beb875db37a78a91916cfda0dce4"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/source_review.json",
+      "sha256": "cb8393a08ba08b916ea14d8c9997482754dd0f54cd3d8edaa9e5b1994c4d1147",
+      "prior_record_sha256": "cb8393a08ba08b916ea14d8c9997482754dd0f54cd3d8edaa9e5b1994c4d1147"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/domestic/evidence_scope_v1.json",
+      "sha256": "fcabca33c89141b976c6925a7069568fe8b80e56bdec900cb95397d114d3c8c4",
+      "prior_record_sha256": "fcabca33c89141b976c6925a7069568fe8b80e56bdec900cb95397d114d3c8c4"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_protocol_20261006_v1/candidates.json",
+      "sha256": "6ce07ea13b0e009741329054d59af0992406c6a7bfc1ca136e2ffb5d94bd9074",
+      "prior_record_sha256": "6ce07ea13b0e009741329054d59af0992406c6a7bfc1ca136e2ffb5d94bd9074"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/samsung_q3.web.json",
+      "sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+      "prior_record_sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007",
+      "prior_record_sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/sk_q3.html",
+      "sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132",
+      "prior_record_sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+      "sha256": "79afa3d2513665c0ef2904d52c9fe303d53c34f1402383f09a7aee08a0bb9923",
+      "prior_record_sha256": "79afa3d2513665c0ef2904d52c9fe303d53c34f1402383f09a7aee08a0bb9923"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/fed_oct_statement.html",
+      "sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+      "prior_record_sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0",
+      "prior_record_sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+      "sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+      "prior_record_sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+      "sha256": "1a2d4d41893d3963670a2cb9f6066ae0f7b9ce777681914b8ad64809e0fb8e9c",
+      "prior_record_sha256": "1a2d4d41893d3963670a2cb9f6066ae0f7b9ce777681914b8ad64809e0fb8e9c"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/samsung_q1_26.raw",
+      "sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad",
+      "prior_record_sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+      "sha256": "f5a5de4e48a6518e0b3407ef5b133eef67a21e3e37efeac4e0cc7cce20bce93f",
+      "prior_record_sha256": "f5a5de4e48a6518e0b3407ef5b133eef67a21e3e37efeac4e0cc7cce20bce93f"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_q4_guidance.web.json",
+      "sha256": "83c666b8e6198364d82c604d32dec06de8759d9c406858e3a5a9240b18c9b0d1",
+      "prior_record_sha256": "83c666b8e6198364d82c604d32dec06de8759d9c406858e3a5a9240b18c9b0d1"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+      "sha256": "3a370ef3ae86608a3542e5c77eb0d63eee7d1a3e06d5149ad1dbb7d3607581cc",
+      "prior_record_sha256": "3a370ef3ae86608a3542e5c77eb0d63eee7d1a3e06d5149ad1dbb7d3607581cc"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+      "sha256": "916765d540ebe0830f931c64632aa3a0b2c9f3a957f172d7cfca7521b07b5d7a",
+      "prior_record_sha256": "916765d540ebe0830f931c64632aa3a0b2c9f3a957f172d7cfca7521b07b5d7a"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_fy25.raw",
+      "sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864",
+      "prior_record_sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+      "sha256": "1e741a9cf66715de36429291d24f8b3e5fd7da097c3f35a7c6a9f842dac864d1",
+      "prior_record_sha256": "1e741a9cf66715de36429291d24f8b3e5fd7da097c3f35a7c6a9f842dac864d1"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_q1_26.raw",
+      "sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399",
+      "prior_record_sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+      "sha256": "199a640bab694da6e3d6d35c56d7c472e232e585efdb107fc5a9deae463ffd9c",
+      "prior_record_sha256": "199a640bab694da6e3d6d35c56d7c472e232e585efdb107fc5a9deae463ffd9c"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/discovery/sk_release_index.raw",
+      "sha256": "a6f5332b58f97c36fe5f5487c378d3b6baec8c32607445f5cc6c793943f3afd1",
+      "prior_record_sha256": "a6f5332b58f97c36fe5f5487c378d3b6baec8c32607445f5cc6c793943f3afd1"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_dec25.raw",
+      "sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918",
+      "prior_record_sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+      "sha256": "e65ec987cc0ea8d9f63ab0dd647b99905c1cf664cf218f1188fa8307da04a2d8",
+      "prior_record_sha256": "e65ec987cc0ea8d9f63ab0dd647b99905c1cf664cf218f1188fa8307da04a2d8"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_jan26.raw",
+      "sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f",
+      "prior_record_sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+      "sha256": "6feb0a5315a4d0a2f2a56e74d3a428f7ffa57581237aef90223b6e45d565942e",
+      "prior_record_sha256": "6feb0a5315a4d0a2f2a56e74d3a428f7ffa57581237aef90223b6e45d565942e"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_mar26.raw",
+      "sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953",
+      "prior_record_sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+      "sha256": "1edc5c89556bbc9d23598eaea5cab848d38b760aba3dd9725305c2de1f03710d",
+      "prior_record_sha256": "1edc5c89556bbc9d23598eaea5cab848d38b760aba3dd9725305c2de1f03710d"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_apr26.raw",
+      "sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05",
+      "prior_record_sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+      "sha256": "775f7fa2f115790811b18b9fa5eb76e7e74ce1b9e901fdaec9304d03ff17c9a4",
+      "prior_record_sha256": "775f7fa2f115790811b18b9fa5eb76e7e74ce1b9e901fdaec9304d03ff17c9a4"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+      "sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+      "prior_record_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+      "sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+      "prior_record_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+      "sha256": "dd343d48ba84b7bd6f2491b5aa8f954165097556681813d8ea614d25022a9eef",
+      "prior_record_sha256": "dd343d48ba84b7bd6f2491b5aa8f954165097556681813d8ea614d25022a9eef"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+      "sha256": "4bd6612a53cf6aa864e6d9951b67bf8079f2845399d862bd5e8c48e7582de17d",
+      "prior_record_sha256": "4bd6612a53cf6aa864e6d9951b67bf8079f2845399d862bd5e8c48e7582de17d"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/calendar_receipt.json",
+      "sha256": "d10abeff08b13127d1e000001a221e6c46b8d781cb47b4048f5c71caf37704b4",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json",
+      "sha256": "e60dc5a3d4f8a02afc842f34544f2edf162836bc124209b75dc7456030858dfe",
+      "prior_record_sha256": "e60dc5a3d4f8a02afc842f34544f2edf162836bc124209b75dc7456030858dfe"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/calendar_2026_receipt_retry.json",
+      "sha256": "19ebc9f0e23dfa3b014877855485e7abd6f86023f98661bb3c717dcc83f3fe21",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_execution_prep_20261008_v2/manifest.json",
+      "sha256": "beaa157e450b69aec403b1cd327f1dc0301dcd12e21ac6ff173d21dd4b725239",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_execution_prep_20261008_v2/inputs.mock.json",
+      "sha256": "d0b1882bc954cd407e8f7d2e60ea479db31fc1f4f0f096a32c50752ee225bea1",
+      "prior_record_sha256": "d0b1882bc954cd407e8f7d2e60ea479db31fc1f4f0f096a32c50752ee225bea1"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_execution_prep_20261008_v2/summary.json",
+      "sha256": "bf27eaee4783090269ebab98fc242483729e3ac575448c366821934a5aa43b83",
+      "prior_record_sha256": "bf27eaee4783090269ebab98fc242483729e3ac575448c366821934a5aa43b83"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scoring_prep_20261010_v1/manifest.json",
+      "sha256": "911044d06be65827ba87b8a111c7266a09c78a2b7d60d2057bf0917609e3e43b",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scoring_prep_20261010_v1/summary.json",
+      "sha256": "2cd30c16c83ac8efeed555af40abcde5f1995c7116c34ef636fcf5b86b991f0d",
+      "prior_record_sha256": "2cd30c16c83ac8efeed555af40abcde5f1995c7116c34ef636fcf5b86b991f0d"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_prices_20261008_v1/audit_summary.json",
+      "sha256": "3aa14c9982749eaaa28d96ebf393a6de6f3c5ab999982fd46bfe3115ba70faed",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_prices_20261008_v1/methodology.json",
+      "sha256": "138468e8845cba6df99f99e294880d683d3b52ddeea3de50fe6250e0fc780436",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "docs/results/corporate_action_effective_audit_20261017.json",
+      "sha256": "59cc1214c39e553110f0de868e9abe3363dfb71f7010f159d3b9ca220c393aad",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "docs/results/hynix_february_dates_audit_20261017.json",
+      "sha256": "586a63313595910a937432671e63f1748a222715723c146278fe4a42f1b72696",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "scripts/audit_input_provenance_20261017.py",
+      "sha256": "3c6ac99a63561c6fd751cd0afb0467e032516942a0ad86a4c53dce9bd0657314",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v1/results.json",
+      "sha256": "f362a4dc2e9be0398fa92a39c109071eac44b06838b02484947cc0602f1bf612",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v2/results.json",
+      "sha256": "8d502ae019e571bbe3148da82056675d9234cb5a579e54e8b9152019d7cd60cc",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v3/results.json",
+      "sha256": "b6f275988d97829d4fbe61a880e89fd373e3a5642596799f6c6f4d9c9e8c6646",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v4_canary/results.json",
+      "sha256": "aed8b844dbb0647119fdfcff19c194f6a2bbc927c46f96a2d1bf6bb063722072",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v5/results.json",
+      "sha256": "aa9979b7f32aaf11b2b1cde65c914ecff9c19b5c3f17d7d32c76aef8344ee4b2",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v5_canary/results.json",
+      "sha256": "374871606b0d7ec0d20bc36389d84c08fcc59271517be3f8fe85107313850dba",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v6_canary/results.json",
+      "sha256": "171d7011ac8e45daca40935bb16eacc67d7e793cc9b7098c7375cc62d4b8a982",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_live_development_20261006_v7_canary/results.json",
+      "sha256": "c1099fe80da1b9edb285fff62773c4afcad5384018291fc89af4e71f00262a99",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/contribution_live_prepare_20261015_v2/inputs.json",
+      "sha256": "189f782c4127959f010637674385ea96a28f32d844e66b99e738916a3d9a1e0d",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/peer_review_20261016_prepare_v2/inputs.json",
+      "sha256": "de34e29ae9fd837c889a96202eafbb97ed35c8c20ce08ce56b05cde0e1c7f9d3",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/price_chronology_20261016_prepare_v1/plan.json",
+      "sha256": "a6cc41b6ff98d740e74a2a5ab118005eeecfae308623863f809f7e2d87beacad",
+      "prior_record_sha256": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/independent_reasoning_20261015_prepared_v1/stored_real/input.json",
+      "sha256": "2188e023170b47350c9f4f58499b80358f5f39b9c45d0b93e0e0f50b5bbeacca",
+      "prior_record_sha256": null
+    }
+  ],
+  "validation": {
+    "checks_passed": 273,
+    "checks": [
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/inputs.document_draft.json",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/selection_audit.json",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/source_review.json",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/domestic/evidence_scope_v1.json",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_protocol_20261006_v1/candidates.json",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/samsung_q3.web.json",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "anchors:samsung_q3:benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/sk_q3.html",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+      "anchors:sk_q3:benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/fed_oct_statement.html",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "anchors:fed_oct_statement:benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+      "anchors:samsung_fy25:benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/samsung_q1_26.raw",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+      "anchors:samsung_q1_26:benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_q4_guidance.web.json",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+      "anchors:samsung_q4_guidance:benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+      "anchors:samsung_q1_guidance:benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_fy25.raw",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+      "anchors:sk_fy25:benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_q1_26.raw",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+      "anchors:sk_q1_26:benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/discovery/sk_release_index.raw",
+      "anchors:sk_q1_26:benchmarks/runs/domestic_evaluation_followup_20261008_v2/discovery/sk_release_index.raw",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_dec25.raw",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+      "anchors:fed_dec25:benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_jan26.raw",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+      "anchors:fed_jan26:benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_mar26.raw",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+      "anchors:fed_mar26:benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_apr26.raw",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+      "anchors:fed_apr26:benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+      "13_relevant_documents",
+      "no_historical_or_human_approval",
+      "hash:outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+      "hash:outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+      "hash:outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+      "calendar_receipt_hash:2024",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+      "calendar_receipt_hash:2025",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json",
+      "calendar_receipt_hash:2026",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_execution_prep_20261008_v2/inputs.mock.json",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_execution_prep_20261008_v2/summary.json",
+      "mock_reuses_preserved_draft",
+      "mock_no_live_calls_or_real_gold",
+      "hash:C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scoring_prep_20261010_v1/summary.json",
+      "scoring_reuses_preserved_draft",
+      "scoring_no_live_calls_or_real_gold",
+      "known_live_id:KR-DEVELOPMENT-20250801-000660",
+      "known_live_id:KR-DEVELOPMENT-20250801-005930",
+      "known_live_id:KR-DEVELOPMENT-20250801-042700",
+      "known_live_id:KR-DEVELOPMENT-20250812-000660",
+      "known_live_id:KR-DEVELOPMENT-20250812-005930",
+      "known_live_id:KR-DEVELOPMENT-20250812-042700",
+      "known_live_id:KR-DEVELOPMENT-20250822-000660",
+      "known_live_id:KR-DEVELOPMENT-20250822-005930",
+      "known_live_id:KR-DEVELOPMENT-20250822-042700",
+      "known_live_id:KR-DEVELOPMENT-20250801-000660",
+      "known_live_id:KR-DEVELOPMENT-20250801-005930",
+      "known_live_id:KR-DEVELOPMENT-20250801-042700",
+      "known_live_id:KR-DEVELOPMENT-20250812-000660",
+      "known_live_id:KR-DEVELOPMENT-20250812-005930",
+      "known_live_id:KR-DEVELOPMENT-20250812-042700",
+      "known_live_id:KR-DEVELOPMENT-20250822-000660",
+      "known_live_id:KR-DEVELOPMENT-20250822-005930",
+      "known_live_id:KR-DEVELOPMENT-20250822-042700",
+      "known_live_id:KR-DEVELOPMENT-20250801-000660",
+      "known_live_id:KR-DEVELOPMENT-20250801-005930",
+      "known_live_id:KR-DEVELOPMENT-20250801-042700",
+      "known_live_id:KR-DEVELOPMENT-20250812-005930",
+      "known_live_id:KR-DEVELOPMENT-20250801-000660",
+      "known_live_id:KR-DEVELOPMENT-20250801-005930",
+      "known_live_id:KR-DEVELOPMENT-20250801-042700",
+      "known_live_id:KR-DEVELOPMENT-20250801-000660",
+      "known_live_id:KR-DEVELOPMENT-20250801-005930",
+      "known_live_id:KR-DEVELOPMENT-20250801-042700",
+      "known_live_id:KR-DEVELOPMENT-20250812-000660",
+      "known_live_id:KR-DEVELOPMENT-20250812-005930",
+      "known_live_id:KR-DEVELOPMENT-20250812-042700",
+      "known_live_id:KR-DEVELOPMENT-20250822-000660",
+      "known_live_id:KR-DEVELOPMENT-20250822-005930",
+      "known_live_id:KR-DEVELOPMENT-20250822-042700",
+      "known_live_id:KR-DEVELOPMENT-20250801-005930",
+      "known_live_id:KR-DEVELOPMENT-20250801-000660",
+      "known_live_id:KR-DEVELOPMENT-20250801-005930",
+      "known_live_id:KR-DEVELOPMENT-20250801-042700",
+      "known_live_id:KR-DEVELOPMENT-20250801-000660",
+      "known_live_id:KR-DEVELOPMENT-20250801-005930",
+      "known_live_id:KR-DEVELOPMENT-20250801-042700",
+      "eight_domestic_live_archives",
+      "draft_and_mock_identity:KR-EVALUATION-20251103-005930",
+      "draft_selection_identity:KR-EVALUATION-20251103-005930",
+      "prior_252_window:KR-EVALUATION-20251103-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20251103-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20251103-000660",
+      "draft_selection_identity:KR-EVALUATION-20251103-000660",
+      "prior_252_window:KR-EVALUATION-20251103-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20251103-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20251112-005930",
+      "draft_selection_identity:KR-EVALUATION-20251112-005930",
+      "prior_252_window:KR-EVALUATION-20251112-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20251112-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20251112-000660",
+      "draft_selection_identity:KR-EVALUATION-20251112-000660",
+      "prior_252_window:KR-EVALUATION-20251112-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20251112-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20251121-005930",
+      "draft_selection_identity:KR-EVALUATION-20251121-005930",
+      "prior_252_window:KR-EVALUATION-20251121-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20251121-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20251121-000660",
+      "draft_selection_identity:KR-EVALUATION-20251121-000660",
+      "prior_252_window:KR-EVALUATION-20251121-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20251121-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20251202-005930",
+      "draft_selection_identity:KR-EVALUATION-20251202-005930",
+      "prior_252_window:KR-EVALUATION-20251202-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20251202-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20251202-000660",
+      "draft_selection_identity:KR-EVALUATION-20251202-000660",
+      "prior_252_window:KR-EVALUATION-20251202-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20251202-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20251211-005930",
+      "draft_selection_identity:KR-EVALUATION-20251211-005930",
+      "prior_252_window:KR-EVALUATION-20251211-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20251211-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20251211-000660",
+      "draft_selection_identity:KR-EVALUATION-20251211-000660",
+      "prior_252_window:KR-EVALUATION-20251211-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20251211-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20251222-005930",
+      "draft_selection_identity:KR-EVALUATION-20251222-005930",
+      "prior_252_window:KR-EVALUATION-20251222-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20251222-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20251222-000660",
+      "draft_selection_identity:KR-EVALUATION-20251222-000660",
+      "prior_252_window:KR-EVALUATION-20251222-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20251222-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260105-005930",
+      "draft_selection_identity:KR-EVALUATION-20260105-005930",
+      "prior_252_window:KR-EVALUATION-20260105-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260105-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260105-000660",
+      "draft_selection_identity:KR-EVALUATION-20260105-000660",
+      "prior_252_window:KR-EVALUATION-20260105-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260105-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260114-005930",
+      "draft_selection_identity:KR-EVALUATION-20260114-005930",
+      "prior_252_window:KR-EVALUATION-20260114-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260114-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260114-000660",
+      "draft_selection_identity:KR-EVALUATION-20260114-000660",
+      "prior_252_window:KR-EVALUATION-20260114-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260114-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260123-005930",
+      "draft_selection_identity:KR-EVALUATION-20260123-005930",
+      "prior_252_window:KR-EVALUATION-20260123-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260123-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260123-000660",
+      "draft_selection_identity:KR-EVALUATION-20260123-000660",
+      "prior_252_window:KR-EVALUATION-20260123-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260123-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260203-005930",
+      "draft_selection_identity:KR-EVALUATION-20260203-005930",
+      "prior_252_window:KR-EVALUATION-20260203-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260203-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260203-000660",
+      "draft_selection_identity:KR-EVALUATION-20260203-000660",
+      "prior_252_window:KR-EVALUATION-20260203-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260203-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260212-005930",
+      "draft_selection_identity:KR-EVALUATION-20260212-005930",
+      "prior_252_window:KR-EVALUATION-20260212-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260212-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260212-000660",
+      "draft_selection_identity:KR-EVALUATION-20260212-000660",
+      "prior_252_window:KR-EVALUATION-20260212-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260212-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260226-005930",
+      "draft_selection_identity:KR-EVALUATION-20260226-005930",
+      "prior_252_window:KR-EVALUATION-20260226-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260226-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260226-000660",
+      "draft_selection_identity:KR-EVALUATION-20260226-000660",
+      "prior_252_window:KR-EVALUATION-20260226-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260226-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260310-005930",
+      "draft_selection_identity:KR-EVALUATION-20260310-005930",
+      "prior_252_window:KR-EVALUATION-20260310-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260310-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260310-000660",
+      "draft_selection_identity:KR-EVALUATION-20260310-000660",
+      "prior_252_window:KR-EVALUATION-20260310-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260310-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260319-005930",
+      "draft_selection_identity:KR-EVALUATION-20260319-005930",
+      "prior_252_window:KR-EVALUATION-20260319-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260319-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260319-000660",
+      "draft_selection_identity:KR-EVALUATION-20260319-000660",
+      "prior_252_window:KR-EVALUATION-20260319-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260319-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260330-005930",
+      "draft_selection_identity:KR-EVALUATION-20260330-005930",
+      "prior_252_window:KR-EVALUATION-20260330-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260330-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260330-000660",
+      "draft_selection_identity:KR-EVALUATION-20260330-000660",
+      "prior_252_window:KR-EVALUATION-20260330-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260330-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260408-005930",
+      "draft_selection_identity:KR-EVALUATION-20260408-005930",
+      "prior_252_window:KR-EVALUATION-20260408-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260408-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260408-000660",
+      "draft_selection_identity:KR-EVALUATION-20260408-000660",
+      "prior_252_window:KR-EVALUATION-20260408-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260408-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260417-005930",
+      "draft_selection_identity:KR-EVALUATION-20260417-005930",
+      "prior_252_window:KR-EVALUATION-20260417-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260417-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260417-000660",
+      "draft_selection_identity:KR-EVALUATION-20260417-000660",
+      "prior_252_window:KR-EVALUATION-20260417-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260417-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260428-005930",
+      "draft_selection_identity:KR-EVALUATION-20260428-005930",
+      "prior_252_window:KR-EVALUATION-20260428-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260428-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260428-000660",
+      "draft_selection_identity:KR-EVALUATION-20260428-000660",
+      "prior_252_window:KR-EVALUATION-20260428-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260428-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260511-005930",
+      "draft_selection_identity:KR-EVALUATION-20260511-005930",
+      "prior_252_window:KR-EVALUATION-20260511-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260511-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260511-000660",
+      "draft_selection_identity:KR-EVALUATION-20260511-000660",
+      "prior_252_window:KR-EVALUATION-20260511-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260511-000660",
+      "draft_and_mock_identity:KR-EVALUATION-20260520-005930",
+      "draft_selection_identity:KR-EVALUATION-20260520-005930",
+      "prior_252_window:KR-EVALUATION-20260520-005930",
+      "matched_v2_cutoff:KR-EVALUATION-20260520-005930",
+      "draft_and_mock_identity:KR-EVALUATION-20260520-000660",
+      "draft_selection_identity:KR-EVALUATION-20260520-000660",
+      "prior_252_window:KR-EVALUATION-20260520-000660",
+      "matched_v2_cutoff:KR-EVALUATION-20260520-000660",
+      "exact_40_case_cohort",
+      "execution_gate_unchanged",
+      "legacy_price_audit_case_coverage",
+      "exact_cutoff_excluded",
+      "one_second_before_allowed",
+      "same_day_day_only_excluded",
+      "prior_day_day_only_allowed"
+    ]
+  }
+}

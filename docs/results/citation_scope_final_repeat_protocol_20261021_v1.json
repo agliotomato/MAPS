@@ -1,0 +1,61 @@
+{
+  "policy": "evidence_roles_v29",
+  "repetitions": 2,
+  "case_ids": [
+    "MAPS-V2-20251103-000660",
+    "MAPS-V2-20251112-005930",
+    "MAPS-V2-20251121-000660"
+  ],
+  "first_plan": {
+    "path": "benchmarks/runs/citation_scope_final_plan_20261021_v1/plan.json",
+    "sha256": "f564ccfa2f723de854aa2f9410d2b9df6f4f783d218959bb4c12fd6a3cade8b7"
+  },
+  "previous_ledger": {
+    "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v2/summary.json",
+    "sha256": "268f0b9ce34f93d95b00f076ca0fd3e6adee8dc0638cd3569eb612dd495f49d9"
+  },
+  "local_replay": {
+    "path": "docs/results/citation_scope_v29_replay_20261021_v1.json",
+    "sha256": "57cbc5771afe739f8e54e1ab81a577f8244c1fd43c1ed76880332b24333c7241"
+  },
+  "tests": [
+    {
+      "path": "tmp/citation_scope_v29_tests_20261021_v1.txt",
+      "sha256": "75da55e4e1c8af578f619860d3986e9ae98397c71d92534d446924f63b7f4056"
+    }
+  ],
+  "new_test_source": {
+    "path": "tests/test_citation_scope.py",
+    "sha256": "f1c1563a291faf74ca1951b6d1b757bb92bd6eb2b3e57391c95e188d5c291fa0"
+  },
+  "unique_tests": 130,
+  "no_code_edits_between_repetitions": true,
+  "preserve_all_attempts": true,
+  "gate": [
+    "Both actual runs 27/27 numeric; abstention and failures separate",
+    "Normal comparison/uncertainty prose preserved; real joint effects remain rejected",
+    "MA position role reasons directly cite selected MA metrics",
+    "Reversed volatility attribution detected, retained normal prose unchanged",
+    "Numeric/reference/effect and clean field/role invariants verified",
+    "Read every final/rejected period; code replacements do not prove model reasoning"
+  ],
+  "human_reviews": 0,
+  "no_full40": true,
+  "offline_expected_rejections": 12,
+  "test_outcome": "All 130 selected tests pass in the single logged command.",
+  "amendment": {
+    "path": "docs/results/citation_scope_protocol_amendment_20261021_v1.json",
+    "sha256": "ad929e0a4ac18491ff91d2afba98e11be7cf58fa39a156afe4c24ab2d9620a70"
+  },
+  "earlier_pair": {
+    "path": "docs/results/citation_scope_fixed_repeat_20261021_v1.json",
+    "sha256": "7d0ac7a16d7a9db30418ac3fbcda27957961aaf795200529922810eb136e1730"
+  },
+  "earlier_ai_review": {
+    "path": "docs/results/citation_scope_fixed_ai_review_20261021_v2.json",
+    "sha256": "adcef1cc62e2f1d389b97b0d856e7b1d5dae9a75c13e3f66d06babde93e4f512"
+  },
+  "amendment_reason": "v28 pair completed 27/27 and24/27. AI read found one unnecessarily removed comparison, three passive-MACD false rejections, neutral-RSI bare-upside limitation and zero-counter outcome misses. All attempts preserved; two fresh fixed v29 runs predeclared.",
+  "selection": "Final two repetitions use identical v29 code. Report all three earlier paid runs separately; no best-run selection.",
+  "no_more_generation_edits_during_pair": true
+}

@@ -1,0 +1,299 @@
+{
+  "checked_on_kst": "2026-10-17",
+  "created_at_utc": "2026-10-16T16:48:59.277316+00:00",
+  "status": "partial_official_corroboration_krx_login_pending",
+  "is_model_input": false,
+  "is_price_label_reference": false,
+  "actual_performance_measured": false,
+  "scope": {
+    "disputed_base_session": "2026-03-27",
+    "analysis_date": "2026-03-30",
+    "companies": [
+      "005930",
+      "000660"
+    ],
+    "context_sessions": [
+      "2026-03-26",
+      "2026-03-27",
+      "2026-03-30"
+    ],
+    "full_252_session_window_reviewed": false
+  },
+  "comparisons": [
+    {
+      "company_code": "005930",
+      "session": "2026-03-27",
+      "stored_close": "179700.0",
+      "naver_close": "179700",
+      "yahoo_close": "180100.0",
+      "yahoo_adjusted_close": "179530.0",
+      "yahoo_minus_naver_krw": "400.0",
+      "difference_percent_of_naver": "0.2225932109070673344462993879",
+      "yahoo_close_equals_previous_session_close": true,
+      "yahoo_adjusted_close_equals_previous_session_adjusted_close": true,
+      "open_high_low_volume_match": true,
+      "official_disclosure_close_krw": null,
+      "official_price_evidence_status": "pending_krx",
+      "krx_daily_raw_row_verified": false,
+      "approved_for_reference": false
+    },
+    {
+      "company_code": "000660",
+      "session": "2026-03-27",
+      "stored_close": "922000.0",
+      "naver_close": "922000",
+      "yahoo_close": "933000.0",
+      "yahoo_adjusted_close": "932641.75",
+      "yahoo_minus_naver_krw": "11000.0",
+      "difference_percent_of_naver": "1.193058568329718004338394794",
+      "yahoo_close_equals_previous_session_close": true,
+      "yahoo_adjusted_close_equals_previous_session_adjusted_close": true,
+      "open_high_low_volume_match": true,
+      "official_disclosure_close_krw": "922000",
+      "official_price_evidence_status": "explicit_date_and_close_in_dart",
+      "krx_daily_raw_row_verified": false,
+      "approved_for_reference": false
+    }
+  ],
+  "interpretation": {
+    "observed": "Both archived Yahoo close and adjusted_close repeat the previous session while OH(L)V agrees with the Naver comparison.",
+    "hypothesis": "Previous-close carryover/stale field is suspected.",
+    "provider_failure_mechanism_confirmed": false,
+    "corporate_actions_explain_difference": null,
+    "corporate_actions_explanation_status": "No supporting adjustment factor established from reviewed sources; event coverage is incomplete.",
+    "automatic_provider_replacement": false
+  },
+  "official_findings": [
+    {
+      "id": "hynix_20260330_disposal",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260330802351",
+      "source_path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\hynix_parent_treasury_body.html",
+      "finding": "The disposal price of KRW 922,000 is explicitly based on the 2026-03-27 closing price. 9,007 shares x KRW 922,000 = KRW 8,304,454,000.",
+      "event_kind": "treasury_stock_disposal_for_stock_options",
+      "decision_date": "2026-03-30",
+      "planned_period": "2026-03-30",
+      "actual_delivery_planned_date": "2026-04-06",
+      "completion_verified": false,
+      "available_by_20260330_0900_kst": false
+    },
+    {
+      "id": "samsung_cancellation",
+      "source_url": "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84615/",
+      "source_path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\samsung_treasury_cancellation.html",
+      "decision_date": "2026-03-30",
+      "ir_publication_date": "2026-03-31",
+      "effective_date": "2026-04-02",
+      "common_treasury_shares": 73359314,
+      "preferred_treasury_shares": 13603461,
+      "completion_evidence": {
+        "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\samsung_2026_1Q_Interim_Report.pdf",
+        "page_1_based": 80,
+        "render": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\samsung_report_p80.png"
+      },
+      "event_kind": "treasury_cancellation_not_uniform_split",
+      "other_price_corroboration": {
+        "session": "2026-03-30",
+        "common_close_krw": 176300
+      },
+      "available_by_20260330_0900_kst": false
+    },
+    {
+      "id": "samsung_q1_cash_dividend",
+      "source_url": "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84646/",
+      "decision_date": "2026-04-30",
+      "record_date": "2026-03-31",
+      "common_amount_krw": 372,
+      "official_ex_dividend_session_verified": false,
+      "gold_policy": "exclude_cash_dividend",
+      "available_by_20260330_0900_kst": false
+    },
+    {
+      "id": "hynix_20260209_cancellation",
+      "source_url": "https://kind.krx.co.kr/external/2026/05/15/002501/20260515005649/11013.htm",
+      "report_filed_date": "2026-05-15",
+      "effective_date": "2026-02-09",
+      "common_treasury_shares": 15300000,
+      "event_kind": "treasury_profit_cancellation_not_uniform_split",
+      "location": "I.4.라. 자기주식 소각현황",
+      "available_by_20260330_0900_kst": false
+    }
+  ],
+  "limitations": [
+    "No official KRX daily price export obtained; user said they would report after login.",
+    "Samsung 2026-03-27 official raw close remains unconfirmed.",
+    "Quarterly reports omit capital-change sections; search absence is not proof of no corporate actions.",
+    "No complete action calendar, official ex-dividend session, suspension coverage or 252-session vintage audit.",
+    "Retrospective disclosures and future gold data are excluded from model inputs; false availability flags mean not established as usable at cutoff.",
+    "No production code, prior raw data, reference gold, cohort or protocol was changed."
+  ],
+  "verification": {
+    "new_saved_http_receipts": 8,
+    "new_saved_http_successes": 8,
+    "saved_download_failures": 0,
+    "count_scope": "Only the 8 preserved public HTTP downloads, not all web searches or browser actions.",
+    "krx_access": "login_or_registration_required_observed_once",
+    "receipt_hash_checks_passed": 11,
+    "receipt_hash_checks_failed": 0,
+    "archived_yahoo_rows_matched": 6,
+    "matched_fields_per_yahoo_row": 6,
+    "dart_disposal_arithmetic_passed": true,
+    "pdf_page_80_visually_reviewed": true,
+    "regression_rerun": false,
+    "reason_no_regression_rerun": "No production code changes."
+  },
+  "source_receipts": [
+    {
+      "id": "samsung_q1_dividend",
+      "url": "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84646/",
+      "retrieved_at_utc": "2026-10-16T16:42:48.038629+00:00",
+      "requested_date_kst": "2026-10-17",
+      "status": 200,
+      "final_url": "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84646/",
+      "bytes": 129847,
+      "sha256": "eea8b9882c47442b7a25e39bc4e43bb7b2ca76d2fca846666a5ce4a08f8b4e6f",
+      "path": "outputs\\price_reconciliation_20261017_v1\\samsung_q1_dividend.html"
+    },
+    {
+      "id": "samsung_shareholder_return",
+      "url": "https://www.samsung.com/global/ir/stock-information/shareholder-return/",
+      "retrieved_at_utc": "2026-10-16T16:42:48.046151+00:00",
+      "requested_date_kst": "2026-10-17",
+      "status": 200,
+      "final_url": "https://www.samsung.com/global/ir/stock-information/shareholder-return/",
+      "bytes": 192498,
+      "sha256": "077615051b5f476b650bbfe4a7b4d5315f4f64fb69a2b52237c6ea61cbb708d4",
+      "path": "outputs\\price_reconciliation_20261017_v1\\samsung_shareholder_return.html"
+    },
+    {
+      "id": "hynix_q1_report",
+      "url": "https://kind.krx.co.kr/external/2026/05/15/002501/20260515005649/11013.htm",
+      "retrieved_at_utc": "2026-10-16T16:42:48.047152+00:00",
+      "requested_date_kst": "2026-10-17",
+      "status": 200,
+      "final_url": "https://kind.krx.co.kr/external/2026/05/15/002501/20260515005649/11013.htm",
+      "bytes": 2018040,
+      "sha256": "6191ba923a4034186d71d8450b2fa69d4230eeb0d8bbc55428af4491b51deb35",
+      "path": "outputs\\price_reconciliation_20261017_v1\\hynix_q1_report.html"
+    },
+    {
+      "id": "hynix_parent_treasury_dart",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260330802351",
+      "retrieved_at_utc": "2026-10-16T16:42:48.978956+00:00",
+      "requested_date_kst": "2026-10-17",
+      "status": 200,
+      "final_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260330802351",
+      "bytes": 37027,
+      "sha256": "5e89501e097d3e8c25ad94611b17957decf59900dd1f722516deb729bf903765",
+      "path": "outputs\\price_reconciliation_20261017_v1\\hynix_parent_treasury_dart.html"
+    },
+    {
+      "id": "samsung_interim_index",
+      "url": "https://www.samsung.com/global/ir/reports-disclosures/business-report/",
+      "retrieved_at_utc": "2026-10-16T16:42:49.018129+00:00",
+      "requested_date_kst": "2026-10-17",
+      "status": 200,
+      "final_url": "https://www.samsung.com/global/ir/reports-disclosures/business-report/",
+      "bytes": 173048,
+      "sha256": "5f41080fa9812da3d8cdd2372c8db4c3168f6edd09766421027c47d300b2882d",
+      "path": "outputs\\price_reconciliation_20261017_v1\\samsung_interim_index.html"
+    },
+    {
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260330802351&dcmNo=11198786&eleId=0&offset=0&length=0&dtd=HTML",
+      "final_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260330802351&dcmNo=11198786&eleId=0&offset=0&length=0&dtd=HTML",
+      "path": "outputs\\price_reconciliation_20261017_v1\\hynix_parent_treasury_body.html",
+      "status": 200,
+      "bytes": 25549,
+      "sha256": "f6f1651a14d78fefe69af53ba7ca28edb2ace520c932ae94ef8097347b30c3cf",
+      "retrieved_at_utc": "2026-10-16T16:46:04.577860+00:00"
+    },
+    {
+      "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_1Q_Interim_Report.pdf",
+      "final_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_1Q_Interim_Report.pdf",
+      "path": "outputs\\price_reconciliation_20261017_v1\\samsung_2026_1Q_Interim_Report.pdf",
+      "status": 200,
+      "bytes": 5587201,
+      "sha256": "76eeea46437b2bb0980f0d11efde39ff92c5e128ad92b4e206ebae58d7f1c669",
+      "retrieved_at_utc": "2026-10-16T16:46:05.513174+00:00"
+    },
+    {
+      "url": "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84615/",
+      "final_url": "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84615/",
+      "path": "outputs\\price_reconciliation_20261017_v1\\samsung_treasury_cancellation.html",
+      "status": 200,
+      "bytes": 132578,
+      "sha256": "42254676ee3079b558206a81d593ab922208bc5c6cb6c516ee1e0ecb8c6868cc",
+      "retrieved_at_utc": "2026-10-16T16:47:39.603201+00:00"
+    }
+  ],
+  "source_hash_checks": [
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\samsung_q1_dividend.html",
+      "sha256": "eea8b9882c47442b7a25e39bc4e43bb7b2ca76d2fca846666a5ce4a08f8b4e6f",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\samsung_shareholder_return.html",
+      "sha256": "077615051b5f476b650bbfe4a7b4d5315f4f64fb69a2b52237c6ea61cbb708d4",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\hynix_q1_report.html",
+      "sha256": "6191ba923a4034186d71d8450b2fa69d4230eeb0d8bbc55428af4491b51deb35",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\hynix_parent_treasury_dart.html",
+      "sha256": "5e89501e097d3e8c25ad94611b17957decf59900dd1f722516deb729bf903765",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\samsung_interim_index.html",
+      "sha256": "5f41080fa9812da3d8cdd2372c8db4c3168f6edd09766421027c47d300b2882d",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\hynix_parent_treasury_body.html",
+      "sha256": "f6f1651a14d78fefe69af53ba7ca28edb2ace520c932ae94ef8097347b30c3cf",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\samsung_2026_1Q_Interim_Report.pdf",
+      "sha256": "76eeea46437b2bb0980f0d11efde39ff92c5e128ad92b4e206ebae58d7f1c669",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\samsung_treasury_cancellation.html",
+      "sha256": "42254676ee3079b558206a81d593ab922208bc5c6cb6c516ee1e0ecb8c6868cc",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_prices_20261008_v1\\reference_only\\whole_period.json",
+      "sha256": "a793414e1e21ef757926c6db5c3ca18c012c35ea6a639f21724de85e58ff10d3",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_prices_20261008_v1\\capture_2\\yahoo_005930.raw",
+      "sha256": "488b078732b12c86a9023af48eb65b5f0cb84dcb25c590d5ebcb91fb03f0524c",
+      "matched": true
+    },
+    {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_prices_20261008_v1\\capture_2\\yahoo_000660.raw",
+      "sha256": "79de3606852c939bebec446e3b646dc786bd56abda860ef3aa42fa271949a5a5",
+      "matched": true
+    }
+  ],
+  "selected_rows": {
+    "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\selected_price_rows.json",
+    "sha256": "7a9c7e871dae9c88e6378e93fceaf3e2c80b0289f38b0eb03c2b2064c0aaefaa"
+  },
+  "execution": {
+    "model_api_calls": 0,
+    "project_experiment_api_cost_usd": "0",
+    "actual_experiment_responses_reused": 0,
+    "human_review_completed": false,
+    "independent_ai_review_completed": false,
+    "gold_labels_generated": 0,
+    "eligible_packets": 0,
+    "execution_enabled": false
+  }
+}

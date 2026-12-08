@@ -1,0 +1,136 @@
+{
+  "review_date_kst": "2026-10-18",
+  "case_id": "MAPS-V2-20251103-005930",
+  "scope": "Evidence integrity, metadata linkage and source preservation; not forecasting performance or human approval",
+  "checks": [
+    {
+      "name": "new_evidence_hashes",
+      "passed": true,
+      "detail": {
+        "checked": 65,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "preserved_inputs_hashes",
+      "passed": true,
+      "detail": {
+        "checked": 11,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "previously_recorded_gate_artifact_hashes",
+      "passed": true,
+      "detail": {
+        "checked": 5
+      }
+    },
+    {
+      "name": "previous_price_calendar_hashes",
+      "passed": true,
+      "detail": {
+        "checked": 3
+      }
+    },
+    {
+      "name": "notice_time_ranges",
+      "passed": true,
+      "detail": {
+        "checked": 6
+      }
+    },
+    {
+      "name": "notice_kospi_scope",
+      "passed": true,
+      "detail": {
+        "checked": 6
+      }
+    },
+    {
+      "name": "single_viewer_document_and_mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "calendar_scope_counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "linked_holidays_match_events",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "calendar_snapshot_20241215124149",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "calendar_snapshot_20251018202229",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "network_counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "network_receipt_hashes",
+      "passed": true,
+      "detail": {
+        "checked": 41
+      }
+    },
+    {
+      "name": "no_secret_headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "revision_search_all_returned_rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "gates_remain_blocked",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "utf8_text_no_replacement_chars",
+      "passed": true,
+      "detail": {
+        "checked": 30
+      }
+    },
+    {
+      "name": "markdown_links",
+      "passed": true,
+      "detail": {
+        "checked": 32,
+        "missing": []
+      }
+    },
+    {
+      "name": "markdown_no_replacement_chars",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "git_diff_check",
+      "passed": true,
+      "detail": {
+        "exit_code": 0,
+        "output": "warning: in the working copy of 'docs/STATUS.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'reports/README.md', CRLF will be replaced by LF the next time Git touches it\n"
+      }
+    }
+  ],
+  "all_passed": true,
+  "new_evidence_files_checked": 65,
+  "preserved_input_files_checked": 11,
+  "markdown_links_checked": 32,
+  "production_tests_repeated": false
+}

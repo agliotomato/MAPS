@@ -1,0 +1,847 @@
+{
+  "scope": "N=1 exposed diagnostic, not a causal ablation or new 40-case evaluation",
+  "case_id": "MAPS-V2-20260105-005930",
+  "human_reviews": 0,
+  "summary": {
+    "policy_version": "maps_request_runner_v1",
+    "mode": "live",
+    "attempted_requests": 11,
+    "blocked_requests": 0,
+    "max_requests": 11,
+    "reused_requests": 0,
+    "unknown_cost_requests": 0,
+    "opening_accounted_usd": "36.04642023",
+    "known_usage_cost_usd": "0.2225950",
+    "unknown_reserved_usd": "0.00",
+    "accounted_usd": "36.26901523",
+    "max_cost_usd": "39.89642023",
+    "remaining_usd": "3.62740500",
+    "halted_reason": null,
+    "actual_api_calls": 11,
+    "actual_api_cost_usd": "0.2225950",
+    "cost_basis": "usage_times_frozen_rates_not_provider_invoice",
+    "final_evaluation_eligible": false,
+    "workflows": 3,
+    "failures": 0,
+    "partial_failures": 0,
+    "invalid_horizons": 0,
+    "reused_model_responses": 0
+  },
+  "cost_by_condition": {
+    "single_llm": {
+      "calls": 1,
+      "cost_usd": "0.0416725",
+      "tokens": {
+        "prompt_tokens": 13269,
+        "completion_tokens": 850,
+        "total_tokens": 14119,
+        "cached_tokens": 0
+      }
+    },
+    "generic_panel": {
+      "calls": 5,
+      "cost_usd": "0.0915225",
+      "tokens": {
+        "prompt_tokens": 28869,
+        "completion_tokens": 1935,
+        "total_tokens": 30804,
+        "cached_tokens": 0
+      }
+    },
+    "specialist_panel": {
+      "calls": 5,
+      "cost_usd": "0.0894000",
+      "tokens": {
+        "prompt_tokens": 28016,
+        "completion_tokens": 1936,
+        "total_tokens": 29952,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "comparisons": {
+    "single_llm": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "old_absolute_error_pp": 6.999485214007782,
+        "new_absolute_error_pp": 6.999485214007782,
+        "old_correct": true,
+        "new_correct": true
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 3.2375
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3125
+        },
+        "old_absolute_error_pp": 4.7780642023346305,
+        "new_absolute_error_pp": 5.70306420233463,
+        "old_correct": true,
+        "new_correct": true
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.8588
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.7647
+        },
+        "old_absolute_error_pp": 28.736530739299614,
+        "new_absolute_error_pp": 26.83063073929961,
+        "old_correct": true,
+        "new_correct": true
+      }
+    },
+    "generic_panel": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "old_absolute_error_pp": 6.999485214007782,
+        "new_absolute_error_pp": 6.999485214007782,
+        "old_correct": true,
+        "new_correct": true
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3125
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.625
+        },
+        "old_absolute_error_pp": 5.70306420233463,
+        "new_absolute_error_pp": 3.3905642023346303,
+        "old_correct": true,
+        "new_correct": true
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 9.5294
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 14.2942
+        },
+        "old_absolute_error_pp": 22.06593073929961,
+        "new_absolute_error_pp": 17.301130739299612,
+        "old_correct": true,
+        "new_correct": true
+      }
+    },
+    "specialist_panel": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "gold": "UP",
+        "old": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.0939
+        },
+        "new": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.0939
+        },
+        "old_absolute_error_pp": 9.187285214007781,
+        "new_absolute_error_pp": 9.187285214007781,
+        "old_correct": false,
+        "new_correct": false
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "gold": "UP",
+        "old": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -2.3125
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3125
+        },
+        "old_absolute_error_pp": 10.32806420233463,
+        "new_absolute_error_pp": 5.70306420233463,
+        "old_correct": false,
+        "new_correct": true
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.7647
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 9.5294
+        },
+        "old_absolute_error_pp": 26.83063073929961,
+        "new_absolute_error_pp": 22.06593073929961,
+        "old_correct": true,
+        "new_correct": true
+      }
+    }
+  },
+  "failure_summary": {
+    "workflows": 3,
+    "complete_workflows": 3,
+    "fully_failed_workflows": 0,
+    "partially_failed_workflows": 0,
+    "workflows_with_failures": 0,
+    "horizons": {
+      "1": {
+        "n": 3,
+        "valid_n": 3,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      },
+      "7": {
+        "n": 3,
+        "valid_n": 3,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      },
+      "30": {
+        "n": 3,
+        "valid_n": 3,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      }
+    },
+    "failure_details": []
+  },
+  "input_audit": {
+    "original_input_sha256": "bda87f991ee3c074b522e0bd20fac873c957d26d99ca476b92479d5688f4a259",
+    "effective_source_sha256": "098a9c9c89b3e66adebe097e5b00d61d1cbfba207c6e742a6025efa76efcca46",
+    "same_underlying_frozen_sources": true,
+    "only_market_payload_adds_arithmetic_state": true,
+    "old_role_hashes": {
+      "news": "25f1b52bb30752b38c7055a19adee4274adbcee0883a960612e00cd31bfe9350",
+      "economy": "8f90410e77a46e1a3d386c49bbca0d8e8bf77aff0fe41aa3c06920812e3469a7",
+      "market": "e962b01633c9c84259c15b788dcb22b5c6123eb420b31a0ebb59f2d46cf39b52",
+      "semiconductor": "b603591718533e210103dc1e9a5bbe7b20bbefe6186b14e8795e3602708c308e"
+    },
+    "new_role_hashes": {
+      "news": "25f1b52bb30752b38c7055a19adee4274adbcee0883a960612e00cd31bfe9350",
+      "economy": "8f90410e77a46e1a3d386c49bbca0d8e8bf77aff0fe41aa3c06920812e3469a7",
+      "market": "aadadb3d00cff46ccc09ab0d65df34147f7fecd0f4bfcbe6e120f1bba5c7b312",
+      "semiconductor": "b603591718533e210103dc1e9a5bbe7b20bbefe6186b14e8795e3602708c308e"
+    },
+    "new_market_state": {
+      "version": "market_reading_v1",
+      "as_of": "2026-01-02",
+      "metrics": {
+        "MA20": {
+          "value": 110375.0,
+          "evidence_id": "market:indicator:005930:MA20@0"
+        },
+        "MA30": {
+          "value": 106880.0,
+          "evidence_id": "market:indicator:005930:MA30@0"
+        },
+        "MA60": {
+          "value": 102895.0,
+          "evidence_id": "market:indicator:005930:MA60@0"
+        },
+        "RSI14": {
+          "value": 76.9028871391,
+          "evidence_id": "market:indicator:005930:RSI14@0"
+        },
+        "MACD": {
+          "value": 5066.0829074653,
+          "evidence_id": "market:indicator:005930:MACD@0"
+        },
+        "MACD_Signal": {
+          "value": 3394.0145993337,
+          "evidence_id": "market:indicator:005930:MACD_Signal@0"
+        },
+        "MACD_Hist": {
+          "value": 1672.0683081316,
+          "evidence_id": "market:indicator:005930:MACD_Hist@0"
+        },
+        "Volume": {
+          "value": 30463279,
+          "evidence_id": "market:indicator:005930:Volume@0"
+        },
+        "Volume_Ratio_20D": {
+          "value": 1.5426933135,
+          "evidence_id": "market:indicator:005930:Volume_Ratio_20D@0"
+        },
+        "Volatility_20D": {
+          "value": 0.0267190391,
+          "evidence_id": "market:indicator:005930:Volatility_20D@0"
+        }
+      },
+      "price_vs_ma": {
+        "MA20": "above",
+        "MA30": "above",
+        "MA60": "above"
+      },
+      "macd_vs_signal": "above",
+      "rsi_zone": "above_70",
+      "limitation": "Snapshot arithmetic, not a forecast; crossover timing and reversal occurrence are not established. RSI 30/70 are descriptive conventions, not calibrated return thresholds."
+    },
+    "excluded_derived_ids": [],
+    "new_future_market_data": false,
+    "historical_vintages_verified": false
+  },
+  "same_paired_role_inputs": true,
+  "compact_market_facts_preserved_B_C": 11,
+  "frozen_code_unchanged_after_run": 15,
+  "baseline_v3_artifacts_preserved": [
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v3/predictions.json",
+      "sha256": "021d29ea1f704a04a292a9e608fba401d7e8aff46d19cc36fbf01befe4cfea32"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v3/scores.json",
+      "sha256": "5a7d6947b4a07c5793d40deaab427828406d2726021cc9089b5f7dd5a34866d8"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v3/summary.json",
+      "sha256": "ce1ab3941e1cffd31e9c2d2615f8fde9da0376fd7a761a0b4ed9251371018392"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v3/analysis.json",
+      "sha256": "96fa9c23343627a484eb83b72b9703a86d99b1aa4184bf9a294779490bf24193"
+    }
+  ],
+  "error_case_coverage": [
+    {
+      "case_id": "MAPS-V2-20251103-005930",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:samsung_q3:news",
+          "text": "삼성전자는 2025년 10월 30일 3분기 연결 매출 86.1조원과 영업이익 12.2조원을 발표했다. DS 부문 매출은 33.1조원, 영업이익은 7.0조원이었다. 회사는 HBM3E 판매 확대, 서버 SSD 수요와 일회성 비용 감소를 설명했다. HBM4는 주요 고객에게 샘플을 공급 중이라고 밝혔다. 2026년 HBM4 양산에 집중하고 HBM 판매 기반과 첨단 제품 공급을 확대한다는 계획은 당시 전망이며 실현된 성과로 취급하지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:samsung_q3:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@3": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@4": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:samsung_q3:news@0": "삼성전자는 2025년 10월 30일 3분기 연결 매출 86.1조원과 영업이익 12.2조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:samsung_q3:news",
+          "text": "삼성전자는 2025년 10월 30일 3분기 연결 매출 86.1조원과 영업이익 12.2조원을 발표했다. DS 부문 매출은 33.1조원, 영업이익은 7.0조원이었다. 회사는 HBM3E 판매 확대, 서버 SSD 수요와 일회성 비용 감소를 설명했다. HBM4는 주요 고객에게 샘플을 공급 중이라고 밝혔다. 2026년 HBM4 양산에 집중하고 HBM 판매 기반과 첨단 제품 공급을 확대한다는 계획은 당시 전망이며 실현된 성과로 취급하지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:samsung_q3:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@3": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@4": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:samsung_q3:news@0": "삼성전자는 2025년 10월 30일 3분기 연결 매출 86.1조원과 영업이익 12.2조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-000660",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:sk_q3:news",
+          "text": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. 회사는 AI 서버용 HBM·DDR5·eSSD 판매와 메모리 가격 상승을 실적 배경으로 설명했다. HBM4 출하는 4분기 시작, 본격적인 판매 확대는 다음 해로 계획했다. 다음 해 투자 확대 역시 당시 계획이다. K-IFRS 잠정 실적이며 발표 후 확정 결과나 주가 반응을 나타내지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:sk_q3:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@3": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@4": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:sk_q3:news@0": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:sk_q3:news",
+          "text": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. 회사는 AI 서버용 HBM·DDR5·eSSD 판매와 메모리 가격 상승을 실적 배경으로 설명했다. HBM4 출하는 4분기 시작, 본격적인 판매 확대는 다음 해로 계획했다. 다음 해 투자 확대 역시 당시 계획이다. K-IFRS 잠정 실적이며 발표 후 확정 결과나 주가 반응을 나타내지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:sk_q3:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@3": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@4": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:sk_q3:news@0": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20251211-005930",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:samsung_q3:news",
+          "text": "삼성전자는 2025년 10월 30일 3분기 연결 매출 86.1조원과 영업이익 12.2조원을 발표했다. DS 부문 매출은 33.1조원, 영업이익은 7.0조원이었다. 회사는 HBM3E 판매 확대, 서버 SSD 수요와 일회성 비용 감소를 설명했다. HBM4는 주요 고객에게 샘플을 공급 중이라고 밝혔다. 2026년 HBM4 양산에 집중하고 HBM 판매 기반과 첨단 제품 공급을 확대한다는 계획은 당시 전망이며 실현된 성과로 취급하지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:samsung_q3:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@3": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@4": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:samsung_q3:news@0": "삼성전자는 2025년 10월 30일 3분기 연결 매출 86.1조원과 영업이익 12.2조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20251211-000660",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:sk_q3:news",
+          "text": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. 회사는 AI 서버용 HBM·DDR5·eSSD 판매와 메모리 가격 상승을 실적 배경으로 설명했다. HBM4 출하는 4분기 시작, 본격적인 판매 확대는 다음 해로 계획했다. 다음 해 투자 확대 역시 당시 계획이다. K-IFRS 잠정 실적이며 발표 후 확정 결과나 주가 반응을 나타내지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:sk_q3:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@3": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@4": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:sk_q3:news@0": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20251222-005930",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:samsung_q3:news",
+          "text": "삼성전자는 2025년 10월 30일 3분기 연결 매출 86.1조원과 영업이익 12.2조원을 발표했다. DS 부문 매출은 33.1조원, 영업이익은 7.0조원이었다. 회사는 HBM3E 판매 확대, 서버 SSD 수요와 일회성 비용 감소를 설명했다. HBM4는 주요 고객에게 샘플을 공급 중이라고 밝혔다. 2026년 HBM4 양산에 집중하고 HBM 판매 기반과 첨단 제품 공급을 확대한다는 계획은 당시 전망이며 실현된 성과로 취급하지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:samsung_q3:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@3": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@4": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:samsung_q3:news@0": "삼성전자는 2025년 10월 30일 3분기 연결 매출 86.1조원과 영업이익 12.2조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20251222-000660",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:sk_q3:news",
+          "text": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. 회사는 AI 서버용 HBM·DDR5·eSSD 판매와 메모리 가격 상승을 실적 배경으로 설명했다. HBM4 출하는 4분기 시작, 본격적인 판매 확대는 다음 해로 계획했다. 다음 해 투자 확대 역시 당시 계획이다. K-IFRS 잠정 실적이며 발표 후 확정 결과나 주가 반응을 나타내지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:sk_q3:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@3": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_q3:news@4": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:sk_q3:news@0": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20260105-005930",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:samsung_q3:news",
+          "text": "삼성전자는 2025년 10월 30일 3분기 연결 매출 86.1조원과 영업이익 12.2조원을 발표했다. DS 부문 매출은 33.1조원, 영업이익은 7.0조원이었다. 회사는 HBM3E 판매 확대, 서버 SSD 수요와 일회성 비용 감소를 설명했다. HBM4는 주요 고객에게 샘플을 공급 중이라고 밝혔다. 2026년 HBM4 양산에 집중하고 HBM 판매 기반과 첨단 제품 공급을 확대한다는 계획은 당시 전망이며 실현된 성과로 취급하지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:samsung_q3:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@3": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_q3:news@4": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:samsung_q3:news@0": "삼성전자는 2025년 10월 30일 3분기 연결 매출 86.1조원과 영업이익 12.2조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20260226-005930",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:samsung_fy25:news",
+          "text": "삼성전자는 2026년 1월 29일 2025년 4분기 연결 매출 93.8조원, 영업이익 20.1조원을 발표했다. 연간 매출은 333.6조원, 영업이익은 43.6조원이었다. 4분기 DS 부문 매출은 44.0조원, 영업이익은 16.4조원이었다. 이는 해당 발표 시점의 실적 수치이며 이후 발표의 비교 수치로 소급 대체하지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:samsung_fy25:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_fy25:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_fy25:news@3": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:samsung_fy25:news@0": "삼성전자는 2026년 1월 29일 2025년 4분기 연결 매출 93.8조원, 영업이익 20.1조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20260226-000660",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:sk_fy25:news",
+          "text": "SK하이닉스는 2026년 1월 28일 2025년 연결 매출 97.1467조원, 영업이익 47.2063조원, 순이익 42.9479조원을 발표했다. 4분기 매출은 32.8267조원, 영업이익은 19.1696조원, 순이익은 15.2460조원이었다. 회사는 HBM 등 고부가 제품과 서버용 일반 메모리 수요를 실적 배경으로 설명했다."
+        }
+      ],
+      "news_exclusions": {
+        "search:sk_fy25:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_fy25:news@2": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:sk_fy25:news@0": "SK하이닉스는 2026년 1월 28일 2025년 연결 매출 97.1467조원, 영업이익 47.2063조원, 순이익 42.9479조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20260310-000660",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:sk_fy25:news",
+          "text": "SK하이닉스는 2026년 1월 28일 2025년 연결 매출 97.1467조원, 영업이익 47.2063조원, 순이익 42.9479조원을 발표했다. 4분기 매출은 32.8267조원, 영업이익은 19.1696조원, 순이익은 15.2460조원이었다. 회사는 HBM 등 고부가 제품과 서버용 일반 메모리 수요를 실적 배경으로 설명했다."
+        }
+      ],
+      "news_exclusions": {
+        "search:sk_fy25:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_fy25:news@2": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:sk_fy25:news@0": "SK하이닉스는 2026년 1월 28일 2025년 연결 매출 97.1467조원, 영업이익 47.2063조원, 순이익 42.9479조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20260319-005930",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:samsung_fy25:news",
+          "text": "삼성전자는 2026년 1월 29일 2025년 4분기 연결 매출 93.8조원, 영업이익 20.1조원을 발표했다. 연간 매출은 333.6조원, 영업이익은 43.6조원이었다. 4분기 DS 부문 매출은 44.0조원, 영업이익은 16.4조원이었다. 이는 해당 발표 시점의 실적 수치이며 이후 발표의 비교 수치로 소급 대체하지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:samsung_fy25:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_fy25:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_fy25:news@3": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:samsung_fy25:news@0": "삼성전자는 2026년 1월 29일 2025년 4분기 연결 매출 93.8조원, 영업이익 20.1조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20260319-000660",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:sk_fy25:news",
+          "text": "SK하이닉스는 2026년 1월 28일 2025년 연결 매출 97.1467조원, 영업이익 47.2063조원, 순이익 42.9479조원을 발표했다. 4분기 매출은 32.8267조원, 영업이익은 19.1696조원, 순이익은 15.2460조원이었다. 회사는 HBM 등 고부가 제품과 서버용 일반 메모리 수요를 실적 배경으로 설명했다."
+        }
+      ],
+      "news_exclusions": {
+        "search:sk_fy25:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_fy25:news@2": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:sk_fy25:news@0": "SK하이닉스는 2026년 1월 28일 2025년 연결 매출 97.1467조원, 영업이익 47.2063조원, 순이익 42.9479조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20260330-005930",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:samsung_fy25:news",
+          "text": "삼성전자는 2026년 1월 29일 2025년 4분기 연결 매출 93.8조원, 영업이익 20.1조원을 발표했다. 연간 매출은 333.6조원, 영업이익은 43.6조원이었다. 4분기 DS 부문 매출은 44.0조원, 영업이익은 16.4조원이었다. 이는 해당 발표 시점의 실적 수치이며 이후 발표의 비교 수치로 소급 대체하지 않는다."
+        }
+      ],
+      "news_exclusions": {
+        "search:samsung_fy25:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_fy25:news@2": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:samsung_fy25:news@3": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:samsung_fy25:news@0": "삼성전자는 2026년 1월 29일 2025년 4분기 연결 매출 93.8조원, 영업이익 20.1조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    },
+    {
+      "case_id": "MAPS-V2-20260408-000660",
+      "same_primary_news_and_semiconductor": true,
+      "compact_market_observations_preserved": 11,
+      "original_news_sources": [
+        {
+          "id": "search:sk_fy25:news",
+          "text": "SK하이닉스는 2026년 1월 28일 2025년 연결 매출 97.1467조원, 영업이익 47.2063조원, 순이익 42.9479조원을 발표했다. 4분기 매출은 32.8267조원, 영업이익은 19.1696조원, 순이익은 15.2460조원이었다. 회사는 HBM 등 고부가 제품과 서버용 일반 메모리 수요를 실적 배경으로 설명했다."
+        }
+      ],
+      "news_exclusions": {
+        "search:sk_fy25:news@1": [
+          "news_material_company_event_not_supported"
+        ],
+        "search:sk_fy25:news@2": [
+          "news_material_company_event_not_supported"
+        ]
+      },
+      "accepted_news_quotes": {
+        "search:sk_fy25:news@0": "SK하이닉스는 2026년 1월 28일 2025년 연결 매출 97.1467조원, 영업이익 47.2063조원, 순이익 42.9479조원을 발표했다. "
+      },
+      "full_or_period_failure": false
+    }
+  ],
+  "regression": {
+    "passed": 37,
+    "failed": 0,
+    "command": "C:\\Python\\Python312\\python.exe -X utf8 -m unittest tests.test_market_reading tests.test_domain_reasoning tests.test_retrospective_execution tests.test_score_forecasts",
+    "PYTHONPATH": "C:\\Users\\skht0\\MAPS\\tests;C:\\Users\\skht0\\MAPS"
+  },
+  "semantic_review": {
+    "type": "non-blind AI trace review, not executable semantic certification",
+    "improved": [
+      "C no longer labels MACD above signal as overbought; adds three moving-average comparisons.",
+      "C seven-day rationale includes price/MA upward relation; direction matches observed outcome."
+    ],
+    "unresolved": [
+      "C infers investor alertness from volatility without direct observation.",
+      "C one-day counter-condition includes price below averages, which supports its negative forecast rather than refuting it.",
+      "C seven-day final does not explain MACD contribution explicitly or fully balance RSI adjustment risk.",
+      "B final ties overbought RSI to continued rise; a correct direction does not certify reasoning.",
+      "Sparse/duplicated historical documents, sentence-level news filtering and missing flows/consensus persist."
+    ],
+    "conclusion": "Targeted improvement only; not all reasoning errors fixed and not specialist superiority."
+  },
+  "sources": [
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/plan.json",
+      "sha256": "447f53a38afebb34791240849e83aa07f89736e200c722949045e7107f5e75f7"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/input_audit.json",
+      "sha256": "37ab9ca5da0061a5004890887c1f2c018c0eb41c5c1adc0d73f174629f79adae"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/predictions.json",
+      "sha256": "e5f35e739ca892b603d82038e0aebb3675d445d6230b7a60fd102b8ff211fff4"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/scores.json",
+      "sha256": "db6c6f11f7c0ce4eb5396222628390f6c5b41aa42b206075f6d75adc880a245e"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/summary.json",
+      "sha256": "710b8c523f61e920b71ca33b2e83a5fd0162a2f275777079bb366a7c510aa3a0"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/generation_complete.json",
+      "sha256": "13de6e38edc49b120b723008c9821d3a810afcb2c8f8e2efe56bf02f2b748e29"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/transport/requests.jsonl",
+      "sha256": "9791f2839b3274fd0a4bbeb7b74bd0d616a9b19b877b5f4c50be1ec054f0d7e2"
+    },
+    {
+      "path": "docs/results/seven_day_error_audit_20261020.json",
+      "sha256": "d420daa331b6b95a2355cdab01c16c68f556cb9a9accc7d46c20e0e115ae0976"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "policy": "evidence_roles_v30",
+  "repetitions": 2,
+  "case_ids": [
+    "MAPS-V2-20251103-000660",
+    "MAPS-V2-20251112-005930",
+    "MAPS-V2-20251121-000660"
+  ],
+  "first_plan": {
+    "path": "benchmarks/runs/negation_citation_plan_20261021_v1/plan.json",
+    "sha256": "c6a83963d6af66a717384a06f60e6cfa24ac3d82addca1b7dcbd86abb8695176"
+  },
+  "previous_ledger": {
+    "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/summary.json",
+    "sha256": "3e28369facb20f5d2186dc3b15d9a2884445e94b71e2f1f5d06e33c9ccc0e867"
+  },
+  "local_replay": {
+    "path": "docs/results/negation_citation_replay_20261021_v1.json",
+    "sha256": "170cb521325c412e5c3878f059f9553969f6f1121aeb223e1a1b71f56972ef59"
+  },
+  "tests": [
+    {
+      "path": "tmp/negation_citation_tests_20261021_v1.txt",
+      "sha256": "1f6123a5afa82036cc6c95997d895cc9bd8dd7521ae63770c8d9b03990c72a2c"
+    }
+  ],
+  "unique_tests": 134,
+  "new_test_source": {
+    "path": "tests/test_negation_citation.py",
+    "sha256": "efd6643fce521419efcf8e4dfbb4e6dbf5243a224eeab1070a755a0b50841255"
+  },
+  "no_code_edits_between_repetitions": true,
+  "preserve_all_attempts": true,
+  "gate": [
+    "Offline normal negation preserved and actual RSI offset/stability assertions rejected",
+    "Selected price returns cannot claim MA; scoped repair retains references/effects/numbers",
+    "Modified shared volatility directional claims detected while independent sentences preserved",
+    "Read all 54 actual final/rejected periods; count failures and abstention separately",
+    "Normal field/role reason invariants; no model-compliance claim from authored offline repairs"
+  ],
+  "human_reviews": 0,
+  "no_full40": true,
+  "offline_expected_rejections": 12,
+  "offline_authored_citation_repairs": 3,
+  "stop_rule": "Exactly two fresh same-version runs; no further paid reruns or source changes during this pair. Preserve and report all observed failures. Halt on unknown transport cost for reconciliation.",
+  "untouched_holdout": false,
+  "historical_vintages_verified": false
+}

@@ -1,0 +1,327 @@
+{
+  "scope": "Read-only stored v15 output diagnosis; no API or labels used",
+  "failed_midrange_periods": [
+    {
+      "case_id": "MAPS-V2-20251202-000660",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "initial_reasons": [
+        "RSI가 과매도 상태에 있어 매수 기회로 해석될 수 있다."
+      ],
+      "patch_reasons": [
+        "RSI가 과매도 상태에 있어 매수 기회로 해석될 수 있다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251202-005930",
+      "condition": "single_llm",
+      "horizon": "1",
+      "initial_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251202-005930",
+      "condition": "single_llm",
+      "horizon": "7",
+      "initial_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251202-005930",
+      "condition": "single_llm",
+      "horizon": "30",
+      "initial_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251211-000660",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "initial_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260203-000660",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "initial_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260203-000660",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "initial_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260203-000660",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "initial_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260330-000660",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "initial_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence; counter_condition_weakens_opposite_direction"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260417-000660",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "initial_reasons": [
+        "RSI가 70 미만으로 과매수 신호가 발생하지 않았다."
+      ],
+      "patch_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아니다."
+      ],
+      "patch_errors": [
+        "volatility_change_not_observed"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260417-000660",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "initial_reasons": [
+        "RSI가 70 미만으로 과매수 신호가 발생하지 않았다."
+      ],
+      "patch_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아니다."
+      ],
+      "patch_errors": [
+        "volatility_change_not_observed"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260417-000660",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "initial_reasons": [
+        "RSI가 70 미만으로 과매수 신호가 발생하지 않았다."
+      ],
+      "patch_reasons": [
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아니다."
+      ],
+      "patch_errors": [
+        "volatility_change_not_observed"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260417-005930",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "initial_reasons": [
+        "RSI가 과매수 구간에 근접하여 조정 위험이 존재한다."
+      ],
+      "patch_reasons": [
+        "RSI가 과매수 구간에 근접하여 조정 위험이 존재한다.",
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아니다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260417-005930",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "initial_reasons": [
+        "RSI가 과매수 구간에 근접하여 조정 위험이 존재한다."
+      ],
+      "patch_reasons": [
+        "RSI가 과매수 구간에 근접하여 조정 위험이 존재한다.",
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아니다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260417-005930",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "initial_reasons": [
+        "RSI가 과매수 구간에 근접하여 조정 위험이 존재한다."
+      ],
+      "patch_reasons": [
+        "RSI가 과매수 구간에 근접하여 조정 위험이 존재한다.",
+        "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아니다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260428-005930",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "initial_reasons": [
+        "RSI가 과매수 구간에 있어 조정 위험이 존재한다."
+      ],
+      "patch_reasons": [
+        "RSI가 과매수 구간에 있어 조정 위험이 존재한다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260428-005930",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "initial_reasons": [
+        "RSI가 과매수 구간에 있어 조정 위험이 존재한다."
+      ],
+      "patch_reasons": [
+        "RSI가 과매수 구간에 있어 조정 위험이 존재한다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260428-005930",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "initial_reasons": [
+        "RSI가 과매수 구간에 있어 조정 위험이 존재한다."
+      ],
+      "patch_reasons": [
+        "RSI가 과매수 구간에 있어 조정 위험이 존재한다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260428-005930",
+      "condition": "specialist_panel",
+      "horizon": "1",
+      "initial_reasons": [
+        "RSI가 과매수 상태에 있어 조정 위험이 존재한다."
+      ],
+      "patch_reasons": [
+        "RSI가 과매수 상태에 있어 조정 위험이 존재한다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260428-005930",
+      "condition": "specialist_panel",
+      "horizon": "7",
+      "initial_reasons": [
+        "RSI가 과매수 상태에 있어 조정 위험이 존재한다."
+      ],
+      "patch_reasons": [
+        "RSI가 과매수 상태에 있어 조정 위험이 존재한다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260428-005930",
+      "condition": "specialist_panel",
+      "horizon": "30",
+      "initial_reasons": [
+        "RSI가 과매수 상태에 있어 조정 위험이 존재한다."
+      ],
+      "patch_reasons": [
+        "RSI가 과매수 상태에 있어 조정 위험이 존재한다."
+      ],
+      "patch_errors": [
+        "Mid-range RSI context must explicitly disclaim directional evidence"
+      ]
+    }
+  ],
+  "count": 21,
+  "initial_wordings": {
+    "RSI가 과매도 상태에 있어 매수 기회로 해석될 수 있다.": 1,
+    "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.": 8,
+    "RSI가 70 미만으로 과매수 신호가 발생하지 않았다.": 3,
+    "RSI가 과매수 구간에 근접하여 조정 위험이 존재한다.": 3,
+    "RSI가 과매수 구간에 있어 조정 위험이 존재한다.": 3,
+    "RSI가 과매수 상태에 있어 조정 위험이 존재한다.": 3
+  },
+  "patch_wordings": {
+    "RSI가 과매도 상태에 있어 매수 기회로 해석될 수 있다.": 1,
+    "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.": 8,
+    "중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아니다.": 6,
+    "RSI가 과매수 구간에 근접하여 조정 위험이 존재한다.": 3,
+    "RSI가 과매수 구간에 있어 조정 위험이 존재한다.": 3,
+    "RSI가 과매수 상태에 있어 조정 위험이 존재한다.": 3
+  },
+  "samsung": {
+    "macd_hist": -963.0842013601,
+    "rsi14": 56.049382716,
+    "initial_error": "Negative MACD histogram assigned supporting/trend_continuation for positive forecasts",
+    "patch_defect": "Changed trend to reversal while retaining false current uptrend assertion",
+    "patch_rejection": "Normal Korean disclaimer 아닙니다 was not recognized by 아니 regex"
+  },
+  "human_reviews": 0
+}

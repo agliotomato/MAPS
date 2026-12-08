@@ -1,0 +1,103 @@
+{
+  "audit_date_kst": "2026-10-17",
+  "new_source_files": 14,
+  "reused_source_files": 4,
+  "source_hashes_checked": [
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\krx_005930_20240901_20260619_unadjusted.csv",
+      "sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\krx_000660_20240901_20260619_unadjusted.csv",
+      "sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\krx_holidays_2024.json",
+      "sha256": "dd343d48ba84b7bd6f2491b5aa8f954165097556681813d8ea614d25022a9eef"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\samsung_2025_annual.pdf",
+      "sha256": "626dd527bb25dc1ffd7ce72d84a0ded10f4d8f3daa0352d6c6b6be07c3eae73a"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\samsung_2026_half.pdf",
+      "sha256": "ab9db7ea5a2e964642c37511a283ce16b82d5a2f93f381eaa46e2eeb74b208b2"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\hynix_2025_annual_wrapper.html",
+      "sha256": "1db88af7b9f1defa3d160a5ffcb7d2c561b7d8385bcad99cce5d5981b030b6cb"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\hynix_2025_annual_shares_body.html",
+      "sha256": "c10e8d25db0d22a3be9808dde96a69e1b7ce5ce6aecd8a6c4e6b7c38a5aabaab"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\hynix_2025_annual_articles_body.html",
+      "sha256": "a0635787b30530b22110b9522ee8846add5fede7acc070de2247f87158657703"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\hynix_2025_annual_capital_verified.html",
+      "sha256": "d484fac9db889ed8b384b3c70b33aaa5b7e6436753cbf4fbd615b5af58fbc70d"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\hynix_2026_half_wrapper.html",
+      "sha256": "8dcb60c2ba33d30c6c2a23b4c484fe5021d8c5f352e802ac5106d13f6a05a0ab"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\hynix_2026_half_capital.html",
+      "sha256": "200ee0fdd1ef9cb07ae3ffacf6669d4ab81cceb4f5153cbf5dc9e723718b2531"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\hynix_2026_half_shares.html",
+      "sha256": "5bcfb04aca6584c4a07d84e1eca0e3c5d6e44040c254489ef771be1e1c027b2a"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\hynix_2026_half_dividends.html",
+      "sha256": "3e8fd47184dc844705b3af0b089dba2ce84cedce19570a37e3016b1ad18098c3"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\evaluation_input_audit_20261017_v1\\samsung_2024_annual.pdf",
+      "sha256": "fa416fdd7b81bdaf3fe80837b8d645ad77dedf5aa7a2c54efb692a89c1ed76c1"
+    },
+    {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_price_validation_20261006_v1\\krx_holidays_2025.json",
+      "sha256": "4bd6612a53cf6aa864e6d9951b67bf8079f2845399d862bd5e8c48e7582de17d"
+    },
+    {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_readiness_20261007_v1\\krx_holidays_2026.json",
+      "sha256": "e60dc5a3d4f8a02afc842f34544f2edf162836bc124209b75dc7456030858dfe"
+    },
+    {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_prices_20261008_v1\\reference_only\\whole_period.json",
+      "sha256": "a793414e1e21ef757926c6db5c3ca18c012c35ea6a639f21724de85e58ff10d3"
+    },
+    {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\samsung_q1_dividend.html",
+      "sha256": "eea8b9882c47442b7a25e39bc4e43bb7b2ca76d2fca846666a5ce4a08f8b4e6f"
+    }
+  ],
+  "numerical_audit_reproduction_equal": true,
+  "wrong_hash_rejected": true,
+  "three_cancellation_deltas_match": true,
+  "production_code_changed": false,
+  "full_regression_rerun": false,
+  "execution_enabled": false,
+  "eligible_packets": 0,
+  "arima_fit_runs": 0,
+  "model_api_calls": 0,
+  "project_experiment_api_cost_usd": "0",
+  "human_reviews": 0,
+  "independent_ai_reviews": 0,
+  "browser_download_copy_hash_matches": 2,
+  "audit_script_sha256": "46943cd541bdef86a87c323b5455e8e736f28b0b1575da9cd5f5df738c3b36df",
+  "result_sha256": {
+    "docs\\results\\evaluation_input_audit_20261017.json": "7b4e1402c1fb68819509dc9c3fb2239e55c1eb28fe594ddc0555f740e4ba432c",
+    "docs\\results\\corporate_action_review_20261017.json": "b9063a3ed9e2145803919bd31357079472cdc6fe4aeb6934bc8623fc23c388ce"
+  },
+  "existing_output_rejected_exit_code": 1,
+  "existing_output_hash_unchanged": true,
+  "local_links_checked": 124,
+  "missing_local_links": 0,
+  "markdown_window_rows_matched": 20,
+  "git_diff_check_exit_code": 0
+}

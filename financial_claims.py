@@ -21,6 +21,41 @@ SCOPES = {
 METRICS = re.compile(r'영업\s*이익|순이익|이익|수익성|매출(?:액)?|\brevenue\b|\b(?:operating |net )?profit\b|\bearnings\b', re.I)
 DIRECTIONS = re.compile(r'증가|감소|늘었|늘어|줄었|줄어|\b(?:increase|decrease|decline|grow|growth|grew|fall|fell|rose|rise)\w*\b', re.I)
 
+CONSENSUS_RULES = (
+    ' 컨센서스는 원문에 관측된 시장/애널리스트 예상과 실제 실적의 비교다. 실적 수치 자체나 전년 대비 증가가 컨센서스 초과를 뜻하지 않는다. '
+    '인용 원문에 비교 결과가 없으면 기대치 초과·부합·미달 여부는 미확인이다. '
+    '분석의 "기대치를 초과한다면"을 최종에서 "초과했다/초과하고"로 바꾸지 않는다. '
+    '컨센서스 미확인은 한계에 적고 사업 실적·제품 수요 관측으로 조건부 예측을 계속한다. '
+    '현재 기준일보다 오래된 실적을 새 발표나 새 서프라이즈로 취급하지 않는다. '
+)
+
+
+def asserted_consensus(text):
+    """Keep the exact subject/comparison prefix; conditionals are not observations."""
+    pattern = r'(?:시장\s*기대(?:치)?|컨센서스|애널리스트\s*(?:예상|추정치)).{0,16}?(?:초과|상회|미달|하회|부합|웃돌|밑돌|넘었)'
+    for start,end in sentence_spans(text):
+        for clause in re.split(r'하지만|그러나|다만|[;；]', text[start:end]):
+            for match in re.finditer(pattern,clause):
+                tail=clause[match.end():]
+                if re.search(r'만약|여부|미확인',clause[:match.start()]):
+                    continue
+                # An embedded question about this comparison is not a beat
+                # assertion. A later, unrelated lack of information is.
+                if re.match(r'\s*(?:했|하|한|할)는?지(?:에\s*대한)?\s*(?:정보|자료|근거|여부)?'
+                            r'\s*(?:가|는|를)?\s*(?:부족|없|불확실|알\s*수\s*없|확인(?:할\s*수\s*없|되지))', tail):
+                    continue
+                if re.match(r'\s*(?:(?:한|했|하|한다|할|할 수 있)?(?:다면|면|경우)|(?:할|한)\s*경우|'
+                            r'(?:하지|한 것은).{0,8}(?:않|아니)|.{0,12}(?:미확인|확인되지|알 수 없|여부|가정|가능성|예상|전망))',tail):
+                    continue
+                yield re.sub(r'[^\w]','',clause[:match.end()]).casefold()
+
+
+def consensus_claim_issues(text, observations):
+    # ponytail: exact source-backed subject/comparison prefixes, not arbitrary paraphrase matching.
+    # This deliberately does not grant a whole-company claim from another segment/period's beat.
+    supported={claim for o in observations if o.get('kind')=='document' for claim in asserted_consensus(o['quote'])}
+    return (['consensus_comparison_not_observed'] if any(claim not in supported for claim in asserted_consensus(text)) else [])
+
 
 def period(text):
     patterns = (r'(20\d{2})\s*년\s*([1-4])\s*분기', r'(20\d{2})\s*[- ]?Q([1-4])')

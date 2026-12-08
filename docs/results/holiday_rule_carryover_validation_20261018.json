@@ -1,0 +1,165 @@
+{
+  "format": "maps_holiday_rule_carryover_validation_v1",
+  "checked_at_kst": "2026-10-18T00:58:21.612222+09:00",
+  "scope": "Evidence consistency and preservation; no forecasting tests, no human review",
+  "checks": [
+    {
+      "id": "01_pending_set",
+      "passed": true,
+      "details": "New15date set exactly matches prior unlinked set"
+    },
+    {
+      "id": "02_unique",
+      "passed": true,
+      "details": "15unique dates"
+    },
+    {
+      "id": "03_weekdays",
+      "passed": true,
+      "details": "All15dates are weekdays"
+    },
+    {
+      "id": "04_scope",
+      "passed": true,
+      "details": "Within representative scope"
+    },
+    {
+      "id": "05_merged_scope",
+      "passed": true,
+      "details": "15+4=19, no duplicates or calendar changes"
+    },
+    {
+      "id": "06_sources",
+      "passed": true,
+      "details": "All date source IDs and files resolve"
+    },
+    {
+      "id": "07_kospi_article",
+      "passed": true,
+      "details": "3historical article5 excerpts identical"
+    },
+    {
+      "id": "08_kospi_effective",
+      "passed": true,
+      "details": "Pre-March4 usesK54; after usesK55/K56"
+    },
+    {
+      "id": "09_gov_history",
+      "passed": true,
+      "details": "2023historical text and next2026amendment are separated"
+    },
+    {
+      "id": "10_preperiod_annual",
+      "passed": true,
+      "details": "2023/2024announcements precede training start, applicability not approval"
+    },
+    {
+      "id": "11_precision",
+      "passed": true,
+      "details": "Display dates retained as day intervals; distribution labels not available_at"
+    },
+    {
+      "id": "12_duplicates_boundary",
+      "passed": true,
+      "details": "May5/May6eachone; noMay7; SundayOct5notadded"
+    },
+    {
+      "id": "13_substitute_causes",
+      "passed": true,
+      "details": "Causes distinct from scored date denominator"
+    },
+    {
+      "id": "14_archive_digest",
+      "passed": true,
+      "details": "2024announcementHTML CDXdigest verified"
+    },
+    {
+      "id": "15_archive_time",
+      "passed": true,
+      "details": "2023-07-05 capture precedes training and cutoff"
+    },
+    {
+      "id": "16_no_approval",
+      "passed": true,
+      "details": "0/40executiongate and pending approvals unchanged"
+    },
+    {
+      "id": "17_reuse",
+      "passed": true,
+      "details": "252window and1/7/30plannedtargets reused verbatim"
+    },
+    {
+      "id": "18_preserved_inputs",
+      "passed": true,
+      "details": "14prior inputs unchanged"
+    },
+    {
+      "id": "19_evidence_hashes",
+      "passed": true,
+      "details": "99new evidence files verified"
+    },
+    {
+      "id": "20_receipts",
+      "passed": true,
+      "details": "48stored receipt bodies hash-verified;50requests"
+    },
+    {
+      "id": "21_zero_not_pdf",
+      "passed": true,
+      "details": "2HTTP200allzeroresponses excluded as documents"
+    },
+    {
+      "id": "22_hwp_bodies",
+      "passed": true,
+      "details": "2OLE/HWP signatures and law33448references, extraction only"
+    },
+    {
+      "id": "23_hwp_calendar_markers",
+      "passed": true,
+      "details": "HWP holiday range/substitute markers found; visual/human signoffpending"
+    },
+    {
+      "id": "24_tokens",
+      "passed": true,
+      "details": "Public session UUIDs removed from saved portal HTML"
+    },
+    {
+      "id": "25_text",
+      "passed": true,
+      "details": "32text files no U+FFFD"
+    },
+    {
+      "id": "26_links",
+      "passed": true,
+      "details": {
+        "local_links": 40,
+        "missing": []
+      }
+    },
+    {
+      "id": "27_diff_check",
+      "passed": true,
+      "details": {
+        "exit_code": 0,
+        "output": "warning: in the working copy of 'docs/STATUS.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'reports/README.md', CRLF will be replaced by LF the next time Git touches it\n"
+      }
+    },
+    {
+      "id": "28_execution_exposure",
+      "passed": true,
+      "details": "E14new only; no experiment or approval"
+    }
+  ],
+  "passed": 28,
+  "total": 28,
+  "all_passed": true,
+  "audit_ref": "docs/results/holiday_rule_carryover_audit_20261018.json",
+  "final_document_update_check": {
+    "checked_at_kst": "2026-10-18T00:59:14.468119+09:00",
+    "local_links": 40,
+    "missing": 0,
+    "olefile_version": "0.47",
+    "report_count_matches_validation": true,
+    "note": "Final prose count corrected to measured32text files before delivery; evidence artifacts unchanged"
+  }
+}

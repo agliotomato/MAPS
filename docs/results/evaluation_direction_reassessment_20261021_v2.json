@@ -1,0 +1,1215 @@
+{
+  "scope": "Saved-run descriptive reassessment; never changes historical acceptance or scores",
+  "model_api_calls": 0,
+  "model_cost_usd": 0,
+  "saved_workflows_read": 378,
+  "saved_periods_read": 1134,
+  "supersedes_audit": "evaluation_direction_reassessment_20261021_v1.json: repair keys are d1/d7/d30; initial acceptance must also require a final accepted row. Only audit counters were corrected; original runs and metric recomputation are unchanged.",
+  "raw_diagnostic_limit": "Initial signed scalar x supplied scale only. Citations, prose, semantics and historical eligibility are NOT certified. Not an alternative deployable score.",
+  "verification": {
+    "saved_direction_and_magnitude_groups_matched": 45,
+    "accepted_numeric_predictions_unchanged": 812,
+    "human_reviews": 0
+  },
+  "gold_status": {
+    "final_evaluation_eligible": false,
+    "provenance_authenticated": false
+  },
+  "planned_conditions": [
+    "hold_price",
+    "always_up",
+    "momentum_20",
+    "arima",
+    "single_llm",
+    "generic_panel",
+    "specialist_panel"
+  ],
+  "runs": [
+    {
+      "run": "retrospective_full40_live_20261019_v3",
+      "policy": "signed_scalar_partial_v2",
+      "cases": 40,
+      "date_clusters": 20,
+      "conditions": [
+        "single_llm",
+        "generic_panel",
+        "specialist_panel"
+      ],
+      "counts": {
+        "periods": 360,
+        "initial_numeric": 360,
+        "initially_accepted": 360,
+        "repair_accepted": 0,
+        "accepted_numeric": 360,
+        "code_counter_prefix_accepted": 0
+      },
+      "phases": {
+        "final": 120,
+        "analysis_news": 80,
+        "analysis_economy": 80,
+        "analysis_market": 80,
+        "analysis_semiconductor": 80
+      },
+      "actual_calls": 440,
+      "usage_cost_usd": "8.6461900",
+      "selected_role_entries_by_domain": {
+        "single_llm": {},
+        "generic_panel": {},
+        "specialist_panel": {}
+      },
+      "metrics": {
+        "single_llm": {
+          "1": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 13,
+              "valid_n": 40,
+              "accuracy_all": 0.325,
+              "coverage": 1.0,
+              "mcc_all": -0.24459979523511424
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 13,
+              "valid_n": 40,
+              "accuracy_all": 0.325,
+              "coverage": 1.0,
+              "mcc_all": -0.24459979523511424
+            },
+            "accepted_mae_pct_points": 5.896240869632029
+          },
+          "7": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 21,
+              "valid_n": 40,
+              "accuracy_all": 0.525,
+              "coverage": 1.0,
+              "mcc_all": -0.05634361698190111
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 21,
+              "valid_n": 40,
+              "accuracy_all": 0.525,
+              "coverage": 1.0,
+              "mcc_all": -0.05634361698190111
+            },
+            "accepted_mae_pct_points": 9.71468756517974
+          },
+          "30": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 28,
+              "valid_n": 40,
+              "accuracy_all": 0.7,
+              "coverage": 1.0,
+              "mcc_all": 0.10580973892262123
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 28,
+              "valid_n": 40,
+              "accuracy_all": 0.7,
+              "coverage": 1.0,
+              "mcc_all": 0.10580973892262123
+            },
+            "accepted_mae_pct_points": 23.255026577498803
+          }
+        },
+        "generic_panel": {
+          "1": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 23,
+              "valid_n": 40,
+              "accuracy_all": 0.575,
+              "coverage": 1.0,
+              "mcc_all": 0.0871627267280818
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 23,
+              "valid_n": 40,
+              "accuracy_all": 0.575,
+              "coverage": 1.0,
+              "mcc_all": 0.0871627267280818
+            },
+            "accepted_mae_pct_points": 5.172505185438486
+          },
+          "7": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 25,
+              "valid_n": 40,
+              "accuracy_all": 0.625,
+              "coverage": 1.0,
+              "mcc_all": -0.08247860988423225
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 25,
+              "valid_n": 40,
+              "accuracy_all": 0.625,
+              "coverage": 1.0,
+              "mcc_all": -0.08247860988423225
+            },
+            "accepted_mae_pct_points": 8.954627478903305
+          },
+          "30": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 35,
+              "valid_n": 40,
+              "accuracy_all": 0.875,
+              "coverage": 1.0,
+              "mcc_all": null
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 35,
+              "valid_n": 40,
+              "accuracy_all": 0.875,
+              "coverage": 1.0,
+              "mcc_all": null
+            },
+            "accepted_mae_pct_points": 20.14281993042924
+          }
+        },
+        "specialist_panel": {
+          "1": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 20,
+              "valid_n": 40,
+              "accuracy_all": 0.5,
+              "coverage": 1.0,
+              "mcc_all": -0.056686201706983776
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 20,
+              "valid_n": 40,
+              "accuracy_all": 0.5,
+              "coverage": 1.0,
+              "mcc_all": -0.056686201706983776
+            },
+            "accepted_mae_pct_points": 5.451429421544719
+          },
+          "7": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 24,
+              "valid_n": 40,
+              "accuracy_all": 0.6,
+              "coverage": 1.0,
+              "mcc_all": -0.0545544725589981
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 24,
+              "valid_n": 40,
+              "accuracy_all": 0.6,
+              "coverage": 1.0,
+              "mcc_all": -0.0545544725589981
+            },
+            "accepted_mae_pct_points": 9.260706802115301
+          },
+          "30": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 34,
+              "valid_n": 40,
+              "accuracy_all": 0.85,
+              "coverage": 1.0,
+              "mcc_all": 0.17937400083354382
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 34,
+              "valid_n": 40,
+              "accuracy_all": 0.85,
+              "coverage": 1.0,
+              "mcc_all": 0.17937400083354382
+            },
+            "accepted_mae_pct_points": 19.55264517465413
+          }
+        }
+      }
+    },
+    {
+      "run": "latest_full40_live_20261020_v1",
+      "policy": "evidence_roles_v10",
+      "cases": 40,
+      "date_clusters": 20,
+      "conditions": [
+        "single_llm",
+        "generic_panel",
+        "specialist_panel"
+      ],
+      "counts": {
+        "periods": 360,
+        "initial_numeric": 360,
+        "initially_accepted": 26,
+        "repair_accepted": 59,
+        "validation_failed": 275,
+        "accepted_numeric": 85,
+        "code_counter_prefix_accepted": 0
+      },
+      "phases": {
+        "final": 120,
+        "analysis_news": 80,
+        "analysis_economy": 80,
+        "analysis_market": 80,
+        "analysis_semiconductor": 80,
+        "final_semantic_repair": 80
+      },
+      "actual_calls": 520,
+      "usage_cost_usd": "14.5027325",
+      "selected_role_entries_by_domain": {
+        "single_llm": {
+          "technology": 4,
+          "market": 6
+        },
+        "generic_panel": {
+          "market": 63,
+          "news": 12,
+          "semiconductor": 10,
+          "economy": 1
+        },
+        "specialist_panel": {
+          "market": 78,
+          "semiconductor": 16,
+          "news": 4
+        }
+      },
+      "metrics": {
+        "single_llm": {
+          "1": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 1,
+              "valid_n": 1,
+              "accuracy_all": 0.025,
+              "coverage": 0.025,
+              "mcc_all": 0.05555555555555555
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 22,
+              "valid_n": 40,
+              "accuracy_all": 0.55,
+              "coverage": 1.0,
+              "mcc_all": -0.0687351581499692
+            },
+            "accepted_mae_pct_points": 2.615634920634921
+          },
+          "7": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 1,
+              "valid_n": 1,
+              "accuracy_all": 0.025,
+              "coverage": 0.025,
+              "mcc_all": 0.052414241836095915
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 23,
+              "valid_n": 40,
+              "accuracy_all": 0.575,
+              "coverage": 1.0,
+              "mcc_all": -0.03665356874991563
+            },
+            "accepted_mae_pct_points": 3.0462825396825393
+          },
+          "30": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 2,
+              "valid_n": 2,
+              "accuracy_all": 0.05,
+              "coverage": 0.05,
+              "mcc_all": 0.043355498476206
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 28,
+              "valid_n": 40,
+              "accuracy_all": 0.7,
+              "coverage": 1.0,
+              "mcc_all": -0.17407765595569782
+            },
+            "accepted_mae_pct_points": 8.35229691474824
+          }
+        },
+        "generic_panel": {
+          "1": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 8,
+              "valid_n": 13,
+              "accuracy_all": 0.2,
+              "coverage": 0.325,
+              "mcc_all": 0.0339157146184378
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 24,
+              "valid_n": 40,
+              "accuracy_all": 0.6,
+              "coverage": 1.0,
+              "mcc_all": 0.15926123336724013
+            },
+            "accepted_mae_pct_points": 3.7880599588004356
+          },
+          "7": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 7,
+              "valid_n": 13,
+              "accuracy_all": 0.175,
+              "coverage": 0.325,
+              "mcc_all": -0.02773159690165507
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 21,
+              "valid_n": 40,
+              "accuracy_all": 0.525,
+              "coverage": 1.0,
+              "mcc_all": -0.05634361698190111
+            },
+            "accepted_mae_pct_points": 11.533631174638721
+          },
+          "30": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 8,
+              "valid_n": 13,
+              "accuracy_all": 0.2,
+              "coverage": 0.325,
+              "mcc_all": -0.08713667941738149
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 24,
+              "valid_n": 40,
+              "accuracy_all": 0.6,
+              "coverage": 1.0,
+              "mcc_all": -0.2327814256297667
+            },
+            "accepted_mae_pct_points": 22.04888369730276
+          }
+        },
+        "specialist_panel": {
+          "1": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 10,
+              "valid_n": 15,
+              "accuracy_all": 0.25,
+              "coverage": 0.375,
+              "mcc_all": 0.10179229154548429
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 23,
+              "valid_n": 40,
+              "accuracy_all": 0.575,
+              "coverage": 1.0,
+              "mcc_all": 0.0871627267280818
+            },
+            "accepted_mae_pct_points": 4.276795861697993
+          },
+          "7": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 11,
+              "valid_n": 16,
+              "accuracy_all": 0.275,
+              "coverage": 0.4,
+              "mcc_all": 0.032252471440314796
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 24,
+              "valid_n": 40,
+              "accuracy_all": 0.6,
+              "coverage": 1.0,
+              "mcc_all": -0.0545544725589981
+            },
+            "accepted_mae_pct_points": 9.037121468336158
+          },
+          "30": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 8,
+              "valid_n": 11,
+              "accuracy_all": 0.2,
+              "coverage": 0.275,
+              "mcc_all": -0.07293249574894728
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 28,
+              "valid_n": 40,
+              "accuracy_all": 0.7,
+              "coverage": 1.0,
+              "mcc_all": -0.17407765595569782
+            },
+            "accepted_mae_pct_points": 16.741893897145644
+          }
+        }
+      }
+    },
+    {
+      "run": "counter_condition_full40_live_20261020_v1",
+      "policy": "evidence_roles_v15",
+      "cases": 40,
+      "date_clusters": 20,
+      "conditions": [
+        "single_llm",
+        "generic_panel",
+        "specialist_panel"
+      ],
+      "counts": {
+        "periods": 360,
+        "initial_numeric": 360,
+        "initially_accepted": 125,
+        "repair_accepted": 191,
+        "accepted_numeric": 316,
+        "code_counter_prefix_accepted": 44,
+        "validation_failed": 44
+      },
+      "phases": {
+        "final": 120,
+        "final_semantic_repair": 92,
+        "analysis_news": 80,
+        "analysis_economy": 80,
+        "analysis_market": 80,
+        "analysis_semiconductor": 80
+      },
+      "actual_calls": 532,
+      "usage_cost_usd": "16.4797350",
+      "selected_role_entries_by_domain": {
+        "single_llm": {
+          "market": 299,
+          "search": 11,
+          "economy": 4
+        },
+        "generic_panel": {
+          "market": 216,
+          "news": 87,
+          "semiconductor": 29,
+          "economy": 5
+        },
+        "specialist_panel": {
+          "news": 104,
+          "market": 212,
+          "semiconductor": 28,
+          "economy": 7
+        }
+      },
+      "metrics": {
+        "single_llm": {
+          "1": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 22,
+              "valid_n": 36,
+              "accuracy_all": 0.55,
+              "coverage": 0.9,
+              "mcc_all": 0.09758614563221624
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 22,
+              "valid_n": 40,
+              "accuracy_all": 0.55,
+              "coverage": 1.0,
+              "mcc_all": 0.013781637176578718
+            },
+            "accepted_mae_pct_points": 5.118060954424378
+          },
+          "7": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 19,
+              "valid_n": 36,
+              "accuracy_all": 0.475,
+              "coverage": 0.9,
+              "mcc_all": -0.09594577397933529
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 20,
+              "valid_n": 40,
+              "accuracy_all": 0.5,
+              "coverage": 1.0,
+              "mcc_all": -0.13725270326150324
+            },
+            "accepted_mae_pct_points": 9.826075561184402
+          },
+          "30": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 20,
+              "valid_n": 36,
+              "accuracy_all": 0.5,
+              "coverage": 0.9,
+              "mcc_all": -0.24004204654983027
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 21,
+              "valid_n": 40,
+              "accuracy_all": 0.525,
+              "coverage": 1.0,
+              "mcc_all": -0.2773500981126146
+            },
+            "accepted_mae_pct_points": 24.48527607661535
+          }
+        },
+        "generic_panel": {
+          "1": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 18,
+              "valid_n": 31,
+              "accuracy_all": 0.45,
+              "coverage": 0.775,
+              "mcc_all": 0.060448098306595484
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 24,
+              "valid_n": 40,
+              "accuracy_all": 0.6,
+              "coverage": 1.0,
+              "mcc_all": 0.08831908831908832
+            },
+            "accepted_mae_pct_points": 5.510215543496745
+          },
+          "7": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 21,
+              "valid_n": 36,
+              "accuracy_all": 0.525,
+              "coverage": 0.9,
+              "mcc_all": -0.033277916281986085
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 25,
+              "valid_n": 40,
+              "accuracy_all": 0.625,
+              "coverage": 1.0,
+              "mcc_all": 0.03919309008348103
+            },
+            "accepted_mae_pct_points": 9.175053398515532
+          },
+          "30": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 23,
+              "valid_n": 36,
+              "accuracy_all": 0.575,
+              "coverage": 0.9,
+              "mcc_all": -0.19702760155977517
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 27,
+              "valid_n": 40,
+              "accuracy_all": 0.675,
+              "coverage": 1.0,
+              "mcc_all": -0.18898223650461363
+            },
+            "accepted_mae_pct_points": 19.869112470704888
+          }
+        },
+        "specialist_panel": {
+          "1": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 21,
+              "valid_n": 34,
+              "accuracy_all": 0.525,
+              "coverage": 0.85,
+              "mcc_all": 0.008302258023111965
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 26,
+              "valid_n": 40,
+              "accuracy_all": 0.65,
+              "coverage": 1.0,
+              "mcc_all": 0.10184470386660781
+            },
+            "accepted_mae_pct_points": 5.205756662918373
+          },
+          "7": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 24,
+              "valid_n": 35,
+              "accuracy_all": 0.6,
+              "coverage": 0.875,
+              "mcc_all": 0.09078412990032037
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 26,
+              "valid_n": 40,
+              "accuracy_all": 0.65,
+              "coverage": 1.0,
+              "mcc_all": 0.030556616567607043
+            },
+            "accepted_mae_pct_points": 8.254582223269932
+          },
+          "30": {
+            "accepted": {
+              "n": 40,
+              "correct_n": 26,
+              "valid_n": 36,
+              "accuracy_all": 0.65,
+              "coverage": 0.9,
+              "mcc_all": -0.0839921051131616
+            },
+            "initial_numeric_only": {
+              "n": 40,
+              "correct_n": 28,
+              "valid_n": 40,
+              "accuracy_all": 0.7,
+              "coverage": 1.0,
+              "mcc_all": -0.17407765595569782
+            },
+            "accepted_mae_pct_points": 21.45254735757329
+          }
+        }
+      }
+    },
+    {
+      "run": "conflict_counter_live_20261021_v1",
+      "policy": "evidence_roles_v32",
+      "cases": 3,
+      "date_clusters": 3,
+      "conditions": [
+        "single_llm",
+        "generic_panel",
+        "specialist_panel"
+      ],
+      "counts": {
+        "periods": 27,
+        "initial_numeric": 27,
+        "initially_accepted": 3,
+        "repair_accepted": 21,
+        "accepted_numeric": 24,
+        "code_counter_prefix_accepted": 18,
+        "validation_failed": 3
+      },
+      "phases": {
+        "final": 9,
+        "final_semantic_repair": 8,
+        "analysis_news": 6,
+        "analysis_economy": 6,
+        "analysis_market": 6,
+        "analysis_semiconductor": 6
+      },
+      "actual_calls": 41,
+      "usage_cost_usd": "1.2931825",
+      "selected_role_entries_by_domain": {
+        "single_llm": {
+          "market": 21,
+          "search": 3
+        },
+        "generic_panel": {
+          "market": 18
+        },
+        "specialist_panel": {
+          "news": 12,
+          "market": 15
+        }
+      },
+      "metrics": {
+        "single_llm": {
+          "1": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": 0.5
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": 0.5
+            },
+            "accepted_mae_pct_points": 4.070126981252996
+          },
+          "7": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": 0.5
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": 0.5
+            },
+            "accepted_mae_pct_points": 4.403447170563396
+          },
+          "30": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": -0.5
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": -0.5
+            },
+            "accepted_mae_pct_points": 13.654036525635782
+          }
+        },
+        "generic_panel": {
+          "1": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 2,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 0.6666666666666666,
+              "mcc_all": 0.6123724356957946
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 3,
+              "valid_n": 3,
+              "accuracy_all": 1.0,
+              "coverage": 1.0,
+              "mcc_all": 1.0
+            },
+            "accepted_mae_pct_points": 5.237276220671765
+          },
+          "7": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 2,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 0.6666666666666666,
+              "mcc_all": 0.6123724356957946
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 3,
+              "valid_n": 3,
+              "accuracy_all": 1.0,
+              "coverage": 1.0,
+              "mcc_all": 1.0
+            },
+            "accepted_mae_pct_points": 2.028928243767799
+          },
+          "30": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 0,
+              "valid_n": 2,
+              "accuracy_all": 0.0,
+              "coverage": 0.6666666666666666,
+              "mcc_all": -0.6123724356957946
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": -0.5
+            },
+            "accepted_mae_pct_points": 20.31965913627976
+          }
+        },
+        "specialist_panel": {
+          "1": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 3,
+              "valid_n": 3,
+              "accuracy_all": 1.0,
+              "coverage": 1.0,
+              "mcc_all": 1.0
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 3,
+              "valid_n": 3,
+              "accuracy_all": 1.0,
+              "coverage": 1.0,
+              "mcc_all": 1.0
+            },
+            "accepted_mae_pct_points": 3.619241312976024
+          },
+          "7": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 3,
+              "valid_n": 3,
+              "accuracy_all": 1.0,
+              "coverage": 1.0,
+              "mcc_all": 1.0
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 3,
+              "valid_n": 3,
+              "accuracy_all": 1.0,
+              "coverage": 1.0,
+              "mcc_all": 1.0
+            },
+            "accepted_mae_pct_points": 2.8106471705633957
+          },
+          "30": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 0,
+              "valid_n": 3,
+              "accuracy_all": 0.0,
+              "coverage": 1.0,
+              "mcc_all": -1.0
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 0,
+              "valid_n": 3,
+              "accuracy_all": 0.0,
+              "coverage": 1.0,
+              "mcc_all": -1.0
+            },
+            "accepted_mae_pct_points": 16.91710319230245
+          }
+        }
+      }
+    },
+    {
+      "run": "conflict_counter_live_20261021_v2",
+      "policy": "evidence_roles_v32",
+      "cases": 3,
+      "date_clusters": 3,
+      "conditions": [
+        "single_llm",
+        "generic_panel",
+        "specialist_panel"
+      ],
+      "counts": {
+        "periods": 27,
+        "initial_numeric": 27,
+        "initially_accepted": 4,
+        "repair_accepted": 23,
+        "accepted_numeric": 27,
+        "code_counter_prefix_accepted": 23
+      },
+      "phases": {
+        "final": 9,
+        "final_semantic_repair": 8,
+        "analysis_news": 6,
+        "analysis_economy": 6,
+        "analysis_market": 6,
+        "analysis_semiconductor": 6
+      },
+      "actual_calls": 41,
+      "usage_cost_usd": "1.2594925",
+      "selected_role_entries_by_domain": {
+        "single_llm": {
+          "market": 21,
+          "search": 3
+        },
+        "generic_panel": {
+          "market": 18,
+          "news": 4,
+          "semiconductor": 2
+        },
+        "specialist_panel": {
+          "news": 10,
+          "market": 17,
+          "semiconductor": 2
+        }
+      },
+      "metrics": {
+        "single_llm": {
+          "1": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": 0.5
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": 0.5
+            },
+            "accepted_mae_pct_points": 4.070126981252996
+          },
+          "7": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": 0.5
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": 0.5
+            },
+            "accepted_mae_pct_points": 5.681047170563396
+          },
+          "30": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": -0.5
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": -0.5
+            },
+            "accepted_mae_pct_points": 7.368469858969115
+          }
+        },
+        "generic_panel": {
+          "1": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": -0.5
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": -0.5
+            },
+            "accepted_mae_pct_points": 5.140593647919663
+          },
+          "7": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": 0.5
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": 0.5
+            },
+            "accepted_mae_pct_points": 5.681047170563396
+          },
+          "30": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": -0.5
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": -0.5
+            },
+            "accepted_mae_pct_points": 11.927575656070564
+          }
+        },
+        "specialist_panel": {
+          "1": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": null
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": null
+            },
+            "accepted_mae_pct_points": 5.191126981252997
+          },
+          "7": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": null
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 1,
+              "valid_n": 3,
+              "accuracy_all": 0.3333333333333333,
+              "coverage": 1.0,
+              "mcc_all": null
+            },
+            "accepted_mae_pct_points": 9.545713837230062
+          },
+          "30": {
+            "accepted": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": null
+            },
+            "initial_numeric_only": {
+              "n": 3,
+              "correct_n": 2,
+              "valid_n": 3,
+              "accuracy_all": 0.6666666666666666,
+              "coverage": 1.0,
+              "mcc_all": null
+            },
+            "accepted_mae_pct_points": 15.81094843456748
+          }
+        }
+      }
+    }
+  ],
+  "constant_baselines": {
+    "1": {
+      "n": 40,
+      "always_up_hits": 27,
+      "always_non_up_hits": 13
+    },
+    "7": {
+      "n": 40,
+      "always_up_hits": 28,
+      "always_non_up_hits": 12
+    },
+    "30": {
+      "n": 40,
+      "always_up_hits": 35,
+      "always_non_up_hits": 5
+    }
+  },
+  "latest_pair": {
+    "common_valid_periods": 24,
+    "direction_changes": 7,
+    "numeric_changes": 13,
+    "code_corrected_periods": 12,
+    "code_corrected_fields": 16
+  },
+  "latest_kst_daily_costs": {
+    "basis": "KST request reservation date; eventual usage cost allocated to the same request date",
+    "prior_20261021": {
+      "actual_calls": 715,
+      "known_usage_cost_usd": "22.1441375"
+    },
+    "new_calls_by_date": {
+      "2026-10-21": {
+        "actual_calls": 82,
+        "known_usage_cost_usd": "2.5526750"
+      }
+    },
+    "cumulative_day_by_date": {
+      "2026-10-21": {
+        "actual_calls": 797,
+        "known_usage_cost_usd": "24.6968125"
+      }
+    },
+    "note": "Historical repeat summarizer day_* fields are not calendar-day accounting; use this timestamp-based artifact and prior October21 usage instead."
+  },
+  "source_sha256": {
+    "outputs/retrospective_gold_20261019_v1/labels.json": "a1f94af7fe83fd31dc0a4186b36b2531229495e1de3159e89dcfe56b74326d8f",
+    "benchmarks/runs/retrospective_full40_live_20261019_v3/predictions.json": "021d29ea1f704a04a292a9e608fba401d7e8aff46d19cc36fbf01befe4cfea32",
+    "benchmarks/runs/retrospective_full40_live_20261019_v3/scores.json": "5a7d6947b4a07c5793d40deaab427828406d2726021cc9089b5f7dd5a34866d8",
+    "benchmarks/runs/retrospective_full40_live_20261019_v3/plan.json": "497ffe8c56fd308c17e164d6fdf00c74df8b90af9792d0616fe0798a7726b1e9",
+    "benchmarks/runs/retrospective_full40_live_20261019_v3/summary.json": "ce1ab3941e1cffd31e9c2d2615f8fde9da0376fd7a761a0b4ed9251371018392",
+    "benchmarks/runs/latest_full40_live_20261020_v1/predictions.json": "5b7478fed2aa7cff7fb04ddb21f77556d5e769ccac397107b00f1d511913b248",
+    "benchmarks/runs/latest_full40_live_20261020_v1/scores.json": "b4a291d496902a76495f8b351607672f7a9c793c80b87392a9ed6fedab1b6c17",
+    "benchmarks/runs/latest_full40_live_20261020_v1/plan.json": "88abb39b0324de269094b9127079dcf1090d7e9a517f1a02d7869ba35d85ed82",
+    "benchmarks/runs/latest_full40_live_20261020_v1/summary.json": "4e859d197f461a2b9186e6e1d0075be938230a8e024b1e03a84681bd722e45d2",
+    "benchmarks/runs/counter_condition_full40_live_20261020_v1/predictions.json": "512343dd2657577d1ef887099bc315b3d315c72af12248aa66b0cdb4ebfdf2dc",
+    "benchmarks/runs/counter_condition_full40_live_20261020_v1/scores.json": "7359056acb0591998cca6bb8e45ef8b6764dce506bcfd5c7b2a86fa7361acf90",
+    "benchmarks/runs/counter_condition_full40_live_20261020_v1/plan.json": "5b009432ceeb3fd8c7a03b02a3195da2fbb0744d68f3a50af345c35240e244ca",
+    "benchmarks/runs/counter_condition_full40_live_20261020_v1/summary.json": "4c0ae3d54388768b3bc1749408e52d85061468bd990548d9618340af37a4335e",
+    "benchmarks/runs/conflict_counter_live_20261021_v1/predictions.json": "b4aded423674aae23acb65b03ada30ba9975d58cc0def6ca01030785c3e419d9",
+    "benchmarks/runs/conflict_counter_live_20261021_v1/scores.json": "751c2e1538a42053bcbd3ffbc558019de3c895def2281f382297f3b473196c11",
+    "benchmarks/runs/conflict_counter_live_20261021_v1/plan.json": "af0819b7ef395fba3c7c89958e97af0ba7f1596f0267901aef3d9ccd5b5c3d65",
+    "benchmarks/runs/conflict_counter_live_20261021_v1/summary.json": "3db4f5b6ed2895d4c3d8ada78ba8031b031f8ae9f4aca7e7a8afbba7476ebcad",
+    "benchmarks/runs/conflict_counter_live_20261021_v2/predictions.json": "3adce0faabd0964e9eb0a13029f10449e9befb3964321a2f9155d82825a10e87",
+    "benchmarks/runs/conflict_counter_live_20261021_v2/scores.json": "9555f7ec71c60e3cfeebe974426567c4f707542c6ecaa10e2e5dc6d000ce7943",
+    "benchmarks/runs/conflict_counter_live_20261021_v2/plan.json": "1cb50b09bb80ecc06fd2e474655f05afa511fb1a1d9514b9fb512482bd5ffbb9",
+    "benchmarks/runs/conflict_counter_live_20261021_v2/summary.json": "7d0c354cf0b6722de94a8cd8b56eae49323e8ebbabd608418b7d1a705ddad6d1",
+    "benchmarks/contribution_protocol_v2.json": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+    "docs/results/conflict_counter_validation_20261021_v1.json": "1fff9a4ce3bdb8eaaf428c01c99c2d8699c43d38661b7c952939d5cb3732642e",
+    "docs/results/conflict_counter_repeat_20261021_v1.json": "6f053ce2a2c1273c105b7c605424c14630ac6128ff1be801831f07808c7013a5",
+    "docs/results/conflict_counter_daily_costs_20261021_v1.json": "73d0e74437b25975a32e5b58be0b30148b0d67da652e3a894d8cb6809e640498",
+    "domain_reasoning.py": "eae54b5cdf78ac9f76a321c9ea28561a5677e8b671c3f997d649e0e6521896d6",
+    "benchmarks/score_forecasts.py": "da4eecf31ae5f842cd72b4f869640c57cf0168e7cbe1815d266e6ef7a012547c",
+    "scripts/audit_evaluation_direction_20261021.py": "7695c2fa19034278fed2f42eeeecca47587daee570a84373c0e39f6ee95fb054"
+  }
+}

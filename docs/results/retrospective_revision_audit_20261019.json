@@ -1,0 +1,29 @@
+{
+  "code_references_checked": 14,
+  "all_frozen_references_checked": 24,
+  "frozen_references_match": true,
+  "original_baseline_files_unchanged": true,
+  "usage": {
+    "prompt_tokens": 2659256,
+    "completion_tokens": 199442,
+    "total_tokens": 2858698,
+    "cached_tokens": 41600
+  },
+  "start_utc": "2026-10-19T11:52:34.828768+00:00",
+  "last_settled_utc": "2026-10-19T12:29:09.687010+00:00",
+  "generation_wall_seconds": 2194.858242,
+  "ledger_balance_checked": true,
+  "comparison": {
+    "path": "docs/results/retrospective_revision_comparison_20261019.json",
+    "sha256": "e5da169cde7845306695a478fdbd6828483260b4e436e713f527e3612a1f0d15"
+  },
+  "comparison_script": {
+    "path": "scripts/compare_retrospective_evaluations.py",
+    "sha256": "2f604a8918e668d4bdbf0f5352b6dd22602b5f3e041cef3be72ae14298b208b5"
+  },
+  "run_analysis": {
+    "path": "benchmarks/runs/retrospective_full40_live_20261019_v2/analysis.json",
+    "sha256": "f669929cdf2e3bf937edfdd80215613eb21dedc45e9c361380b1351d9bfd17b8"
+  },
+  "human_reviews": 0
+}

@@ -29,16 +29,20 @@ from app.agent.steps import (
     tech_evaluate,
 )
 from app.agent.reporter import build_report
+from retrieval_time import tool, cutoff, visible, record
 
 _log = logging.getLogger(__name__)
 
 
-def run(event: TechEvent, verbose: bool = True) -> IntelligenceReport:
+@tool
+def run(event: TechEvent, verbose: bool = True, as_of: str | None = None) -> IntelligenceReport:
     """
     5단계 파이프라인 실행.
     verbose=True 이면 각 단계 진행 상황 출력.
     """
     t0 = time.time()
+    if cutoff() is not None and not visible(event.published_at):
+        raise ValueError('Event publication is unknown or not before cutoff')
 
     def _log_step(n: int, name: str):
         if verbose:
@@ -78,18 +82,23 @@ def run(event: TechEvent, verbose: bool = True) -> IntelligenceReport:
     return report
 
 
-def run_from_rag(query: str, verbose: bool = True) -> IntelligenceReport:
+@tool
+def run_from_rag(query: str, verbose: bool = True, as_of: str | None = None) -> IntelligenceReport:
     """
     RAG 검색으로 관련성 최상위 자료를 선택해서 파이프라인 실행. 최신 자료임을 보장하지 않음.
     가장 관련성 높은 청크를 이벤트로 변환.
     """
     from app.rag.retriever import search
+    from app.rag.lexical import requested_company, usable_body, company_matches
 
-    results = search(query, top_k=1)
+    company = requested_company(query)
+    results = search(query, top_k=24, filter_company=company)
+    results = [item for item in results if usable_body(item) and company_matches(item, company)]
     if not results:
-        raise ValueError(f"RAG 검색 결과 없음: {query}")
+        raise LookupError("No nonempty evidence for the requested company/topic")
 
     top = results[0]
+    record('technology.event.selected', [top], query=query)
     published_at = top.get("published_at") or ""
     if hasattr(published_at, "isoformat"):
         published_at = published_at.isoformat()
@@ -102,5 +111,6 @@ def run_from_rag(query: str, verbose: bool = True) -> IntelligenceReport:
         url=top.get("url") or "",
         source_id=top.get("doc_uid") or top.get("id") or "",
         year=top.get("year") or None,
+        company_hint=company or "",
     )
     return run(event, verbose=verbose)

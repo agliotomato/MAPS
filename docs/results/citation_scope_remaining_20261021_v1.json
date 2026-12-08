@@ -1,0 +1,599 @@
+{
+  "policy": "evidence_roles_v29",
+  "items": [
+    {
+      "source": {
+        "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "b53c7fd3795ec7e8079315cc0daadad24104fd6fb5c2a7a703d73bd0046d3792"
+      },
+      "horizon": "d1",
+      "classification": "missed_volatility_variant",
+      "text": {
+        "priority_reason": "MACD의 하락 모멘텀과 시장 변동성이 단기적으로 주가 하락을 지지하는 주요 요인으로 작용할 것으로 가정했다.",
+        "magnitude_assumption": "단기적으로 MACD의 하락 모멘텀과 시장 변동성을 고려하여 주가 하락을 예상하나, 이는 과거 변동성 기준의 0.5배로 추정한 미검증 가정이다.",
+        "opposition_review": "MACD의 하락 모멘텀과 시장 변동성이 주가 하락을 지지하지만, RSI가 중립 구간에 있어 방향성을 제시하지 않는다."
+      },
+      "field_checks": {},
+      "rsi": 51.8404907975,
+      "selected_roles": [
+        {
+          "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+          "interpretation": "business_scenario",
+          "observations": [
+            {
+              "id": "search:sk_q3:news@0",
+              "quote": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. "
+            }
+          ]
+        },
+        {
+          "reason": "MACD 히스토그램이 음수로 하락 모멘텀을 나타내고 있다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:000660:MACD_Hist@0",
+              "quote": "{\"indicator\": \"MACD_Hist\", \"value\": -11204.1480193946}"
+            }
+          ]
+        },
+        {
+          "reason": "MACD 히스토그램이 음수로 하락 모멘텀을 나타내고 있지만, 반전 가능성도 존재한다.",
+          "interpretation": "reversal_risk",
+          "observations": [
+            {
+              "id": "market:indicator:000660:MACD_Hist@0",
+              "quote": "{\"indicator\": \"MACD_Hist\", \"value\": -11204.1480193946}"
+            }
+          ]
+        },
+        {
+          "reason": "현재 주가가 MA20 아래에 위치해 있어 하락 추세가 지속될 가능성이 있다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:000660:MA20@0",
+              "quote": "{\"indicator\": \"MA20\", \"value\": 576600.0}"
+            }
+          ]
+        }
+      ],
+      "final_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.6815
+      },
+      "rejected_errors": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "b53c7fd3795ec7e8079315cc0daadad24104fd6fb5c2a7a703d73bd0046d3792"
+      },
+      "horizon": "d7",
+      "classification": "missed_volatility_variant",
+      "text": {
+        "priority_reason": "MACD의 하락 모멘텀과 시장 변동성이 중기적으로 주가 하락을 지지하는 주요 요인으로 작용할 것으로 가정했다.",
+        "magnitude_assumption": "중기적으로 MACD의 하락 모멘텀과 시장 변동성을 고려하여 주가 하락을 예상하나, 이는 과거 변동성 기준의 0.5배로 추정한 미검증 가정이다.",
+        "opposition_review": "MACD의 하락 모멘텀과 시장 변동성이 주가 하락을 지지하지만, AI 서버용 제품 수요 증가가 긍정적인 영향을 미칠 수 있다."
+      },
+      "field_checks": {},
+      "rsi": 51.8404907975,
+      "selected_roles": [
+        {
+          "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+          "interpretation": "business_scenario",
+          "observations": [
+            {
+              "id": "search:sk_q3:news@0",
+              "quote": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. "
+            }
+          ]
+        },
+        {
+          "reason": "AI 서버용 HBM, DDR5, eSSD 판매 증가와 메모리 가격 상승이 지속된다면 긍정적인 영향을 미칠 수 있다.",
+          "interpretation": "business_scenario",
+          "observations": [
+            {
+              "id": "technology:sk_q3:semiconductor@0",
+              "quote": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. "
+            },
+            {
+              "id": "technology:sk_q3:semiconductor@1",
+              "quote": "회사는 AI 서버용 HBM·DDR5·eSSD 판매와 메모리 가격 상승을 실적 배경으로 설명했다. "
+            }
+          ]
+        },
+        {
+          "reason": "MACD 히스토그램이 음수로 하락 모멘텀을 나타내고 있다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:000660:MACD_Hist@0",
+              "quote": "{\"indicator\": \"MACD_Hist\", \"value\": -11204.1480193946}"
+            }
+          ]
+        },
+        {
+          "reason": "MACD 히스토그램이 음수로 하락 모멘텀을 나타내고 있지만, 반전 가능성도 존재한다.",
+          "interpretation": "reversal_risk",
+          "observations": [
+            {
+              "id": "market:indicator:000660:MACD_Hist@0",
+              "quote": "{\"indicator\": \"MACD_Hist\", \"value\": -11204.1480193946}"
+            }
+          ]
+        }
+      ],
+      "final_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -3.8647
+      },
+      "rejected_errors": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "b53c7fd3795ec7e8079315cc0daadad24104fd6fb5c2a7a703d73bd0046d3792"
+      },
+      "horizon": "d30",
+      "classification": "missed_volatility_variant",
+      "text": {
+        "priority_reason": "MACD의 하락 모멘텀과 시장 변동성이 장기적으로 주가 하락을 지지하는 주요 요인으로 작용할 것으로 가정했다.",
+        "magnitude_assumption": "장기적으로 MACD의 하락 모멘텀과 시장 변동성을 고려하여 주가 하락을 예상하나, 이는 과거 변동성 기준의 0.5배로 추정한 미검증 가정이다.",
+        "opposition_review": "MACD의 하락 모멘텀과 시장 변동성이 주가 하락을 지지하지만, AI 서버용 제품 수요 증가가 긍정적인 영향을 미칠 수 있다."
+      },
+      "field_checks": {},
+      "rsi": 51.8404907975,
+      "selected_roles": [
+        {
+          "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+          "interpretation": "business_scenario",
+          "observations": [
+            {
+              "id": "search:sk_q3:news@0",
+              "quote": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. "
+            }
+          ]
+        },
+        {
+          "reason": "AI 서버용 HBM, DDR5, eSSD 판매 증가와 메모리 가격 상승이 지속된다면 긍정적인 영향을 미칠 수 있다.",
+          "interpretation": "business_scenario",
+          "observations": [
+            {
+              "id": "technology:sk_q3:semiconductor@0",
+              "quote": "SK하이닉스는 2025년 10월 29일 3분기 매출 24.4489조원, 영업이익 11.3834조원, 순이익 12.5975조원을 발표했다. "
+            },
+            {
+              "id": "technology:sk_q3:semiconductor@1",
+              "quote": "회사는 AI 서버용 HBM·DDR5·eSSD 판매와 메모리 가격 상승을 실적 배경으로 설명했다. "
+            }
+          ]
+        },
+        {
+          "reason": "MACD 히스토그램이 음수로 하락 모멘텀을 나타내고 있다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:000660:MACD_Hist@0",
+              "quote": "{\"indicator\": \"MACD_Hist\", \"value\": -11204.1480193946}"
+            }
+          ]
+        },
+        {
+          "reason": "MACD 히스토그램이 음수로 하락 모멘텀을 나타내고 있지만, 반전 가능성도 존재한다.",
+          "interpretation": "reversal_risk",
+          "observations": [
+            {
+              "id": "market:indicator:000660:MACD_Hist@0",
+              "quote": "{\"indicator\": \"MACD_Hist\", \"value\": -11204.1480193946}"
+            }
+          ]
+        }
+      ],
+      "final_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -9.5258
+      },
+      "rejected_errors": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "5eec5cfcf73d2ea5b46bd0fd975d9e147e19948f9270da5510766f111e98401d"
+      },
+      "horizon": "d1",
+      "classification": "false_extreme_state_rejection_and_real_neutral_rsi_misses",
+      "text": {
+        "rationale": "삼성전자의 최근 주가가 단기 이동평균선(MA20, MA30, MA60) 위에 위치하고 있으며, RSI가 중립 구간에 있어 과매수나 과매도 상태가 아님을 나타낸다. 이는 단기적으로 주가가 안정적인 흐름을 보일 가능성을 시사한다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀이 존재할 수 있음을 주의해야 한다.",
+        "priority_reason": "MACD의 하락 모멘텀은 반대 요인으로 작용하지만, 중립 RSI가 이를 상쇄할 수 있다. 코드 제공 관측: 중립 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+        "opposition_review": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재하지만, 중립 RSI와 이동평균선 위의 주가 위치가 이를 상쇄할 수 있다."
+      },
+      "field_checks": {
+        "rationale": [
+          "midrange_rsi_prose_claims_extreme_directional_state"
+        ]
+      },
+      "rsi": 56.049382716,
+      "selected_roles": [
+        {
+          "reason": "현재 주가는 MA20, MA30, MA60 위에 위치하여 상승 추세를 유지하고 있다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:005930:MA20@0",
+              "quote": "{\"indicator\": \"MA20\", \"value\": 100575.0}"
+            },
+            {
+              "id": "market:indicator:005930:MA30@0",
+              "quote": "{\"indicator\": \"MA30\", \"value\": 96290.0}"
+            },
+            {
+              "id": "market:indicator:005930:MA60@0",
+              "quote": "{\"indicator\": \"MA60\", \"value\": 84651.6666666667}"
+            }
+          ]
+        },
+        {
+          "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+          "interpretation": "reversal_risk",
+          "observations": [
+            {
+              "id": "market:indicator:005930:RSI14@0",
+              "quote": "{\"indicator\": \"RSI14\", \"value\": 56.049382716}"
+            }
+          ]
+        },
+        {
+          "reason": "MACD 히스토그램이 음수로, 하락 모멘텀이 존재할 수 있다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:005930:MACD_Hist@0",
+              "quote": "{\"indicator\": \"MACD_Hist\", \"value\": -963.0842013601}"
+            }
+          ]
+        }
+      ],
+      "final_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "rejected_errors": [
+        "midrange_rsi_prose_claims_extreme_directional_state"
+      ]
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "5eec5cfcf73d2ea5b46bd0fd975d9e147e19948f9270da5510766f111e98401d"
+      },
+      "horizon": "d7",
+      "classification": "false_extreme_state_rejection_and_real_neutral_rsi_misses",
+      "text": {
+        "rationale": "삼성전자의 주가는 최근 이동평균선 위에 위치하고 있으며, RSI가 중립 구간에 있어 과매수나 과매도 상태가 아님을 나타낸다. 이는 주가가 안정적인 흐름을 보일 가능성을 시사한다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀이 존재할 수 있음을 주의해야 한다.",
+        "priority_reason": "MACD의 하락 모멘텀은 반대 요인으로 작용하지만, 중립 RSI가 이를 상쇄할 수 있다. 코드 제공 관측: 중립 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+        "opposition_review": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재하지만, 중립 RSI와 이동평균선 위의 주가 위치가 이를 상쇄할 수 있다."
+      },
+      "field_checks": {
+        "rationale": [
+          "midrange_rsi_prose_claims_extreme_directional_state"
+        ]
+      },
+      "rsi": 56.049382716,
+      "selected_roles": [
+        {
+          "reason": "현재 주가는 MA20, MA30, MA60 위에 위치하여 상승 추세를 유지하고 있다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:005930:MA20@0",
+              "quote": "{\"indicator\": \"MA20\", \"value\": 100575.0}"
+            },
+            {
+              "id": "market:indicator:005930:MA30@0",
+              "quote": "{\"indicator\": \"MA30\", \"value\": 96290.0}"
+            },
+            {
+              "id": "market:indicator:005930:MA60@0",
+              "quote": "{\"indicator\": \"MA60\", \"value\": 84651.6666666667}"
+            }
+          ]
+        },
+        {
+          "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+          "interpretation": "reversal_risk",
+          "observations": [
+            {
+              "id": "market:indicator:005930:RSI14@0",
+              "quote": "{\"indicator\": \"RSI14\", \"value\": 56.049382716}"
+            }
+          ]
+        },
+        {
+          "reason": "MACD 히스토그램이 음수로, 하락 모멘텀이 존재할 수 있다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:005930:MACD_Hist@0",
+              "quote": "{\"indicator\": \"MACD_Hist\", \"value\": -963.0842013601}"
+            }
+          ]
+        }
+      ],
+      "final_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "rejected_errors": [
+        "midrange_rsi_prose_claims_extreme_directional_state"
+      ]
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "5eec5cfcf73d2ea5b46bd0fd975d9e147e19948f9270da5510766f111e98401d"
+      },
+      "horizon": "d30",
+      "classification": "false_extreme_state_rejection_and_real_neutral_rsi_misses",
+      "text": {
+        "rationale": "삼성전자의 주가는 최근 이동평균선 위에 위치하고 있으며, RSI가 중립 구간에 있어 과매수나 과매도 상태가 아님을 나타낸다. 이는 주가가 안정적인 흐름을 보일 가능성을 시사한다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀이 존재할 수 있음을 주의해야 한다.",
+        "priority_reason": "MACD의 하락 모멘텀은 반대 요인으로 작용하지만, 중립 RSI가 이를 상쇄할 수 있다. 코드 제공 관측: 중립 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+        "opposition_review": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재하지만, 중립 RSI와 이동평균선 위의 주가 위치가 이를 상쇄할 수 있다."
+      },
+      "field_checks": {
+        "rationale": [
+          "midrange_rsi_prose_claims_extreme_directional_state"
+        ]
+      },
+      "rsi": 56.049382716,
+      "selected_roles": [
+        {
+          "reason": "현재 주가는 MA20, MA30, MA60 위에 위치하여 상승 추세를 유지하고 있다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:005930:MA20@0",
+              "quote": "{\"indicator\": \"MA20\", \"value\": 100575.0}"
+            },
+            {
+              "id": "market:indicator:005930:MA30@0",
+              "quote": "{\"indicator\": \"MA30\", \"value\": 96290.0}"
+            },
+            {
+              "id": "market:indicator:005930:MA60@0",
+              "quote": "{\"indicator\": \"MA60\", \"value\": 84651.6666666667}"
+            }
+          ]
+        },
+        {
+          "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+          "interpretation": "reversal_risk",
+          "observations": [
+            {
+              "id": "market:indicator:005930:RSI14@0",
+              "quote": "{\"indicator\": \"RSI14\", \"value\": 56.049382716}"
+            }
+          ]
+        },
+        {
+          "reason": "MACD 히스토그램이 음수로, 하락 모멘텀이 존재할 수 있다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:005930:MACD_Hist@0",
+              "quote": "{\"indicator\": \"MACD_Hist\", \"value\": -963.0842013601}"
+            }
+          ]
+        }
+      ],
+      "final_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "rejected_errors": [
+        "midrange_rsi_prose_claims_extreme_directional_state"
+      ]
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "ad21da81df3360c835efa11f56bc9824c58e9ca87065c8151136138377b8590e"
+      },
+      "horizon": "d1",
+      "classification": "correct_ma_citation_rejection",
+      "text": {
+        "rationale": "삼성전자의 최근 주가는 이동평균선 위에 위치하고 있으며, 이는 상승 추세의 지속을 시사합니다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀을 나타내고 있습니다. 중립 RSI는 방향성을 제공하지 않으므로, 상승과 하락 요인을 비교할 때 상승 추세의 지속 가능성을 우선했습니다."
+      },
+      "field_checks": {},
+      "rsi": 56.049382716,
+      "selected_roles": [
+        {
+          "reason": "최근 주가는 이동평균선 위에 위치하여 상승 추세를 시사합니다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:price:005930@observed_returns",
+              "quote": "2024-10-29 → 2025-11-11, 전달 가격 252건, 달력 날짜 간격 378일, 관측 사이 구간 251개. 두 끝점 사이 등락 73.658%. 연속 거래일 전체의 관측 여부는 별도 확인이 필요하다. 기간·건수의 검토용 최소 조건 충족은 추세의 사실성이나 통계적 타당성 인증이 아니다. 과거 관측 구간별 등락(달력일·예측 수익률이 아님): 1구간 (2025-11-10 → 2025-11-11) 2.883%; 5구간 (2025-11-04 → 2025-11-11) -1.335%; 20구간 (2025-10-14 → 2025-11-11) 12.991%; 60구간 (2025-08-11 → 2025-11-11) 45.775%; 120구간 (2025-05-15 → 2025-11-11) 80.628%; 240구간 (2024-11-13 → 2025-11-11) 104.545%. 수치 반전 기준: 미검증. 과거 가격·등락만으로 지지·저항·반전 임계값을 확정하지 않는다."
+            }
+          ]
+        },
+        {
+          "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀을 나타냅니다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:005930:MACD@0",
+              "quote": "{\"indicator\": \"MACD\", \"value\": 4014.6559373142}"
+            },
+            {
+              "id": "market:indicator:005930:MACD_Signal@0",
+              "quote": "{\"indicator\": \"MACD_Signal\", \"value\": 4977.7401386742}"
+            }
+          ]
+        },
+        {
+          "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+          "interpretation": "reversal_risk",
+          "observations": [
+            {
+              "id": "market:indicator:005930:RSI14@0",
+              "quote": "{\"indicator\": \"RSI14\", \"value\": 56.049382716}"
+            }
+          ]
+        }
+      ],
+      "final_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "rejected_errors": [
+        "ma_position_not_grounded_in_selected_observations"
+      ]
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "ad21da81df3360c835efa11f56bc9824c58e9ca87065c8151136138377b8590e"
+      },
+      "horizon": "d7",
+      "classification": "correct_ma_citation_rejection",
+      "text": {
+        "rationale": "삼성전자의 주가는 이동평균선 위에 위치하고 있으며, 이는 상승 추세의 지속을 시사합니다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀을 나타내고 있습니다. 중립 RSI는 방향성을 제공하지 않으므로, 상승과 하락 요인을 비교할 때 상승 추세의 지속 가능성을 우선했습니다."
+      },
+      "field_checks": {},
+      "rsi": 56.049382716,
+      "selected_roles": [
+        {
+          "reason": "최근 주가는 이동평균선 위에 위치하여 상승 추세를 시사합니다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:price:005930@observed_returns",
+              "quote": "2024-10-29 → 2025-11-11, 전달 가격 252건, 달력 날짜 간격 378일, 관측 사이 구간 251개. 두 끝점 사이 등락 73.658%. 연속 거래일 전체의 관측 여부는 별도 확인이 필요하다. 기간·건수의 검토용 최소 조건 충족은 추세의 사실성이나 통계적 타당성 인증이 아니다. 과거 관측 구간별 등락(달력일·예측 수익률이 아님): 1구간 (2025-11-10 → 2025-11-11) 2.883%; 5구간 (2025-11-04 → 2025-11-11) -1.335%; 20구간 (2025-10-14 → 2025-11-11) 12.991%; 60구간 (2025-08-11 → 2025-11-11) 45.775%; 120구간 (2025-05-15 → 2025-11-11) 80.628%; 240구간 (2024-11-13 → 2025-11-11) 104.545%. 수치 반전 기준: 미검증. 과거 가격·등락만으로 지지·저항·반전 임계값을 확정하지 않는다."
+            }
+          ]
+        },
+        {
+          "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀을 나타냅니다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:005930:MACD@0",
+              "quote": "{\"indicator\": \"MACD\", \"value\": 4014.6559373142}"
+            },
+            {
+              "id": "market:indicator:005930:MACD_Signal@0",
+              "quote": "{\"indicator\": \"MACD_Signal\", \"value\": 4977.7401386742}"
+            }
+          ]
+        },
+        {
+          "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+          "interpretation": "reversal_risk",
+          "observations": [
+            {
+              "id": "market:indicator:005930:RSI14@0",
+              "quote": "{\"indicator\": \"RSI14\", \"value\": 56.049382716}"
+            }
+          ]
+        }
+      ],
+      "final_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "rejected_errors": [
+        "ma_position_not_grounded_in_selected_observations"
+      ]
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "ad21da81df3360c835efa11f56bc9824c58e9ca87065c8151136138377b8590e"
+      },
+      "horizon": "d30",
+      "classification": "correct_ma_citation_rejection",
+      "text": {
+        "rationale": "삼성전자의 주가는 이동평균선 위에 위치하고 있으며, 이는 상승 추세의 지속을 시사합니다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀을 나타내고 있습니다. 중립 RSI는 방향성을 제공하지 않으므로, 상승과 하락 요인을 비교할 때 상승 추세의 지속 가능성을 우선했습니다."
+      },
+      "field_checks": {},
+      "rsi": 56.049382716,
+      "selected_roles": [
+        {
+          "reason": "최근 주가는 이동평균선 위에 위치하여 상승 추세를 시사합니다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:price:005930@observed_returns",
+              "quote": "2024-10-29 → 2025-11-11, 전달 가격 252건, 달력 날짜 간격 378일, 관측 사이 구간 251개. 두 끝점 사이 등락 73.658%. 연속 거래일 전체의 관측 여부는 별도 확인이 필요하다. 기간·건수의 검토용 최소 조건 충족은 추세의 사실성이나 통계적 타당성 인증이 아니다. 과거 관측 구간별 등락(달력일·예측 수익률이 아님): 1구간 (2025-11-10 → 2025-11-11) 2.883%; 5구간 (2025-11-04 → 2025-11-11) -1.335%; 20구간 (2025-10-14 → 2025-11-11) 12.991%; 60구간 (2025-08-11 → 2025-11-11) 45.775%; 120구간 (2025-05-15 → 2025-11-11) 80.628%; 240구간 (2024-11-13 → 2025-11-11) 104.545%. 수치 반전 기준: 미검증. 과거 가격·등락만으로 지지·저항·반전 임계값을 확정하지 않는다."
+            }
+          ]
+        },
+        {
+          "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀을 나타냅니다.",
+          "interpretation": "trend_continuation",
+          "observations": [
+            {
+              "id": "market:indicator:005930:MACD@0",
+              "quote": "{\"indicator\": \"MACD\", \"value\": 4014.6559373142}"
+            },
+            {
+              "id": "market:indicator:005930:MACD_Signal@0",
+              "quote": "{\"indicator\": \"MACD_Signal\", \"value\": 4977.7401386742}"
+            }
+          ]
+        },
+        {
+          "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+          "interpretation": "reversal_risk",
+          "observations": [
+            {
+              "id": "market:indicator:005930:RSI14@0",
+              "quote": "{\"indicator\": \"RSI14\", \"value\": 56.049382716}"
+            }
+          ]
+        }
+      ],
+      "final_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "rejected_errors": [
+        "ma_position_not_grounded_in_selected_observations"
+      ]
+    }
+  ],
+  "conflict_only_abstention": {
+    "source": {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+      "sha256": "d9139c352facc61a4acca0928de0b082d85ed5e7f6677cd9574c4c5c8b435cb1"
+    },
+    "horizon": "d1",
+    "prediction": {
+      "prediction": "INVALID",
+      "reason": "abstained",
+      "expected_return_pct": null
+    },
+    "base_close": 103500.0,
+    "scale": {
+      "first_date": "2024-10-29",
+      "last_date": "2025-11-11",
+      "limitation": "Descriptive scale only, overlapping samples are not independent; not a calibrated expected return or confidence interval",
+      "method": "sample standard deviation of overlapping observed calendar-horizon returns; first observed close on/after target",
+      "n": 251,
+      "std_return_pct": 2.118949
+    },
+    "basis_count": 13,
+    "rationale": "삼성전자의 3분기 실적 발표가 시장 기대치를 초과할 경우 주가에 긍정적인 영향을 미칠 수 있다는 기대가 있다. 그러나 MACD 히스토그램이 음수로 나타나고 있어 하락 모멘텀이 지속될 가능성도 있다. 이러한 상반된 요인들로 인해 단기적으로 주가의 방향성을 예측하기 어렵다.",
+    "magnitude_assumption": "단기적으로는 실적 발표와 기술적 지표의 상반된 신호로 인해 주가의 방향성을 예측하기 어렵다. 따라서 보류한다."
+  },
+  "actual_api_calls": 0,
+  "actual_api_cost_usd": "0",
+  "human_reviews": 0,
+  "current_code_matches_both_plans": true,
+  "pinned_files": 26,
+  "source_edits_between_final_runs_and_after": 0,
+  "completion": "Original C false-positive fixtures resolved; overall semantic/repeatability gate remains incomplete."
+}

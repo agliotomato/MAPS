@@ -1,0 +1,262 @@
+{
+  "audit_date_kst": "2026-10-17",
+  "created_at_utc": "2026-10-16T18:05:31.450885+00:00",
+  "status": "record_dates_and_dps_crosschecked_ex_dates_still_pending",
+  "scope": {
+    "company": "삼성전자",
+    "code": "005930",
+    "record_dates": [
+      "2025-03-31",
+      "2025-06-30",
+      "2025-09-30",
+      "2026-03-31"
+    ]
+  },
+  "summary": {
+    "seibro_record_date_and_dps_crosschecks": 4,
+    "new_official_ex_dates_confirmed": 0,
+    "total_known_record_dates": 12,
+    "official_ex_dates_confirmed_total": 8,
+    "official_ex_dates_pending_total": 4
+  },
+  "records": [
+    {
+      "company": "삼성전자",
+      "code": "005930",
+      "share_class": "보통주",
+      "record_date": "2025-03-31",
+      "dividend_krw_per_share": 365,
+      "dividend_type": "현금배당",
+      "period_type": "분기",
+      "fixed_status": "확정",
+      "registry_closure_begin": "2025-04-01",
+      "seibro_page": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/company/BIP_CNTS01027V.xml&menuNo=276&reason=103",
+      "observation_method": "AI transcription of visible browser DOM after selecting record date and clicking 조회; not raw server data",
+      "kind_record_notice": {
+        "acptno": "20250430000094",
+        "title": "현금ㆍ현물 배당 결정",
+        "published_at_kst_minute": "2025-04-30 09:13",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/04/30/000094/20250424000558/61500.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250430000094_body.html"
+      },
+      "record_date_and_dps_match_kind": true,
+      "official_ex_date": null,
+      "ex_date_status": "pending_primary_ex_date_evidence"
+    },
+    {
+      "company": "삼성전자",
+      "code": "005930",
+      "share_class": "보통주",
+      "record_date": "2025-06-30",
+      "dividend_krw_per_share": 367,
+      "dividend_type": "현금배당",
+      "period_type": "분기",
+      "fixed_status": "확정",
+      "registry_closure_begin": "2025-07-01",
+      "seibro_page": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/company/BIP_CNTS01027V.xml&menuNo=276&reason=103",
+      "observation_method": "AI transcription of visible browser DOM after selecting record date and clicking 조회; not raw server data",
+      "kind_record_notice": {
+        "acptno": "20250731000035",
+        "title": "현금ㆍ현물 배당 결정",
+        "published_at_kst_minute": "2025-07-31 08:56",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/07/31/000035/20250724001174/61500.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250731000035_body.html"
+      },
+      "record_date_and_dps_match_kind": true,
+      "official_ex_date": null,
+      "ex_date_status": "pending_primary_ex_date_evidence"
+    },
+    {
+      "company": "삼성전자",
+      "code": "005930",
+      "share_class": "보통주",
+      "record_date": "2025-09-30",
+      "dividend_krw_per_share": 370,
+      "dividend_type": "현금배당",
+      "period_type": "분기",
+      "fixed_status": "확정",
+      "registry_closure_begin": "2025-10-01",
+      "seibro_page": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/company/BIP_CNTS01027V.xml&menuNo=276&reason=103",
+      "observation_method": "AI transcription of visible browser DOM after selecting record date and clicking 조회; not raw server data",
+      "kind_record_notice": {
+        "acptno": "20251030000075",
+        "title": "현금ㆍ현물 배당 결정",
+        "published_at_kst_minute": "2025-10-30 09:14",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/10/30/000075/20251023000360/61500.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20251030000075_body.html"
+      },
+      "record_date_and_dps_match_kind": true,
+      "official_ex_date": null,
+      "ex_date_status": "pending_primary_ex_date_evidence"
+    },
+    {
+      "company": "삼성전자",
+      "code": "005930",
+      "share_class": "보통주",
+      "record_date": "2026-03-31",
+      "dividend_krw_per_share": 372,
+      "dividend_type": "현금배당",
+      "period_type": "분기",
+      "fixed_status": "확정",
+      "registry_closure_begin": "2026-04-01",
+      "seibro_page": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/company/BIP_CNTS01027V.xml&menuNo=276&reason=103",
+      "observation_method": "AI transcription of visible browser DOM after selecting record date and clicking 조회; not raw server data",
+      "kind_record_notice": {
+        "acptno": "20260430000106",
+        "title": "현금ㆍ현물 배당 결정",
+        "published_at_kst_minute": "2026-04-30 08:53",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2026/04/30/000106/20260427000340/61500.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20260430000106_body.html"
+      },
+      "record_date_and_dps_match_kind": true,
+      "official_ex_date": null,
+      "ex_date_status": "pending_primary_ex_date_evidence"
+    }
+  ],
+  "ui_observations": {
+    "path": "outputs/samsung_exdiv_audit_20261017_v1/seibro_ui_observations.json",
+    "sha256": "ae7a838c04985cb337c1f32201edfd92c266ca44fe750431554dd7e51be162ff"
+  },
+  "ui_route_findings": [
+    {
+      "url": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/company/BIP_CNTS01027V.xml&menuNo=276&reason=103",
+      "finding": "Four common-share dividend details show record date, quarterly cash dividend and DPS but no ex-dividend date field."
+    },
+    {
+      "url": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/company/BIP_CNTS01021V.xml&menuNo=274",
+      "finding": "Selecting 배당일정 removes 권리락일 from date-kind options. No 배당락일 option is offered. Confirmed by visible UI and public XML selectIdx branch 103."
+    },
+    {
+      "url": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC02020401",
+      "finding": "Authenticated 배당종목 현황 supplies annual dividends and ratios; no ex-date column."
+    },
+    {
+      "url": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020203",
+      "finding": "Authenticated 삼성전자 005930/KR7005930003 종합정보 observed; no dated dividend event table on viewed page."
+    },
+    {
+      "url": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020202",
+      "finding": "전종목 지정내역 has current halt/warning/designation columns; no historical date filter or ex-dividend field."
+    },
+    {
+      "url": "https://kind.krx.co.kr/disclosureinfo/dividendinfo.do?method=searchDividendInfoMain",
+      "finding": "Annual dividend statistics based on dividend decisions/AGM results, not a quarterly ex-date schedule."
+    }
+  ],
+  "collection_limitations": [
+    "KRX session initially expired; user relogged in and authenticated pages were subsequently readable. Login is no longer the final blocker.",
+    "SEIBro PDF export did not produce a download in the observed 20-second wait.",
+    "Unauthenticated public XML POST returned HTTP 200 with WARNING 서버오류3; preserved as failed probe, not adopted as dividend data. No successful automated data API claimed.",
+    "UI observations are AI transcriptions, not saved raw record responses or human review. Interface source hashes attest preserved source integrity, not event truth."
+  ],
+  "pending": [
+    "Obtain a primary row or official response explicitly linking Samsung common 005930 with each of the four ex-dividend dates; do not repeat already checked annual-statistics screens as if they supplied this field.",
+    "Close effective-date corporate-action coverage, pre-period carry-over and unsupported event/trading-state scope.",
+    "Record historical price/calendar/document vintages and data-audit exposure for 40 packets; obtain human review."
+  ],
+  "unchanged_policy": {
+    "cash_dividend_price_adjustment": false,
+    "execution_enabled": false,
+    "eligible_packets": 0,
+    "corporate_action_coverage_certified": false,
+    "historical_vintage_verified": false
+  },
+  "execution": {
+    "model_api_calls": 0,
+    "project_experiment_api_cost_usd": 0,
+    "model_response_reuse": 0,
+    "arima_fits": 0,
+    "real_gold_generation_runs": 0,
+    "forecast_scoring_runs": 0,
+    "independent_ai_reviews": 0,
+    "human_reviews": 0
+  },
+  "sources": [
+    {
+      "url": "https://seibro.or.kr/IPORTAL/common/js/common.js",
+      "status": 200,
+      "retrieved_at": "2026-10-16T17:59:27.426717+00:00",
+      "path": "outputs\\samsung_exdiv_audit_20261017_v1\\seibro_common.js",
+      "sha256": "4a4f45fdf1982b03d1608793eeb93b858fc74c0e9ec38e64fcf28738642a8537",
+      "receipt_path": "outputs/samsung_exdiv_audit_20261017_v1/common_receipt.json",
+      "evidence_kind": "public_interface_definition_not_dividend_record"
+    },
+    {
+      "url": "https://seibro.or.kr/websquare/engine/proworks/callServletService.jsp",
+      "method": "POST",
+      "request_xml": "<reqParam action=\"divSkedulView\" task=\"ksd.safe.bip.cnts.Company.process.EntrSkedulPTask\"><ISSUCO_CUSTNO value=\"593\"/><RGT_STD_DT value=\"20250331\"/><RGT_RACD value=\"103\"/></reqParam>",
+      "status": 200,
+      "retrieved_at": "2026-10-16T17:59:52.728230+00:00",
+      "path": "outputs\\samsung_exdiv_audit_20261017_v1\\seibro_20250331_detail.xml",
+      "sha256": "cda6bac3a3435ee0f2848b30e12ed7aebe716e76f4b52bd977593756bc41a16d",
+      "receipt_path": "outputs/samsung_exdiv_audit_20261017_v1/detail_20250331_receipt.json",
+      "evidence_kind": "server_error_not_data"
+    },
+    {
+      "url": "https://seibro.or.kr/IPORTAL/user/company/BIP_CNTS01027V.xml",
+      "path": "outputs\\samsung_exdiv_audit_20261017_v1\\seibro_dividend_detail_interface.xml",
+      "status": 200,
+      "retrieved_at": "2026-10-16T17:55:38.818612+00:00",
+      "sha256": "5dbb75b5aabeb71b715f7159112c3a50df149d4eff5e07c1118b06c403e0186f",
+      "receipt_path": "outputs/samsung_exdiv_audit_20261017_v1/detail_interface_receipt.json",
+      "evidence_kind": "public_interface_definition_not_dividend_record"
+    },
+    {
+      "url": "https://seibro.or.kr/IPORTAL/user/company/BIP_CNTS01024V.xml",
+      "path": "outputs\\samsung_exdiv_audit_20261017_v1\\seibro_schedule_interface.xml",
+      "status": 200,
+      "retrieved_at": "2026-10-16T17:54:25.330321+00:00",
+      "sha256": "87c2601f0e8878fc75c5976192b4652e68361e2e2cd4d18d65779ddad98ae707",
+      "receipt_path": "outputs/samsung_exdiv_audit_20261017_v1/interface_receipt.json",
+      "evidence_kind": "public_interface_definition_not_dividend_record"
+    },
+    {
+      "url": "https://kind.krx.co.kr/disclosureinfo/dividendinfo.do?method=searchDividendInfoMain",
+      "status": 200,
+      "retrieved_at": "2026-10-16T18:02:39.837791+00:00",
+      "path": "outputs\\samsung_exdiv_audit_20261017_v1\\kind_dividend_info_interface.html",
+      "sha256": "a7fee37c07d6ff5e94f8d106a8cff851f864d83ce98885827c0c886f2f61b248",
+      "receipt_path": "outputs/samsung_exdiv_audit_20261017_v1/kind_dividend_interface_receipt.json",
+      "evidence_kind": "public_interface_definition_not_dividend_record"
+    },
+    {
+      "url": "https://seibro.or.kr/IPORTAL/user/company/BIP_CNTS01021V.xml",
+      "path": "outputs\\samsung_exdiv_audit_20261017_v1\\seibro_period_schedule_interface.xml",
+      "status": 200,
+      "retrieved_at": "2026-10-16T17:56:37.024443+00:00",
+      "sha256": "efb35f521c26d87a4c4e2e97ceb5cff2c6c9b0a149c6c18e013559891b8f4370",
+      "receipt_path": "outputs/samsung_exdiv_audit_20261017_v1/period_interface_receipt.json",
+      "evidence_kind": "public_interface_definition_not_dividend_record"
+    }
+  ],
+  "reused_inputs": [
+    {
+      "path": "docs/results/market_notice_audit_20261017.json",
+      "sha256": "ab901da9a271673ada76aa36bfd3fafdb8088fa059b3ef905694791bfe5cc8f3"
+    },
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0"
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20250430000094_body.html",
+      "sha256": "293194deca5b708a3b8605c49f94afa1675010a477aea19ea0ac507e095e256c"
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20250731000035_body.html",
+      "sha256": "0feccc24738de6708511151ee1396349b17a102ffbb22e27e8eecc20c3007556"
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20251030000075_body.html",
+      "sha256": "6c1965f7e822978bb56203bb2eee90252bc895f51890ee28186628ba83fa3918"
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20260430000106_body.html",
+      "sha256": "bfcafe55c39edaba3374c7e92ed072acc16e2daa2085e5dd2202107d21cfbd23"
+    }
+  ]
+}

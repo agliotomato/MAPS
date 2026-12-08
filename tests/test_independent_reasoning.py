@@ -15,7 +15,7 @@ from evidence_contract import (bind_report_type, forecast_candidates, forecast_b
 import independent_reasoning as ir
 from agent_team import TOOL_NAMES
 
-TASK = '삼성전자 2026-10-13 기준 7/14/30일(달력일) 독립 분석'
+TASK = '삼성전자 2026-10-13 기준 1/7/30일(달력일) 독립 분석'
 
 
 def fixture():
@@ -36,7 +36,7 @@ def fixture():
     for role in ir.ROLES:
         primary = ir.primary_ids(items, role, TASK)
         rows = {}
-        for days in (7, 14, 30):
+        for days in (1, 7, 30):
             active = role == 'news' and days == 7
             rows[f'd{days}'] = dict(primary_evidence_id=primary[0] if active else None,
                 supporting_evidence_ids=[], direction='Bullish' if active else '판단 유보',
@@ -53,13 +53,47 @@ def wire_for(fixtures, sources, records):
     value.pop('next_checks')
     value['decision'] = {key: value.pop(key) for key in ReportDecision.model_fields}
     value['decision'].update(evidence_status='forecast_basis_identified', judgment='Bullish', confidence='Low')
-    for days in (7, 14, 30):
+    for days in (1, 7, 30):
         value['decision'][f'outlook_{days}d'] = dict(direction='Bullish' if days == 7 else '판단 유보',
                                                    basis_index=0 if days == 7 else None)
     return value
 
 
 class IndependentReasoningTests(unittest.TestCase):
+    def test_economy_schema_reuses_large_evidence_lists_without_loosening_ids(self):
+        items = {f'economy:doc@{i}': dict(source_id='economy:doc', quote=f'경제 관측 {i}',
+                  kind='document', metadata={'published_at': '2026-10-12'}) for i in range(150)}
+        bound = ir.bind_analysis(items, 'economy', TASK)
+        schema = bound.model_json_schema()
+        def enum_count(value):
+            if isinstance(value, dict):
+                return len(value.get('enum', [])) + sum(enum_count(v) for k, v in value.items() if k != 'enum')
+            return sum(map(enum_count, value)) if isinstance(value, list) else 0
+        self.assertLess(enum_count(schema), 1000)
+        value = {f'd{days}': dict(primary_evidence_id='economy:doc@149', supporting_evidence_ids=[],
+                 direction='판단 유보', conditional_transmission='수요가 기업 주문으로 이어진다면 영향을 줄 수 있다.',
+                 transmission_failure_condition='기업 주문으로 이어지지 않을 경우.',
+                 unverified_company_and_timing=f'기업별 노출과 향후 {days}일 실현 시점 자료를 확인하지 못했다.')
+                 for days in (1, 7, 30)}
+        validator = Draft202012Validator(schema)
+        self.assertTrue(validator.is_valid(value))
+        bound.model_validate(value)
+        value['d7']['primary_evidence_id'] = 'invented'
+        self.assertFalse(validator.is_valid(value))
+        with self.assertRaises(ValueError):
+            bound.model_validate(value)
+
+    def test_explicit_one_day_outlook_and_legacy_fourteen_day_rejection(self):
+        for quote in ('2026-10-13 기준 삼성전자 주가 향후 1일 상승 전망이다',
+                      'As of 2026-10-13 Samsung Electronics stock price is expected to rise over the next 1 calendar day'):
+            source = text_source('search:one-day', quote)
+            with self.subTest(quote=quote):
+                found = forecast_candidates([source], TASK)
+                self.assertTrue(found)
+                self.assertEqual({row['horizon_days'] for row in found}, {1})
+                source = text_source('search:legacy', quote.replace('1일', '14일').replace('1 calendar', '14 calendar'))
+                self.assertEqual(forecast_candidates([source], TASK), [])
+
     def test_unquoted_inference_survives_with_exact_source_and_no_period_extension(self):
         fixtures, sources, records = fixture()
         self.assertEqual(forecast_candidates(sources, TASK), [])
@@ -67,7 +101,7 @@ class IndependentReasoningTests(unittest.TestCase):
         bound = bind_report_type(lambda: sources, lambda: TASK, lambda: records)
         final = bound.model_validate(wire)
         self.assertEqual(final.forecast_basis['7'].basis_kind, 'model_inference')
-        self.assertEqual(final.outlook_14d, '판단 유보')
+        self.assertEqual(final.outlook_1d, '판단 유보')
         self.assertEqual(forecast_basis_issues(final, sources, TASK, records), [])
         self.assertIn('outlook_7d: forecast_basis_mismatch', forecast_basis_issues(final, sources, TASK))
         for key, value in [('horizon_days', 30), ('quote', 'invented'), ('as_of', '2026-10-14'),

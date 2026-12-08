@@ -1,0 +1,28 @@
+{
+  "scope": "Offline frozen-baseline verification; no refitting or model calls",
+  "source_hashes_checked": 94,
+  "local_baseline_workflows": 160,
+  "simple_baseline_periods_independently_checked": 360,
+  "arima_case_selections_checked": 40,
+  "arima_targets_and_numeric_units_checked": 120,
+  "arima_candidate_attempts": 360,
+  "arima_candidate_failures": {
+    "ValueError: Nonconverged or nonfinite candidate": 11
+  },
+  "baseline_period_failures": 0,
+  "original_llm_metric_groups_matched": 9,
+  "numeric_diagnostic_metric_groups_matched": 9,
+  "outcome_hidden_unreviewed_periods": 360,
+  "targeted_tests_passed": 6,
+  "test_command": "C:/Python/Python312/python.exe -X utf8 -m unittest tests.test_frozen_baselines -v",
+  "test_scope": "Synthetic boundary tests; real ARIMA results independently audited without refit",
+  "actual_model_calls": 0,
+  "actual_model_cost_usd": "0",
+  "human_reviews": 0,
+  "artifacts": {
+    "benchmarks/runs/frozen_baselines_20261021_v1/plan.json": "9529cf2f0771c428433c9b4266c41bb2f85ae0217fdac8fbce2ca5afb327d4e4",
+    "benchmarks/runs/frozen_baselines_20261021_v1/baseline_predictions.json": "4a84d94123f9597b9f9a51eaf1023ef889384e7b355540b05f136bfffb9baadc",
+    "benchmarks/runs/frozen_baselines_20261021_v1/comparison.json": "ebf8d4aaf0e9c39f2cf2fb616282fd1de611c1a27fd171734ccd04dd32277ac4",
+    "benchmarks/runs/frozen_baselines_20261021_v1/explanation_review_queue.json": "f7585ceb09ac30e4fee0108713589409bdb489bcf937dc8e6596db98ee6a8b20"
+  }
+}

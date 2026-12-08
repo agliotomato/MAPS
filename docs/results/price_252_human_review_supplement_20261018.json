@@ -1,0 +1,1520 @@
+{
+  "format": "maps.price252-human-review-supplement.v1",
+  "review_date_kst": "2026-10-18",
+  "case_id": "MAPS-V2-20251103-005930",
+  "selected_questions": [
+    "P01",
+    "P02",
+    "P08",
+    "P10",
+    "P11"
+  ],
+  "status": "supplement_prepared_human_review_pending",
+  "is_model_input": false,
+  "execution_enabled": false,
+  "reviews": [
+    {
+      "question_id": "P01",
+      "read_order": [
+        "SRC_RECEIPT",
+        "SRC_WINDOW",
+        "SRC_DATE_INDEX",
+        "SRC_CSV"
+      ],
+      "applicability": "삼성전자005930 보통주,2024-10-18~2025-10-31의252행. 현재434행 전체와 구분.",
+      "supported_finding": "수집 조건·사후 원파일 해시·252일 범위·원 행 위치가 연결됨.",
+      "human_checks": [
+        "영수증의005930 선택과 비수정 조건을 확인한다.",
+        "원파일 전체 해시와252일 창 해시가 다른 객체임을 확인한다.",
+        "원 행407~156과 날짜 오름차순 확인표를 혼동하지 않는다."
+      ],
+      "pending": [
+        "당시 공개·정정·판본은 P03~P07/R01~R03 대기.",
+        "추가venue/조정 기준일 원 수집 조건은 R04 대기."
+      ],
+      "request_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R04"
+      ],
+      "human_review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "source_ids_reviewed": [],
+        "scope_decision": null,
+        "remaining_items": [],
+        "note": null
+      }
+    },
+    {
+      "question_id": "P02",
+      "read_order": [
+        "SRC_K54",
+        "SRC_K55",
+        "SRC_K56",
+        "SRC_SCREEN",
+        "SRC_FAQ_SCOPE",
+        "SRC_FAQ_ADJUSTED",
+        "SRC_CURRENT_CONTROLS"
+      ],
+      "applicability": "학습창에 적용되는 코스피 종가 정의. 현재 웹/FAQ는2026-10-18 관찰 상태로만 사용.",
+      "supported_finding": "규정의 종가 정의와 화면의 정규시장/당일 장중값/조정가격 구분을 연결함.",
+      "human_checks": [
+        "2025-03-04 전후 효력 판본을 구분하고2조8항·4조를 읽는다.",
+        "가격과 거래량 상세의 정규시장 범위가 다름을 확인한다.",
+        "현재조정=true와 원수집adjusted=false를 구분한다.",
+        "원 자료의 단위·venue·당시 화면정책 확인이 끝났는지 별도 판단한다."
+      ],
+      "pending": [
+        "당시 화면/서비스 정책·단위 및 원 수집조건 보완 R04.",
+        "현재20분/API08시/feed시각으로 행별 available_at을 만들 수 없음."
+      ],
+      "request_ids": [
+        "R04"
+      ],
+      "human_review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "source_ids_reviewed": [],
+        "scope_decision": null,
+        "remaining_items": [],
+        "note": null
+      }
+    },
+    {
+      "question_id": "P08",
+      "read_order": [
+        "SRC_WINDOW",
+        "SRC_CALENDAR_MAP",
+        "SRC_N1",
+        "SRC_N2",
+        "SRC_N3",
+        "SRC_N4",
+        "SRC_N5",
+        "SRC_N6",
+        "SRC_A2024",
+        "SRC_A2025",
+        "SRC_G2023",
+        "SRC_K54",
+        "SRC_K55",
+        "SRC_K56",
+        "SRC_HOLIDAY_MAP"
+      ],
+      "applicability": "학습252일 세션·휴장 근거.2025-11-13은 cutoff 전 공지된 목표기간 운영일이며 학습창 밖.",
+      "supported_finding": "원 운영공지6건, 연간 첨부2개·정부/코스피 규정과 휴장15일을 연결함. 기존4직접휴장일과 합쳐19일 근거.",
+      "human_checks": [
+        "공시 표시시각과 시행일·적용 시장을 각각 확인한다.",
+        "2024/2025 월력요항의 해당 표와 규정2·3조/코스피5조를 함께 읽는다.",
+        "01-27·06-03임시휴장을 최초 연간 공표에 소급하지 않는다.",
+        "수능일/연초 개장을 휴장으로 처리하거나 운영 종료시각을 가격 공개시각으로 쓰지 않는다."
+      ],
+      "pending": [
+        "당시 연간 달력응답·첨부 동일판본·2025첨부 수정 경위.",
+        "공지 현재내용/게시표시와 당시 보존파일 동일성은 별도.",
+        "P09거래정지/재개 전체 범위는 승인되지 않음."
+      ],
+      "request_ids": [
+        "R05"
+      ],
+      "human_review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "source_ids_reviewed": [],
+        "scope_decision": null,
+        "remaining_items": [],
+        "note": null
+      }
+    },
+    {
+      "question_id": "P10",
+      "read_order": [
+        "SRC_PRICE_RULES",
+        "SRC_CANCEL",
+        "SRC_CA3",
+        "SRC_CA4",
+        "SRC_CA5",
+        "SRC_CA9",
+        "SRC_CA10",
+        "SRC_CA11",
+        "SRC_DIV0",
+        "SRC_DIV1",
+        "SRC_DIV2",
+        "SRC_CARRY5_0",
+        "SRC_CARRY5_1",
+        "SRC_CARRY6_0",
+        "SRC_CARRY6_1",
+        "SRC_CARRY6_2",
+        "SRC_CARRY7_0"
+      ],
+      "applicability": "학습창 안 보존된 주요 주식 사건7건과 기간 이전 이월3주제. 공식 배당락3건과 전체 사건 범위는 대기.",
+      "supported_finding": "소각/상장반영, 체결일 기준 취득기간, 처분일 및 원공시 위치를 연결함. 기존 비조정/미지원사건 규약을 유지.",
+      "human_checks": [
+        "소각일02-20과 변경상장일03-06을 구분하고 주식수 감소비율을 분할계수로 만들지 않는다.",
+        "취득기간의 체결일 표기를 결제일로 바꾸지 않는다.",
+        "03-31·06-30·09-30은 배당기준일이며 배당락일은 미확인임을 확인한다.",
+        "이월된 차입/투자계획/환원정책이 개별실행 또는 주식단위 조정을 증명하는지 구분한다."
+      ],
+      "pending": [
+        "배당락3건 원근거 및 학습창/이전이월 기업행동 전체범위 사람검수.",
+        "지원하지 않는 증자·합병 등을 임의 계수나 예외로 처리하지 않음."
+      ],
+      "request_ids": [
+        "R06"
+      ],
+      "human_review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "source_ids_reviewed": [],
+        "scope_decision": null,
+        "remaining_items": [],
+        "note": null
+      }
+    },
+    {
+      "question_id": "P11",
+      "read_order": [
+        "SRC_CA11",
+        "SRC_CA3",
+        "SRC_CA4",
+        "SRC_CA5",
+        "SRC_CA9",
+        "SRC_CA10",
+        "SRC_DIV0",
+        "SRC_DIV1",
+        "SRC_DIV2",
+        "SRC_A2025",
+        "SRC_CARRY5_1",
+        "SRC_CARRY6_2",
+        "SRC_CURRENT_CONTROLS"
+      ],
+      "applicability": "cutoff2025-11-03 09:00 KST 미만. 거래/효력일·보고서 표기일·게시시각·현재수집시각을 분리.",
+      "supported_finding": "10-31처분/11-05결과보고 및 배포/공개·사건/정정 차이를 원문별로 확인할 수 있도록 연결함.",
+      "human_checks": [
+        "11-05결과보고서의10-31실제 처분 및10-30선행보고서 표기를 구분한다.",
+        "결과보고서 내부 선행일을 그 결과본문의 당시공개시각으로 소급하지 않는다.",
+        "2025월력요항의06-19배포와06-20게시/보도를 구분한다.",
+        "공시내용 정정과 가격CSV 오류 정정, 사업목표와 실제 집행을 구분한다."
+      ],
+      "pending": [
+        "10-30원 결정의 당시판본·공개근거는 이번 결과보고서로 대체할 수 없음.",
+        "가격252행 최초 공개/정정/당시판본 R01~R03 그대로 대기.",
+        "문서 표시일·분단위 게시시각의 정밀도를 임의로 높이지 않음."
+      ],
+      "request_ids": [
+        "R01",
+        "R02",
+        "R03",
+        "R06"
+      ],
+      "human_review": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewed_at": null,
+        "source_ids_reviewed": [],
+        "scope_decision": null,
+        "remaining_items": [],
+        "note": null
+      }
+    }
+  ],
+  "recorded_at_kst": "2026-10-18T02:09:40.821484+09:00",
+  "parent_checklist_ref": "docs/results/price_252_review_checklist_20261018.json",
+  "cutoff": "2025-11-03T09:00:00+09:00",
+  "training_window": {
+    "code": "005930",
+    "analysis_date": "2025-11-03",
+    "start": "2024-10-18",
+    "end": "2025-10-31",
+    "expected": 252,
+    "observed": 252,
+    "missing_dates": [],
+    "legacy_valid_rows": 59,
+    "legacy_missing_rows": 193,
+    "raw_date_close_sha256": "c7212931800a94242d7fa80c5aa32b44d7dab557006809693c439d4814be039e",
+    "historical_eligible": false
+  },
+  "reused_target_schedule": [
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-04",
+      "scheduled_target": "2025-11-04",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-10",
+      "scheduled_target": "2025-11-10",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-12-03",
+      "scheduled_target": "2025-12-03",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC_RECEIPT",
+      "title": "005930 원 수집 영수증",
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_price_receipts.json",
+      "kind": "collection_receipt",
+      "pointer": "/0",
+      "anchors": [],
+      "raw_path": null,
+      "url": null,
+      "limitation": "당시 거래일의 최초 공개 영수증이 아닌2026사후 수집 기록"
+    },
+    {
+      "id": "SRC_WINDOW",
+      "title": "기존252일 창 감사",
+      "path": "docs/results/evaluation_input_audit_20261017.json",
+      "kind": "prior_ai_audit",
+      "pointer": "/windows/0",
+      "anchors": [],
+      "raw_path": null,
+      "url": null,
+      "limitation": ""
+    },
+    {
+      "id": "SRC_DATE_INDEX",
+      "title": "252개 날짜와 원 행 위치",
+      "path": "outputs/price_252_review_checklist_20261018_v1/date_locator_index.json",
+      "kind": "derived_date_locator",
+      "pointer": "/records",
+      "anchors": [],
+      "raw_path": null,
+      "url": null,
+      "limitation": ""
+    },
+    {
+      "id": "SRC_CSV",
+      "title": "비수정 원 CSV",
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+      "kind": "retrospectively_collected_raw_prices",
+      "pointer": null,
+      "anchors": [],
+      "raw_path": null,
+      "url": null,
+      "limitation": "원 행 위치는 직전 검증을 재사용; 이번 CSV파싱/가격수치검사 없음",
+      "inherited_locator_lines": [
+        407,
+        156
+      ]
+    },
+    {
+      "id": "SRC_K54",
+      "title": "코스피 업무규정 제54차",
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.txt",
+      "kind": "official_historical_rule_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "종가 정의",
+          "line": 203,
+          "find_text": "정규시장의 매매거래시간종료"
+        },
+        {
+          "label": "거래시간",
+          "line": 306,
+          "find_text": "1. 정규시장 : 9시부터 15시"
+        },
+        {
+          "label": "휴장",
+          "line": 310,
+          "find_text": "제5조(휴장)"
+        }
+      ],
+      "raw_path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.html",
+      "url": "https://rule.krx.co.kr/out/index.do",
+      "limitation": "현재 공식 연혁에서 회수. 당시 웹 동일바이트 인증은 별도",
+      "effective_from": "2023-07-24"
+    },
+    {
+      "id": "SRC_K55",
+      "title": "코스피 업무규정 제55차",
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.txt",
+      "kind": "official_historical_rule_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "종가 정의",
+          "line": 202,
+          "find_text": "정규시장의 매매거래시간종료"
+        },
+        {
+          "label": "거래시간",
+          "line": 305,
+          "find_text": "1. 정규시장 : 9시부터 15시"
+        },
+        {
+          "label": "휴장",
+          "line": 309,
+          "find_text": "제5조(휴장)"
+        }
+      ],
+      "raw_path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.html",
+      "url": "https://rule.krx.co.kr/out/index.do",
+      "limitation": "현재 공식 연혁에서 회수. 당시 웹 동일바이트 인증은 별도",
+      "effective_from": "2025-03-04"
+    },
+    {
+      "id": "SRC_K56",
+      "title": "코스피 업무규정 제56차",
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.txt",
+      "kind": "official_historical_rule_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "종가 정의",
+          "line": 209,
+          "find_text": "정규시장의 매매거래시간종료"
+        },
+        {
+          "label": "거래시간",
+          "line": 304,
+          "find_text": "1. 정규시장 : 9시부터 15시"
+        },
+        {
+          "label": "휴장",
+          "line": 308,
+          "find_text": "제5조(휴장)"
+        }
+      ],
+      "raw_path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.html",
+      "url": "https://rule.krx.co.kr/out/index.do",
+      "limitation": "현재 공식 연혁에서 회수. 당시 웹 동일바이트 인증은 별도",
+      "effective_from": "2025-03-04"
+    },
+    {
+      "id": "SRC_SCREEN",
+      "title": "화면12003 현재 주석",
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_notes.txt",
+      "kind": "current_visible_screen_capture",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "주1",
+          "line": 5,
+          "find_text": "장중 가격"
+        },
+        {
+          "label": "주2",
+          "line": 7,
+          "find_text": "수정주가란"
+        },
+        {
+          "label": "주3",
+          "line": 9,
+          "find_text": "종가, 시가"
+        },
+        {
+          "label": "주4",
+          "line": 11,
+          "find_text": "모든 거래"
+        },
+        {
+          "label": "주5",
+          "line": 13,
+          "find_text": "애프터마켓을 제외"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+      "limitation": "2026-10-18열람;2025당시 주석 판본 아님"
+    },
+    {
+      "id": "SRC_FAQ_SCOPE",
+      "title": "현재API 가격 집계 범위",
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_price_scope.txt",
+      "kind": "current_visible_faq_capture",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "가격 범위",
+          "line": 13,
+          "find_text": "KRX 정규시장"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://openapi.krx.co.kr/contents/OPP/COMM/faq/OPPCOMM004.cmd",
+      "limitation": "화면과 별도API;현재FAQ는 당시 정책 인증이 아님"
+    },
+    {
+      "id": "SRC_FAQ_ADJUSTED",
+      "title": "현재API 비수정 원가격",
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_adjusted_price.txt",
+      "kind": "current_visible_faq_capture",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "비수정 의미",
+          "line": 9,
+          "find_text": "비수정 원가격"
+        }
+      ],
+      "raw_path": null,
+      "url": null,
+      "limitation": "기업행동 비조정은 오류정정 없음의 증거가 아님"
+    },
+    {
+      "id": "SRC_CURRENT_CONTROLS",
+      "title": "현재 화면 조건",
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_controls.json",
+      "kind": "current_visible_form_capture",
+      "pointer": "/controls",
+      "anchors": [],
+      "raw_path": null,
+      "url": null,
+      "limitation": "수정주가true;기존영수증false와 구분"
+    },
+    {
+      "id": "SRC_CALENDAR_MAP",
+      "title": "운영 사건과 휴장 대응",
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_event_crosswalk.json",
+      "kind": "prior_ai_crosswalk",
+      "pointer": null,
+      "anchors": [],
+      "raw_path": null,
+      "url": null,
+      "limitation": ""
+    },
+    {
+      "id": "SRC_N1",
+      "title": "기타시장안내(대학수학능력시험일(11.14) 거래시간 임시 변경)",
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241031000086_body.txt",
+      "kind": "official_notice_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "본문 전체",
+          "line": 1,
+          "find_text": "유가증권시장"
+        }
+      ],
+      "raw_path": "outputs/representative_price_calendar_audit_20261018_v1/20241031000086_body.html",
+      "url": "https://kind.krx.co.kr/external/2024/10/31/000086/20241031000185/99303.htm",
+      "limitation": "현재원문/게시표시 확보;당시 동일바이트 및 사람승인 대기",
+      "publication_display": "2024-10-31 10:00",
+      "publication_precision": "minute",
+      "original_timezone": "Asia/Seoul",
+      "scope": "training_calendar"
+    },
+    {
+      "id": "SRC_N2",
+      "title": "기타시장안내(2024년 연말 시장운영 일정 및 2025년 연초 개장일(1월 2일) 매매거래시간 안내)",
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241217000106_body.txt",
+      "kind": "official_notice_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "본문 전체",
+          "line": 1,
+          "find_text": "유가증권시장"
+        }
+      ],
+      "raw_path": "outputs/representative_price_calendar_audit_20261018_v1/20241217000106_body.html",
+      "url": "https://kind.krx.co.kr/external/2024/12/17/000106/20241217000237/99303.htm",
+      "limitation": "현재원문/게시표시 확보;당시 동일바이트 및 사람승인 대기",
+      "publication_display": "2024-12-17 10:40",
+      "publication_precision": "minute",
+      "original_timezone": "Asia/Seoul",
+      "scope": "training_calendar"
+    },
+    {
+      "id": "SRC_N3",
+      "title": "유가증권시장휴장안내(1/27, 임시공휴일)",
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250116000061_body.txt",
+      "kind": "official_notice_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "본문 전체",
+          "line": 1,
+          "find_text": "유가증권시장"
+        }
+      ],
+      "raw_path": "outputs/representative_price_calendar_audit_20261018_v1/20250116000061_body.html",
+      "url": "https://kind.krx.co.kr/external/2025/01/16/000061/20250116000002/99340.htm",
+      "limitation": "현재원문/게시표시 확보;당시 동일바이트 및 사람승인 대기",
+      "publication_display": "2025-01-16 10:00",
+      "publication_precision": "minute",
+      "original_timezone": "Asia/Seoul",
+      "scope": "training_calendar"
+    },
+    {
+      "id": "SRC_N4",
+      "title": "유가증권시장휴장안내(5/1, 근로자의 날)",
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250430000149_body.txt",
+      "kind": "official_notice_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "본문 전체",
+          "line": 1,
+          "find_text": "유가증권시장"
+        }
+      ],
+      "raw_path": "outputs/representative_price_calendar_audit_20261018_v1/20250430000149_body.html",
+      "url": "https://kind.krx.co.kr/external/2025/04/30/000149/20250430000123/99340.htm",
+      "limitation": "현재원문/게시표시 확보;당시 동일바이트 및 사람승인 대기",
+      "publication_display": "2025-04-30 10:00",
+      "publication_precision": "minute",
+      "original_timezone": "Asia/Seoul",
+      "scope": "training_calendar"
+    },
+    {
+      "id": "SRC_N5",
+      "title": "유가증권시장휴장안내(6/3, 대통령 선거일)",
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250520000110_body.txt",
+      "kind": "official_notice_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "본문 전체",
+          "line": 1,
+          "find_text": "유가증권시장"
+        }
+      ],
+      "raw_path": "outputs/representative_price_calendar_audit_20261018_v1/20250520000110_body.html",
+      "url": "https://kind.krx.co.kr/external/2025/05/20/000110/20250520000087/99340.htm",
+      "limitation": "현재원문/게시표시 확보;당시 동일바이트 및 사람승인 대기",
+      "publication_display": "2025-05-20 10:00",
+      "publication_precision": "minute",
+      "original_timezone": "Asia/Seoul",
+      "scope": "training_calendar"
+    },
+    {
+      "id": "SRC_N6",
+      "title": "기타시장안내(대학수학능력시험일(11.13) 거래시간 임시 변경)",
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20251030000102_body.txt",
+      "kind": "official_notice_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "본문 전체",
+          "line": 1,
+          "find_text": "유가증권시장"
+        }
+      ],
+      "raw_path": "outputs/representative_price_calendar_audit_20261018_v1/20251030000102_body.html",
+      "url": "https://kind.krx.co.kr/external/2025/10/30/000102/20251030000137/99303.htm",
+      "limitation": "현재원문/게시표시 확보;당시 동일바이트 및 사람승인 대기",
+      "publication_display": "2025-10-30 10:00",
+      "publication_precision": "minute",
+      "original_timezone": "Asia/Seoul",
+      "scope": "after_training_target_calendar_only"
+    },
+    {
+      "id": "SRC_A2024",
+      "title": "2024 월력요항 원 첨부·표",
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement_attachment.txt",
+      "kind": "hwp_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "공휴일 표",
+          "line": 897,
+          "find_text": "□ 국경일과 관공서의 공휴일"
+        }
+      ],
+      "raw_path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement_attachment.hwp",
+      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/29633",
+      "limitation": "표의행/열은 사람이원HWP와대조;첨부당시동일바이트대기",
+      "announcement_path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement.html",
+      "applies_year": 2024
+    },
+    {
+      "id": "SRC_A2025",
+      "title": "2025 월력요항 원 첨부·표",
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.txt",
+      "kind": "hwp_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "공휴일 표",
+          "line": 953,
+          "find_text": "□ 공휴일"
+        }
+      ],
+      "raw_path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.hwp",
+      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/30071",
+      "limitation": "표의행/열은 사람이원HWP와대조;첨부당시동일바이트대기",
+      "announcement_path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement.html",
+      "applies_year": 2025
+    },
+    {
+      "id": "SRC_G2023",
+      "title": "공휴일 규정2023-05-04시행",
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_post.txt",
+      "kind": "official_historical_rule_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "공휴일",
+          "line": 1,
+          "find_text": "제2조(공휴일)"
+        },
+        {
+          "label": "대체공휴일",
+          "line": 1,
+          "find_text": "제3조(대체공휴일)"
+        }
+      ],
+      "raw_path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_post.html",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=250657",
+      "limitation": ""
+    },
+    {
+      "id": "SRC_HOLIDAY_MAP",
+      "title": "15휴장일 규정/공표 대응",
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/holiday_date_rule_crosswalk.json",
+      "kind": "prior_ai_crosswalk",
+      "pointer": "/new_holidays",
+      "anchors": [],
+      "raw_path": null,
+      "url": null,
+      "limitation": ""
+    },
+    {
+      "id": "SRC_PRICE_RULES",
+      "title": "기존 가격 처리 규약",
+      "path": "docs/PRICE_LABELS_20261017.md",
+      "kind": "project_policy",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "현금배당",
+          "line": 42,
+          "find_text": "`cash_dividend`"
+        },
+        {
+          "label": "미지원 사건",
+          "line": 43,
+          "find_text": "유상증자·합병·분할"
+        }
+      ],
+      "raw_path": null,
+      "url": null,
+      "limitation": ""
+    },
+    {
+      "id": "SRC_CANCEL",
+      "title": "2025소각/변경상장 원문",
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20250228000236_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "소각일",
+          "line": 22,
+          "find_text": "발행일"
+        },
+        {
+          "label": "상장일",
+          "line": 25,
+          "find_text": "변경상장일"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2025/02/28/000236/20250228000675/68155.htm",
+      "limitation": "상장주식수 감소를주식단위분할계수로전환하지않음"
+    },
+    {
+      "id": "SRC_CA3",
+      "title": "2024-11-20~2025-02-13 취득기간 결과보고",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250217001201_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "선행보고서 표기",
+          "line": 75,
+          "find_text": "주요사항보고서"
+        },
+        {
+          "label": "실행기간",
+          "line": 78,
+          "find_text": "취득기간"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2025/02/17/001201/20250217002678/00681.htm",
+      "limitation": "보고서기재일은등록분시각인증아님;일별수량/단가재계산없음"
+    },
+    {
+      "id": "SRC_CA4",
+      "title": "2025-02-19~2025-05-13 취득기간 결과보고",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250516000524_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "선행보고서 표기",
+          "line": 75,
+          "find_text": "주요사항보고서"
+        },
+        {
+          "label": "실행기간",
+          "line": 78,
+          "find_text": "취득기간"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2025/05/16/000524/20250516001159/00681.htm",
+      "limitation": "보고서기재일은등록분시각인증아님;일별수량/단가재계산없음"
+    },
+    {
+      "id": "SRC_CA5",
+      "title": "2025-07-09~2025-09-29 취득기간 결과보고",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20251002000618_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "선행보고서 표기",
+          "line": 75,
+          "find_text": "주요사항보고서"
+        },
+        {
+          "label": "실행기간",
+          "line": 78,
+          "find_text": "취득기간"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2025/10/02/000618/20251002001460/00681.htm",
+      "limitation": "보고서기재일은등록분시각인증아님;일별수량/단가재계산없음"
+    },
+    {
+      "id": "SRC_CA9",
+      "title": "2025-05-26~2025-05-26 처분기간 결과보고",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250528000614_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "선행보고서 표기",
+          "line": 74,
+          "find_text": "주요사항보고서"
+        },
+        {
+          "label": "실행기간",
+          "line": 76,
+          "find_text": "처분기간"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2025/05/28/000614/20250528001520/00683.htm",
+      "limitation": "보고서기재일은등록분시각인증아님;일별수량/단가재계산없음"
+    },
+    {
+      "id": "SRC_CA10",
+      "title": "2025-07-28~2025-07-28 처분기간 결과보고",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250731000717_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "선행보고서 표기",
+          "line": 74,
+          "find_text": "주요사항보고서"
+        },
+        {
+          "label": "실행기간",
+          "line": 76,
+          "find_text": "처분기간"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2025/07/31/000717/20250731001509/00683.htm",
+      "limitation": "보고서기재일은등록분시각인증아님;일별수량/단가재계산없음"
+    },
+    {
+      "id": "SRC_CA11",
+      "title": "2025-10-31~2025-10-31 처분기간 결과보고",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20251105000599_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "선행보고서 표기",
+          "line": 74,
+          "find_text": "주요사항보고서"
+        },
+        {
+          "label": "실행기간",
+          "line": 76,
+          "find_text": "처분기간"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2025/11/05/000599/20251105001291/00683.htm",
+      "limitation": "보고서기재일은등록분시각인증아님;일별수량/단가재계산없음"
+    },
+    {
+      "id": "SRC_DIV0",
+      "title": "2025-03-31배당기준일 원공시",
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20250430000094_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "배당기준일",
+          "line": 59,
+          "find_text": "배당기준일"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2025/04/30/000094/20250424000558/61500.htm",
+      "limitation": "배당락일이아님;official_ex_date=null유지"
+    },
+    {
+      "id": "SRC_DIV1",
+      "title": "2025-06-30배당기준일 원공시",
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20250731000035_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "배당기준일",
+          "line": 59,
+          "find_text": "배당기준일"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2025/07/31/000035/20250724001174/61500.htm",
+      "limitation": "배당락일이아님;official_ex_date=null유지"
+    },
+    {
+      "id": "SRC_DIV2",
+      "title": "2025-09-30배당기준일 원공시",
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20251030000075_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "배당기준일",
+          "line": 59,
+          "find_text": "배당기준일"
+        }
+      ],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2025/10/30/000075/20251023000360/61500.htm",
+      "limitation": "배당락일이아님;official_ex_date=null유지"
+    },
+    {
+      "id": "SRC_CARRY5_0",
+      "title": "삼성디스플레이 차입 계약 20230214001201",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20230214001201_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2023/02/14/001201/20230210001175/91569.htm",
+      "limitation": "원문 표제/주요내용/정정표;기간이월판단이며개별집행/주식단위변경인증아님"
+    },
+    {
+      "id": "SRC_CARRY5_1",
+      "title": "삼성디스플레이 차입 계약 20250731000710",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250731000710_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2025/07/31/000710/20250730001048/91569.htm",
+      "limitation": "원문 표제/주요내용/정정표;기간이월판단이며개별집행/주식단위변경인증아님"
+    },
+    {
+      "id": "SRC_CARRY6_0",
+      "title": "텍사스 반도체 공장 투자 계획 20211124000009",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20211124000009_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2021/11/24/000009/20211123000979/91569.htm",
+      "limitation": "원문 표제/주요내용/정정표;기간이월판단이며개별집행/주식단위변경인증아님"
+    },
+    {
+      "id": "SRC_CARRY6_1",
+      "title": "텍사스 반도체 공장 투자 계획 20240416000005",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20240416000005_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2024/04/16/000005/20240415000655/91569.htm",
+      "limitation": "원문 표제/주요내용/정정표;기간이월판단이며개별집행/주식단위변경인증아님"
+    },
+    {
+      "id": "SRC_CARRY6_2",
+      "title": "텍사스 반도체 공장 투자 계획 20241223000004",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20241223000004_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2024/12/23/000004/20241218000526/91569.htm",
+      "limitation": "원문 표제/주요내용/정정표;기간이월판단이며개별집행/주식단위변경인증아님"
+    },
+    {
+      "id": "SRC_CARRY7_0",
+      "title": "2024~2026 주주환원 정책 20240131000110",
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20240131000110_body.html",
+      "kind": "preserved_official_document",
+      "pointer": null,
+      "anchors": [],
+      "raw_path": null,
+      "url": "https://kind.krx.co.kr/external/2024/01/31/000110/20240125000179/99621.htm",
+      "limitation": "원문 표제/주요내용/정정표;기간이월판단이며개별집행/주식단위변경인증아님"
+    }
+  ],
+  "operating_notice_source_ids": [
+    "SRC_N1",
+    "SRC_N2",
+    "SRC_N3",
+    "SRC_N4",
+    "SRC_N5",
+    "SRC_N6"
+  ],
+  "corporate_result_reports": [
+    {
+      "source_id": "SRC_CA3",
+      "ledger_pointer": "/prior_events_with_date_roles/3",
+      "start": "2024-11-20",
+      "end": "2025-02-13",
+      "type": "treasury_repurchase",
+      "document_date_from_header": "2025-02-17",
+      "published_at_exact": null,
+      "model_input_before_cutoff_proven": false,
+      "after_cutoff_report": false
+    },
+    {
+      "source_id": "SRC_CA4",
+      "ledger_pointer": "/prior_events_with_date_roles/4",
+      "start": "2025-02-19",
+      "end": "2025-05-13",
+      "type": "treasury_repurchase",
+      "document_date_from_header": "2025-05-16",
+      "published_at_exact": null,
+      "model_input_before_cutoff_proven": false,
+      "after_cutoff_report": false
+    },
+    {
+      "source_id": "SRC_CA5",
+      "ledger_pointer": "/prior_events_with_date_roles/5",
+      "start": "2025-07-09",
+      "end": "2025-09-29",
+      "type": "treasury_repurchase",
+      "document_date_from_header": "2025-10-02",
+      "published_at_exact": null,
+      "model_input_before_cutoff_proven": false,
+      "after_cutoff_report": false
+    },
+    {
+      "source_id": "SRC_CA9",
+      "ledger_pointer": "/prior_events_with_date_roles/9",
+      "start": "2025-05-26",
+      "end": "2025-05-26",
+      "type": "treasury_share_compensation",
+      "document_date_from_header": "2025-05-28",
+      "published_at_exact": null,
+      "model_input_before_cutoff_proven": false,
+      "after_cutoff_report": false
+    },
+    {
+      "source_id": "SRC_CA10",
+      "ledger_pointer": "/prior_events_with_date_roles/10",
+      "start": "2025-07-28",
+      "end": "2025-07-28",
+      "type": "treasury_share_compensation",
+      "document_date_from_header": "2025-07-31",
+      "published_at_exact": null,
+      "model_input_before_cutoff_proven": false,
+      "after_cutoff_report": false
+    },
+    {
+      "source_id": "SRC_CA11",
+      "ledger_pointer": "/prior_events_with_date_roles/11",
+      "start": "2025-10-31",
+      "end": "2025-10-31",
+      "type": "treasury_share_compensation",
+      "document_date_from_header": "2025-11-05",
+      "published_at_exact": null,
+      "model_input_before_cutoff_proven": false,
+      "after_cutoff_report": true
+    }
+  ],
+  "carryover_ledger_pointers": [
+    "/carry_in/5",
+    "/carry_in/6",
+    "/carry_in/7"
+  ],
+  "human_reviews_completed": 0,
+  "eligible_packets": 0,
+  "total_packets": 40,
+  "representative_eligible": false,
+  "representative_normalized_approved": 0,
+  "representative_normalized_total": 4,
+  "human_approved_documents": 0,
+  "total_documents": 13,
+  "first_release_verified_rows": 0,
+  "revision_history_verified_rows": 0,
+  "pre_cutoff_version_verified_rows": 0,
+  "pending_evidence_requests": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06"
+  ],
+  "input_files": [
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "bytes": 24439,
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0"
+    },
+    {
+      "path": "docs/results/evaluation_input_provenance_20261017.json",
+      "bytes": 157027,
+      "sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1"
+    },
+    {
+      "path": "docs/results/packet_source_crosswalk_20261017.json",
+      "bytes": 423089,
+      "sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45"
+    },
+    {
+      "path": "docs/results/document_human_checklist_20261017.json",
+      "bytes": 143042,
+      "sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d"
+    },
+    {
+      "path": "docs/results/representative_case_evidence_20261017.json",
+      "bytes": 19646,
+      "sha256": "a43059fde9600ee57e901f1a1f75cc5d7a7b41f3f987290b59f0e7c92fdf3c7c"
+    },
+    {
+      "path": "docs/results/evaluation_input_audit_20261017.json",
+      "bytes": 64735,
+      "sha256": "7b4e1402c1fb68819509dc9c3fb2239e55c1eb28fe594ddc0555f740e4ba432c"
+    },
+    {
+      "path": "docs/results/historical_version_audit_20261018.json",
+      "bytes": 30118,
+      "sha256": "53d3f130a0c39fcd0c4989808dbb2dc5aa7a97d532f2ad946ba98a9b869f583b"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+      "bytes": 66821,
+      "sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_price_receipts.json",
+      "bytes": 1479,
+      "sha256": "b4159859a6f2a628f10fb4537df7ff019b6735085f19446de0af462bd458e560"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+      "bytes": 2351,
+      "sha256": "dd343d48ba84b7bd6f2491b5aa8f954165097556681813d8ea614d25022a9eef"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+      "bytes": 2496,
+      "sha256": "4bd6612a53cf6aa864e6d9951b67bf8079f2845399d862bd5e8c48e7582de17d"
+    },
+    {
+      "path": "docs/results/representative_price_calendar_audit_20261018.json",
+      "bytes": 24316,
+      "sha256": "5c2028a69704287e30d2d61bace4eae8129ca4f27468e1db6381b0528590ff27"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_event_crosswalk.json",
+      "bytes": 8602,
+      "sha256": "271f194cf0f1054ee993fc580b783d75732dfd260c59f1868b91dd178f0c4f42"
+    },
+    {
+      "path": "docs/REPRESENTATIVE_PRICE_CALENDAR_AUDIT_20261018.md",
+      "bytes": 15166,
+      "sha256": "3828ed1c1b9a0bc44431087e82ca198b822e4e425bdfeaf11b668e4350806c65"
+    },
+    {
+      "path": "docs/results/holiday_rule_carryover_audit_20261018.json",
+      "bytes": 34923,
+      "sha256": "55464cbee21778f9ad188a7a8991d25fb378cda94c44ea17579b24bf738ca6f2"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/source_records.json",
+      "bytes": 5020,
+      "sha256": "226b4c5b8c5977aa927b96952972913486e05d8b1e9c076717d173565fd7edb9"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/krx_data_feed.html",
+      "bytes": 24741,
+      "sha256": "7677a4ce12c5182eeef28ee431c9e29796649ff64366bd5168276c884642e8d1"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+      "bytes": 66966,
+      "sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.html",
+      "bytes": 486468,
+      "sha256": "e8ee57be79b8725a6db410e2be34957dfd11c1f3d0d4b4bea2ab6b555f8143ac"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.txt",
+      "bytes": 226667,
+      "sha256": "97a5ae899e8c4966d0ce5c15f624905eba8d7c03a3eabe572ff3dbee6f79f93e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.html",
+      "bytes": 449852,
+      "sha256": "006349fdeebfac7c098e9eb5d56136ed809e1affe12085e26cadcf5a438b7bf7"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.txt",
+      "bytes": 186109,
+      "sha256": "62ebeca63f482d80d31cae0526515af31497c10c08fbf5e3d25bf38ee8fcdb32"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.html",
+      "bytes": 447463,
+      "sha256": "9c2e555f8355f2dc2eeab7608cf32319a227104320cdb76f8d8ab4388030806b"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.txt",
+      "bytes": 188248,
+      "sha256": "2064795e52e83e81bd603f602a75e163457f2a7c42e14bf69c3db6a4df171a7c"
+    },
+    {
+      "path": "docs/results/krx12003_price_policy_audit_20261018.json",
+      "bytes": 22489,
+      "sha256": "85dcffb773fda07d49582b01b0757d58f6646e8ef1f3159d42916bddeac46787"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/policy_claim_crosswalk.json",
+      "bytes": 7363,
+      "sha256": "d1eb46a90f75db6dd91c6c3093e2a24017fbba8ac9cc65a94354bda1b20a0916"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/source_records.json",
+      "bytes": 16793,
+      "sha256": "39a6cd5fc90e812b9d5c74dd90c6783edd9bab91b2271fad660802ebccefb52d"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/close_definition_comparison.json",
+      "bytes": 1266,
+      "sha256": "06bfeca7010aa4651a9bb0fba9849cd7b577b75172073428dbd90cccbce024da"
+    },
+    {
+      "path": "docs/results/corporate_action_effective_audit_20261017.json",
+      "bytes": 72789,
+      "sha256": "59cc1214c39e553110f0de868e9abe3363dfb71f7010f159d3b9ca220c393aad"
+    },
+    {
+      "path": "docs/results/market_notice_audit_20261017.json",
+      "bytes": 184017,
+      "sha256": "ab901da9a271673ada76aa36bfd3fafdb8088fa059b3ef905694791bfe5cc8f3"
+    },
+    {
+      "path": "docs/results/samsung_exdiv_audit_20261017.json",
+      "bytes": 13193,
+      "sha256": "c5c6a9f97a14b76c0ed18d13e47b678b1248892f8817672408f7f070e0e974bb"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/holiday_date_rule_crosswalk.json",
+      "bytes": 17954,
+      "sha256": "b7ea1e849f89df1dd33a7bb53e1c30c4cea0a9e6b7a37fecfdc5e47c3806c5d7"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/official_notice_records.json",
+      "bytes": 8086,
+      "sha256": "0bf2c388481ae82825a65899128d784e5291fb44e616935f6765e431368abd94"
+    },
+    {
+      "path": "docs/PRICE_LABELS_20261017.md",
+      "bytes": 13346,
+      "sha256": "920918283f77675347f6a8b7dcbf4efcca8e8cd6f0c5bb3bf8cb74272dc736e5"
+    },
+    {
+      "path": "docs/results/price_252_review_checklist_20261018.json",
+      "bytes": 302580,
+      "sha256": "52316442039483c89b63937bfab264ec06fbfd42c2509e5139bb8ae0afd226b6"
+    },
+    {
+      "path": "outputs/price_252_review_checklist_20261018_v1/date_locator_index.json",
+      "bytes": 28627,
+      "sha256": "e1d3aa5bb66b88a32af7bb0f6e337ea2d81711535faa7b88578cad2524a913d2"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_notes.txt",
+      "bytes": 1290,
+      "sha256": "ce52fd6735edd1c30167513ca003546d5137cff920afe7f6c28dfc7c5a9f720b"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_price_scope.txt",
+      "bytes": 1191,
+      "sha256": "4de2d8e6fdddda3bd0af762049264bd33bdc3d178a68f1b217a3dd4d1d2647ae"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_adjusted_price.txt",
+      "bytes": 1006,
+      "sha256": "abe386ab4c8ee4b7cb0e5919a1a5b1fe469f36ee79175b7a385befc7c1b5914a"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_controls.json",
+      "bytes": 874,
+      "sha256": "8feeefd6c00fa661c3ad9649fc5dcc5cfdec45b16f5c520685ec141a23f48cff"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241031000086_body.txt",
+      "bytes": 1708,
+      "sha256": "206eac82be8b91f0bff7428b109cb4c5d2cbe3e975e70ecbfdc1e000445f5ab2"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241217000106_body.txt",
+      "bytes": 1191,
+      "sha256": "e9b6d128ab6498e530a3a597111d117e47cf08721447b3abdbf94e29bac84860"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250116000061_body.txt",
+      "bytes": 277,
+      "sha256": "b398ca761b6af78eaddd9ebb6b740f54427e40a0e3234ec8517488769a6afd79"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250430000149_body.txt",
+      "bytes": 270,
+      "sha256": "5bdae43a3598712e1cffab9dfe85549ac25c9951968d3782b74ccf915cf34c4e"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250520000110_body.txt",
+      "bytes": 297,
+      "sha256": "6556b1cf61495655d96a28cfe59b8518f937b971976d7246228e0035d5e5f9bc"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20251030000102_body.txt",
+      "bytes": 1710,
+      "sha256": "46ab28ec90765cdf54aafca53ae9546af84249627a427e03ef888c92b2090b19"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement_attachment.txt",
+      "bytes": 14724,
+      "sha256": "f0691d144c114897c71e630ab8f183b5a7b72af608449077f3121ab521ed48d0"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.txt",
+      "bytes": 14524,
+      "sha256": "b0ed0461897c0372716bec6feb686295e9604a58286b21b45379c6066dc29261"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_post.txt",
+      "bytes": 3944,
+      "sha256": "7a74ac8f3bf86cb886c0eb1d9203d7f9368d3297ecd71d99af2534768fd93fc4"
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20250228000236_body.html",
+      "bytes": 992,
+      "sha256": "6962e0298c2ed1456f5e2b9454bc79527c6ddf5ed0d26d11becdbaefe7b2cacb"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250217001201_body.html",
+      "bytes": 87292,
+      "sha256": "9e93c307e7cf37dafa51d565d1a9698b30c4967de168db1494be5780bf131936"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250516000524_body.html",
+      "bytes": 88353,
+      "sha256": "d72729e7a27781be424184b4292f43815c8e4427a1f21e69c156d8d9489080f9"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20251002000618_body.html",
+      "bytes": 90746,
+      "sha256": "e5d93df2efbf16e8b241e1bd27417cff05c5df2792b13c42b94f32f540a97896"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250528000614_body.html",
+      "bytes": 15819,
+      "sha256": "5121c4c71993ca4b3253d3d17b28f9f8be4defa7178bd29f2277940c3ab80876"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250731000717_body.html",
+      "bytes": 15937,
+      "sha256": "8789c1c1f848128c99611ac778379574ddab71566875a5790c6268489f410f6e"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20251105000599_body.html",
+      "bytes": 15721,
+      "sha256": "938dce2cebdc540aab7a6d540c646f761574aa77c2b039016ad5bf5241bf673e"
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20250430000094_body.html",
+      "bytes": 10503,
+      "sha256": "293194deca5b708a3b8605c49f94afa1675010a477aea19ea0ac507e095e256c"
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20250731000035_body.html",
+      "bytes": 10234,
+      "sha256": "0feccc24738de6708511151ee1396349b17a102ffbb22e27e8eecc20c3007556"
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20251030000075_body.html",
+      "bytes": 10320,
+      "sha256": "6c1965f7e822978bb56203bb2eee90252bc895f51890ee28186628ba83fa3918"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20230214001201_body.html",
+      "bytes": 5529,
+      "sha256": "047b217f4c4656b33e45bba4e8c75d4f5187bcc8db5d6ec3f4aeb6c13676ce74"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250731000710_body.html",
+      "bytes": 11371,
+      "sha256": "95d743192449aa9b5e25c6e9890cd93d61028267aca8fb50351b3d530337b5d4"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20211124000009_body.html",
+      "bytes": 6611,
+      "sha256": "d9bce81b1262463b578567a881f735665e59da9b300a455916aa01dfb8a4f357"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20240416000005_body.html",
+      "bytes": 12116,
+      "sha256": "19b99b40e9332f7cf71147d28a953d63c867c4698568309294b15c33526750b4"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20241223000004_body.html",
+      "bytes": 12217,
+      "sha256": "5f174079f49a6799953fa189ecf620d6e5b4e5b474feac6caa73cc34f5e5b61a"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20240131000110_body.html",
+      "bytes": 7301,
+      "sha256": "c7aca9890604eebbfb6d16daefa63fbe8800d25d89273e6b6e51ca54ddf21984"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241031000086_body.html",
+      "bytes": 8942,
+      "sha256": "4fbdbacf6444ae3ee70a0b1c317ddf85bfca33275a5b6d7521acdff938700cf0"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241217000106_body.html",
+      "bytes": 6469,
+      "sha256": "9b1ed2bf7114d958fb931c4408a5a37d8ffecd9801abdd97ea65c85ced57bb31"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250116000061_body.html",
+      "bytes": 2850,
+      "sha256": "ef717cd901a5016f6ae6d3291b33c09ffcc7b806f1b495a8c95a29dc4b0889f7"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250430000149_body.html",
+      "bytes": 2843,
+      "sha256": "f93270cf62a607c0881169f8cc2486f906b3a9ff32ba5e7627c4333fd70e06cf"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250520000110_body.html",
+      "bytes": 2870,
+      "sha256": "445afe9a8812078b308a447c1cb4da9e2e922a7410597f003e2bde6d734956ba"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20251030000102_body.html",
+      "bytes": 9072,
+      "sha256": "f34bd2f0873506c767e4a1985c9885b0be0920bf564564d87460f61b5395df3d"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement_attachment.hwp",
+      "bytes": 101888,
+      "sha256": "db7e179369e266f2fd157dd4c377f5aa7cf32eafceadc4352931f577bf33098e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.hwp",
+      "bytes": 212992,
+      "sha256": "2b3618f9f0a309c40af8977d87aea8af7889314c2a4986d59472eae96650bcc2"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_post.html",
+      "bytes": 21883,
+      "sha256": "28c06708162ac28146fdb60bc6c2a3fac14f053a51f1d9edda82c4df86bf6f5e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement.html",
+      "bytes": 56120,
+      "sha256": "d5624eeda4727e371f40d91b07874a3328818122419bfa09911aa56b48642b27"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement.html",
+      "bytes": 55679,
+      "sha256": "8344d7a12dde79820e90e13b374b3ded02f019052e7a1ada68e0ed310aacbe5d"
+    }
+  ],
+  "new_exposure_event": {
+    "id": "E17",
+    "record_date": "2026-10-18",
+    "exact_first_exposure_time": null,
+    "category": "price252_human_supplement_source_reading",
+    "scope": "Re-read stored rules,calendarHWPextracts,notices and original corporate reports including postcutoffNov5report. Its disposal quantity/unitprice were displayed in source text; not new daily close or forecast.",
+    "raw_price_csv_parsed": false,
+    "corporate_disposal_price_fields_observed": true,
+    "old_ledgers_modified": false,
+    "model_payload_loaded": false
+  },
+  "execution": {
+    "new_external_requests": 0,
+    "web_tool_calls": 0,
+    "external_messages": 0,
+    "new_downloads": 0,
+    "csv_date_extractions": 0,
+    "raw_close_numeric_parses": 0,
+    "corporate_price_recalculations": 0,
+    "arima_fits": 0,
+    "model_experiment_calls": 0,
+    "new_predictions": 0,
+    "new_labels": 0,
+    "new_scores": 0,
+    "additional_project_experiment_api_cost_usd": 0,
+    "experiment_failures": 0,
+    "experiment_failure_reason": "not run",
+    "human_reviews": 0,
+    "independent_ai_reviews": 0,
+    "reused": "Prior252date locator/price completeness and original policy/calendar/corporate-action evidence; new source-location mapping only."
+  },
+  "summary": {
+    "questions": 5,
+    "source_records": 39,
+    "source_files_preserved": 76,
+    "human_questions_pending": 5,
+    "operating_notices": 6,
+    "training_operating_notices": 5,
+    "after_training_operating_notices": 1,
+    "share_event_entries": 7,
+    "corporate_result_reports": 6,
+    "carryover_topics": 3,
+    "pending_in_scope_ex_dividend_dates": 3
+  },
+  "validation_ref": "docs/results/price_252_human_review_supplement_validation_20261018.json"
+}

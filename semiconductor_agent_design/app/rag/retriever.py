@@ -56,6 +56,9 @@ def _build_filter(
     year_max: int | None = None,
 ) -> models.Filter | None:
     must: list[models.Condition] = []
+    from retrieval_time import cutoff
+    if cutoff() is not None:
+        must.append(models.FieldCondition(key='published_at', range=models.DatetimeRange(lt=cutoff())))
 
     if source_type:
         must.append(models.FieldCondition(
@@ -106,12 +109,17 @@ def _rrf_merge(
 
 def _apply_local_filters(results: list[dict], **filter_kwargs) -> list[dict]:
     def _match(item: dict) -> bool:
+        from retrieval_time import visible
+        if not visible(item.get('published_at')):
+            return False
         if filter_kwargs.get("filter_source_type") and str(item.get("source_type", "")) != str(filter_kwargs["filter_source_type"]):
             return False
         if filter_kwargs.get("filter_source") and str(item.get("source", "")) != str(filter_kwargs["filter_source"]):
             return False
-        if filter_kwargs.get("filter_company") and str(item.get("company", "")) != str(filter_kwargs["filter_company"]):
-            return False
+        if filter_kwargs.get("filter_company"):
+            from app.rag.lexical import company_matches
+            if not company_matches(item, filter_kwargs["filter_company"]):
+                return False
         if filter_kwargs.get("filter_domain") and str(item.get("domain", "")) != str(filter_kwargs["filter_domain"]):
             return False
         year = item.get("year")
@@ -121,7 +129,8 @@ def _apply_local_filters(results: list[dict], **filter_kwargs) -> list[dict]:
             return False
         return True
 
-    return [item for item in results if _match(item)]
+    from rag_quality import unique_bodies
+    return list(unique_bodies(item for item in results if _match(item)))
 
 
 def search(
@@ -170,7 +179,7 @@ def search(
     )
 
     if not dense_search_enabled:
-        return _apply_local_filters(search_lexical_payload(query, top_k=max(top_k, _PREFETCH_LIMIT)), **local_filters)[:top_k]
+        return _apply_local_filters(search_lexical_payload(query, top_k=max(top_k, _PREFETCH_LIMIT), company=filter_company), **local_filters)[:top_k]
 
     try:
         client = get_qdrant_client()
@@ -199,11 +208,11 @@ def search(
 
         merged = _rrf_merge(dense_hits, sparse_hits)
         if merged:
-            return merged[:top_k]
+            return _apply_local_filters(merged, **local_filters)[:top_k]
     except Exception as e:
         _log.warning("hybrid search failed, using lexical fallback: %s", e)
 
-    return _apply_local_filters(search_lexical_payload(query, top_k=max(top_k, _PREFETCH_LIMIT)), **local_filters)[:top_k]
+    return _apply_local_filters(search_lexical_payload(query, top_k=max(top_k, _PREFETCH_LIMIT), company=filter_company), **local_filters)[:top_k]
 
 
 def search_multi_query(

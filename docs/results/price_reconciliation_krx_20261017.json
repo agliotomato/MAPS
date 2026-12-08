@@ -1,0 +1,303 @@
+{
+  "checked_on_kst": "2026-10-17",
+  "created_at_utc": "2026-10-16T16:58:21.965403+00:00",
+  "status": "two_base_close_discrepancies_resolved_with_krx",
+  "prior_investigation": "docs/results/price_reconciliation_20261017.json",
+  "is_model_input": false,
+  "is_price_label_reference": false,
+  "source_url": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+  "source_screen": "[12003] 개별종목 시세 추이",
+  "collection_method": "User-authenticated browser UI, uncheck adjusted prices, query each company, download CSV from visible download menu. No cookies or authentication data exported.",
+  "query_notes": {
+    "range_start": "2026-03-26",
+    "range_end": "2026-03-30",
+    "adjusted_prices": false,
+    "adjustment_base_date_displayed_but_not_applied": "2026-10-16",
+    "price_unit": "KRW",
+    "quantity_unit": "shares",
+    "session_label": "정규시장",
+    "market_filter_on_price_form": null,
+    "company_codes_from_ui": [
+      "005930",
+      "000660"
+    ],
+    "export_has_company_code_column": false
+  },
+  "base_close_decisions": [
+    {
+      "company_code": "005930",
+      "session": "2026-03-27",
+      "official_raw_close_krw": "179700",
+      "official_raw_close_verified": true,
+      "base_price_discrepancy_resolved": true,
+      "stored_price_requires_change": false,
+      "archived_yahoo_close": "180100.0",
+      "yahoo_minus_krx_krw": "400.0",
+      "yahoo_equals_krx_previous_session_close": true,
+      "price_label_reference_ready": false
+    },
+    {
+      "company_code": "000660",
+      "session": "2026-03-27",
+      "official_raw_close_krw": "922000",
+      "official_raw_close_verified": true,
+      "base_price_discrepancy_resolved": true,
+      "stored_price_requires_change": false,
+      "archived_yahoo_close": "933000.0",
+      "yahoo_minus_krx_krw": "11000.0",
+      "yahoo_equals_krx_previous_session_close": true,
+      "price_label_reference_ready": false
+    }
+  ],
+  "normalized_krx_rows": [
+    {
+      "company_code": "005930",
+      "session": "2026-03-30",
+      "price_basis": "unadjusted",
+      "currency": "KRW",
+      "일자": "2026/03/30",
+      "종가": "176300",
+      "대비": "-3400",
+      "등락률": "-1.89",
+      "시가": "171000",
+      "고가": "176650",
+      "저가": "170600",
+      "거래량": "22269147",
+      "거래량_정규시장": "22269147",
+      "거래량_애프터마켓": "0",
+      "거래대금": "3880271308850",
+      "거래대금_정규시장": "3880271308850",
+      "거래대금_애프터마켓": "0",
+      "시가총액": "1043632165648600",
+      "상장주식수": "5919637922"
+    },
+    {
+      "company_code": "005930",
+      "session": "2026-03-27",
+      "price_basis": "unadjusted",
+      "currency": "KRW",
+      "일자": "2026/03/27",
+      "종가": "179700",
+      "대비": "-400",
+      "등락률": "-0.22",
+      "시가": "172100",
+      "고가": "181700",
+      "저가": "172000",
+      "거래량": "29138966",
+      "거래량_정규시장": "29138966",
+      "거래량_애프터마켓": "0",
+      "거래대금": "5118700219500",
+      "거래대금_정규시장": "5118700219500",
+      "거래대금_애프터마켓": "0",
+      "시가총액": "1063758934583400",
+      "상장주식수": "5919637922"
+    },
+    {
+      "company_code": "005930",
+      "session": "2026-03-26",
+      "price_basis": "unadjusted",
+      "currency": "KRW",
+      "일자": "2026/03/26",
+      "종가": "180100",
+      "대비": "-8900",
+      "등락률": "-4.71",
+      "시가": "185500",
+      "고가": "185900",
+      "저가": "178900",
+      "거래량": "32074131",
+      "거래량_정규시장": "32074131",
+      "거래량_애프터마켓": "0",
+      "거래대금": "5841688287442",
+      "거래대금_정규시장": "5841688287442",
+      "거래대금_애프터마켓": "0",
+      "시가총액": "1066126789752200",
+      "상장주식수": "5919637922"
+    },
+    {
+      "company_code": "000660",
+      "session": "2026-03-30",
+      "price_basis": "unadjusted",
+      "currency": "KRW",
+      "일자": "2026/03/30",
+      "종가": "873000",
+      "대비": "-49000",
+      "등락률": "-5.31",
+      "시가": "867000",
+      "고가": "884000",
+      "저가": "862000",
+      "거래량": "4498502",
+      "거래량_정규시장": "4498502",
+      "거래량_애프터마켓": "0",
+      "거래대금": "3927069575600",
+      "거래대금_정규시장": "3927069575600",
+      "거래대금_애프터마켓": "0",
+      "시가총액": "622189164645000",
+      "상장주식수": "712702365"
+    },
+    {
+      "company_code": "000660",
+      "session": "2026-03-27",
+      "price_basis": "unadjusted",
+      "currency": "KRW",
+      "일자": "2026/03/27",
+      "종가": "922000",
+      "대비": "-11000",
+      "등락률": "-1.18",
+      "시가": "890000",
+      "고가": "934000",
+      "저가": "880000",
+      "거래량": "4520942",
+      "거래량_정규시장": "4520942",
+      "거래량_애프터마켓": "0",
+      "거래대금": "4088912609600",
+      "거래대금_정규시장": "4088912609600",
+      "거래대금_애프터마켓": "0",
+      "시가총액": "657111580530000",
+      "상장주식수": "712702365"
+    },
+    {
+      "company_code": "000660",
+      "session": "2026-03-26",
+      "price_basis": "unadjusted",
+      "currency": "KRW",
+      "일자": "2026/03/26",
+      "종가": "933000",
+      "대비": "-62000",
+      "등락률": "-6.23",
+      "시가": "965000",
+      "고가": "973000",
+      "저가": "931000",
+      "거래량": "4660620",
+      "거래량_정규시장": "4660620",
+      "거래량_애프터마켓": "0",
+      "거래대금": "4413300987791",
+      "거래대금_정규시장": "4413300987791",
+      "거래대금_애프터마켓": "0",
+      "시가총액": "664951306545000",
+      "상장주식수": "712702365"
+    }
+  ],
+  "comparisons": [
+    {
+      "company_code": "005930",
+      "session": "2026-03-30",
+      "krx_close": "176300",
+      "stored_close_matches": true,
+      "provider_field_mismatches": []
+    },
+    {
+      "company_code": "005930",
+      "session": "2026-03-27",
+      "krx_close": "179700",
+      "stored_close_matches": true,
+      "provider_field_mismatches": [
+        {
+          "provider": "yahoo",
+          "field": "close",
+          "krx": "179700",
+          "archived": "180100.0"
+        }
+      ]
+    },
+    {
+      "company_code": "005930",
+      "session": "2026-03-26",
+      "krx_close": "180100",
+      "stored_close_matches": true,
+      "provider_field_mismatches": []
+    },
+    {
+      "company_code": "000660",
+      "session": "2026-03-30",
+      "krx_close": "873000",
+      "stored_close_matches": true,
+      "provider_field_mismatches": []
+    },
+    {
+      "company_code": "000660",
+      "session": "2026-03-27",
+      "krx_close": "922000",
+      "stored_close_matches": true,
+      "provider_field_mismatches": [
+        {
+          "provider": "yahoo",
+          "field": "close",
+          "krx": "922000",
+          "archived": "933000.0"
+        }
+      ]
+    },
+    {
+      "company_code": "000660",
+      "session": "2026-03-26",
+      "krx_close": "933000",
+      "stored_close_matches": true,
+      "provider_field_mismatches": []
+    }
+  ],
+  "counts": {
+    "successful_csv_downloads": 2,
+    "failed_csv_downloads": 0,
+    "company_session_rows": 6,
+    "ui_and_download_close_matches": 6,
+    "stored_and_krx_close_matches": 6,
+    "naver_ohlcv_fields_compared": 30,
+    "naver_ohlcv_field_matches": 30,
+    "yahoo_ohlcv_fields_compared": 30,
+    "yahoo_ohlcv_field_matches": 28,
+    "yahoo_ohlcv_field_mismatches": 2,
+    "disputed_base_rows": 2,
+    "disputed_base_rows_resolved": 2,
+    "remaining_disputed_rows_in_this_two_row_scope": 0,
+    "officially_verified_rows_in_full_160_check_cohort": null
+  },
+  "conclusion": {
+    "numerical_resolution": "Use KRX raw close 179700 and 922000 for the two March 27 base-price facts. Existing stored closes already agree.",
+    "provider_mechanism": "Previous-close carryover is suspected; internal cause and correction history are unconfirmed.",
+    "adjustment_inference": "The confirmed raw-close mismatch does not justify an invented split or dividend adjustment factor. Corporate-action full-window review remains separate.",
+    "existing_raw_overwritten": false,
+    "production_code_changed": false,
+    "gold_or_model_inputs_changed": false,
+    "protocol_execution_gate_changed": false
+  },
+  "verification": {
+    "download_hashes": [
+      {
+        "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_krx_v1\\krx_005930_20260326_20260330_unadjusted.csv",
+        "sha256": "ba63725fc2fb0581096d39168cc4bb5f842b2478e3252aa3cccc1fbe59e4927e",
+        "matches_original_download": true
+      },
+      {
+        "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_krx_v1\\krx_000660_20260326_20260330_unadjusted.csv",
+        "sha256": "e8164b223fa9bb84a445ba22bbaaf646b685388ac21ef380cd826bc644711182",
+        "matches_original_download": true
+      }
+    ],
+    "previous_selected_rows": {
+      "path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_v1\\selected_price_rows.json",
+      "sha256": "7a9c7e871dae9c88e6378e93fceaf3e2c80b0289f38b0eb03c2b2064c0aaefaa"
+    },
+    "receipt_path": "C:\\Users\\skht0\\MAPS\\outputs\\price_reconciliation_20261017_krx_v1\\receipts.json",
+    "receipt_sha256": "27c9b0e7407e3bc83e2fb7b5177b080b486200b939f114922931f93de7427835",
+    "regression_rerun": false,
+    "reason_no_regression_rerun": "No production code changed."
+  },
+  "remaining_review": [
+    "Complete corporate-action effective dates, ratios and non-adjustment decisions for each required label and 252-session training window.",
+    "Official ex-dividend dates, market holidays, trading suspensions and resumptions with complete scope.",
+    "Point-in-time 252-session ARIMA data, contemporaneous calendars and development stability.",
+    "Historical news/disclosure/statistical vintages, development-exposure register and human review for all 40 inputs.",
+    "After full data review, build separate price-label reference and 120 horizon labels; verify model/rate/shared-budget gates before actual evaluation."
+  ],
+  "execution": {
+    "model_api_calls": 0,
+    "project_experiment_api_cost_usd": "0",
+    "actual_experiment_responses_reused": 0,
+    "actual_performance_measured": false,
+    "gold_labels_generated": 0,
+    "eligible_packets": 0,
+    "execution_enabled": false,
+    "human_data_review_completed": false,
+    "independent_ai_review_completed": false
+  }
+}

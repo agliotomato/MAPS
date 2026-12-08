@@ -1,0 +1,184 @@
+{
+  "version": "maps_final80_v3_wire_budget_amendment",
+  "adopted_on_kst": "2026-10-22",
+  "status": "inputs_gold_prepared_execution_released",
+  "authorization": "User adopted the final evaluation plan: new 80 cases, one week, additional USD 100 maximum. No further paid-run approval needed within this scope after data and freeze gates pass. On 2026-10-23 user explicitly permitted increased spend: 돈 더 써도 돼. Agent set a USD 200 ceiling before any generation; all other scientific criteria unchanged.",
+  "execution_enabled": true,
+  "companies": [
+    "005930",
+    "000660"
+  ],
+  "cohort": {
+    "candidate_start": "2026-06-22",
+    "candidate_end": "2026-09-18",
+    "dates": 40,
+    "cases": 80,
+    "selection": "Sorted common official sessions minus prior evaluated/development case identities or cases with exact target-label tuning exposure; select index floor(i*(N-1)/39+0.5), i=0..39. Exclude whole date if either stock ineligible. Prior use of source-price histories in unrelated October development requests is disclosed and does not exclude dates, per explicit user amendment.",
+    "missing_field_policy": "Keep case; mark unavailable/stale/duplicate evidence, including absent distinct technology evidence. Unverifiable cutoff or missing required price/calendar data blocks release, never outcome-based replacement.",
+    "development_reference": "outputs/fresh_evaluation_20261022_v1/comparison.json",
+    "merge_development_scores": false,
+    "source_price_exposure_policy": "Allowed only with explicit archived request evidence and prominent limitation. No claim of untouched holdout; exact cohort labels and forecast outputs remain unopened until prediction freeze. Incidental search snippet exposure is retained in audit."
+  },
+  "time": {
+    "cutoff": "09:00:00 Asia/Seoul, strictly earlier information only",
+    "horizons_calendar_days": [
+      1,
+      7,
+      30
+    ],
+    "primary_horizon": 7,
+    "base": "Last verified session close strictly before analysis date",
+    "target": "First verified session close on or after analysis date plus horizon",
+    "return_unit": "percent",
+    "return_formula": "100*(target_close/base_close-1)"
+  },
+  "conditions": {
+    "primary": [
+      "single_llm",
+      "generic_panel",
+      "specialist_panel"
+    ],
+    "role_generalization": {
+      "specialist_generalize_news": "news",
+      "specialist_generalize_economy": "economy",
+      "specialist_generalize_market": "market",
+      "specialist_generalize_semiconductor": "semiconductor"
+    },
+    "baselines": [
+      "always_up",
+      "hold_price",
+      "momentum_20",
+      "arima"
+    ],
+    "hold_price_display": "항상 비상승 (0% 수익률)",
+    "reuse": "For each hybrid reuse one matching B analysis and three C analyses, including withheld-finding audit. Run integration and at most one explanation repair anew. Retain missing dependencies as failed workflows; no silent regeneration.",
+    "claims": {
+      "C-A": "Whole MAPS system including extra calls/intermediate reasoning",
+      "C-B": "Added specialist instructions with same partitions/model/base call count",
+      "roles": "C minus one-role-generalized condition; specialist interpretation, not source value"
+    }
+  },
+  "generation": {
+    "model_snapshot": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "seed": 20260929,
+    "retries": 0,
+    "initial_token_limit": 3000,
+    "final_token_limit": 6000,
+    "semantic_repair_attempts": 1,
+    "forecast_policy": "evidence_roles_v32",
+    "monetary_budget": "200.00"
+  },
+  "budget": {
+    "additional_usd_cap": "200.00",
+    "base_calls": 1200,
+    "repair_calls_max": 560,
+    "total_calls_max": 1760,
+    "base_calls_per_case": 15,
+    "max_calls_per_case": 22,
+    "unknown_costs": "Reserve before send; unresolved cost stays reserved. No automatic retries or restarting budget on interruption.",
+    "accounting": "New experiment ledger starts at zero; prior project ledger is retained separately. Sum known new usage plus unresolved new reservations <=200. Reused analyst costs are reported separately as standalone-system estimates, never added twice to experiment spend.",
+    "price_verification": "Current model availability/rates must be verified before live plan freeze; retained code rates alone are not verification."
+  },
+  "regimes": {
+    "volatility": "Sample stdev of latest 20 simple daily returns; high iff greater than median of preceding 252 rolling 20-return stdevs ending strictly before latest prior close. Equality=low. Need 273 consecutive prior closes. Missing data=unknown, not low.",
+    "event": "At least one evidenced earnings/guidance, investment/capacity, product/mass-production, or interest-rate/policy announcement published in [cutoff-7 days,cutoff). Date-only uncertainty crossing boundary=unknown. No-event requires complete reviewed search coverage; unknown is separate.",
+    "event_categories": [
+      "earnings_guidance",
+      "investment_capacity",
+      "product_mass_production",
+      "interest_rate_policy"
+    ],
+    "min_cases": 15,
+    "min_dates": 8,
+    "cross_split": false,
+    "scope": "exploratory, assignments and evidence frozen before generation"
+  },
+  "statistics": {
+    "primary_horizon": "7",
+    "primary_contrasts": [
+      "specialist_panel-single_llm",
+      "specialist_panel-generic_panel"
+    ],
+    "method": "paired circular date-block bootstrap, both stocks and every condition kept together",
+    "replicates": 10000,
+    "seed": 20260929,
+    "main_block_dates": 4,
+    "sensitivity_block_dates": [
+      2,
+      6
+    ],
+    "adjusted_ci_level": 0.975,
+    "mcc_policy": "Existing full-denominator multiclass MCC on UP/NON_UP/INVALID; gold has UP/NON_UP. Failures and abstentions are INVALID, never removed. Binary accepted-only scores are auxiliary, not the primary metric.",
+    "undefined_policy": "null/NA, never zero. If any replicate is undefined, keep its count and mark that interval NA; no deletion/resampling.",
+    "statistical_superiority": "Adjusted MCC delta lower bound >0 for all 4/2/6 blocks, separately for each primary contrast",
+    "practical_superiority": "Additionally observed MCC delta >=0.05, whole-denominator accuracy and acceptance/coverage do not decrease",
+    "roles": "Exploratory MCC differences and wrong-to-right/right-to-wrong/direction/abstention transitions for every role; no forced ranking",
+    "source": "https://arch.readthedocs.io/en/stable/bootstrap/timeseries-bootstraps.html"
+  },
+  "freeze": {
+    "required": [
+      "official common calendar and suspensions",
+      "exposure ledger distinguishing prior evaluated case/target-label tuning from user-accepted source-price exposure",
+      "80 packet identities and hashes",
+      "source publication/age/duplicate and technology-distinctness audit",
+      "regime evidence",
+      "separate label reference hash",
+      "model/rates",
+      "prompts/checker/code hashes",
+      "budget and randomized case/condition order"
+    ],
+    "gold_access": "Generation process accepts no parsed labels; reference bytes may be hashed but never decoded. A separate score command requires completed prediction freeze and verifies every hash before opening labels.",
+    "vintage_limit": "Unknown historical vintages explicitly disclosed; never label strict point-in-time verified based on retrospective content alone."
+  },
+  "schedule": [
+    {
+      "day": "1-2",
+      "dates_kst": "2026-10-22..2026-10-23",
+      "deliverable": "80 fixed inputs, separate gold reference, source/exposure/regime audits; if not ready, prioritize preparation and blockers over paid calls"
+    },
+    {
+      "day": "3",
+      "dates_kst": "2026-10-24",
+      "deliverable": "New runner and one-role replacement, label isolation, hashes, failures, budget mocks"
+    },
+    {
+      "day": "4-5",
+      "dates_kst": "2026-10-25..2026-10-26",
+      "deliverable": "A/B/C and four hybrids; frozen predictions/raw receipts/cost"
+    },
+    {
+      "day": "6",
+      "dates_kst": "2026-10-27",
+      "deliverable": "Scoring, intervals, all roles and regimes, favorable and unfavorable results"
+    },
+    {
+      "day": "7",
+      "dates_kst": "2026-10-28",
+      "deliverable": "Conclusion and three poster figures"
+    }
+  ],
+  "stop_rule": "End after fixed evaluation even without superiority. No post-score changes to cases, horizon, prompts or checks. No explanation-quality superiority claim without separate blinded human review. Partial results never count as full completion.",
+  "supersedes": "benchmarks/final80_protocol_v1.json",
+  "amendment": {
+    "date_kst": "2026-10-22",
+    "reason": "Actual prior October development requests include Samsung price history for all 63 candidate sessions. User explicitly chose to keep the period and disclose historical price exposure.",
+    "user_decision": "현재 기간 유지: 과거 가격 노출을 명시한 새 사례 비교로 진행",
+    "evidence": "outputs/final80_exposure_20261022_v1/exposure_review.json",
+    "scope": "New forecast cases with disclosed prior source-price exposure; not a pristine holdout or source-unexposed evaluation.",
+    "no_outcome_based_change": "Candidate period, uniform selection, model, prompts, comparisons, primary horizon, statistical rules and budget are unchanged. No new return labels were computed for this amendment."
+  },
+  "wire_amendment": {
+    "date_kst": "2026-10-23",
+    "reason": "Original request exceeded 128k context. Repeated objects use explicit references, with exact expansion checks. Schema uses equivalent shared $defs.",
+    "source": {
+      "path": "C:\\Users\\skht0\\MAPS\\benchmarks\\final80_wire.py",
+      "sha256": "a63d8fc4b8cea67854640610e7daeb4adb7da096705b4f7341a35cf77ebeee10"
+    },
+    "all_raw_information_preserved": true,
+    "original_ids_preserved": true,
+    "expert_instructions_preserved": true,
+    "transport_reference_instruction_added": true,
+    "not_a_claim_of_token_identical_prompts": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "regression_tests": 27,
+  "regression_failures": 0,
+  "self_comparison_deltas_zero": true,
+  "legacy_failure_counting_identical": true,
+  "mock_requests": 440,
+  "mock_workflows": 120,
+  "mock_failed_horizons": 0,
+  "actual_calls_in_checks": 0,
+  "actual_cost_usd": "0",
+  "mock_summary": "benchmarks/runs/retrospective_full40_mock_20261019_v3/summary.json",
+  "live_plan": "outputs/retrospective_execution_20261019_v3/plan.json",
+  "live_run": "benchmarks/runs/retrospective_full40_live_20261019_v3",
+  "prior_accounted_usd": "27.40023023"
+}

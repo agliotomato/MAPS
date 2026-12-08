@@ -1,0 +1,39 @@
+{
+  "policy": "evidence_roles_v21",
+  "scope": "Two fresh same-three-case A/B/C diagnostic repetitions after no-cost gate",
+  "repetitions": 2,
+  "case_ids": [
+    "MAPS-V2-20251103-000660",
+    "MAPS-V2-20251112-005930",
+    "MAPS-V2-20251121-000660"
+  ],
+  "first_plan": {
+    "path": "benchmarks/runs/semantic_scope_plan_20261020_v1/plan.json",
+    "sha256": "97c8011d8e6c690d30cee2f0c2a07877c4e83c2754f091860219ef065a97d6cf"
+  },
+  "previous_ledger": {
+    "path": "benchmarks/runs/preserved_counter_live_20261020_v2/summary.json",
+    "sha256": "df2d5ae9f66bcdd19a27491227e7614f70ff61b86373185b326c04f2badc134e"
+  },
+  "local_replay": {
+    "path": "docs/results/semantic_scope_replay_20261020_v1.json",
+    "sha256": "01b23762108e1cbb951c04cc2cd82737a2a9f571ca4512f90adce3c610a1188a"
+  },
+  "tests": {
+    "path": "tmp/semantic_scope_tests_20261020_v2.txt",
+    "sha256": "09ff161d26a4735f223c8cfcb03f1e93bedc7c1c8d9961d9b4c75f872626b750"
+  },
+  "unique_tests": 125,
+  "no_code_edits_between_repetitions": true,
+  "preserve_all_attempts": true,
+  "gate": [
+    "27/27 numeric valid in both runs; abstentions separate",
+    "All known normal counter originals retained in repair",
+    "Unknown or forecast-supporting counter events must not be frozen",
+    "No number/reference/effect/interpretation changes during repair",
+    "AI prose review disclosed separately from automatic acceptance"
+  ],
+  "human_reviews": 0,
+  "no_full40": true,
+  "limit": "Exposed retrospective reconstruction; not an untouched evaluation; bounded language rules do not prove all semantics"
+}

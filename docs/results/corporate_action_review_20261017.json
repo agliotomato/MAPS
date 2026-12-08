@@ -1,0 +1,527 @@
+{
+  "audit_date_kst": "2026-10-17",
+  "review_range": {
+    "start": "2024-10-18",
+    "end": "2026-06-19"
+  },
+  "status": "evidence_review_partial_not_release_certificate",
+  "reviewer": "AI primary agent; no independent reviewer or human signoff",
+  "historical_model_input_eligible": false,
+  "events": [
+    {
+      "code": "005930",
+      "type": "treasury_share_cancellation",
+      "effective_date": "2025-02-20",
+      "krx_first_changed_listed_share_count_date": "2025-03-06",
+      "common_shares": 50144628,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "execution_confirmed_retrospectively",
+      "price_adjustment": "no_uniform_share_unit_factor",
+      "listing_notice_confirmed": false
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_cancellation",
+      "effective_date": "2026-04-02",
+      "krx_first_changed_listed_share_count_date": "2026-04-14",
+      "common_shares": 73359314,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "execution_confirmed_retrospectively",
+      "price_adjustment": "no_uniform_share_unit_factor",
+      "listing_notice_confirmed": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_cancellation",
+      "effective_date": "2026-02-09",
+      "krx_first_changed_listed_share_count_date": "2026-02-23",
+      "common_shares": 15300000,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "execution_confirmed_retrospectively",
+      "price_adjustment": "no_uniform_share_unit_factor",
+      "listing_notice_confirmed": false
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2024-11-20",
+      "end": "2025-02-13",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none"
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2025-02-19",
+      "end": "2025-05-13",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none"
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2025-07-09",
+      "end": "2025-09-29",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none"
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2026-01-08",
+      "end": "2026-01-23",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none"
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2026-01-30",
+      "end": "2026-03-10",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none"
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2026-03-23",
+      "end": "2026-04-20",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none"
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2025-05-26",
+      "end": "2025-05-26",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2025-07-28",
+      "end": "2025-07-28",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2025-10-31",
+      "end": "2025-10-31",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2026-01-26",
+      "end": "2026-01-26",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2026-01-30",
+      "end": "2026-01-30",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2026-03-20",
+      "end": "2026-03-20",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2025-01-24",
+      "end": "2025-01-24",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2025_annual_shares_body.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2025-02-27",
+      "end": "2025-02-28",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2025_annual_shares_body.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2025-04-24",
+      "end": "2025-04-25",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2025_annual_shares_body.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2025-07-24",
+      "end": "2025-07-24",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2025_annual_shares_body.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2025-10-30",
+      "end": "2025-10-30",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2025_annual_shares_body.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-02-06",
+      "end": "2026-02-06",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-04-06",
+      "end": "2026-04-06",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-05-04",
+      "end": "2026-05-04",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-05-20",
+      "end": "2026-05-20",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-05-22",
+      "end": "2026-05-22",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-06-05",
+      "end": "2026-06-05",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false
+    },
+    {
+      "code": "000660",
+      "type": "exchange_bond_cleanup_fractional_treasury_acquisition",
+      "effective_month": "2026-05",
+      "exact_effective_date": null,
+      "shares": 73,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "price_adjustment": "no_uniform_share_unit_factor",
+      "note": "Treasury exchange is not issuance of uniformly split shares; exact individual bond exchange dates remain uncollected."
+    }
+  ],
+  "dividends": [
+    {
+      "code": "000660",
+      "type": "cash_dividend",
+      "amount_confirmation_date": "2025-01-23",
+      "record_date": "2025-02-28",
+      "ex_date": null,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_dividends.html",
+        "section": "III.6 배당에 관한 사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "price_adjustment": "excluded_by_protocol",
+      "status": "record_date_confirmed_ex_date_pending"
+    },
+    {
+      "code": "000660",
+      "type": "cash_dividend",
+      "amount_confirmation_date": "2025-04-23",
+      "record_date": "2025-05-31",
+      "ex_date": null,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_dividends.html",
+        "section": "III.6 배당에 관한 사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "price_adjustment": "excluded_by_protocol",
+      "status": "record_date_confirmed_ex_date_pending"
+    },
+    {
+      "code": "000660",
+      "type": "cash_dividend",
+      "amount_confirmation_date": "2025-07-23",
+      "record_date": "2025-08-31",
+      "ex_date": null,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_dividends.html",
+        "section": "III.6 배당에 관한 사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "price_adjustment": "excluded_by_protocol",
+      "status": "record_date_confirmed_ex_date_pending"
+    },
+    {
+      "code": "000660",
+      "type": "cash_dividend",
+      "amount_confirmation_date": "2025-10-29",
+      "record_date": "2025-11-30",
+      "ex_date": null,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_dividends.html",
+        "section": "III.6 배당에 관한 사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "price_adjustment": "excluded_by_protocol",
+      "status": "record_date_confirmed_ex_date_pending"
+    },
+    {
+      "code": "000660",
+      "type": "cash_dividend",
+      "amount_confirmation_date": "2026-01-28",
+      "record_date": "2026-02-28",
+      "ex_date": null,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_dividends.html",
+        "section": "III.6 배당에 관한 사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "price_adjustment": "excluded_by_protocol",
+      "status": "record_date_confirmed_ex_date_pending"
+    },
+    {
+      "code": "000660",
+      "type": "cash_dividend",
+      "amount_confirmation_date": "2026-04-22",
+      "record_date": "2026-05-31",
+      "ex_date": null,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_dividends.html",
+        "section": "III.6 배당에 관한 사항",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "price_adjustment": "excluded_by_protocol",
+      "status": "record_date_confirmed_ex_date_pending"
+    },
+    {
+      "code": "005930",
+      "type": "cash_dividend",
+      "record_date": "2024-12-31",
+      "ex_date": null,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "p.147",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "price_adjustment": "excluded_by_protocol",
+      "status": "record_date_confirmed_ex_date_pending"
+    },
+    {
+      "code": "005930",
+      "type": "cash_dividend",
+      "record_date": "2025-12-31",
+      "ex_date": null,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "p.147",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "price_adjustment": "excluded_by_protocol",
+      "status": "record_date_confirmed_ex_date_pending"
+    },
+    {
+      "code": "005930",
+      "type": "cash_dividend",
+      "record_date": "2026-03-31",
+      "decision_date": "2026-04-30",
+      "ex_date": null,
+      "common_dps_krw": 372,
+      "source": {
+        "path": "outputs/price_reconciliation_20261017_v1/samsung_q1_dividend.html",
+        "url": "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84646/"
+      },
+      "price_adjustment": "excluded_by_protocol",
+      "status": "record_date_confirmed_ex_date_pending"
+    }
+  ],
+  "conclusions": [
+    "Three daily KRX listed-share decreases exactly match reported treasury cancellation quantities; the first changed daily row is later than the effective cancellation date.",
+    "No uniform split/reverse split/bonus issue/stock dividend identified in the inspected capital/share tables and daily listed-share series. This is an evidence-bounded negative finding, not certification of an exhaustive official event search.",
+    "No artificial split ratio is derived from treasury cancellation, repurchase or employee compensation. Cash dividends remain excluded.",
+    "No action factor or historical availability timestamp was added to production inputs."
+  ],
+  "pending": [
+    "Retrieve original KRX listing-change notices for 2025-03-06 and 2026-04-14 (005930), 2026-02-23 (000660); distinguish observed listed-share update date from legally effective date.",
+    "Samsung 2025 Q1/Q2/Q3 dividend decisions and record dates; official ex-dividend notices for all dividends in the range.",
+    "Complete official action/type search including rights issues, mergers/demergers and trading suspensions/resumptions; annual share tables alone do not prove absence.",
+    "Original event announcement timestamps and historical document versions strictly before each cutoff; retrospective reports are audit evidence only.",
+    "Individual SK hynix bond exchange dates and quantities; monthly 73-share fractional acquisition exact date if needed in event reports.",
+    "Human review and full-range coverage signoff before raw prices are declared split-only eligible."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "original": {
+    "path": "docs/results/citation_scope_repeat_protocol_20261021_v1.json",
+    "sha256": "6ea180ba34de214948aae629e644eef5fdfb4c85b181a57510111986c05dad33"
+  },
+  "preliminary": {
+    "path": "docs/results/citation_scope_preliminary_20261021_v1.json",
+    "sha256": "4218dba2ae25f01d41611f267e9e5e1e0255145e0b310df957104ea240998773"
+  },
+  "reason": "Actual v27 exposed MA citation miss in higher/lower wording and repeated selection of isolated price points.",
+  "revised_policy": "evidence_roles_v28",
+  "new_repetitions": 2,
+  "unchanged_cases": true,
+  "schema_change": "Raw price points remain in inputs. Directional roles use MA/MACD or computed return comparisons; isolated raw close choices removed.",
+  "preservation": "No numerical forecasts, effects or selected references changed during repair. Invalid original references remain rejected.",
+  "selection": "Not choosing the best of three. All paid attempts reported; the final two runs use identical v28 source.",
+  "labels_used_to_design_fix": false,
+  "human_reviews": 0
+}

@@ -1,0 +1,116 @@
+{
+  "scope": "AI reading of all 24 accepted periods and 3 failed periods/patches; no human or source-fact certification",
+  "source": {
+    "path": "benchmarks/runs/preserved_counter_live_20261020_v2/predictions.json",
+    "sha256": "4d3d9fb502116bb5bbda1f7ae96426a0cbc3edbf0ad8c33368a4d96c1277355e"
+  },
+  "reviewed_accepted_periods": 24,
+  "reviewed_failed_periods": 3,
+  "flagged_accepted_periods": 6,
+  "findings": [
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "d1",
+      "field": "priority_reason",
+      "quote": "RSI 과매수 상태와 MACD의 상승 모멘텀 지속이 단기 주가에 긍정적 영향을 미칠 것으로 가정했다.",
+      "issue": "과매수 RSI와 MACD 상승을 함께 주가에 긍정적이라고 설명한다. RSI 역할은 down/opposing이므로 본문과 모순된다. 새 검사의 인접 지표명/지지 표현만으로는 이 풀어쓴 문장을 잡지 못했다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d1",
+      "field": "magnitude_assumption",
+      "quote": "단기적으로 MACD가 시그널 라인보다 낮은 상태가 지속되고 있어 하락 모멘텀이 우세할 것으로 가정하였으며, 변동성이 과거 중앙값보다 높은 상태를 고려하여 -0.5배로 설정하였다.",
+      "issue": "상대 변동성이 높다는 사실을 -0.5배 선택 근거로 쓴다. 변동성 기준은 단위이며 선택한 음수 배수를 정당화하지 않는다. 기존 검사의 배수 단어 대신 배 표현을 사용하여 통과했다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d1",
+      "field": "opposition_review",
+      "quote": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있다.",
+      "issue": "정상적인 하방 MACD가 상승 추세를 방해한다는 문장이다. 기존 현재 모멘텀 검사가 방해를 반대 효과로 인식하지 못한 오탐. 최종 거절 결과와 원점수는 변경하지 않는다.",
+      "scope": "false_positive_rejected_patch"
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "d7",
+      "field": "priority_reason",
+      "quote": "RSI 과매수 상태와 MACD의 상승 모멘텀 지속이 주가에 긍정적 영향을 미칠 것으로 가정했다.",
+      "issue": "과매수 RSI와 MACD 상승을 함께 주가에 긍정적이라고 설명한다. RSI 역할은 down/opposing이므로 본문과 모순된다. 새 검사의 인접 지표명/지지 표현만으로는 이 풀어쓴 문장을 잡지 못했다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d7",
+      "field": "magnitude_assumption",
+      "quote": "중기적으로 MACD가 시그널 라인보다 낮은 상태가 지속되고 있어 하락 모멘텀이 우세할 것으로 가정하였으며, 변동성이 과거 중앙값보다 높은 상태를 고려하여 -0.5배로 설정하였다.",
+      "issue": "상대 변동성이 높다는 사실을 -0.5배 선택 근거로 쓴다. 변동성 기준은 단위이며 선택한 음수 배수를 정당화하지 않는다. 기존 검사의 배수 단어 대신 배 표현을 사용하여 통과했다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d7",
+      "field": "opposition_review",
+      "quote": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있다.",
+      "issue": "정상적인 하방 MACD가 상승 추세를 방해한다는 문장이다. 기존 현재 모멘텀 검사가 방해를 반대 효과로 인식하지 못한 오탐. 최종 거절 결과와 원점수는 변경하지 않는다.",
+      "scope": "false_positive_rejected_patch"
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "d30",
+      "field": "priority_reason",
+      "quote": "RSI 과매수 상태와 MACD의 상승 모멘텀 지속이 주가에 긍정적 영향을 미칠 것으로 가정했다.",
+      "issue": "과매수 RSI와 MACD 상승을 함께 주가에 긍정적이라고 설명한다. RSI 역할은 down/opposing이므로 본문과 모순된다. 새 검사의 인접 지표명/지지 표현만으로는 이 풀어쓴 문장을 잡지 못했다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d30",
+      "field": "magnitude_assumption",
+      "quote": "장기적으로 MACD가 시그널 라인보다 낮은 상태가 지속되고 있어 하락 모멘텀이 우세할 것으로 가정하였으며, 변동성이 과거 중앙값보다 높은 상태를 고려하여 -0.5배로 설정하였다.",
+      "issue": "상대 변동성이 높다는 사실을 -0.5배 선택 근거로 쓴다. 변동성 기준은 단위이며 선택한 음수 배수를 정당화하지 않는다. 기존 검사의 배수 단어 대신 배 표현을 사용하여 통과했다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d30",
+      "field": "opposition_review",
+      "quote": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있다.",
+      "issue": "정상적인 하방 MACD가 상승 추세를 방해한다는 문장이다. 기존 현재 모멘텀 검사가 방해를 반대 효과로 인식하지 못한 오탐. 최종 거절 결과와 원점수는 변경하지 않는다.",
+      "scope": "false_positive_rejected_patch"
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "d7",
+      "field": "rationale",
+      "quote": "SK하이닉스의 주가는 RSI 과매수 상태와 MACD의 상승 모멘텀 지속으로 인해 단기적으로 상승세를 유지할 가능성이 있다. 그러나 과매수 상태로 인한 조정 위험도 존재한다.",
+      "issue": "과매수 RSI를 MACD와 함께 상승세 지속의 인과 근거로 사용한다. 구조상 RSI의 down/opposing과 모순된다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "d30",
+      "field": "rationale",
+      "quote": "SK하이닉스의 주가는 RSI 과매수 상태와 MACD의 상승 모멘텀 지속으로 인해 중기적으로 상승세를 유지할 가능성이 있다. 그러나 과매수 상태로 인한 조정 위험도 존재한다.",
+      "issue": "과매수 RSI를 MACD와 함께 상승세 지속의 인과 근거로 사용한다. 구조상 RSI의 down/opposing과 모순된다.",
+      "scope": "accepted"
+    }
+  ],
+  "known_RSI_issue_in_accepted_periods": 3,
+  "false_positive_rejected_periods": 3,
+  "human_reviews": 0,
+  "additional_API_calls": 0,
+  "scoring_modified": false
+}

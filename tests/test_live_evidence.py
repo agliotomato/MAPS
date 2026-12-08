@@ -204,6 +204,8 @@ class LiveEvidenceTests(unittest.TestCase):
         fetch.assert_called_once()
         self.assertEqual(market.analysis_status, "available")
         self.assertEqual(market.price_change_pct, 0.0)  # Actual zero remains a measured value.
+        self.assertIsNone(market.already_priced_in)
+        self.assertEqual(market.signal, "observation_only")
         self.assertEqual(market.company_moves[0]["data_as_of"], "2026-07-28")
         competitive.beneficiaries.append({"code": "MISSING", "company": "missing", "reason": "test"})
         with patch.object(steps, "_get_company_price_changes", return_value=[move]):

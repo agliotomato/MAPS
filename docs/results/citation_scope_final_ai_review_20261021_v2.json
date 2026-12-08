@@ -1,0 +1,111 @@
+{
+  "policy": "evidence_roles_v29",
+  "source": {
+    "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/predictions.json",
+    "sha256": "6530a38e4c142abcb1adecbc62dcadcb312b3db69f6105f8fd4032f7a7f9cd31"
+  },
+  "sources": [
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+      "sha256": "29871f0aa60fd0b7279a5ffb8cfe5da59ceacb419c33922134536c3d4a8557f0"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+      "sha256": "0400fda743abe1ffeeaa7a9f51b35b9bdd16e4a3323504a4ecc3da9e21eee3d6"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+      "sha256": "41dd5f4a4e662d2a85bf9e408f82ef2c7395776cf87142553d4729a042d754a6"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+      "sha256": "ad21da81df3360c835efa11f56bc9824c58e9ca87065c8151136138377b8590e"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+      "sha256": "5eec5cfcf73d2ea5b46bd0fd975d9e147e19948f9270da5510766f111e98401d"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+      "sha256": "d9139c352facc61a4acca0928de0b082d85ed5e7f6677cd9574c4c5c8b435cb1"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+      "sha256": "66a755ad952f9f78205d97077c935bb3a19a165c466190a86c663430dac9fa55"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251121-000660__single_llm.json",
+      "sha256": "e9b1251b35f4d09f0422d07e712b59868c46413abf0863408536cda5efd47506"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v2/results/MAPS-V2-20251121-000660__specialist_panel.json",
+      "sha256": "37800f04a6561b3a75a7d7b5bf854d2d5e971f444aae010c6ec48b0bc3cea24e"
+    }
+  ],
+  "read_periods": 27,
+  "review_type": "assistant reading, not independent or human review",
+  "human_reviews": 0,
+  "accepted_periods": 20,
+  "target_false_positive_fixtures": "Four original C sentences and four further C false positives pass stored regression unchanged.",
+  "notes": [
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizons": [
+        "1",
+        "30"
+      ],
+      "finding": "Previously deleted comparison 이는 MACD의 상승 모멘텀과 RSI의 과매수 상태를 고려한 점추정이다. now appears unchanged in accepted magnitude prose. d7 zero-point counter also retains zero."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizons": [
+        "1",
+        "7",
+        "30"
+      ],
+      "finding": "Three final rejections are false positives on 과매수나 과매도 상태가 아님. Existing negative-state exception only covers 없다. MA citations are correct."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizons": [
+        "1",
+        "7",
+        "30"
+      ],
+      "finding": "Rejected text also contains real missed neutral-RSI claims: neutral RSI offsets MACD downside, and implies stable price movement. Priority contains both this claim and a code non-directional disclaimer; fixing only the false rejection would be insufficient."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizons": [
+        "1",
+        "7",
+        "30"
+      ],
+      "finding": "Three correct citation rejections: selected observed_returns quote does not contain MA measurements, but role reason claims price above MA. Rationale also favors upside while frozen numeric forecast is negative. Do not silently rewire references."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizons": [
+        "1"
+      ],
+      "finding": "Model abstains because of conflicting business/MACD evidence although base price, historical scale and evidence are available. Output schema accepts null; this does not fulfill the prompt restriction against conflict-only abstention."
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizons": [
+        "7",
+        "30"
+      ],
+      "finding": "HBM4 schedule uncertainty is assigned negative influence without an observed delay; scenario support remains weak. Technical conditions and business timing require further qualitative review."
+    }
+  ],
+  "whole_semantic_gate_passed": false,
+  "bounded_checks_are_not_general_entailment": true,
+  "predictive_superiority_established": false
+}

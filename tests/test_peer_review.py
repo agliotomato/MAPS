@@ -136,6 +136,20 @@ class PeerReviewTests(unittest.TestCase):
     def test_paired_final_uses_same_source_model_rules_and_token_cap(self):
         from benchmarks import contribution as c
         saved = json.loads((Path(__file__).parent/'fixtures/paired.json').read_text(encoding='utf8'))
+        # This test checks prompt equality, not historical derivation timing.
+        # Old date ranges overlap: keep the archive intact and explicitly use
+        # synthetic sequential times in this in-memory replay only.
+        from evidence_time import publication_bounds
+        sources = {s['id']: s for s in saved['packet']['evidence']}
+        for source in sources.values():
+            if source['kind'] == 'derived':
+                parent_ends = [publication_bounds(sources[p]['available_at'], sources[p]['precision'])
+                               for p in source['parents']]
+                source.update(available_at=max(end or start for start, end in parent_ends).isoformat(),
+                              precision='timestamp', availability_basis='Synthetic sequential timing for prompt equality only')
+        saved['packet']['limitations'].append('SYNTHETIC_ONLY')
+        from current_horizon_fixture import with_one_day_abstention
+        saved = with_one_day_abstention(saved)
         packet, notes = saved['packet'], saved['analyses']
         requests = []
         def generate(body):

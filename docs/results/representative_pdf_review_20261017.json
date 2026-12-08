@@ -1,0 +1,754 @@
+{
+  "format": "maps_representative_pdf_review_v1",
+  "review_date_kst": "2026-10-17",
+  "case_id": "MAPS-V2-20251103-005930",
+  "is_model_input": false,
+  "execution_enabled": false,
+  "status": "official_files_preserved_content_crosschecked_historical_version_pending",
+  "downloads": [
+    {
+      "file": "outputs/representative_pdf_review_20261017_v1/samsung_2025_3q.pdf",
+      "requested_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_3Q_conference_eng.pdf",
+      "kind": "pdf",
+      "attempts": 1,
+      "request_started_at_utc": "2026-10-17T14:42:11.939888+00:00",
+      "http_status": 200,
+      "final_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_3Q_conference_eng.pdf",
+      "retrieved_at_utc": "2026-10-17T14:42:12.447765+00:00",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "2413000",
+        "Last-Modified": "Wed, 29 Oct 2025 23:26:50 GMT",
+        "ETag": "\"580e0401702beab4369ee1c804c696e3:1761780412.450759\"",
+        "Date": "Sat, 17 Oct 2026 14:42:12 GMT"
+      },
+      "bytes": 2413000,
+      "sha256": "4f92fd0526f3f6ef5912027ff3eeca93c278eb237354091f0fb9e2615e6f5fde",
+      "status": "saved_current_official_file"
+    },
+    {
+      "file": "outputs/representative_pdf_review_20261017_v1/fomc_20251029.pdf",
+      "requested_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20251029a1.pdf",
+      "kind": "pdf",
+      "attempts": 1,
+      "request_started_at_utc": "2026-10-17T14:42:12.451354+00:00",
+      "http_status": 200,
+      "final_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20251029a1.pdf",
+      "retrieved_at_utc": "2026-10-17T14:42:12.750108+00:00",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "172946",
+        "Last-Modified": "Wed, 29 Oct 2025 18:00:17 GMT",
+        "ETag": "\"d5cc74e2fd48dc1:0\"",
+        "Date": "Sat, 17 Oct 2026 14:42:12 GMT"
+      },
+      "bytes": 172946,
+      "sha256": "a7ed111aafc91558c58ff47d594b6198bf616c9ffc48b3e61da640ba939a8efe",
+      "status": "saved_current_official_file"
+    },
+    {
+      "file": "outputs/representative_pdf_review_20261017_v1/samsung_ir_landing.html",
+      "requested_url": "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84485/",
+      "kind": "html",
+      "attempts": 1,
+      "request_started_at_utc": "2026-10-17T14:42:12.750716+00:00",
+      "http_status": 200,
+      "final_url": "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84485/",
+      "retrieved_at_utc": "2026-10-17T14:42:12.876629+00:00",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Content-Length": null,
+        "Last-Modified": "Thu, 15 Oct 2026 07:37:54 GMT",
+        "ETag": "W/\"1e84b-65ddc202ec420\"",
+        "Date": "Sat, 17 Oct 2026 14:42:12 GMT"
+      },
+      "bytes": 129031,
+      "sha256": "cfec0bfa3a28ec63f3d9e77c7096b3b6ea516019f88b79e81726d71f035db1e3",
+      "status": "saved_current_official_file"
+    },
+    {
+      "file": "outputs/representative_pdf_review_20261017_v1/fomc_landing.html",
+      "requested_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "kind": "html",
+      "attempts": 1,
+      "request_started_at_utc": "2026-10-17T14:42:12.886315+00:00",
+      "http_status": 200,
+      "final_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "retrieved_at_utc": "2026-10-17T14:42:13.205621+00:00",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": null,
+        "Last-Modified": "Thu, 26 Feb 2026 22:22:16 GMT",
+        "ETag": null,
+        "Date": "Sat, 17 Oct 2026 14:42:13 GMT"
+      },
+      "bytes": 82538,
+      "sha256": "ff2bd3388fcf7d766bb3d46eaa5a930f351bb0cd9c3fec26a78d14b434021170",
+      "status": "saved_current_official_file"
+    }
+  ],
+  "pdf_extraction_ref": "outputs/representative_pdf_review_20261017_v1/pdf_extraction.json",
+  "summary_preservation": [
+    {
+      "source_id": "samsung_q3",
+      "pointer": "/sources/0/content",
+      "sha256": "0c42f1c1093034e4d94f8b87b956cb6c86c2f8b7e5b6591b23a8e687afb3fc6a",
+      "unchanged": true
+    },
+    {
+      "source_id": "fed_oct_statement",
+      "pointer": "/sources/2/content",
+      "sha256": "b957f84c3f0cce12d17fa1a373355126a2942064fafa524b8da41eacea412eb2",
+      "unchanged": true
+    }
+  ],
+  "input_files": [
+    {
+      "path": "C:/Users/skht0/MAPS/benchmarks/contribution_protocol_v2.json",
+      "observed_sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "prior_sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "matched_prior_record": true
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/evaluation_input_provenance_20261017.json",
+      "observed_sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1",
+      "prior_sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1",
+      "matched_prior_record": true
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/packet_source_crosswalk_20261017.json",
+      "observed_sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45",
+      "prior_sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45",
+      "matched_prior_record": true
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/document_human_checklist_20261017.json",
+      "observed_sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d",
+      "prior_sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d",
+      "matched_prior_record": true
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/representative_case_evidence_20261017.json",
+      "observed_sha256": "a43059fde9600ee57e901f1a1f75cc5d7a7b41f3f987290b59f0e7c92fdf3c7c",
+      "prior_sha256": null,
+      "matched_prior_record": null
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/REPRESENTATIVE_CASE_EVIDENCE_20261017.md",
+      "observed_sha256": "3e5e011a632e5bcfd173085a188fad888ba16051286a87e6ba278ac468a6cd1c",
+      "prior_sha256": null,
+      "matched_prior_record": null
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/samsung_q3.web.json",
+      "observed_sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+      "prior_sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+      "matched_prior_record": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "observed_sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e",
+      "prior_sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e",
+      "matched_prior_record": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "observed_sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007",
+      "prior_sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007",
+      "matched_prior_record": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/fed_oct_statement.html",
+      "observed_sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+      "prior_sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+      "matched_prior_record": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "observed_sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0",
+      "prior_sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0",
+      "matched_prior_record": true
+    }
+  ],
+  "claim_comparisons": [
+    {
+      "id": "S01",
+      "summary_part": "발표 날짜",
+      "basis": "official_landing",
+      "pdf_pages": [],
+      "landing": "samsung_ir_landing.html",
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "S02",
+      "summary_part": "연결/DS 매출·영업이익 네 수치",
+      "basis": "pdf_direct",
+      "pdf_pages": [
+        5,
+        6,
+        7
+      ],
+      "numeric_fields_matched": 4,
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "S03",
+      "summary_part": "HBM3E 판매 확대",
+      "basis": "pdf_direct",
+      "pdf_pages": [
+        8
+      ],
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "S04",
+      "summary_part": "3분기 서버SSD 수요",
+      "basis": "newsroom_specific_pdf_not_direct",
+      "pdf_pages": [
+        8
+      ],
+      "newsroom_lines": [
+        14,
+        20
+      ],
+      "note": "PDF eSSD 항목은4분기 전망;3분기 근거로 바꾸지 않음",
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "S05",
+      "summary_part": "일회성 비용 감소",
+      "basis": "pdf_direct",
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "S06",
+      "summary_part": "HBM4 고객 샘플 공급",
+      "basis": "newsroom_specific_pdf_not_direct",
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "newsroom_lines": [
+        20
+      ],
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "S07",
+      "summary_part": "2026 HBM4 양산·첨단 제품 계획",
+      "basis": "newsroom_specific_pdf_not_direct",
+      "pdf_pages": [
+        8,
+        9
+      ],
+      "newsroom_lines": [
+        22
+      ],
+      "note": "PDF 사업확대 전망과 양립;완제품 양산 문구와 베이스다이 양산 문구를 구분",
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "S08",
+      "summary_part": "전망과 실현 성과의 구분",
+      "basis": "pdf_direct",
+      "pdf_pages": [
+        2,
+        8,
+        9
+      ],
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "F01",
+      "summary_part": "발표 날짜·시각",
+      "basis": "pdf_direct",
+      "pdf_pages": [
+        1
+      ],
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "F02",
+      "summary_part": "인하폭·목표범위",
+      "basis": "pdf_direct",
+      "pdf_pages": [
+        1
+      ],
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "F03",
+      "summary_part": "고용 위험·물가 평가",
+      "basis": "pdf_direct",
+      "pdf_pages": [
+        1
+      ],
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "F04",
+      "summary_part": "12월1일 자산축소 종료 결정",
+      "basis": "pdf_direct",
+      "pdf_pages": [
+        1
+      ],
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "F05",
+      "summary_part": "Miran 반대 이유",
+      "basis": "pdf_direct",
+      "pdf_pages": [
+        2
+      ],
+      "review_kind": "AI source comparison, not human approval"
+    },
+    {
+      "id": "F06",
+      "summary_part": "Schmid 반대 이유",
+      "basis": "pdf_direct",
+      "pdf_pages": [
+        2
+      ],
+      "review_kind": "AI source comparison, not human approval"
+    }
+  ],
+  "counts": {
+    "pdf_files": 2,
+    "official_landing_files": 2,
+    "pdf_pages_total": 19,
+    "claim_groups": 14,
+    "pdf_direct_groups": 10,
+    "newsroom_specific_groups": 3,
+    "landing_date_groups": 1,
+    "samsung_numeric_fields_matched": 4,
+    "human_approved_documents": 0,
+    "historical_versions_approved": 0,
+    "eligible_packets": 0
+  },
+  "visual_review": {
+    "rendered_pages": 12,
+    "inspected_pages": {
+      "samsung_2025_3q": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fomc_20251029": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "inspected_page_count": 10,
+    "scope": "Relevant tables/period headings/footnotes/statement and implementation attachment reviewed; no full visual certification of all 15 Samsung pages."
+  },
+  "body_comparison": {
+    "scope": "Statement body from Available indicators through final dissent sentence; PDF pages 1-2 vs saved October 8 HTML-derived extract",
+    "normalized_equal": true,
+    "normalization": "Unicode NFKC; curly single quotes to ASCII; remove whitespace and PDF continuation/page markers only",
+    "pdf_normalized_sha256": "a5f4fd2d69cb1015733c206cbeb9241b2c1f65b188b0eef8c04ca5234b3b4d19",
+    "old_normalized_sha256": "a5f4fd2d69cb1015733c206cbeb9241b2c1f65b188b0eef8c04ca5234b3b4d19",
+    "old_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+    "limits": "Not binary equality, not entire HTML equality, not proof of cutoff-time availability; headers/attachment/contact/navigation excluded."
+  },
+  "qualification_findings": [
+    {
+      "id": "Q01",
+      "source": "samsung_pdf",
+      "pages": [
+        2
+      ],
+      "finding": "외부 검토 완료 전 발표자료·추후 변경 가능성 표기",
+      "action": "보강 권고 메모만 기록;기존 요약 변경하지 않음"
+    },
+    {
+      "id": "Q02",
+      "source": "samsung_pdf",
+      "pages": [
+        7
+      ],
+      "finding": "부문매출에 부문간 거래 포함 주석",
+      "action": "DS 부문 수치를 연결합계와 같은 가산 구조로 해석하지 않음"
+    },
+    {
+      "id": "Q03",
+      "source": "fomc_pdf",
+      "pages": [
+        3,
+        4
+      ],
+      "finding": "성명 뒤 별도 집행 부록 포함",
+      "action": "기존 성명 요약의 근거 범위를1~2쪽으로 구분;부록 내용을 새 입력에 추가하지 않음"
+    },
+    {
+      "id": "Q04",
+      "source": "pdf_text_extraction",
+      "finding": "layout 추출의 회전문자 경고와 FOMC 과도한 공백",
+      "action": "일반 추출문 별도 보존·렌더10쪽과 대조;layout 파일은 보존"
+    },
+    {
+      "id": "Q05",
+      "source": "samsung_newsroom_summary",
+      "finding": "기존 양산 확대는 양산 집중·판매 기반 확대를 압축한 표현",
+      "action": "HBM4 양산 및 판매 기반 확대 계획이라는 보강 후보를 검수 메모로 남김;원 요약은 변경하지 않음"
+    }
+  ],
+  "historical_version_review": {
+    "cutoff": "2025-11-03T09:00:00+09:00",
+    "official_download_confirmed": true,
+    "publication_date_evidence": "Samsung IR page 2025-10-30; FOMC PDF 2025-10-29 14:00 EDT",
+    "pdf_metadata_and_http_last_modified_predate_cutoff": true,
+    "metadata_is_publication_timestamp": false,
+    "same_bytes_at_cutoff_verified": false,
+    "contemporaneous_archive_or_revision_chain_ref": null,
+    "human_approval": "pending",
+    "limits": [
+      "PDF metadata and HTTP Last-Modified are supporting server/file attributes, not independent proof of publication or unchanged historical bytes.",
+      "Landing HTTP Last-Modified is later than cutoff; this does not establish which body content changed.",
+      "October 8 preserved FOMC extract agrees with current PDF normalized body; both observations are after the target cutoff.",
+      "Samsung newsroom and presentation are different documents; corroborating PDF does not certify newsroom historical version."
+    ]
+  },
+  "pending": [
+    "두 문서 내용·공개·판본 사람6판정",
+    "삼성3개 뉴스룸 특정 문구의 원문/판본 근거 유지",
+    "삼성 외부검토 전·부문간 거래 주석의 요약 보강 채택 여부",
+    "cutoff 당시 판본/정정계보 근거",
+    "가격·달력 공개/판본·기업행동 범위",
+    "사후 비교 규약과 팀 노출 정책"
+  ],
+  "new_exposure_event": {
+    "id": "E11",
+    "record_date": "2026-10-17",
+    "exact_first_exposure_time": null,
+    "case_ids": [
+      "MAPS-V2-20251103-005930"
+    ],
+    "description": "Current official PDFs and landing HTML, full PDF text extraction, selected page images, two prior summaries and prior supporting extracts reviewed; no forecast payload or new price/label processing. Older E01-E10 ledgers preserved.",
+    "unseen_holdout_certified": false
+  },
+  "execution": {
+    "direct_download_attempts": 4,
+    "direct_download_successes": 4,
+    "direct_download_failures": 0,
+    "download_retries": 0,
+    "web_tool_calls": 1,
+    "web_pdf_opens": 2,
+    "all_transport_http_count": null,
+    "model_api_calls": 0,
+    "arima_fits": 0,
+    "predictions": 0,
+    "labels": 0,
+    "scores": 0,
+    "experiment_api_cost_usd": 0,
+    "human_reviews": 0,
+    "independent_ai_reviews": 0,
+    "official_messages_sent": 0
+  },
+  "validation": {
+    "recorded_input_hash_matches": 9,
+    "current_snapshot_inputs": 2,
+    "summary_hash_matches": 2
+  },
+  "new_evidence_files": [
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/download_receipts.json",
+      "bytes": 3601,
+      "sha256": "8702942debb634e5b6906608fd53f4cbb37e121cee2c4b8031dd4afeeef86f81"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/fomc_20251029.pdf",
+      "bytes": 172946,
+      "sha256": "a7ed111aafc91558c58ff47d594b6198bf616c9ffc48b3e61da640ba939a8efe"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/fomc_body_comparison.json",
+      "bytes": 770,
+      "sha256": "728270abd1f6be60f3c8e43ba729d266395c628a102cd946e21b5af374c944c9"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/fomc_landing.html",
+      "bytes": 82538,
+      "sha256": "ff2bd3388fcf7d766bb3d46eaa5a930f351bb0cd9c3fec26a78d14b434021170"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/pdf_extraction.json",
+      "bytes": 6236,
+      "sha256": "ed8ff795644bda56457f90e21c429dcb46294b5485689b11a1e17c39aefdd478"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/plain_text_manifest.json",
+      "bytes": 3917,
+      "sha256": "d2429cf6d777b5ac8cacaad48060d4ed5a3363af4bc0b9e4c40ffdb463f4f825"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/fomc-1.png",
+      "bytes": 163433,
+      "sha256": "5434f392d1584f3a6988775bc3dd03c0aec25a5efcf10244d291b732846b6564"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/fomc-2.png",
+      "bytes": 88520,
+      "sha256": "6208e3bdd6b9667786ffd5640f6dde9c443bfa9b8fdedec46ab17c736fdc88d0"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/fomc-3.png",
+      "bytes": 272256,
+      "sha256": "4a432c0affc00d35c1683ac8e4b1fbfe63a812d6daf4432c3665de70b1ba8e61"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/fomc-4.png",
+      "bytes": 42046,
+      "sha256": "f8e10dbce1333ffb4ddfffb4092f894fa14afb490fe1a5dc40b10087cda067c6"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-02.png",
+      "bytes": 1324760,
+      "sha256": "df3b6655ba80bb17317cfeef3d142350d1a9ea32e230e1881a28d112676e33e1"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-03.png",
+      "bytes": 496561,
+      "sha256": "25ba961db24782a873f49f8188188c7c87406edc5fa2b93ca4cc908548b24977"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-04.png",
+      "bytes": 740254,
+      "sha256": "dea7badaaed96409da30ce56fea6a7d073c7f8c00a1b762d56e85a9437c8e550"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-05.png",
+      "bytes": 182194,
+      "sha256": "5d15c78a449e9d86ddd615cac9a98825855d445b30d59f7011107e1ff1c5731e"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-06.png",
+      "bytes": 366934,
+      "sha256": "9b53a726bfb20eaab86b9ecfb4beb86629c58eaeaf887f97002034d7f35476e1"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-07.png",
+      "bytes": 304997,
+      "sha256": "74ac9d2cfe7b7da27c814287b3cdd8ecaf493e777d743020eeb6a5bef1b79d0e"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-08.png",
+      "bytes": 294028,
+      "sha256": "a73ef52ae0fb6cc9090b5d92260f78338e9f4e6e1cb179e4884f1206c1754f37"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-09.png",
+      "bytes": 266484,
+      "sha256": "683c35c75411ea0290b28d8ef025df04912cfb85f3c9b871df09952834bc4fd9"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/samsung_2025_3q.pdf",
+      "bytes": 2413000,
+      "sha256": "4f92fd0526f3f6ef5912027ff3eeca93c278eb237354091f0fb9e2615e6f5fde"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/samsung_ir_landing.html",
+      "bytes": 129031,
+      "sha256": "cfec0bfa3a28ec63f3d9e77c7096b3b6ea516019f88b79e81726d71f035db1e3"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/fomc_20251029_p01.txt",
+      "bytes": 2869,
+      "sha256": "f19b27b83ae05b5f690c8e399a772cfd04bbb01ac427e2f2339d94bee4b2aac6"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/fomc_20251029_p02.txt",
+      "bytes": 1439,
+      "sha256": "15bb9e749ab0d29ce4e109299c3746a7fcf1f453c71c58c92bb7e0bf8f61bf63"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/fomc_20251029_p03.txt",
+      "bytes": 4521,
+      "sha256": "839d245e92221524e1b2eb9df3298915a66dbad10e3323f67f25ff35089dd871"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/fomc_20251029_p04.txt",
+      "bytes": 445,
+      "sha256": "461f5e0906885ab18515bd66401b68e4a7ada2a8118874586a932a8f158703d3"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p01.txt",
+      "bytes": 91,
+      "sha256": "e46b5121b529fc935df228d7d9db2134d79a0fa80e115dbbb15022a0c808821f"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p02.txt",
+      "bytes": 1402,
+      "sha256": "eb4e049992ab2ffbfa203790e8618d68304773264cc350f2447ef7442d9587a3"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p03.txt",
+      "bytes": 185,
+      "sha256": "8db5d75626dccd7d29ecf51355ba3db5369c77395984096767389ffe68b3284c"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p04.txt",
+      "bytes": 1032,
+      "sha256": "fe180b36030a98cd6a695fd21ceffddd9893957175f0f634a8e3d072161882cd"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p05.txt",
+      "bytes": 752,
+      "sha256": "362f1b323fe26b121b770cf47a2755fca6381d5757b2de9ce83d42048c41bcff"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p06.txt",
+      "bytes": 3132,
+      "sha256": "4b0ef4585c053cb7d82599ad8103313a7c691a7b6d2b1efb23217246b6bde457"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p07.txt",
+      "bytes": 4280,
+      "sha256": "055473de9d70b73614d796740f96408c824f701f9e841ef6457da1e9d485325c"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p08.txt",
+      "bytes": 2159,
+      "sha256": "32d36fa598b489e07cf12cb900929afef6413f9a83acf14e168eece645d330f5"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p09.txt",
+      "bytes": 2300,
+      "sha256": "3dd370438990a50a6899a01204045bb84b9da79bd19bbb70a64be986081c69f9"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p10.txt",
+      "bytes": 2263,
+      "sha256": "625d67b65fc722b30c17de064a4b82d182b007d89cdd549aedb367c804ca9bfb"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p11.txt",
+      "bytes": 2550,
+      "sha256": "6a70fc5c38e25789eeb46c2f50008125bd6392575c44578fdf13e1bc016677d8"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p12.txt",
+      "bytes": 2837,
+      "sha256": "7e119912fb1fc56abebc492f3c92069e79de36b489f9647a7958cbb40c838a1c"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p13.txt",
+      "bytes": 2755,
+      "sha256": "a9952c7ee1b7c652dc8663acdc13fb538957cfed85dbf451f6a27085f3e80af1"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p14.txt",
+      "bytes": 2036,
+      "sha256": "4e85a8e74c61cf4f4784da3a3353196ba1b5ec2630e142bf10b1a5e3e03b1df4"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text/samsung_2025_3q_p15.txt",
+      "bytes": 9,
+      "sha256": "268bc1833e83306f48ae6203eefb86e7a39dedb1d3d6df99c18ef70aa61ef84d"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "bytes": 1651,
+      "sha256": "b79a27e0c33d96b50ed576f11b6401f63278bd529d7147aa994fef6a3997c8da"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p02.txt",
+      "bytes": 917,
+      "sha256": "f6727a5d0ea523bb832b2d1739fb86b7a0ad17300a4e26fbb29fade4218b7418"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p03.txt",
+      "bytes": 2855,
+      "sha256": "d634cd0a3d552eefbc9243f0d967df6de7db3a7fe2b053225ba36a27e4c5e744"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p04.txt",
+      "bytes": 390,
+      "sha256": "5915516a95f08535456e0d9f42874a5af9b32d73d3b0554a4d1f793d61483ab1"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p01.txt",
+      "bytes": 73,
+      "sha256": "618584156893dc71682098ddfb982fa6c0323efddc650f1f8567ec620f25010b"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p02.txt",
+      "bytes": 1382,
+      "sha256": "8f693df932a08ee866ea38b880525fd5fa738950dd00a8cb60c99e5a831bf76e"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p03.txt",
+      "bytes": 92,
+      "sha256": "6dbe2e4ca246c429280300a70d76c3418f325fc9942bc3de48f240f339def724"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p04.txt",
+      "bytes": 378,
+      "sha256": "e277bce6ae0240e49eae8f3b3e2c6b58a6929e3162d87f1892c13ee44b9396e8"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p05.txt",
+      "bytes": 245,
+      "sha256": "1fcd2fc736259388f35a4e4ebdb4120fe7aacc81c90b9ed811801158340126fc"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p06.txt",
+      "bytes": 1176,
+      "sha256": "5215120fac90a805748f120bd62d006d34c62c51e91e9e3b0eb315ff5ffe3dcb"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p07.txt",
+      "bytes": 1372,
+      "sha256": "305d8d89c4273c988c2494f919df77a5b6820ac40fcb606c049ccedfe4753087"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p08.txt",
+      "bytes": 1197,
+      "sha256": "ac238e7a57ec798a75d21539565e0c08fa124cc4129f93242f8051fe8834867c"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p09.txt",
+      "bytes": 1184,
+      "sha256": "6128abfbfa7fe3eb803d54420da7d1f0a28ffd3b1a85991796f8f556137bafdf"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p10.txt",
+      "bytes": 1221,
+      "sha256": "28b155f9ce3c0daadfd75834ae9422541b1936b5bec0c4e1fc374795f3334cd9"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p11.txt",
+      "bytes": 1376,
+      "sha256": "3f5d3221bc192f55bdd1ff5b76e9f5b77c498297f6eb1fa75fd7b800567aeff0"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p12.txt",
+      "bytes": 1559,
+      "sha256": "78aee445155006ef9fa8e9e372158668c77dd5daeb59f2507cdbbba426a2dcb8"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p13.txt",
+      "bytes": 1300,
+      "sha256": "25968dc2702a9ca4aed495f9ca36e555cafe8448d26f2c7bdc9af9c3bf1ff2b7"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p14.txt",
+      "bytes": 971,
+      "sha256": "87350fc4fd5bd69e45e6f3fa2c95e7adc8371468fd6205d8e79ed73a6d12a309"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p15.txt",
+      "bytes": 11,
+      "sha256": "a874184041b5db524f63c0a5cc9136c74bbfb0394e7cf5dd1599b62484a2dcd8"
+    }
+  ]
+}

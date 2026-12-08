@@ -1,0 +1,468 @@
+{
+  "checked_at": "2026-10-19T10:13:55.662136+09:00",
+  "scope": "One Samsung production connection/quality inspection. Real data retrieval, then resumed actual integration after schema fix. Not prediction accuracy evaluation.",
+  "overall": "connectivity_and_execution_confirmed_but_semantic_quality_not_passed",
+  "tool_status": {
+    "search_news_and_disclosures": "available",
+    "analyze_macro_economy": "available",
+    "analyze_market_technicals": "partial",
+    "analyze_semiconductor_tech": "partial"
+  },
+  "inventory": {
+    "configuration_presence": {
+      "OPENAI_API_KEY": true,
+      "NAVER_CLIENT_ID": true,
+      "NAVER_CLIENT_SECRET": true,
+      "GOOGLE_API_KEY": true,
+      "DART_API_KEY": true,
+      "ECOS_API_KEY": true,
+      "FRED_API_KEY": true,
+      "CHROMA_PERSIST_DIR": true,
+      "TIMESCALE_DSN": true,
+      "FIRECRAWL_API_KEY": true,
+      "CUSTOMS_API_KEY": true,
+      "POSTGRES_DSN": true,
+      "QDRANT_URL": true,
+      "QDRANT_API_KEY": true,
+      "NEO4J_URI": true,
+      "NEO4J_USER": true,
+      "NEO4J_PASSWORD": true,
+      "NEO4J_DATABASE": true,
+      "OPEN_DART_API_KEY": true,
+      "TZ": true,
+      "TIMESCALE_SCHEMA": true,
+      "RAG_QDRANT_DISABLED": true
+    },
+    "original_hashes": {
+      "C:\\Users\\skht0\\All_Agent\\news_data.db": "7b77462b0bb63f63678e6a931a4f4bb521cd1d153a5aaa6df76e36ba14125183",
+      "C:\\Users\\skht0\\All_Agent\\data\\chroma_db\\chroma.sqlite3": "a8778c18a195af6cd92bf6065810ceca797c18bc159c1f0a68da7fa1f9a2a05d",
+      "C:\\Users\\skht0\\All_Agent\\data\\chroma_db\\78a8c93c-9ceb-4157-9000-11569cd1f49e\\data_level0.bin": "10ca869c1c043f7a19848fe88d8a9393c7adba7ecc9d58ab5776693f929dea7a",
+      "C:\\Users\\skht0\\All_Agent\\data\\chroma_db\\78a8c93c-9ceb-4157-9000-11569cd1f49e\\header.bin": "b081be2c2276a57e995075c7de2f3cb25e903798aac36d98042045533ab28f7d",
+      "C:\\Users\\skht0\\All_Agent\\data\\chroma_db\\78a8c93c-9ceb-4157-9000-11569cd1f49e\\length.bin": "cddabb148c62b054eb82099e1c132526b27e14472368c295359d5b4ee08ac5b0",
+      "C:\\Users\\skht0\\All_Agent\\data\\chroma_db\\78a8c93c-9ceb-4157-9000-11569cd1f49e\\link_lists.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "C:\\Users\\skht0\\All_Agent\\market_agent\\market_agent_data\\market_price_data.csv": "7031c58ada135663302d124c9d6c43459e59ad8de8614816d16a8aabe8d7eb4f",
+      "C:\\Users\\skht0\\All_Agent\\market_agent\\market_agent_data\\market_flow_data.csv": "11e5a1641423d112e43af507d35a4b0ad39e532df1b18ccb69575cfbb5b58442"
+    },
+    "postgres": {
+      "TIMESCALE_DSN": {
+        "connected": true,
+        "economy.macro_metrics": {
+          "count": 313,
+          "earliest": "2025-08-01 00:00:00+00:00",
+          "latest": "2026-10-02 00:00:00+00:00"
+        },
+        "public.tech_documents": {
+          "count": 574,
+          "earliest": "2019-01-01 00:00:00+00:00",
+          "latest": "2026-05-08 07:01:11+00:00"
+        },
+        "public.tech_document_chunks": {
+          "count": 5893,
+          "earliest": "2026-04-05 07:26:24.691608+00:00",
+          "latest": "2026-05-29 16:15:26.679887+00:00"
+        },
+        "public.price_daily": {
+          "count": 14967,
+          "earliest": "2021-05-10",
+          "latest": "2026-05-08"
+        }
+      },
+      "POSTGRES_DSN": {
+        "connected": true,
+        "economy.macro_metrics": {
+          "count": 313,
+          "earliest": "2025-08-01 00:00:00+00:00",
+          "latest": "2026-10-02 00:00:00+00:00"
+        },
+        "public.tech_documents": {
+          "count": 574,
+          "earliest": "2019-01-01 00:00:00+00:00",
+          "latest": "2026-05-08 07:01:11+00:00"
+        },
+        "public.tech_document_chunks": {
+          "count": 5893,
+          "earliest": "2026-04-05 07:26:24.691608+00:00",
+          "latest": "2026-05-29 16:15:26.679887+00:00"
+        },
+        "public.price_daily": {
+          "count": 14967,
+          "earliest": "2021-05-10",
+          "latest": "2026-05-08"
+        }
+      }
+    }
+  },
+  "observed_inputs": {
+    "news": 3,
+    "disclosures_this_request": 0,
+    "sns": 0,
+    "economy_chunks": 15,
+    "economy_unique_document_urls": 3,
+    "economy_metrics": {
+      "ecos.usd_krw": "2026-10-02",
+      "fred.fed_funds_rate": "2026-09-01",
+      "fred.manufacturing_ip": "2026-08-01"
+    },
+    "market": {
+      "asset": "Samsung Electronics",
+      "code": "005930",
+      "analysis_status": "partial",
+      "as_of_date": "2026-07-28",
+      "data_sources": [
+        {
+          "kind": "price",
+          "provider": "FinanceDataReader",
+          "as_of_date": "2026-07-28"
+        },
+        {
+          "kind": "flow",
+          "provider": null,
+          "as_of_date": null
+        }
+      ],
+      "evidence": [
+        "MA30>MA60>MA120 정배열",
+        "종가 MA60 대비 -24.32% 하회",
+        "종가 MA120 대비 -8.08% 하회",
+        "60일 수익률 0.90% 양수",
+        "120일 수익률 37.93% 양수",
+        "52주 고점 대비 낙폭 -38.21%",
+        "MACD histogram 음수",
+        "MACD < signal"
+      ],
+      "limitations": [
+        "수급 데이터 없음"
+      ],
+      "risk_flags": [
+        "52주 낙폭 -38.21%",
+        "20일 변동성 6.31% 높음"
+      ],
+      "stance": "Cautious",
+      "confidence": "High",
+      "timing_score": 16,
+      "timing_zone": "Avoid",
+      "trend": "MildBearish",
+      "momentum": "Mixed",
+      "flow": "NotAvailable",
+      "relative_strength": "Underperforming",
+      "risk": "High",
+      "rationale": "Samsung Electronics: Cautious (신뢰도 High). 우호 블록=[], 경계=['trend', 'relative_strength', 'risk']. Timing 16점(Avoid)."
+    },
+    "market_scope": {
+      "state": "partial",
+      "unit": "rows",
+      "original": 1612,
+      "delivered": 253,
+      "omitted": 1359
+    },
+    "technology_documents": [
+      {
+        "id": "event",
+        "title": "JEDEC JESD240 — High Bandwidth Memory (HBM4) DRAM",
+        "source": "jedec",
+        "source_id": "8bc936e7ea525ddf3b41c6cdcf509ea43797d28f",
+        "published_at": "2025-01-01T00:00:00+00:00",
+        "content_chars": 0
+      },
+      {
+        "id": "context-1",
+        "title": "JEDEC JESD240 — High Bandwidth Memory (HBM4) DRAM",
+        "source": "jedec",
+        "source_id": "8bc936e7ea525ddf3b41c6cdcf509ea43797d28f",
+        "published_at": "2025-01-01T00:00:00+00:00",
+        "content_chars": 0
+      },
+      {
+        "id": "context-2",
+        "title": "JEDEC JESD79-5C — DDR5 SDRAM (Rev C)",
+        "source": "jedec",
+        "source_id": "da0d1615852202e19f053870ac3dc2f852d9f0c2",
+        "published_at": "2025-01-01T00:00:00+00:00",
+        "content_chars": 0
+      },
+      {
+        "id": "context-3",
+        "title": "Neural Network Surrogate Model for Junction Temperature and Hotspot Position in $3$D Multi-Layer High Bandwidth Memory (HBM) Chiplets under Varying Thermal Conditions",
+        "source": "arxiv",
+        "source_id": "e89c9d5f56a3e283efc9e7b037126cf538dcd6ff",
+        "published_at": "2025-01-01T00:00:00+00:00",
+        "content_chars": 1500
+      },
+      {
+        "id": "context-4",
+        "title": "On-Package Memory with Universal Chiplet Interconnect Express (UCIe): A Low Power, High Bandwidth, Low Latency and Low Cost Approach",
+        "source": "arxiv",
+        "source_id": "d496ea999cf5bdc4fa611e9e89d9486f80d293c5",
+        "published_at": "2025-10-07T23:10:13+00:00",
+        "content_chars": 1498
+      },
+      {
+        "id": "context-5",
+        "title": "Q1 2026 Earnings Conference Call Invitation",
+        "source": "skhynix_newsroom",
+        "source_id": "7b6457789d7e65ef71d2e826256109d50b99a31e",
+        "published_at": "2026-04-22T09:57:16+00:00",
+        "content_chars": 564
+      },
+      {
+        "id": "context-6",
+        "title": "JEDEC JESD239 — High Bandwidth Memory (HBM3E) DRAM",
+        "source": "jedec",
+        "source_id": "71cf336f8c661b9eae71e188736db1f165e9f00b",
+        "published_at": "2024-01-01T00:00:00+00:00",
+        "content_chars": 0
+      },
+      {
+        "id": "context-7",
+        "title": "SK hynix Announces 1Q26 Financial Results",
+        "source": "skhynix_newsroom",
+        "source_id": "9d95c6d83bdb83bbee354e2c6707bac7f2f3cd9e",
+        "published_at": "2026-04-22T22:35:35+00:00",
+        "content_chars": 585
+      },
+      {
+        "id": "context-8",
+        "title": "SK hynix receives 2026 IEEE Corporate Innovation Award for Driving AI Computing Expansion with HBM",
+        "source": "skhynix_newsroom",
+        "source_id": "1d57be30eccb0b2abf8a511b7ec7a9d36c09c8ad",
+        "published_at": "2026-04-25T23:27:09+00:00",
+        "content_chars": 699
+      }
+    ],
+    "technology_empty_content_count": 4,
+    "technology_price_status": "no_data"
+  },
+  "independent_analyses": {
+    "news": {
+      "d1": {
+        "direction": "Bearish",
+        "primary_evidence_id": "search:doc:2@0",
+        "admission_issues": [
+          "counter_condition_supports_forecast"
+        ]
+      },
+      "d7": {
+        "direction": "Neutral",
+        "primary_evidence_id": "search:doc:1@0",
+        "admission_issues": [
+          "cross_company_channel_not_conditional"
+        ]
+      },
+      "d30": {
+        "direction": "Bearish",
+        "primary_evidence_id": "search:doc:3@0",
+        "admission_issues": []
+      }
+    },
+    "economy": {
+      "d1": {
+        "direction": "판단 유보",
+        "primary_evidence_id": "economy:doc:1@0",
+        "admission_issues": []
+      },
+      "d7": {
+        "direction": "판단 유보",
+        "primary_evidence_id": "economy:doc:2@1",
+        "admission_issues": []
+      },
+      "d30": {
+        "direction": "판단 유보",
+        "primary_evidence_id": "economy:doc:3@5",
+        "admission_issues": []
+      }
+    },
+    "market": {
+      "d1": {
+        "direction": "판단 유보",
+        "primary_evidence_id": "market:price:005930@0",
+        "admission_issues": []
+      },
+      "d7": {
+        "direction": "판단 유보",
+        "primary_evidence_id": "market:price:005930@1",
+        "admission_issues": []
+      },
+      "d30": {
+        "direction": "판단 유보",
+        "primary_evidence_id": "market:price:005930@2",
+        "admission_issues": []
+      }
+    },
+    "semiconductor": {
+      "d1": {
+        "direction": "Bullish",
+        "primary_evidence_id": "technology:doc:8@0",
+        "admission_issues": [
+          "source_company_not_named"
+        ]
+      },
+      "d7": {
+        "direction": "Bullish",
+        "primary_evidence_id": "technology:doc:9@0",
+        "admission_issues": [
+          "source_company_not_named",
+          "cross_company_channel_not_conditional"
+        ]
+      },
+      "d30": {
+        "direction": "Bullish",
+        "primary_evidence_id": "technology:doc:6@0",
+        "admission_issues": [
+          "cross_company_channel_not_conditional"
+        ]
+      }
+    }
+  },
+  "final": {
+    "check_status": "contract_passed",
+    "check_issues": [],
+    "judgment": "Bearish",
+    "confidence": "Low",
+    "outlook_1d": "판단 유보",
+    "outlook_7d": "판단 유보",
+    "outlook_30d": "Bearish",
+    "adopted_30d_source": "search:doc:3",
+    "adopted_30d_quote": "삼성전자 등 반도체 관련 주식에 투자해 한때 평가액이 35억원까지 늘었던 직장인이 주가 급락과 레버리지 투자 실패로 주식 투자금이 약 2억원만 남았다고 밝혔다. "
+  },
+  "semantic_findings": [
+    {
+      "id": "technology_target_mismatch",
+      "evidence": "Top event and three context records have empty body; remaining context includes papers and SK hynix news. No Samsung-specific source among retrieved nine records. All three independent technology hypotheses rejected by existing company/channel checks."
+    },
+    {
+      "id": "weak_final_direction_basis",
+      "evidence": "Only accepted directional hypothesis is news d30, grounded in a retail investor loss anecdote. Source identity is correct; representativeness, causal effect and 30-day predictive validity are not established."
+    },
+    {
+      "id": "stale_market",
+      "evidence": "Samsung price cache ends 2026-07-28 and flow cache ends 2026-07-27; final price-day report has no aligned flow. This does not establish current 2026-10-19 market state."
+    },
+    {
+      "id": "search_not_retrieving_cached_news",
+      "evidence": "Production Search fetches fresh Naver/DART and inserts into SQLite; existing SQLite lookup is for Threads only. Original news72/disclosure6 are not searched as historical evidence."
+    }
+  ],
+  "fixes": {
+    "market_delivery": {
+      "before_all_assets_rows": 16366,
+      "before_all_assets_price_json_tokens": 727973,
+      "after_samsung_rows": 253,
+      "original_samsung_rows": 1612,
+      "calculation_scope": "full cached data unchanged",
+      "before_grouped_price_json_tokens": 728000,
+      "after_grouped_price_json_tokens": 10629,
+      "token_measurement": "Same original CSV, Date converted by production feature builder, same price columns and per-asset JSON; excludes wrapper text and other agents. Earlier 727973 was a single combined JSON estimate."
+    },
+    "economy_schema": {
+      "provider_rejected_enum_count": 1058,
+      "local_before_enum_count_including_null": 1059,
+      "local_after_enum_count_including_null": 266,
+      "method": "shared evidence enum definitions; local source identity checks retained",
+      "actual_retry_after_fix": "successful new request in resumed run"
+    }
+  },
+  "execution": {
+    "first_setup_failure": "v1 optional psycopg3 import, calls0; fixed to use installed psycopg2",
+    "api_attempts": 19,
+    "http_status": {
+      "200": 18,
+      "400": 1
+    },
+    "model_attempts": {
+      "gpt-4o-mini-2024-07-18": 11,
+      "text-embedding-3-small": 2,
+      "gpt-4o": 2,
+      "gpt-4o-mini": 4
+    },
+    "successful_chat_calls": 16,
+    "successful_embedding_calls": 2,
+    "known_usage_cost_usd": "0.07944810",
+    "unresolved_reserved_usd": "0.0289023",
+    "opening_accounted_usd": "8.41071840",
+    "closing_accounted_usd": "8.51906880",
+    "shared_cap_usd": "15.48615315",
+    "prior_unknown_reserved_usd": "0.0648615",
+    "new_case_cap_usd": "1.00",
+    "billing_basis": "usage times archived fixed rates, not provider invoice; 400 no-usage reservation retained",
+    "reused_actual_tools": 4,
+    "reused_model_analyses": 0,
+    "regenerated_news_analysis": 1,
+    "sdk_retries": 0,
+    "human_review": 0
+  },
+  "verification": {
+    "original_hashes_unchanged": true,
+    "original_file_count": 8,
+    "resumed_tool_events_exact_match": true,
+    "targeted_tests_passed": 35,
+    "independent_roles": 4,
+    "horizon_analyses": 12,
+    "prediction_accuracy_scored": false
+  },
+  "artifact_hashes": {
+    "benchmarks\\runs\\production_connection_20261019_v2\\analyze_macro_economy.json": "891738ab4ddfe607b5126949a3b4eabb10770e5f4ab288178d4542ad461762d6",
+    "benchmarks\\runs\\production_connection_20261019_v2\\analyze_market_technicals.json": "5dbb36250a0a1cf9b6561e072a0cc1cb78048feebc7d618f82ee0ada3264ee20",
+    "benchmarks\\runs\\production_connection_20261019_v2\\analyze_semiconductor_tech.json": "002e613f67123fd8a348af15ec7511c4f0bda15a964812fb5db017d4dee81ec7",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_01_request.json": "24d0477a39bc5142e8ee95e257f41138a15bf26c4ba8b8ff553c1d691afb1178",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_01_response.json": "0fcfa7758950c6d2c2c40c8e1ddff77600e1f9ab831ea77e1e5f82c425c636df",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_02_request.json": "70d0f92520d1c9f8a3da39654f00e6b09def713b4f79f495f99ae39b043feed0",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_02_response.json": "57cf4316fbd25ec94398b08c976ac366318672c595d4e712c2a79bf1a66245b2",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_03_request.json": "15f074e3d93b832cd80f7947e8ef6ce94f782128c1770ed6af563d48306d447a",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_03_response.json": "26bc21137aad244f00c6e06196dca5c07e0d1e12673771c7eb4cc7e1c29d6191",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_04_request.json": "15f074e3d93b832cd80f7947e8ef6ce94f782128c1770ed6af563d48306d447a",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_04_response.json": "26bc21137aad244f00c6e06196dca5c07e0d1e12673771c7eb4cc7e1c29d6191",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_05_request.json": "ca0b8db47f262263825f6d1cb6e74df1c98098558635f7e0be52e66c50e7747c",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_05_response.json": "1dc6a57fde49456bb9e8ecae8ebeb78370b38e969e93c3d531b6869490e5bbf9",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_06_request.json": "88186557aa6d5ee59ffbd17b784405a9c271eadb37ded61991c0cbe1b380c634",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_06_response.json": "c021d54a3dda75427e559273946e7833fc0ddb33b25d8d8fd88ac9804b65bcd6",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_07_request.json": "3db1b3a6f3857370d8ba37b104257af76d7341645b7e1bae82314deaa7b9cf12",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_07_response.json": "dea0abcf37747fd770d24a853a5889eeade17c10cca1d0753ac1fd6f3684bb33",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_08_request.json": "f8ec50b8cfd6c403ab667e94b830f6880b5e3a6d56fce8bcde3ffdc8cc265c64",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_08_response.json": "3b81fca3f4c7660487925a68ad2db91a9b7be83bfd6a26396833ab2d0652f72b",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_09_request.json": "55bc9e197a066a17443ca269807312183eee33061ea6829c57170d84eb3a8bbc",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_09_response.json": "d799aaf3a09ad0453a22c180069e156ed2c6cffb1f2276e30c5013857a703143",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_10_request.json": "d036413cc44aba5d140dc5dcd6403e0b63e264bcc1682db936da39deee8fe295",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_10_response.json": "4631ebfcb30508bad353cf5551e6cbb867c5ffe7e7d3c6380fac23eb82d5d499",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_11_request.json": "546b4adbda86d4ad7fe2c7fb038702b979d3739eb9e6b90dbca0ed923545e69e",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_11_response.json": "e08c2b54d466f38e8ffb50faadb205b8ee4f1caf0719ef106ce9bac606dfb9a4",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_12_request.json": "8735ff6197acc719576c4149178c2a21e6d3b8c5025a67bb74e45f73f8e38a17",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_12_response.json": "aa8ee31aef72a09285a6187c8be92004dc0f23512dabd99f63ad2e18bf8d3e27",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_13_request.json": "38d38bbf7dbe692aa6d3eb961479a7d8abfc910f5959b9af135a79b7b449cd6a",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_13_response.json": "b82c270c175620fe34af5bf878d3c5a13befb04a8411f08260b768ee758cc2a8",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_14_request.json": "f95b2166e360ec381526c905e5ccce8add6bf605a2ffb98204abb4d0cbf63b33",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_14_response.json": "29bbaf9558cadbcaf6f2fc24853bb21162ab90ec361a787bb7cbc1820210ed57",
+    "benchmarks\\runs\\production_connection_20261019_v2\\api_journal.json": "83a7f994c742cf5de405fc58e80257dd67e1b052d7b6c336503faa967008e709",
+    "benchmarks\\runs\\production_connection_20261019_v2\\failure.json": "c0936de309f144ed8159e690a4bd6c7e05d85925d086218fb8eae601d195a87d",
+    "benchmarks\\runs\\production_connection_20261019_v2\\inventory.json": "8abb3fd0d940af66411d237b1b0ec38c3a0872964c2e394dd1dc1a75fc1c6c84",
+    "benchmarks\\runs\\production_connection_20261019_v2\\manifest.json": "8855562709afec5796646f3bf7d29eba5a3414f631f9013ccd73a513dfba742d",
+    "benchmarks\\runs\\production_connection_20261019_v2\\messages.json": "8aa1d4c76882b57d88c6b9e472b2c6a6838c95df3e4d266a10755272f6f1550b",
+    "benchmarks\\runs\\production_connection_20261019_v2\\search_news_and_disclosures.json": "72e13d29944f656ad5234cd4d5079ad4cfcf7bc00f06b5a65075239d90cc0589",
+    "benchmarks\\runs\\production_connection_20261019_v2\\summary.json": "3fdddade5e35a54c5dee839e7fe6ecf101c6de282f31d0e8baceb1d977318a2f",
+    "benchmarks\\runs\\production_connection_20261019_v3\\api_01_request.json": "38d38bbf7dbe692aa6d3eb961479a7d8abfc910f5959b9af135a79b7b449cd6a",
+    "benchmarks\\runs\\production_connection_20261019_v3\\api_01_response.json": "4b8707ff5d272db2c3f636fcbdc708923de714f0fd9e72261bddab02f4dc1454",
+    "benchmarks\\runs\\production_connection_20261019_v3\\api_02_request.json": "3449c192f742510abb3207106f9cbcb551ccd7eb6d40d5bcc7754d78ca7788c0",
+    "benchmarks\\runs\\production_connection_20261019_v3\\api_02_response.json": "1038e6661156f83016bc157b7774e46653755929d6fa2ffcb79a7dcbaab68a71",
+    "benchmarks\\runs\\production_connection_20261019_v3\\api_03_request.json": "e275ca4d6f3186edebd1c5ffbcca7332e54a02cbf6447d96d8db3a56b3e34484",
+    "benchmarks\\runs\\production_connection_20261019_v3\\api_03_response.json": "689255f07be6f44acb36e6defa4182186f16081393734a5e74541a4f65be99b7",
+    "benchmarks\\runs\\production_connection_20261019_v3\\api_04_request.json": "7d5136cb1647805aef9c11b124d3e43c435ffeefbf433e56aa5411e20789a2ea",
+    "benchmarks\\runs\\production_connection_20261019_v3\\api_04_response.json": "732133d9781246858918f56f28a3694500fae95e99555d5eea05e0da4058a0f2",
+    "benchmarks\\runs\\production_connection_20261019_v3\\api_05_request.json": "b7b7bb8873dbc640fd0f39a4672f6710460f08d6feaf3593f4b60e94f16c2e2c",
+    "benchmarks\\runs\\production_connection_20261019_v3\\api_05_response.json": "f3a91a053c9663fd856bb4dce0efc45e6c6e7b018f208e05758e1f4ff6479277",
+    "benchmarks\\runs\\production_connection_20261019_v3\\api_journal.json": "4e067ef60df6ebc93c814b1c7a9131d8525ce0a2165303403449009533eba94d",
+    "benchmarks\\runs\\production_connection_20261019_v3\\check.json": "1c86dba23c3211f3a65d1eae2610f7fdca267e52120127f189d8feb8dd3412b6",
+    "benchmarks\\runs\\production_connection_20261019_v3\\final.json": "1a88aa1cde49b7f07c85548289af4ebec35571eced427fb6de894a50764fda8e",
+    "benchmarks\\runs\\production_connection_20261019_v3\\independent_analyses.json": "4062381b26931d22f4796a56bb3c282e8ba0b08627f404bf504bc00034de3a36",
+    "benchmarks\\runs\\production_connection_20261019_v3\\inventory.json": "8abb3fd0d940af66411d237b1b0ec38c3a0872964c2e394dd1dc1a75fc1c6c84",
+    "benchmarks\\runs\\production_connection_20261019_v3\\manifest.json": "2e31be8365dcd3030670f526a4b212670303b7ce96598f7104ab38c3712c66ec",
+    "benchmarks\\runs\\production_connection_20261019_v3\\messages.json": "ed924a1363ad1f1c20bd5789a056ccbec3e4159a72c18b09abc9646d2dfb4717",
+    "benchmarks\\runs\\production_connection_20261019_v3\\summary.json": "6643fc62b0e89156d98c4a297453d8482bcc9426cdef53c15f01d87d2b880d5b"
+  },
+  "code_hashes": {
+    "agent_team.py": "61f30f1646551dd7cec6a1a7952fb89ed62177730fa7eafb67a8acd32307611d",
+    "integration_tools.py": "bd057d3488dba73f68be62db21fd09bd5372ee6b1836ed88db02991a8f889ed5",
+    "independent_reasoning.py": "091b32978bd3a0d95724f98038c75f33759a3315198825f6c0e2e3065ffe58e8",
+    "scripts\\check_production_connection.py": "b2061fe9c05d23fae2bf2ff8dbf2761a9accb083ea1cbf725268f700e6f6ebb4",
+    "tests\\test_integration_evidence.py": "de4f4b457b845d5b1a114887ef5279f9ecbe292a9fc805feb8d67247b366da71",
+    "tests\\test_independent_reasoning.py": "aad920e5dc56d4c8b8d3b01c510348ba9dce1d1bbadfd147789f7ced3df69037"
+  }
+}

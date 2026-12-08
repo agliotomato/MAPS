@@ -17,6 +17,7 @@ macro_prompt.py
 
 from __future__ import annotations
 
+import retrieval_time as rt
 import json
 import logging
 from pathlib import Path
@@ -278,7 +279,7 @@ def build_chain_input(
 
     return {
         "query":          query,
-        "current_date":   current_date or date.today().isoformat(),
+        "current_date":   current_date or rt.now().date().isoformat(),
         "ecos_data":      format_tool_data(ecos_result    or {"status": "데이터 없음"}),
         "fred_data":      format_tool_data(fred_result    or {"status": "데이터 없음"}),
         "news_context":   news_context   or "관련 뉴스 없음",

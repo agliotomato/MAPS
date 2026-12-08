@@ -9,6 +9,7 @@ Core 5-step pipeline for the semiconductor intelligence agent:
 
 from __future__ import annotations
 
+import retrieval_time as rt
 import logging
 import json
 from typing import Any
@@ -24,6 +25,7 @@ from app.agent.models import (
     TechEvent,
 )
 from app.rag.evidence_builder import build_evidence_pack
+from retrieval_time import now, cutoff, record
 
 _log = logging.getLogger(__name__)
 
@@ -56,7 +58,8 @@ def _analysis_text(ctx: TechContext, stage: str, name: str, value, limit: int) -
              "original": None if value is None else len(text), "delivered": len(delivered),
              "omitted": None if value is None else len(text) - len(delivered)}
     ctx.analysis_inputs.setdefault(stage, {})[name] = scope
-    return f"source_scope={json.dumps(scope)}\n{delivered}"
+    temporal = f'analysis_cutoff={cutoff().isoformat()}\n' if cutoff() is not None else ''
+    return temporal + f"source_scope={json.dumps(scope)}\n{delivered}"
 
 
 def _now_iso() -> str:
@@ -84,6 +87,8 @@ def context_collect(event: TechEvent) -> TechContext:
         f"[Evidence coverage]\n{pack.coverage}\n\n"
         f"{pack.context_text(max_chars=None)}"
     )
+    record('technology.agent_input', chunks, event_source_id=event.source_id,
+           context_sha256=rt.digest(context_text))
     return TechContext(event=event, as_of=_now_iso(), related_chunks=chunks, context_text=context_text)
 
 
@@ -224,6 +229,11 @@ def _get_company_price_changes(codes: list[str]) -> list[dict[str, float | str]]
     if not normalized:
         return []
 
+    from price_reference import moves
+    official=moves(normalized)
+    if official is not None:
+        return official
+
     try:
         from app.db.postgres import get_pg_conn
 
@@ -257,7 +267,13 @@ def _get_company_price_changes(codes: list[str]) -> list[dict[str, float | str]]
         """
         with get_pg_conn() as conn:
             with conn.cursor() as cur:
-                cur.execute(sql, (normalized, normalized))
+                params = (normalized, normalized)
+                if cutoff() is not None:
+                    sql = sql.replace("CURRENT_DATE - INTERVAL '7 days'", '%s::date - INTERVAL \'7 days\'')
+                    sql = sql.replace('trade_date <= CURRENT_DATE', 'trade_date < %s::date')
+                    day = cutoff().astimezone(rt.KST).date()
+                    params = (normalized, day, day, normalized, day, day)
+                cur.execute(sql, params)
                 rows = cur.fetchall()
 
         result: list[dict[str, float | str]] = []
@@ -276,22 +292,11 @@ def _get_company_price_changes(codes: list[str]) -> list[dict[str, float | str]]
                     "direction": "up" if change_pct > 0 else "down" if change_pct < 0 else "flat",
                 }
             )
+        record('technology.market_observations', result, requested_codes=normalized)
         return result
     except Exception as e:
         _log.warning("price change lookup failed: %s", e)
         raise RuntimeError("Price lookup failed") from None
-
-
-def _judge_priced_in(ev_score: str, price_change: float) -> bool:
-    """Simple priced-in heuristic."""
-    thresholds = {
-        "very_high": 5.0,
-        "high": 3.0,
-        "medium": 1.5,
-        "low": 0.5,
-    }
-    threshold = thresholds.get(ev_score, 2.0)
-    return price_change >= threshold
 
 
 def market_check(
@@ -299,7 +304,7 @@ def market_check(
     ev: ExpectedValue,
     competitive: CompetitiveMap,
 ) -> MarketCheck:
-    """Determine whether the event looks priced in and how it may affect stocks."""
+    """Report observed price moves without inferring event attribution or trades."""
     _log.info("market_check")
 
     benefit_codes = [
@@ -332,15 +337,6 @@ def market_check(
                            limitations=["가격 자료 부재를 0% 변동이나 미반영으로 대체하지 않습니다."])
     price_change = sum(float(m["change_pct"]) for m in selected) / len(selected)
     missing = requested - {m["code"] for m in moves}
-    already_priced = _judge_priced_in(ev.ev_score, price_change)
-
-    if ev.ev_score in ("high", "very_high") and not already_priced:
-        signal = "buy_signal"
-    elif already_priced:
-        signal = "caution"
-    else:
-        signal = "neutral"
-
     top_benefits = ", ".join(
         f"{item['company']}({item['code']}) {float(item['change_pct']):+.1f}%"
         for item in benefit_moves[:3]
@@ -354,19 +350,19 @@ def market_check(
         f"Observed-company interval average move is {price_change:+.1f}%. "
         f"EV grade is {ev.ev_score.upper()}. "
         f"Time horizon is {ev.time_horizon}. "
-        f"Market reaction looks {'mostly priced in' if already_priced else 'not fully priced in yet'}."
+        "Observed prices do not establish whether this event is priced in or a trading opportunity."
     )
     note = (
         f"Observed-company interval average move: {price_change:+.1f}%\n"
         f"Top beneficiaries: {top_benefits}\n"
         f"Top threats: {top_threats}\n"
-        f"Priced-in vs EV({ev.ev_score}): {'priced in' if already_priced else 'not yet priced in'}"
+        "Event attribution and forward price direction: not established."
     )
 
     return MarketCheck(
-        already_priced_in=already_priced,
+        already_priced_in=None,
         price_change_pct=price_change,
-        signal=signal,
+        signal="observation_only",
         note=note,
         time_horizon=ev.time_horizon,
         company_moves=company_moves,

@@ -1,0 +1,289 @@
+{
+  "audit_date_kst": "2026-10-17",
+  "company": "SK하이닉스",
+  "code": "000660",
+  "bond": {
+    "issue_date": "2023-04-11",
+    "isin": "XS2607736407",
+    "original_principal_usd": 1700000000,
+    "coupon": 0.0175,
+    "original_maturity": "2030-04-11"
+  },
+  "status": "reported_redemption_date_confirmed_but_settlement_meaning_and_fractional_acquisition_day_pending",
+  "reported_redemption": {
+    "date": "2026-05-28",
+    "date_status": "retrospective_completion_statement_in_official_prospectus",
+    "published_at_kst_minute": "2026-07-10 08:26",
+    "source": {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/kind_20260710_prospectus.html",
+      "url": "https://kind.krx.co.kr/external/2026/07/10/000103/20260710000123/10601.htm",
+      "sha256": "460855b345f17b802ae11bfe209841a7dbe9e26c1bc6eb5f6082aeae263ba199"
+    },
+    "locator": "제1부 모집 또는 매출에 관한 사항 / III. 투자위험요소 / 사. 파생상품 거래 관련 위험",
+    "verbatim_excerpt": "동 교환사채는 2026년 5월 28일 전액 상환되었습니다.",
+    "distinction": "기존 04-28 결정의 예정일만 있던 상태를 사후 완료 문구로 보강. 현금 원금 지급일 또는 최종 주식 교환/인도일로 자동 전환하지 않음."
+  },
+  "half_year_accounting_outcome": {
+    "as_of": "2026-06-30",
+    "published_at_kst_minute": "2026-08-14 16:40",
+    "settlement_method_reported": "fully_exchanged_into_existing_treasury_common_shares",
+    "principal_exchanged_in_half_usd": 738400000,
+    "shares_exchanged_in_half": 8932474,
+    "cumulative_principal_exchanged_usd": 1700000000,
+    "cumulative_shares_exchanged": 20560302,
+    "remaining_principal_usd": 0,
+    "remaining_exchangeable_shares": 0,
+    "sources": [
+      {
+        "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/half_consolidated_borrowings.html",
+        "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537406&eleId=38&offset=1269809&length=32168&dtd=dart4.xsd",
+        "sha256": "dd5bb8c5264fb77154dfe1449b36a03c8460ea038bf616c06e2b8af5f52c4e1f"
+      },
+      {
+        "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/half_separate_borrowings.html",
+        "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537406&eleId=75&offset=3230334&length=31990&dtd=dart4.xsd",
+        "sha256": "1180b9d9ccc83dd5b8a78e43cec1bf7aacf47c554dd3d734858d3dcedb94cb58"
+      }
+    ],
+    "same_filing_not_independent_issuers": true
+  },
+  "settlement_reconciliation": {
+    "status": "unresolved_terminology_or_mechanism_difference",
+    "cash_redemption_date": null,
+    "cash_redemption_amount": null,
+    "final_individual_exchange_date": null,
+    "interpretation": "투자설명서의 05-28 전액 상환 문구와 반기 주석의 전액 교환을 함께 보존. 소멸/종결의 넓은 뜻일 가능성은 있으나 회사의 명시적 설명 없이 현금상환 또는 특정일 전량교환을 확정하지 않음.",
+    "not_concluded": [
+      "현금 조기상환이 확실히 실행됨",
+      "현금 지급이 전혀 없었음",
+      "20,560,302주가 모두 05-28 교환됨",
+      "73주도 05-28 취득됨"
+    ]
+  },
+  "fractional_treasury_acquisition": {
+    "shares": 73,
+    "share_class": "common",
+    "acquired": true,
+    "acquisition_month": "2026-05",
+    "exact_acquisition_date": null,
+    "date_status": "month_confirmed_exact_day_not_found",
+    "source": {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/half_treasury_attachment.html",
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537409&eleId=1&offset=607&length=16302&dtd=dart4.xsd",
+      "sha256": "5858d420498b55251726d6b3dad9147b58bb44a30b9c4e2f91ad34a2f4a76fa3"
+    },
+    "locator": "1. 자기주식 보유현황 주1 및 3. 계획 이행현황 주1",
+    "corroborating_source": {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/kind_20260710_prospectus.html",
+      "url": "https://kind.krx.co.kr/external/2026/07/10/000103/20260710000123/10601.htm",
+      "sha256": "460855b345f17b802ae11bfe209841a7dbe9e26c1bc6eb5f6082aeae263ba199"
+    },
+    "corroborating_locator": "4. 주식의 총수 등 / 나. 자기주식 취득 및 처분 현황 주2",
+    "interpretation": "교환사채 청구 완료 잔여주식 입고/단주 처리 기타취득. 시장 장내 매수로 재분류하지 않음."
+  },
+  "arithmetic_crosschecks": [
+    {
+      "equation": "20,560,375 - 20,560,302 = 73",
+      "opening_reference": "2026-05-07 처분결과보고서의 총 교환대상 주식",
+      "ending_reference": "2026 반기 차입금 주석의 누적 교환주식",
+      "result": 73
+    },
+    {
+      "equation": "8,932,547 - 8,932,474 = 73",
+      "opening_reference": "2025말 KSD 예탁주식",
+      "ending_reference": "2026 반기 교환주식",
+      "result": 73
+    }
+  ],
+  "arithmetic_limit": "수량 정합성의 AI 대조이며 특정일의 취득/결제/현금상환을 증명하지 않음. 전체 원장의 모든 이동을 인증하지 않음.",
+  "source_boundaries": [
+    {
+      "source": "sgx_redemption_notice.html",
+      "role": "04-28 사전 통지, Pay Date 05-28와 ISIN 연결",
+      "not_evidence_of": "사후 실제 지급 완료"
+    },
+    {
+      "source": "half_treasury_attachment.html",
+      "role": "73주 취득 월·이유 확인",
+      "not_evidence_of": "정확한 일자"
+    },
+    {
+      "source": "SEC requests",
+      "role": "직접 HTTP403 응답2개 보존",
+      "not_evidence_of": "해당 문서의 사실 확정. 검색요약을 원문 근거로 채택하지 않음"
+    }
+  ],
+  "searched_scope": [
+    "DART 2026반기 연결차입금/별도차입금 주석",
+    "DART 반기 첨부 자기주식보고서",
+    "KIND 2026-07-10 투자설명서의 위험요소 및 자기주식 현황",
+    "SGX 2026-04-28 조기상환 통지 화면",
+    "이전 보존 KIND 회사별 목록의 2026-05~06 후속 공시 후보",
+    "공식 도메인 웹 검색; 타사/ETF/개인 보유73주 결과 제외"
+  ],
+  "pending": [
+    {
+      "priority": 1,
+      "type": "external_primary_detail",
+      "task": "73주 취득/계좌 입고 정확한 날짜와 05-28 전액 상환의 현금정산/주식교환/행정종결 의미 확인. 회사 또는 지급/교환 대리인·예탁결제원의 일자별 원자료/공식 설명 필요. 외부 문의는 아직 미발송."
+    },
+    {
+      "priority": 2,
+      "type": "ready_independent_reconciliation",
+      "task": "하이닉스2026-04-06·05-20·05-22·06-05 보상의 개별 실제 인도 수량/일자와2021/2022옵션 연결, 02-06 반기 지급일과 원 처분일의 차이 확인."
+    },
+    {
+      "priority": 3,
+      "type": "external_material_wait_user_deferred",
+      "task": "삼성전자 분기배당락4건 공식 자료 확보 대기 유지; 이번 재조회 없음."
+    },
+    {
+      "priority": 4,
+      "type": "independent_ready_work",
+      "task": "40개 입력의 당시 자료 버전·공개시각·사후 자료 검수 노출 기록. 전체 기업행동/거래 상태의 추가 이월 범위와 사람 승인 미완료."
+    }
+  ],
+  "research_exposure": "2026-07-10 투자설명서 및 08-14 반기보고서를 2026-10-17 사후 검수에 사용. 05월 당시 에이전트 입력으로 인증하거나 소급하지 않음.",
+  "sources": [
+    {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/half_consolidated_borrowings.html",
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537406&eleId=38&offset=1269809&length=32168&dtd=dart4.xsd",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:25:07.290221+00:00",
+      "sha256": "dd5bb8c5264fb77154dfe1449b36a03c8460ea038bf616c06e2b8af5f52c4e1f",
+      "evidence_use": "official_content"
+    },
+    {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/half_separate_borrowings.html",
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537406&eleId=75&offset=3230334&length=31990&dtd=dart4.xsd",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:25:07.752390+00:00",
+      "sha256": "1180b9d9ccc83dd5b8a78e43cec1bf7aacf47c554dd3d734858d3dcedb94cb58",
+      "evidence_use": "official_content"
+    },
+    {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/half_treasury_attachment_wrapper.html",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509&dcmNo=11537409",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:25:08.110518+00:00",
+      "sha256": "7e3e5a848737808c0a48c6aed787c6d95f1628a207b5af78684d9b2387f04377",
+      "evidence_use": "official_content"
+    },
+    {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/half_treasury_attachment.html",
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537409&eleId=1&offset=607&length=16302&dtd=dart4.xsd",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:25:35.425724+00:00",
+      "sha256": "5858d420498b55251726d6b3dad9147b58bb44a30b9c4e2f91ad34a2f4a76fa3",
+      "evidence_use": "official_content"
+    },
+    {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/sgx_redemption_notice.html",
+      "url": "https://links.sgx.com/1.0.0/corporate-announcements/876964K1WM7JY5N8",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:25:35.936139+00:00",
+      "sha256": "d4314b89acfd10fee0fb0564ee9cbdb14ba51f0c13ba207a7f84ca7da78c0a32",
+      "evidence_use": "official_content"
+    },
+    {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/kind_20260710_prospectus.html",
+      "url": "https://kind.krx.co.kr/external/2026/07/10/000103/20260710000123/10601.htm",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:25:36.442068+00:00",
+      "sha256": "460855b345f17b802ae11bfe209841a7dbe9e26c1bc6eb5f6082aeae263ba199",
+      "evidence_use": "official_content"
+    },
+    {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/sec_202607_prospectus.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526299963/d32785d424b4.htm",
+      "status": 403,
+      "retrieved_at": "2026-10-17T07:26:29.569699+00:00",
+      "sha256": "2b8e897f020d604e8361e3547dd731487592cd57f9ae0ac619a54e542b4f0055",
+      "evidence_use": "failed_request_not_fact_evidence"
+    },
+    {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/sec_202608_half.html",
+      "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526354777/d147827d6k.htm",
+      "status": 403,
+      "retrieved_at": "2026-10-17T07:26:29.910665+00:00",
+      "sha256": "d5a4f6c6f019b1f75ae7eb0cbf49abd17a539151cddd74bf429078f822b2de2f",
+      "evidence_use": "failed_request_not_fact_evidence"
+    }
+  ],
+  "reused_inputs": [
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_wrapper.html",
+      "sha256": "8dcb60c2ba33d30c6c2a23b4c484fe5021d8c5f352e802ac5106d13f6a05a0ab",
+      "matched_prior_receipt": true
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+      "sha256": "5bcfb04aca6584c4a07d84e1eca0e3c5d6e44040c254489ef771be1e1c027b2a",
+      "matched_prior_receipt": true
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2025_annual_shares_body.html",
+      "sha256": "c10e8d25db0d22a3be9808dde96a69e1b7ce5ce6aecd8a6c4e6b7c38a5aabaab",
+      "matched_prior_receipt": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260428000513_body.html",
+      "sha256": "bdd1aa93830fd108917394b62285e5034254fea23f8fa148692fd10a8eef476c",
+      "matched_prior_receipt": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260507000584_body.html",
+      "sha256": "48517c991e0d8fa1292a0888c592209b75387e37385acc03ed29f4664672d49e",
+      "matched_prior_receipt": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/all_company_searches.json",
+      "sha256": "dd7b712ab837905ca3e4ceae3de7d8e374891990cd4d05cd38b7e0d8bdcfffae",
+      "matched_prior_receipt": true
+    },
+    {
+      "path": "docs/results/corporate_action_effective_audit_20261017.json",
+      "sha256": "59cc1214c39e553110f0de868e9abe3363dfb71f7010f159d3b9ca220c393aad",
+      "matched_prior_receipt": false
+    },
+    {
+      "path": "docs/results/corporate_action_review_20261017.json",
+      "sha256": "b9063a3ed9e2145803919bd31357079472cdc6fe4aeb6934bc8623fc23c388ce",
+      "matched_prior_receipt": true
+    },
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "matched_prior_receipt": true
+    }
+  ],
+  "checks": {
+    "prospectus_reports_completed_redemption_20260528": true,
+    "prospectus_reports_73_received": true,
+    "consolidated_full_conversion": true,
+    "separate_full_conversion": true,
+    "treasury_month_only": true,
+    "cumulative_share_difference": true,
+    "half_year_share_difference": true,
+    "execution_still_disabled": true
+  },
+  "verification_summary": {
+    "successful_raw_response_hashes": 6,
+    "failed_response_hashes": 2,
+    "reused_input_hashes": 9,
+    "reused_matched_prior_receipts": 8,
+    "content_and_arithmetic_checks": 8
+  },
+  "execution_enabled": false,
+  "eligible_packets": 0,
+  "corporate_action_coverage_certified": false,
+  "human_reviews": 0,
+  "independent_ai_reviews": 0,
+  "model_api_calls": 0,
+  "project_experiment_api_cost_usd": 0,
+  "model_response_reuse": 0,
+  "arima_fits": 0,
+  "real_gold_generation_runs": 0,
+  "forecast_scoring_runs": 0,
+  "price_factor_applied": false
+}

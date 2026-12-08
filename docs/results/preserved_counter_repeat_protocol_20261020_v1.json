@@ -1,0 +1,46 @@
+{
+  "policy": "evidence_roles_v20",
+  "scope": "Two fixed-code fresh same-three-case A/B/C diagnostics after saved-response gate",
+  "repetitions": 2,
+  "case_ids": [
+    "MAPS-V2-20251103-000660",
+    "MAPS-V2-20251112-005930",
+    "MAPS-V2-20251121-000660"
+  ],
+  "conditions": [
+    "single_llm",
+    "generic_panel",
+    "specialist_panel"
+  ],
+  "first_plan": {
+    "path": "benchmarks/runs/preserved_counter_plan_20261020_v1/plan.json",
+    "sha256": "3c889daa467e6ed2337df281a0e40d49bc04e9558b5d7757f4b533c74baf9565"
+  },
+  "prior_ledger": {
+    "path": "benchmarks/runs/explicit_effect_live_20261020_v2/summary.json",
+    "sha256": "42905092f2565e40376146600d4b314166f2bddd863d58991b68423aff39d797"
+  },
+  "local_gate": {
+    "path": "docs/results/preserved_counter_replay_20261020_v1.json",
+    "sha256": "7c65b46fce7835176b72bf638f124e3f9bac080c87538492ae5f8cf971242fdc"
+  },
+  "tests": {
+    "path": "tmp/preserved_counter_tests_20261020_v1.txt",
+    "sha256": "3c623590f30931af2477169ddf8839f5606abeb7bd90c4e2d1cd50b0abb749e3"
+  },
+  "unique_tests": 121,
+  "no_code_edits_between_repetitions": true,
+  "preserve_all_attempts": true,
+  "gate": [
+    "Both repetitions 27/27 numeric valid; abstention separate",
+    "Previously normal counter text must stay exact during repair",
+    "Numbers, references, interpretations and effects frozen during repair",
+    "Separate AI review of rationale, priority, roles and counter; expose new defects"
+  ],
+  "limitations": [
+    "Explicit-language guards are bounded, not semantic proof",
+    "Local correction fixtures are AI-authored, not model responses",
+    "Retrospective exposed cases, no untouched holdout; historical vintages unverified; human reviews 0"
+  ],
+  "full40_authorized_this_step": false
+}

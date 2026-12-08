@@ -1,0 +1,158 @@
+{
+  "format": "maps.remaining-document-review-priority-validation.v1",
+  "checked_at_kst": "2026-10-18T02:59:49.588338+09:00",
+  "status": "passed",
+  "scope": "Local evidence inventory, links and unchanged pending state; not human review, full document comparison or model performance test.",
+  "checks": [
+    {
+      "name": "exact_remaining_document_set",
+      "passed": true,
+      "detail": "13 minus the 2 previously supplemented documents; no duplicates"
+    },
+    {
+      "name": "review_order_policy",
+      "passed": true,
+      "detail": "sk_q3 first; count, missing HTML, FOMC, cutoff, id tie order"
+    },
+    {
+      "name": "parent_document_pointers",
+      "passed": true,
+      "detail": "11 parent document pointers resolve"
+    },
+    {
+      "name": "unchanged_source_and_time_fields",
+      "passed": true,
+      "detail": "Raw/extract/summary/publication/conflict/normalization/uses retained from parent"
+    },
+    {
+      "name": "preservation_counts",
+      "passed": true,
+      "detail": "8 origin HTML + 3 web-only documents; 10 raw containers; 12 support files"
+    },
+    {
+      "name": "all_document_raw_hashes",
+      "passed": true,
+      "detail": "11 document references / 10 distinct raw files"
+    },
+    {
+      "name": "html_and_saved_receipts",
+      "passed": true,
+      "detail": "8 HTML body markers/URLs/hashes/bytes and 10 receipt pointers; saved failure records preserved"
+    },
+    {
+      "name": "web_container_url_selectors",
+      "passed": true,
+      "detail": "3 documents in 2 JSON string containers; physical vs decoded line numbers distinguished"
+    },
+    {
+      "name": "past_failure_scope",
+      "passed": true,
+      "detail": "2 historical ReadTimeout records; Q4 guidance has no linked receipt, no invented cause"
+    },
+    {
+      "name": "source_text_anchors",
+      "passed": true,
+      "detail": "63 retained source/extract anchors exist; anchor existence is not semantic approval"
+    },
+    {
+      "name": "summary_pointers_and_hashes",
+      "passed": true,
+      "detail": "11 summary pointers and UTF-8 content hashes; physical line locations checked"
+    },
+    {
+      "name": "source_note_pointers",
+      "passed": true,
+      "detail": "10 source-note pointers resolve to intended document"
+    },
+    {
+      "name": "case_binding_scope",
+      "passed": true,
+      "detail": "68 document-case links over 36 of 40 distinct cases; first/last cutoff checked"
+    },
+    {
+      "name": "input_files_and_previous_hashes",
+      "passed": true,
+      "detail": "31 file hashes/bytes; 27 existing recorded hashes + 4 input snapshots"
+    },
+    {
+      "name": "precision_timezone_and_retrieval_boundary",
+      "passed": true,
+      "detail": "7 full-day KST intervals; 4 full-minute EST/EDT intervals; Oct 8 retrievals after case cutoffs, no historical certification"
+    },
+    {
+      "name": "hynix_date_conflict_scope",
+      "passed": true,
+      "detail": "Article URL 425, date 436, body 275; later date retained; 467 is not used as this article date"
+    },
+    {
+      "name": "samsung_current_metadata_only",
+      "passed": true,
+      "detail": "18-second difference in current HTML metadata; no content-change or first-publication assertion"
+    },
+    {
+      "name": "questions_categories_remain_pending",
+      "passed": true,
+      "detail": "Remaining 88/33 and whole 104/39 pending; no human approval"
+    },
+    {
+      "name": "historical_correction_waits",
+      "passed": true,
+      "detail": "11 qualified inventory gaps; no archive nonexistence claim"
+    },
+    {
+      "name": "normalization_and_execution_stay_blocked",
+      "passed": true,
+      "detail": "No normalized files; whole 40 case gate unchanged"
+    },
+    {
+      "name": "execution_and_exposure_scope",
+      "passed": true,
+      "detail": "E19 records local reading; all recorded external/model/human-review counts zero"
+    },
+    {
+      "name": "recorded_counts_consistent",
+      "passed": true,
+      "detail": "Displayed inventory counts agree with files and bindings"
+    },
+    {
+      "name": "local_artifact_links",
+      "passed": true,
+      "detail": "70 local links in new MD, appended report section and Oct18 README row; file/physical-line existence only",
+      "missing": []
+    },
+    {
+      "name": "utf8_and_text_integrity",
+      "passed": true,
+      "detail": "New MD/JSON and updated daily report/README; no replacement characters, placeholders or trailing whitespace",
+      "errors": []
+    },
+    {
+      "name": "report_handoff_and_pending_labels",
+      "passed": true,
+      "detail": "Latest status/handoff points to remaining 11; human and historical decisions remain pending"
+    },
+    {
+      "name": "git_diff_check",
+      "passed": true,
+      "detail": "Repository git diff --check; new untracked text also checked separately",
+      "exit_code": 0,
+      "output": "warning: in the working copy of 'docs/STATUS.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'reports/README.md', CRLF will be replaced by LF the next time Git touches it"
+    }
+  ],
+  "measurements": {
+    "input_files": 31,
+    "previous_hash_matches": 27,
+    "new_snapshots": 4,
+    "source_anchors": 63,
+    "summary_pointers": 11,
+    "receipt_pointers": 10,
+    "source_note_pointers": 10,
+    "document_case_links": 68,
+    "distinct_cases": 36,
+    "local_links": 70
+  },
+  "passed_checks": 26,
+  "total_checks": 26,
+  "inventory_file_sha256": "fe074048395fc462a8f96f9ae228172925012317ebfd7a8f83680b1bc54d6da2",
+  "validation_note": "The initial text check accidentally tested for valid Markdown backticks after command-template substitution. Corrected the check to the actual placeholder code point; no evidence-file or document-content correction was required."
+}

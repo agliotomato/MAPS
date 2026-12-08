@@ -1,0 +1,4213 @@
+{
+  "format": "maps_common_packet_review_v1",
+  "is_model_input": false,
+  "status": "review_only_not_packet_export",
+  "execution_enabled": false,
+  "eligible_packets": 0,
+  "exported_packets": 0,
+  "protocol_id": "maps_contribution_v2_20261016",
+  "counts": {
+    "cases": 40,
+    "documents": 13,
+    "document_case_links": 85,
+    "planned_role_bindings": 170,
+    "blocking_case_counts": {
+      "model_payload_not_built": 40,
+      "common_packet_not_frozen": 40,
+      "price_availability_unverified": 40,
+      "price_vintage_unverified": 40,
+      "corporate_action_coverage_unapproved": 40,
+      "calendar_availability_or_vintage_unverified": 40,
+      "document_vintage_unverified": 40,
+      "document_content_review_pending": 40,
+      "publication_precision_mapping_pending": 40,
+      "exposure_policy_decision_pending": 40
+    }
+  },
+  "documents": [
+    {
+      "source_id": "samsung_q3",
+      "roles": [
+        "news",
+        "semiconductor"
+      ],
+      "proposed_kind": "news",
+      "shared_origin": "samsung_q3",
+      "parents": [],
+      "publication": {
+        "original_value": "2025-10-30",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2025-10-30T00:00:00+09:00",
+        "end_exclusive": "2025-10-31T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2025-10-30T00:00:00+09:00",
+          "precision": "date"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2025-09-30",
+      "publication_basis": "공식 뉴스룸의 Korea on October 30, 2025 표시. 원문 HTTP 저장 2회 실패 후 공식 페이지 웹 추출본 보존. 시각은 추정하지 않음.",
+      "publication_conflict": null,
+      "source_ref": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/samsung_q3.web.json",
+      "preserved_file_sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+      "preserved_format": "web_tool_extract_not_origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "0c42f1c1093034e4d94f8b87b956cb6c86c2f8b7e5b6591b23a8e687afb3fc6a",
+      "retrieved_at": "2026-10-08T01:32:22+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "sk_q3",
+      "roles": [
+        "news",
+        "semiconductor"
+      ],
+      "proposed_kind": "news",
+      "shared_origin": "sk_q3",
+      "parents": [],
+      "publication": {
+        "original_value": "2025-10-29",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2025-10-29T00:00:00+09:00",
+        "end_exclusive": "2025-10-30T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2025-10-29T00:00:00+09:00",
+          "precision": "date"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2025-09-30",
+      "publication_basis": "본문 Seoul, October 29, 2025와 잠정 실적 기준일을 대조. 현재 페이지의 별도 AI Summary·추천 기사·탐색 메뉴는 추출에서 제외.",
+      "publication_conflict": null,
+      "source_ref": "https://news.skhynix.com/en/sk-hynix-announces-3q25-financial-results/",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/sk_q3.html",
+      "preserved_file_sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132",
+      "preserved_format": "origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "1b82dd091b903e1e08955ac7ce784422702ca91dfea3a30dcdd0226618a31527",
+      "retrieved_at": "2026-10-08T01:30:25.128852+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "fed_oct_statement",
+      "roles": [
+        "economy"
+      ],
+      "proposed_kind": "economy",
+      "shared_origin": "fed_oct_statement",
+      "parents": [],
+      "publication": {
+        "original_value": "2025-10-29T14:00:00-04:00",
+        "original_precision": "minute",
+        "original_timezone": "America/New_York",
+        "start_inclusive": "2025-10-29T14:00:00-04:00",
+        "end_exclusive": "2025-10-29T14:01:00-04:00",
+        "packet_field_candidate": null,
+        "pending": "minute_interval_needs_packet_precision_contract",
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2025-10-29",
+      "publication_basis": "성명의 October 29, 2025 / For release at 2:00 p.m. EDT 표시. 회의 의사록과 구분.",
+      "publication_conflict": null,
+      "source_ref": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/fed_oct_statement.html",
+      "preserved_file_sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+      "preserved_format": "origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "b957f84c3f0cce12d17fa1a373355126a2942064fafa524b8da41eacea412eb2",
+      "retrieved_at": "2026-10-08T01:30:25.129852+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "samsung_fy25",
+      "roles": [
+        "news",
+        "semiconductor"
+      ],
+      "proposed_kind": "news",
+      "shared_origin": "samsung_fy25",
+      "parents": [],
+      "publication": {
+        "original_value": "2026-01-29",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-01-29T00:00:00+09:00",
+        "end_exclusive": "2026-01-30T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-01-29T00:00:00+09:00",
+          "precision": "date"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2025-12-31",
+      "publication_basis": "공식 뉴스룸 Korea on 날짜 표시. 웹 도구 추출 보존 시각을 retrieved_at으로 기록. 공개 시각은 추정하지 않음.",
+      "publication_conflict": null,
+      "source_ref": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+      "preserved_file_sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+      "preserved_format": "web_tool_extract_not_origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "d906b1f97e503de6969d4ad9bfc52438e5e3aba1da4dd1998d8bfef3b27c9fdd",
+      "retrieved_at": "2026-10-08T02:19:08.413500+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "samsung_q1_26",
+      "roles": [
+        "news",
+        "semiconductor"
+      ],
+      "proposed_kind": "news",
+      "shared_origin": "samsung_q1_26",
+      "parents": [],
+      "publication": {
+        "original_value": "2026-04-30",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-04-30T00:00:00+09:00",
+        "end_exclusive": "2026-05-01T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-04-30T00:00:00+09:00",
+          "precision": "date"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2026-03-31",
+      "publication_basis": "공식 HTML NewsArticle 게시 일시와 본문. 필터에는 보수적인 한국 날짜 단위를 적용.",
+      "publication_conflict": null,
+      "source_ref": "https://news.samsung.com/global/samsung-electronics-announces-first-quarter-2026-results",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/samsung_q1_26.raw",
+      "preserved_file_sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad",
+      "preserved_format": "origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "0bfb2c41aa83a9d24ff2f8b420b63f6dfc29fbb6e4104b713dc527f50063c2e8",
+      "retrieved_at": "2026-10-08T02:14:17.101919+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "samsung_q4_guidance",
+      "roles": [
+        "news",
+        "semiconductor"
+      ],
+      "proposed_kind": "news",
+      "shared_origin": "samsung_q4_guidance",
+      "parents": [],
+      "publication": {
+        "original_value": "2026-01-08",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-01-08T00:00:00+09:00",
+        "end_exclusive": "2026-01-09T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-01-08T00:00:00+09:00",
+          "precision": "date"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2025-12-31",
+      "publication_basis": "공식 뉴스룸 Korea on 날짜 표시. 웹 도구 추출 보존 시각을 retrieved_at으로 기록. 공개 시각은 추정하지 않음.",
+      "publication_conflict": null,
+      "source_ref": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-fourth-quarter-2025",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_q4_guidance.web.json",
+      "preserved_file_sha256": "83c666b8e6198364d82c604d32dec06de8759d9c406858e3a5a9240b18c9b0d1",
+      "preserved_format": "web_tool_extract_not_origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "0ee34aa58c1ab4e0e2ef6be98d529f1d3fe1ebeba8979390bb3d4f3ebd2187f6",
+      "retrieved_at": "2026-10-08T02:19:25.140826+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "samsung_q1_guidance",
+      "roles": [
+        "news",
+        "semiconductor"
+      ],
+      "proposed_kind": "news",
+      "shared_origin": "samsung_q1_guidance",
+      "parents": [],
+      "publication": {
+        "original_value": "2026-04-07",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-04-07T00:00:00+09:00",
+        "end_exclusive": "2026-04-08T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-04-07T00:00:00+09:00",
+          "precision": "date"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2026-03-31",
+      "publication_basis": "공식 뉴스룸 Korea on 날짜 표시. 웹 도구 추출 보존 시각을 retrieved_at으로 기록. 공개 시각은 추정하지 않음.",
+      "publication_conflict": null,
+      "source_ref": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-first-quarter-2026",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+      "preserved_file_sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+      "preserved_format": "web_tool_extract_not_origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "b61fb37464db775dec165582f5fff377f9eab66aab502efb42e0b53fcddde79a",
+      "retrieved_at": "2026-10-08T02:19:08.413500+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "sk_fy25",
+      "roles": [
+        "news",
+        "semiconductor"
+      ],
+      "proposed_kind": "news",
+      "shared_origin": "sk_fy25",
+      "parents": [],
+      "publication": {
+        "original_value": "2026-01-28",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-01-28T00:00:00+09:00",
+        "end_exclusive": "2026-01-29T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-01-28T00:00:00+09:00",
+          "precision": "date"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2025-12-31",
+      "publication_basis": "공식 발표 본문의 날짜 확인. 현재 별도 AI Summary·추천 기사·탐색 메뉴를 요약에 사용하지 않음.",
+      "publication_conflict": null,
+      "source_ref": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_fy25.raw",
+      "preserved_file_sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864",
+      "preserved_format": "origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "6d4ba1a7924bb7488b2d9854292eb28a3c8114c8beb9e91f24f26355181485d2",
+      "retrieved_at": "2026-10-08T02:14:37.102996+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "sk_q1_26",
+      "roles": [
+        "news",
+        "semiconductor"
+      ],
+      "proposed_kind": "news",
+      "shared_origin": "sk_q1_26",
+      "parents": [],
+      "publication": {
+        "original_value": "2026-04-23",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-04-23T00:00:00+09:00",
+        "end_exclusive": "2026-04-24T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-04-23T00:00:00+09:00",
+          "precision": "date"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2026-03-31",
+      "publication_basis": "공식 발표 본문의 날짜 확인. 현재 별도 AI Summary·추천 기사·탐색 메뉴를 요약에 사용하지 않음. 목록 4/22와 본문 4/23이 달라 더 늦은 본문 4/23의 하루가 지난 뒤에만 허용. 정확한 최초 공개 시각은 미확인.",
+      "publication_conflict": {
+        "index_date": "2026-04-22",
+        "body_date": "2026-04-23",
+        "resolved_exact_publication_time": false
+      },
+      "source_ref": "https://news.skhynix.com/en/q1-2026-business-results/",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_q1_26.raw",
+      "preserved_file_sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399",
+      "preserved_format": "origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "ae694ef6bf5b144df71786f269558a6bcab9da74e8b7dce15e2f1ab602ca9b8c",
+      "retrieved_at": "2026-10-08T02:14:37.585305+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "fed_dec25",
+      "roles": [
+        "economy"
+      ],
+      "proposed_kind": "economy",
+      "shared_origin": "fed_dec25",
+      "parents": [],
+      "publication": {
+        "original_value": "2025-12-10T14:00:00-05:00",
+        "original_precision": "minute",
+        "original_timezone": "America/New_York",
+        "start_inclusive": "2025-12-10T14:00:00-05:00",
+        "end_exclusive": "2025-12-10T14:01:00-05:00",
+        "packet_field_candidate": null,
+        "pending": "minute_interval_needs_packet_precision_contract",
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2025-12-10",
+      "publication_basis": "성명 본문 날짜 및 2:00 p.m. EST/EDT 표기 확인. 미국 동부 표준시·서머타임 오프셋 구분.",
+      "publication_conflict": null,
+      "source_ref": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_dec25.raw",
+      "preserved_file_sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918",
+      "preserved_format": "origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "487908dfeca231c7ac7b90def65f43b7e2d7f3d6d27dc2c3a51e998fb9c8a2a5",
+      "retrieved_at": "2026-10-08T02:14:37.663594+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "fed_jan26",
+      "roles": [
+        "economy"
+      ],
+      "proposed_kind": "economy",
+      "shared_origin": "fed_jan26",
+      "parents": [],
+      "publication": {
+        "original_value": "2026-01-28T14:00:00-05:00",
+        "original_precision": "minute",
+        "original_timezone": "America/New_York",
+        "start_inclusive": "2026-01-28T14:00:00-05:00",
+        "end_exclusive": "2026-01-28T14:01:00-05:00",
+        "packet_field_candidate": null,
+        "pending": "minute_interval_needs_packet_precision_contract",
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2026-01-28",
+      "publication_basis": "성명 본문 날짜 및 2:00 p.m. EST/EDT 표기 확인. 미국 동부 표준시·서머타임 오프셋 구분.",
+      "publication_conflict": null,
+      "source_ref": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_jan26.raw",
+      "preserved_file_sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f",
+      "preserved_format": "origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "e60cb4c47d540e5f3be10b3dbdfdc773d8c2a88d4ddab9e1672c023937d7b998",
+      "retrieved_at": "2026-10-08T02:14:38.264561+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "fed_mar26",
+      "roles": [
+        "economy"
+      ],
+      "proposed_kind": "economy",
+      "shared_origin": "fed_mar26",
+      "parents": [],
+      "publication": {
+        "original_value": "2026-03-18T14:00:00-04:00",
+        "original_precision": "minute",
+        "original_timezone": "America/New_York",
+        "start_inclusive": "2026-03-18T14:00:00-04:00",
+        "end_exclusive": "2026-03-18T14:01:00-04:00",
+        "packet_field_candidate": null,
+        "pending": "minute_interval_needs_packet_precision_contract",
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2026-03-18",
+      "publication_basis": "성명 본문 날짜 및 2:00 p.m. EST/EDT 표기 확인. 미국 동부 표준시·서머타임 오프셋 구분.",
+      "publication_conflict": null,
+      "source_ref": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_mar26.raw",
+      "preserved_file_sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953",
+      "preserved_format": "origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "08e734dcd2b2eea4b0438351663b4e3b5b7170a03ef00bb3c1bd3b9fcea6e51e",
+      "retrieved_at": "2026-10-08T02:14:38.645052+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    },
+    {
+      "source_id": "fed_apr26",
+      "roles": [
+        "economy"
+      ],
+      "proposed_kind": "economy",
+      "shared_origin": "fed_apr26",
+      "parents": [],
+      "publication": {
+        "original_value": "2026-04-29T14:00:00-04:00",
+        "original_precision": "minute",
+        "original_timezone": "America/New_York",
+        "start_inclusive": "2026-04-29T14:00:00-04:00",
+        "end_exclusive": "2026-04-29T14:01:00-04:00",
+        "packet_field_candidate": null,
+        "pending": "minute_interval_needs_packet_precision_contract",
+        "historical_availability_certified": false
+      },
+      "observation_period_end": "2026-04-29",
+      "publication_basis": "성명 본문 날짜 및 2:00 p.m. EST/EDT 표기 확인. 미국 동부 표준시·서머타임 오프셋 구분.",
+      "publication_conflict": null,
+      "source_ref": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+      "preserved_file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_apr26.raw",
+      "preserved_file_sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05",
+      "preserved_format": "origin_html",
+      "summary_kind": "ai_curated_paraphrase",
+      "summary_sha256": "fb9763929c89028e432fd1c48ef5ba810b97cdaafd65e097b3a6c79d36e6c62d",
+      "retrieved_at": "2026-10-08T02:14:38.737820+00:00",
+      "version_ref": null,
+      "historical_version_verified": false,
+      "human_summary_reviewed": false,
+      "availability_basis": null,
+      "payload": null,
+      "payload_status": "approved_content_not_loaded"
+    }
+  ],
+  "calendars": [
+    {
+      "year": 2024,
+      "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+      "retrieved_at": "2026-10-16T17:05:24.855423+00:00",
+      "available_at": null,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false
+    },
+    {
+      "year": 2025,
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+      "retrieved_at": "2026-10-06T01:11:17.681544+00:00",
+      "available_at": null,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false
+    },
+    {
+      "year": 2026,
+      "file_ref": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json",
+      "retrieved_at": "2026-10-07T07:36:30.221059+00:00",
+      "available_at": null,
+      "contemporary_version_ref": null,
+      "historical_version_verified": false
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "MAPS-V2-20251103-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251103-005930",
+        "company_code": "005930",
+        "as_of": "2025-11-03T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_q3:news",
+          "role": "news",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "samsung_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "fed_oct_statement:economy",
+          "role": "economy",
+          "origin": "fed_oct_statement",
+          "source_ref": "fed_oct_statement"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2024-10-18",
+          "end": "2025-10-31",
+          "observed": 252,
+          "raw_date_close_sha256": "c7212931800a94242d7fa80c5aa32b44d7dab557006809693c439d4814be039e"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251103-000660",
+        "company_code": "000660",
+        "as_of": "2025-11-03T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q3:news",
+          "role": "news",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "sk_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "fed_oct_statement:economy",
+          "role": "economy",
+          "origin": "fed_oct_statement",
+          "source_ref": "fed_oct_statement"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2024-10-18",
+          "end": "2025-10-31",
+          "observed": 252,
+          "raw_date_close_sha256": "ec7e11a0811c525f5705972bd1041ed332a5571bbba997926d387e50feccfdaf"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251112-005930",
+        "company_code": "005930",
+        "as_of": "2025-11-12T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_q3:news",
+          "role": "news",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "samsung_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "fed_oct_statement:economy",
+          "role": "economy",
+          "origin": "fed_oct_statement",
+          "source_ref": "fed_oct_statement"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2024-10-29",
+          "end": "2025-11-11",
+          "observed": 252,
+          "raw_date_close_sha256": "8ba43c43a310e41d69c4948625ce12cb27174f4f803a2e1101dde4eea1320450"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251112-000660",
+        "company_code": "000660",
+        "as_of": "2025-11-12T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q3:news",
+          "role": "news",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "sk_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "fed_oct_statement:economy",
+          "role": "economy",
+          "origin": "fed_oct_statement",
+          "source_ref": "fed_oct_statement"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2024-10-29",
+          "end": "2025-11-11",
+          "observed": 252,
+          "raw_date_close_sha256": "aae8da5d2c59ac677cf7f2975f9eceabb41351988cf2cc1689d7821062eeb046"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251121-005930",
+        "company_code": "005930",
+        "as_of": "2025-11-21T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_q3:news",
+          "role": "news",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "samsung_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "fed_oct_statement:economy",
+          "role": "economy",
+          "origin": "fed_oct_statement",
+          "source_ref": "fed_oct_statement"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2024-11-07",
+          "end": "2025-11-20",
+          "observed": 252,
+          "raw_date_close_sha256": "9fdd42461f4d757837c51cc9a73ce1a2cd1cdf7e94c04e6adb9bdd3563c6d08a"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251121-000660",
+        "company_code": "000660",
+        "as_of": "2025-11-21T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q3:news",
+          "role": "news",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "sk_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "fed_oct_statement:economy",
+          "role": "economy",
+          "origin": "fed_oct_statement",
+          "source_ref": "fed_oct_statement"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2024-11-07",
+          "end": "2025-11-20",
+          "observed": 252,
+          "raw_date_close_sha256": "35b3955597c0502f7e086eba5d45e9355cc00bee2dce9f12923f61d9f005db9f"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20251202-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251202-005930",
+        "company_code": "005930",
+        "as_of": "2025-12-02T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_q3:news",
+          "role": "news",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "samsung_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "fed_oct_statement:economy",
+          "role": "economy",
+          "origin": "fed_oct_statement",
+          "source_ref": "fed_oct_statement"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_oct_statement"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2024-11-18",
+          "end": "2025-12-01",
+          "observed": 252,
+          "raw_date_close_sha256": "da7ee883ce82d977ac3a50d6993b258599a699e5b25a1c66dea7432350402393"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20251202-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251202-000660",
+        "company_code": "000660",
+        "as_of": "2025-12-02T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q3:news",
+          "role": "news",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "sk_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "fed_oct_statement:economy",
+          "role": "economy",
+          "origin": "fed_oct_statement",
+          "source_ref": "fed_oct_statement"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_oct_statement"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2024-11-18",
+          "end": "2025-12-01",
+          "observed": 252,
+          "raw_date_close_sha256": "659738c75b0b41d2822d5999086e30bfa8883863216c40b719b73bcca5494d8b"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20251211-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251211-005930",
+        "company_code": "005930",
+        "as_of": "2025-12-11T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_q3:news",
+          "role": "news",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "samsung_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "fed_dec25:economy",
+          "role": "economy",
+          "origin": "fed_dec25",
+          "source_ref": "fed_dec25"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_dec25"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2024-11-27",
+          "end": "2025-12-10",
+          "observed": 252,
+          "raw_date_close_sha256": "a4cdfa2de3135c2f819c08e658ada0d5f05693a0b378f603b913c7a7535a27a4"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20251211-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251211-000660",
+        "company_code": "000660",
+        "as_of": "2025-12-11T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q3:news",
+          "role": "news",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "sk_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "fed_dec25:economy",
+          "role": "economy",
+          "origin": "fed_dec25",
+          "source_ref": "fed_dec25"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2024-11-27",
+          "end": "2025-12-10",
+          "observed": 252,
+          "raw_date_close_sha256": "2992973d6f0ba88277df1f5a203e2788fa02c785a99ba1089b4579a5ba594042"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20251222-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251222-005930",
+        "company_code": "005930",
+        "as_of": "2025-12-22T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_q3:news",
+          "role": "news",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "samsung_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "fed_dec25:economy",
+          "role": "economy",
+          "origin": "fed_dec25",
+          "source_ref": "fed_dec25"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_dec25"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2024-12-06",
+          "end": "2025-12-19",
+          "observed": 252,
+          "raw_date_close_sha256": "b32283cdd02fc8607657bc679d1fa23e6c994b9b3dc20040ea543a9dfe4188b2"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20251222-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20251222-000660",
+        "company_code": "000660",
+        "as_of": "2025-12-22T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q3:news",
+          "role": "news",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "sk_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "fed_dec25:economy",
+          "role": "economy",
+          "origin": "fed_dec25",
+          "source_ref": "fed_dec25"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2024-12-06",
+          "end": "2025-12-19",
+          "observed": 252,
+          "raw_date_close_sha256": "22a693fbb162be72c7011c745055f55712e773cb058b4533dd3f4b2aa23f15c4"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260105-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260105-005930",
+        "company_code": "005930",
+        "as_of": "2026-01-05T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_q3:news",
+          "role": "news",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "samsung_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "fed_dec25:economy",
+          "role": "economy",
+          "origin": "fed_dec25",
+          "source_ref": "fed_dec25"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "fed_dec25"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2024-12-17",
+          "end": "2026-01-02",
+          "observed": 252,
+          "raw_date_close_sha256": "c62c02f0e93d2452f73eda41278b8b0e8c3b893c63962043fbd2735a41d8b654"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260105-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260105-000660",
+        "company_code": "000660",
+        "as_of": "2026-01-05T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q3:news",
+          "role": "news",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "sk_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "fed_dec25:economy",
+          "role": "economy",
+          "origin": "fed_dec25",
+          "source_ref": "fed_dec25"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2024-12-17",
+          "end": "2026-01-02",
+          "observed": 252,
+          "raw_date_close_sha256": "1c5cedbf369a8aa7a4a92eb0d3bcf9be691af6a584b3bcd8846ab4bc6ea6955c"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260114-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260114-005930",
+        "company_code": "005930",
+        "as_of": "2026-01-14T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_q3:news",
+          "role": "news",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "samsung_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "samsung_q4_guidance:news",
+          "role": "news",
+          "origin": "samsung_q4_guidance",
+          "source_ref": "samsung_q4_guidance"
+        },
+        {
+          "planned_id": "samsung_q4_guidance:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q4_guidance",
+          "source_ref": "samsung_q4_guidance"
+        },
+        {
+          "planned_id": "fed_dec25:economy",
+          "role": "economy",
+          "origin": "fed_dec25",
+          "source_ref": "fed_dec25"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "samsung_q4_guidance",
+        "fed_dec25"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2024-12-27",
+          "end": "2026-01-13",
+          "observed": 252,
+          "raw_date_close_sha256": "4ea6e12c79eef4a12f7a3d9eaf2be3cfb6058eac8113c47056ad3a255514a142"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260114-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260114-000660",
+        "company_code": "000660",
+        "as_of": "2026-01-14T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q3:news",
+          "role": "news",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "sk_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "fed_dec25:economy",
+          "role": "economy",
+          "origin": "fed_dec25",
+          "source_ref": "fed_dec25"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2024-12-27",
+          "end": "2026-01-13",
+          "observed": 252,
+          "raw_date_close_sha256": "6122704a683f996513343b955fb10bc3dcb64ac8ed4b6096eeaa66fe424f2020"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260123-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260123-005930",
+        "company_code": "005930",
+        "as_of": "2026-01-23T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_q3:news",
+          "role": "news",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "samsung_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q3",
+          "source_ref": "samsung_q3"
+        },
+        {
+          "planned_id": "samsung_q4_guidance:news",
+          "role": "news",
+          "origin": "samsung_q4_guidance",
+          "source_ref": "samsung_q4_guidance"
+        },
+        {
+          "planned_id": "samsung_q4_guidance:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q4_guidance",
+          "source_ref": "samsung_q4_guidance"
+        },
+        {
+          "planned_id": "fed_dec25:economy",
+          "role": "economy",
+          "origin": "fed_dec25",
+          "source_ref": "fed_dec25"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_q3",
+        "samsung_q4_guidance",
+        "fed_dec25"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-01-09",
+          "end": "2026-01-22",
+          "observed": 252,
+          "raw_date_close_sha256": "6b4e3c1dc994f872ed4f185e014d253a5ec28080c89405200a48da0dca91150d"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260123-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260123-000660",
+        "company_code": "000660",
+        "as_of": "2026-01-23T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q3:news",
+          "role": "news",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "sk_q3:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q3",
+          "source_ref": "sk_q3"
+        },
+        {
+          "planned_id": "fed_dec25:economy",
+          "role": "economy",
+          "origin": "fed_dec25",
+          "source_ref": "fed_dec25"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q3",
+        "fed_dec25"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-01-09",
+          "end": "2026-01-22",
+          "observed": 252,
+          "raw_date_close_sha256": "ea7573988d84b6fe3eb1195013d3e13ca4f52319a30752b68743b151a3f96003"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260203-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260203-005930",
+        "company_code": "005930",
+        "as_of": "2026-02-03T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_fy25:news",
+          "role": "news",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "fed_jan26:economy",
+          "role": "economy",
+          "origin": "fed_jan26",
+          "source_ref": "fed_jan26"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-01-20",
+          "end": "2026-02-02",
+          "observed": 252,
+          "raw_date_close_sha256": "7bffc47827c33b0e7b832265cca6e67397f9fedabdcf3572649aa8fb1cfea54b"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260203-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260203-000660",
+        "company_code": "000660",
+        "as_of": "2026-02-03T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_fy25:news",
+          "role": "news",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "sk_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "fed_jan26:economy",
+          "role": "economy",
+          "origin": "fed_jan26",
+          "source_ref": "fed_jan26"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-01-20",
+          "end": "2026-02-02",
+          "observed": 252,
+          "raw_date_close_sha256": "28c0b50ebe9655dd8d79fe11e815d86dd3c12246638c48cf3662b3b1e0678e92"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260212-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260212-005930",
+        "company_code": "005930",
+        "as_of": "2026-02-12T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_fy25:news",
+          "role": "news",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "fed_jan26:economy",
+          "role": "economy",
+          "origin": "fed_jan26",
+          "source_ref": "fed_jan26"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-02-04",
+          "end": "2026-02-11",
+          "observed": 252,
+          "raw_date_close_sha256": "2226e643b08166f8d18086f5c9f8d0f3a2ab56a78c10fe9287b386633cb75719"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260212-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260212-000660",
+        "company_code": "000660",
+        "as_of": "2026-02-12T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_fy25:news",
+          "role": "news",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "sk_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "fed_jan26:economy",
+          "role": "economy",
+          "origin": "fed_jan26",
+          "source_ref": "fed_jan26"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-02-04",
+          "end": "2026-02-11",
+          "observed": 252,
+          "raw_date_close_sha256": "ecc17f08f4db918a700a3999cc074d2e2eb5d4e122fd8b3d5d72c62818157c14"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260226-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260226-005930",
+        "company_code": "005930",
+        "as_of": "2026-02-26T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_fy25:news",
+          "role": "news",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "fed_jan26:economy",
+          "role": "economy",
+          "origin": "fed_jan26",
+          "source_ref": "fed_jan26"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-02-13",
+          "end": "2026-02-25",
+          "observed": 252,
+          "raw_date_close_sha256": "c6939a61c03a9f38b9ceabd10b3f60c33132f8abdb022ea5ead926bd2b4d8b71"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260226-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260226-000660",
+        "company_code": "000660",
+        "as_of": "2026-02-26T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_fy25:news",
+          "role": "news",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "sk_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "fed_jan26:economy",
+          "role": "economy",
+          "origin": "fed_jan26",
+          "source_ref": "fed_jan26"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-02-13",
+          "end": "2026-02-25",
+          "observed": 252,
+          "raw_date_close_sha256": "7ea8f7de4f92a57dab344cc4e2bcbac11470077feff88052cbc8153425af0803"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260310-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260310-005930",
+        "company_code": "005930",
+        "as_of": "2026-03-10T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_fy25:news",
+          "role": "news",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "fed_jan26:economy",
+          "role": "economy",
+          "origin": "fed_jan26",
+          "source_ref": "fed_jan26"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_jan26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-02-24",
+          "end": "2026-03-09",
+          "observed": 252,
+          "raw_date_close_sha256": "88e1385a19c9f2202adccab3c8354ad410e411c588b0aeba59cb2b4cab1530c9"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260310-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260310-000660",
+        "company_code": "000660",
+        "as_of": "2026-03-10T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_fy25:news",
+          "role": "news",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "sk_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "fed_jan26:economy",
+          "role": "economy",
+          "origin": "fed_jan26",
+          "source_ref": "fed_jan26"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_jan26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-02-24",
+          "end": "2026-03-09",
+          "observed": 252,
+          "raw_date_close_sha256": "9b1d285a0e3c981dc45f96e91b3a091645fbc379b54d43d706fdbd7da731e585"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260319-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260319-005930",
+        "company_code": "005930",
+        "as_of": "2026-03-19T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_fy25:news",
+          "role": "news",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "fed_mar26:economy",
+          "role": "economy",
+          "origin": "fed_mar26",
+          "source_ref": "fed_mar26"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_mar26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-03-06",
+          "end": "2026-03-18",
+          "observed": 252,
+          "raw_date_close_sha256": "df3825cce620b8a076fe4b6ba7a3a0e9d6c68756dc3aa9c185a42a26d86f6035"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260319-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260319-000660",
+        "company_code": "000660",
+        "as_of": "2026-03-19T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_fy25:news",
+          "role": "news",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "sk_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "fed_mar26:economy",
+          "role": "economy",
+          "origin": "fed_mar26",
+          "source_ref": "fed_mar26"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-03-06",
+          "end": "2026-03-18",
+          "observed": 252,
+          "raw_date_close_sha256": "e69ce12636f44dfed3a6ba338855d36d3f7d12ff40b6cd79efe30de639f8fa74"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260330-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260330-005930",
+        "company_code": "005930",
+        "as_of": "2026-03-30T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_fy25:news",
+          "role": "news",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "fed_mar26:economy",
+          "role": "economy",
+          "origin": "fed_mar26",
+          "source_ref": "fed_mar26"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "fed_mar26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-03-17",
+          "end": "2026-03-27",
+          "observed": 252,
+          "raw_date_close_sha256": "48f0f66e43db79678e03d8de58e8c8dc82a4a11b367930804add9bea9057a64a"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260330-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260330-000660",
+        "company_code": "000660",
+        "as_of": "2026-03-30T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_fy25:news",
+          "role": "news",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "sk_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "fed_mar26:economy",
+          "role": "economy",
+          "origin": "fed_mar26",
+          "source_ref": "fed_mar26"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-03-17",
+          "end": "2026-03-27",
+          "observed": 252,
+          "raw_date_close_sha256": "f572ceca4191ba0eeec9e69ec2e953a79e866a91cf765b27f1c3ea3e7cf7fd59"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260408-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260408-005930",
+        "company_code": "005930",
+        "as_of": "2026-04-08T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_fy25:news",
+          "role": "news",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_q1_guidance:news",
+          "role": "news",
+          "origin": "samsung_q1_guidance",
+          "source_ref": "samsung_q1_guidance"
+        },
+        {
+          "planned_id": "samsung_q1_guidance:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q1_guidance",
+          "source_ref": "samsung_q1_guidance"
+        },
+        {
+          "planned_id": "fed_mar26:economy",
+          "role": "economy",
+          "origin": "fed_mar26",
+          "source_ref": "fed_mar26"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "samsung_q1_guidance",
+        "fed_mar26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-03-26",
+          "end": "2026-04-07",
+          "observed": 252,
+          "raw_date_close_sha256": "aac8dd2801e26a81320b7332fdbeb12b00c4571326c295ef5eb31531ef0d6937"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260408-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260408-000660",
+        "company_code": "000660",
+        "as_of": "2026-04-08T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_fy25:news",
+          "role": "news",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "sk_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "fed_mar26:economy",
+          "role": "economy",
+          "origin": "fed_mar26",
+          "source_ref": "fed_mar26"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-03-26",
+          "end": "2026-04-07",
+          "observed": 252,
+          "raw_date_close_sha256": "c3a7977015b25473275e1cad80e61e25ae89aa6132e60a2eedc0c600a028ca36"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260417-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260417-005930",
+        "company_code": "005930",
+        "as_of": "2026-04-17T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_fy25:news",
+          "role": "news",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_q1_guidance:news",
+          "role": "news",
+          "origin": "samsung_q1_guidance",
+          "source_ref": "samsung_q1_guidance"
+        },
+        {
+          "planned_id": "samsung_q1_guidance:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q1_guidance",
+          "source_ref": "samsung_q1_guidance"
+        },
+        {
+          "planned_id": "fed_mar26:economy",
+          "role": "economy",
+          "origin": "fed_mar26",
+          "source_ref": "fed_mar26"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "samsung_q1_guidance",
+        "fed_mar26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-04-04",
+          "end": "2026-04-16",
+          "observed": 252,
+          "raw_date_close_sha256": "37b73a9a8205f04827fcc724078ab17b7412938fa6f2b40fd1ef16db404d1513"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260417-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260417-000660",
+        "company_code": "000660",
+        "as_of": "2026-04-17T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_fy25:news",
+          "role": "news",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "sk_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_fy25",
+          "source_ref": "sk_fy25"
+        },
+        {
+          "planned_id": "fed_mar26:economy",
+          "role": "economy",
+          "origin": "fed_mar26",
+          "source_ref": "fed_mar26"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_fy25",
+        "fed_mar26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-04-04",
+          "end": "2026-04-16",
+          "observed": 252,
+          "raw_date_close_sha256": "8c0cfd5dfdd9a187f33a48705c99b83d6f130a1f5388ff246e294057bf87914d"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260428-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260428-005930",
+        "company_code": "005930",
+        "as_of": "2026-04-28T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_fy25:news",
+          "role": "news",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_fy25:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_fy25",
+          "source_ref": "samsung_fy25"
+        },
+        {
+          "planned_id": "samsung_q1_guidance:news",
+          "role": "news",
+          "origin": "samsung_q1_guidance",
+          "source_ref": "samsung_q1_guidance"
+        },
+        {
+          "planned_id": "samsung_q1_guidance:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q1_guidance",
+          "source_ref": "samsung_q1_guidance"
+        },
+        {
+          "planned_id": "fed_mar26:economy",
+          "role": "economy",
+          "origin": "fed_mar26",
+          "source_ref": "fed_mar26"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_fy25",
+        "samsung_q1_guidance",
+        "fed_mar26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-04-15",
+          "end": "2026-04-27",
+          "observed": 252,
+          "raw_date_close_sha256": "34a22d8d68cf8e3210edff0d9e1e73aa66af826843cb2826183f5330da840532"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260428-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260428-000660",
+        "company_code": "000660",
+        "as_of": "2026-04-28T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q1_26:news",
+          "role": "news",
+          "origin": "sk_q1_26",
+          "source_ref": "sk_q1_26"
+        },
+        {
+          "planned_id": "sk_q1_26:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q1_26",
+          "source_ref": "sk_q1_26"
+        },
+        {
+          "planned_id": "fed_mar26:economy",
+          "role": "economy",
+          "origin": "fed_mar26",
+          "source_ref": "fed_mar26"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q1_26",
+        "fed_mar26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-04-15",
+          "end": "2026-04-27",
+          "observed": 252,
+          "raw_date_close_sha256": "5858d14253cc244c57c18a80354eba8721582171a5964406ab457c59fe067df8"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260511-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260511-005930",
+        "company_code": "005930",
+        "as_of": "2026-05-11T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_q1_26:news",
+          "role": "news",
+          "origin": "samsung_q1_26",
+          "source_ref": "samsung_q1_26"
+        },
+        {
+          "planned_id": "samsung_q1_26:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q1_26",
+          "source_ref": "samsung_q1_26"
+        },
+        {
+          "planned_id": "fed_apr26:economy",
+          "role": "economy",
+          "origin": "fed_apr26",
+          "source_ref": "fed_apr26"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_q1_26",
+        "fed_apr26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-04-24",
+          "end": "2026-05-08",
+          "observed": 252,
+          "raw_date_close_sha256": "fac81a02177ee03cb8c81842e392adbea640827fac73a4cacce0c316d2055154"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260511-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260511-000660",
+        "company_code": "000660",
+        "as_of": "2026-05-11T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q1_26:news",
+          "role": "news",
+          "origin": "sk_q1_26",
+          "source_ref": "sk_q1_26"
+        },
+        {
+          "planned_id": "sk_q1_26:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q1_26",
+          "source_ref": "sk_q1_26"
+        },
+        {
+          "planned_id": "fed_apr26:economy",
+          "role": "economy",
+          "origin": "fed_apr26",
+          "source_ref": "fed_apr26"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q1_26",
+        "fed_apr26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-04-24",
+          "end": "2026-05-08",
+          "observed": 252,
+          "raw_date_close_sha256": "d43afee6fc8e3ee6a54f8e1e41df12ec455bff544ec862c7d395d2e11d0d8387"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260520-005930",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260520-005930",
+        "company_code": "005930",
+        "as_of": "2026-05-20T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:005930",
+          "role": "market",
+          "origin": "krx:005930",
+          "source_ref": "005930"
+        },
+        {
+          "planned_id": "samsung_q1_26:news",
+          "role": "news",
+          "origin": "samsung_q1_26",
+          "source_ref": "samsung_q1_26"
+        },
+        {
+          "planned_id": "samsung_q1_26:semiconductor",
+          "role": "semiconductor",
+          "origin": "samsung_q1_26",
+          "source_ref": "samsung_q1_26"
+        },
+        {
+          "planned_id": "fed_apr26:economy",
+          "role": "economy",
+          "origin": "fed_apr26",
+          "source_ref": "fed_apr26"
+        }
+      ],
+      "selected_document_ids": [
+        "samsung_q1_26",
+        "fed_apr26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+        "file_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "window": {
+          "start": "2025-05-08",
+          "end": "2026-05-19",
+          "observed": 252,
+          "raw_date_close_sha256": "ced4ad24db90b2d93ff525bf5e37048ea6deb2043dfab0468b8bfd1cf1e594cf"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    },
+    {
+      "case_id": "MAPS-V2-20260520-000660",
+      "identity_mapping": {
+        "id": "MAPS-V2-20260520-000660",
+        "company_code": "000660",
+        "as_of": "2026-05-20T09:00:00+09:00"
+      },
+      "planned_bindings": [
+        {
+          "planned_id": "price:000660",
+          "role": "market",
+          "origin": "krx:000660",
+          "source_ref": "000660"
+        },
+        {
+          "planned_id": "sk_q1_26:news",
+          "role": "news",
+          "origin": "sk_q1_26",
+          "source_ref": "sk_q1_26"
+        },
+        {
+          "planned_id": "sk_q1_26:semiconductor",
+          "role": "semiconductor",
+          "origin": "sk_q1_26",
+          "source_ref": "sk_q1_26"
+        },
+        {
+          "planned_id": "fed_apr26:economy",
+          "role": "economy",
+          "origin": "fed_apr26",
+          "source_ref": "fed_apr26"
+        }
+      ],
+      "selected_document_ids": [
+        "sk_q1_26",
+        "fed_apr26"
+      ],
+      "price_mapping": {
+        "file_ref": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+        "file_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "window": {
+          "start": "2025-05-08",
+          "end": "2026-05-19",
+          "observed": 252,
+          "raw_date_close_sha256": "5724d2612871377a0c08e6c1b534d053f1bd3b727b5083423b636e83587afd77"
+        },
+        "csv_columns": {
+          "trade_date": "일자",
+          "close": "종가",
+          "volume": "거래량"
+        },
+        "available_at": null,
+        "version_ref": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "rows": null,
+        "expected_sessions": null,
+        "adjustment": null,
+        "corporate_action_review": null
+      },
+      "calendar_refs": [
+        "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+        "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json"
+      ],
+      "exposure_event_refs": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "blocking_issues": [
+        "model_payload_not_built",
+        "common_packet_not_frozen",
+        "price_availability_unverified",
+        "price_vintage_unverified",
+        "corporate_action_coverage_unapproved",
+        "calendar_availability_or_vintage_unverified",
+        "document_vintage_unverified",
+        "document_content_review_pending",
+        "publication_precision_mapping_pending",
+        "exposure_policy_decision_pending"
+      ],
+      "packet": null,
+      "packet_sha256": null,
+      "eligible": false
+    }
+  ],
+  "limits": [
+    "Review schema is deliberately rejected by validate_packet; this command has no export/enable flag.",
+    "Approval flags alone cannot build payloads, prove source facts or authorize execution.",
+    "Price/date-close hashes are not whole-packet hashes; source hashes are not historical versions.",
+    "Same earnings origin serves news and semiconductor; do not count the copies as independent evidence.",
+    "Audit findings, later corporate-action reports, target prices/labels and reviewer comments stay outside model payloads.",
+    "No document body, CSV row, calendar session or raw data file is read; only preserved metadata is reused."
+  ],
+  "inputs": [
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0"
+    },
+    {
+      "path": "docs/results/evaluation_input_provenance_20261017.json",
+      "sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1"
+    },
+    {
+      "path": "docs/results/evaluation_input_audit_20261017.json",
+      "sha256": "7b4e1402c1fb68819509dc9c3fb2239e55c1eb28fe594ddc0555f740e4ba432c"
+    }
+  ],
+  "code": [
+    {
+      "path": "scripts/prepare_common_packet_review_20261017.py",
+      "sha256": "c47a47c7240d886b90dc3cfadb97db5583efc73a0c8955520e2d4f8449fdc0ae"
+    },
+    {
+      "path": "evidence_time.py",
+      "sha256": "d4f3238fcca1b03cbebf98d56652799fcfe075672a27ae0a0abcd50898e11c29"
+    },
+    {
+      "path": "benchmarks/contribution.py",
+      "sha256": "b1e63e7e77b4758a36928ca8468b797a383e40d4af98fcfdb5174d156f1e03a3"
+    },
+    {
+      "path": "benchmarks/arima.py",
+      "sha256": "789189f7b1461098b870144103678193251381b55ae65c599da7b7a5ac75b38f"
+    }
+  ]
+}

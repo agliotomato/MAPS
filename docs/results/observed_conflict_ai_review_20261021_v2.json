@@ -1,0 +1,82 @@
+{
+  "scope": "AI read all24 accepted period texts, three rejected patches and the delivered SK volatility reference; no human certification",
+  "source": {
+    "path": "benchmarks/runs/observed_conflict_live_20261021_v2/predictions.json",
+    "sha256": "4d34b694925568719763bdebee78c5fa32943f96655631690cb350845aff6037"
+  },
+  "reviewed_accepted_periods": 24,
+  "numeric": 24,
+  "abstained": 0,
+  "reviewed_failed_periods": 3,
+  "normal_conflict_live_observation": {
+    "case_id": "MAPS-V2-20251103-000660",
+    "condition": "specialist_panel",
+    "horizon": "d1",
+    "field": "opposition_review",
+    "quote": "RSI의 과매수 상태와 MACD의 상승 모멘텀이 상충되며, 조정 위험이 존재한다.",
+    "assessment": "Observed opposing RSI/MACD effects; accepted correctly."
+  },
+  "findings": [
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizons": [
+        "d7",
+        "d30"
+      ],
+      "field": "opposition_review",
+      "quote": "HBM4 출하 지연과 RSI의 과매수 상태가 상충되며, 조정 위험이 존재한다.",
+      "issue": "same_direction_business_risk_and_rsi_labeled_conflicting",
+      "assessment": "Shipment delay and overbought reversal risk both point down. No opposite effects are stated. The focused RSI/MACD guard does not cover this business/RSI pairing; delay is also not established as a current fact."
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizons": [
+        "d1"
+      ],
+      "field": "limitations",
+      "quote": "시장의 변동성과 거래량 비율이 평균 수준에 머물러 있어",
+      "issue": "average_comparison_without_delivered_reference",
+      "assessment": "Only volatility versus prior median is provided: current0.0500705091 vs median0.0300532976, above. No mean-level comparison is given; average wording bypasses existing high/low guard. Volume-average claim not independently certified."
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizons": [
+        "d1"
+      ],
+      "field": "priority_reason",
+      "quote": "실적 발표의 긍정적 영향이 이미 가격에 반영되었을 가능성이 있다.",
+      "issue": "unverified_priced_in_hypothesis_used_to_prioritize",
+      "assessment": "Explicitly hedged as possibility, not a factual assertion. No pricing-in observation is supplied; note as unsupported prioritization assumption, not proven psychology fact."
+    }
+  ],
+  "failed_periods": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizons": [
+        "d7",
+        "d30"
+      ],
+      "classification": "model_repair_did_not_remove_wrong_neutral_RSI_attribution",
+      "quote": "MACD의 하락 모멘텀과 중립 RSI는 상승 추세의 강도를 약화시킬 수 있다.",
+      "assessment": "Explicit neutral RSI directional weakening remains; rejection appropriate."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizons": [
+        "d1"
+      ],
+      "classification": "collective_reference_scope_needs_review",
+      "quote": "RSI는 중립 구간에 있어 방향성을 제공하지 않는다. 이러한 지표들은 단기적으로 상승 추세가 지속될 가능성을 시사하지만",
+      "assessment": "Prior sentence explicitly denies RSI direction; plural anaphora is read as a neutral-RSI assertion by previous_rsi tracking. Ambiguous collective summary, unlike explicit d7/d30 error. Do not globally permit plural clauses or claim certain model error."
+    }
+  ],
+  "human_reviews": 0,
+  "additional_API_calls": 0,
+  "scoring_modified": false,
+  "limit": "Known target saved conflict and four original counters fixed, but wider prose attribution and opposition-review semantics remain incomplete."
+}

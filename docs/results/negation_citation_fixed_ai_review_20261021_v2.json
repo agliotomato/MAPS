@@ -1,0 +1,78 @@
+{
+  "source": {
+    "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v2/predictions.json",
+    "sha256": "e7c0526876216b1edda00becb7f9e5270671f86ca72dc178afb96403d72a1538"
+  },
+  "ai_read_periods": 27,
+  "human_reviews": 0,
+  "notes": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizons": [
+        1,
+        7,
+        30
+      ],
+      "finding": "All 0% numeric, not abstention. Counter says price falls below MA OR MACD crosses upward then 상승 추세가 강화될. First alternative contradicts the common upward outcome. Current zero_outcome detector omits 추세 and misses all3; validator-clean preservation therefore locks a semantically wrong counter."
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizons": [
+        1,
+        7,
+        30
+      ],
+      "finding": "Normal short MACD와 RSI의 상충된 신호 limitation sentence unnecessarily removed in3 periods. Selected overbought RSI vs positive MACD supports conflict. Previous normal first sentence retained."
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizons": [
+        1
+      ],
+      "finding": "Normal short RSI와 MACD의 신호가 상충 limitations sentence unnecessarily replaced. With first-run B1 and second-run A3 this totals5 known normal-text replacement periods."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizons": [
+        1,
+        7,
+        30
+      ],
+      "finding": "MA position reason cites MA20/MA30/MA60 separately from observed_returns. Original citation fault absent. 30day prose still mislabels 20observed intervals/28calendar days as30calendar days."
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizons": [
+        1,
+        7,
+        30
+      ],
+      "finding": "All numerical accepted. Magnitude reason replaced by a neutral-RSI disclaimer, leaving no model explanation of the chosen half-scale. Opposing review only says neutral RSI cannot exclude a reversal, without a directional opposing observation."
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizons": [
+        7,
+        30
+      ],
+      "finding": "Volatility causal statements were removed with disclosure and scale preserved. Remaining magnitude text starts 따라서 but removed reasoning does not supply a replacement justification."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizons": [
+        1,
+        7,
+        30
+      ],
+      "finding": "All numerical accepted with separate positive business assumptions and negative MACD. Consensus beat is explicitly conditional, not observed; lacks an estimate and does not establish predictive merit."
+    }
+  ],
+  "scope": "All27 final/rejected periods and role reasons read. Automatic acceptance does not establish semantic correctness or specialist superiority."
+}

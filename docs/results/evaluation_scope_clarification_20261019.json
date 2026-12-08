@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-10-19T15:41:55.775611+09:00",
+  "kind": "evaluation_scope_clarification_no_experiment",
+  "relationship": "FinBen is the benchmark suite; ACL18 is one stock-movement task within it.",
+  "role_of_acl18": "Auxiliary public price/tweet task comparison, not a test of the domestic DB retrieval system.",
+  "main_question": "Whether specialist reasoning improves forecasts over a generic panel on the same historical domestic evidence.",
+  "existing_protocol": {
+    "path": "benchmarks/contribution_protocol_v2.json",
+    "changed": false,
+    "dates": [
+      "2025-11-03",
+      "2025-11-12",
+      "2025-11-21",
+      "2025-12-02",
+      "2025-12-11",
+      "2025-12-22",
+      "2026-01-05",
+      "2026-01-14",
+      "2026-01-23",
+      "2026-02-03",
+      "2026-02-12",
+      "2026-02-26",
+      "2026-03-10",
+      "2026-03-19",
+      "2026-03-30",
+      "2026-04-08",
+      "2026-04-17",
+      "2026-04-28",
+      "2026-05-11",
+      "2026-05-20"
+    ],
+    "companies": [
+      "005930",
+      "000660"
+    ],
+    "planned_packets": 40,
+    "eligible_packets": 0,
+    "primary_horizon": 7,
+    "secondary_horizons": [
+      1,
+      30
+    ],
+    "planned_llm_calls": 440,
+    "execution_enabled": false
+  },
+  "historical_evaluation": "For each cutoff use only evidence demonstrably available before that cutoff; separate later realized prices for scoring. Collection ending months ago does not prevent this retrospective evaluation.",
+  "actual_blockers": [
+    "Historical company/date model inputs are not built/frozen; metadata mapping is not an executable input.",
+    "Source availability, historical version/content and exposure acceptance remain incomplete.",
+    "The domestic comparison adapter imports analyst_prompt but does not implement the new production news_support_issues/technical_support_issues or support-only wire schema; equivalence and common acceptance rules remain to be reconciled."
+  ],
+  "previous_preparation_status": "review_only_not_packet_export",
+  "recorded_normalized_paths": 93,
+  "currently_existing_recorded_paths": 0,
+  "comparison": {
+    "single": "All common evidence, one model call",
+    "generic": "Four generic analyses on the same partitions used by specialists plus common integration",
+    "specialist": "Four field-specific analyses on those partitions plus common integration",
+    "controls": "Same model snapshot/cutoff/evidence universe/output and acceptance rules; generic vs specialist same call/token allowance. Single vs panel compute difference reported separately."
+  },
+  "next_first_action": "Build the company x cutoff x source-domain coverage table from preserved source mappings and bodies, recording availability and missing material; then materialize eligible historical inputs and reconcile production/adapter rules before freezing or executing a new evaluation.",
+  "limits": [
+    "40 cases are a planned preliminary cohort, not proof of sufficient power or unexposed inputs.",
+    "Already inspected outcomes belong to development diagnostics; audit exposure before claiming held-out evaluation.",
+    "The current candidate dates, protocol gates and cost ledger were not changed or enabled."
+  ],
+  "model_api_calls": 0,
+  "model_cost_usd": 0,
+  "gold_labels_read": false,
+  "new_benchmark_run": false,
+  "evidence_hashes": {
+    "benchmarks/contribution_protocol_v2.json": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+    "benchmarks/contribution.py": "29526b7f1ab66aea6347e59d02e3a58def38d27c65c086f2fb8390b9b8f2aa9b",
+    "independent_reasoning.py": "fa994dbe381252a5cf18a3f8d101a19d2f2bfeaad38b6c41385d0a7ce026bf66",
+    "docs/results/common_packet_preparation_intervals_20261017.json": "a3fa6cfa5926b4dda8a08fdcb01aa3f639a86524e6d02e3da1d2ecb9581e5dfd",
+    "docs/results/packet_source_crosswalk_20261017.json": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45"
+  },
+  "external_sources": [
+    "https://huggingface.co/datasets/TheFinAI/en-sm-acl",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/hash/adb1d9fa8be4576d28703b396b82ba1b-Abstract-Datasets_and_Benchmarks_Track.html"
+  ],
+  "normalization_path_check": "Resolved planned_relative_path under planned_data_root for all recorded assets."
+}

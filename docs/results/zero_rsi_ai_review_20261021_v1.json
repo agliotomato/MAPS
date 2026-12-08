@@ -1,0 +1,122 @@
+{
+  "review_type": "AI reading of all 27 final forecast texts and role reasons; not human or exhaustive semantic certification",
+  "reviewed_workflows": 9,
+  "reviewed_periods": 27,
+  "automatic_accepted": 27,
+  "rejected": 0,
+  "human_reviews": 0,
+  "sources": [
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+      "sha256": "6f6dcfa68399761f4ab74029c34a60f709a00c9587760b2e7e15e146755aee5a"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+      "sha256": "1b6bd25bf0abd4d96c271c6e58b4496b5c0222d53b82f44e6575d4b33b9bfae1"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+      "sha256": "2a9c24eb5a80f50f3951d02c8e437ad3dbe06169246a019663f8bb1a4b5c7a2a"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+      "sha256": "df68cfda46a873c577a07ce118a1fdfb821acfa8dd60f60ef3b51593a9e48965"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+      "sha256": "bc53103d0095e58e24275980545f4811b7795ebf065f7f1f0033d570b15f6966"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+      "sha256": "fe30e2563d79390af6465791255a518e316adcc4d69ba35b2696a009e5ab9bfc"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+      "sha256": "e07f99b5c98f5c795d0db4dcc8c15de7d187b2b0811a18cedde6765cbe1cabb3"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+      "sha256": "26d6e501c6601f9f9851fb941609733ad83fd32b0d1f0d0e5bc526b37c31c282"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+      "sha256": "e17bdc1e0096fedb98aacb51675a719fb64f166fb111fee585bc05d25ab80a96"
+    }
+  ],
+  "target_findings": [
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "bc53103d0095e58e24275980545f4811b7795ebf065f7f1f0033d570b15f6966"
+      },
+      "horizons": [
+        "d7",
+        "d30"
+      ],
+      "finding": "Separate MACD downside explanation and non-directional RSI; prior joint upside-limitation error does not recur. Independent normal MACD limitations preserved."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "6f6dcfa68399761f4ab74029c34a60f709a00c9587760b2e7e15e146755aee5a"
+      },
+      "horizons": [
+        "d7"
+      ],
+      "finding": "Fresh model chooses positive return, not zero. Its counter is valid for that sign. The zero branch is directly proven by saved-response replay, not by this fresh forecast."
+    }
+  ],
+  "remaining_observations": [
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "2a9c24eb5a80f50f3951d02c8e437ad3dbe06169246a019663f8bb1a4b5c7a2a"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "finding": "Code explicitly removed invalid joint-attribution priority/magnitude reasoning without inventing replacement reasons. Numerical acceptance is not complete model justification."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "e17bdc1e0096fedb98aacb51675a719fb64f166fb111fee585bc05d25ab80a96"
+      },
+      "horizons": [
+        "d1"
+      ],
+      "finding": "Opposition review uses future HBM/MACD conditions although the selected opposing role is current earnings. Broad business-subject matching does not prove review of that exact observation."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "e07f99b5c98f5c795d0db4dcc8c15de7d187b2b0811a18cedde6765cbe1cabb3"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "finding": "Selected opposing evidence is current earnings; review mainly repeats future HBM/MACD counter conditions. Exact selected-observation coverage remains outside this bounded fix."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "fe30e2563d79390af6465791255a518e316adcc4d69ba35b2696a009e5ab9bfc"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "finding": "Magnitude assumption combines MACD downside with uncertainty from neutral RSI to select -0.5. Exact separation of sign vs scale justification needs review; not classified as the resolved joint upside-limitation claim."
+    }
+  ],
+  "limits": [
+    "No new predictive superiority claim",
+    "No zero return was observed in this fresh run",
+    "Targeted defect closure is distinct from all-prose certification"
+  ]
+}

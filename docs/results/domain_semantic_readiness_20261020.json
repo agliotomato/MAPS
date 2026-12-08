@@ -1,0 +1,90 @@
+{
+  "scope": "offline replay only; no historical rescoring, model calls or rewritten outputs",
+  "actual_api_calls": 0,
+  "regression": {
+    "passed": 59,
+    "failed": 0,
+    "command": "C:\\Python\\Python312\\python.exe -X utf8 -m unittest tests.test_domain_semantics tests.test_domain_reasoning tests.test_market_reading tests.test_retrospective_execution tests.test_final_response tests.test_independent_reasoning tests.test_technical_grounding"
+  },
+  "original": {
+    "path": "benchmarks/runs/samsung_market_reading_20261020_v1/predictions.json",
+    "sha256": "e5f35e739ca892b603d82038e0aebb3675d445d6230b7a60fd102b8ff211fff4"
+  },
+  "replay": [
+    {
+      "condition": "single_llm",
+      "new_policy_errors": {
+        "1": [
+          "investor_psychology_not_observed_in_market_inputs"
+        ],
+        "7": [
+          "investor_psychology_not_observed_in_market_inputs"
+        ],
+        "30": [
+          "investor_psychology_not_observed_in_market_inputs"
+        ]
+      },
+      "retained_horizons": [],
+      "market_findings": []
+    },
+    {
+      "condition": "generic_panel",
+      "new_policy_errors": {},
+      "retained_horizons": [
+        "1",
+        "7",
+        "30"
+      ],
+      "market_findings": [
+        {
+          "index": 0,
+          "issues": []
+        },
+        {
+          "index": 1,
+          "issues": []
+        },
+        {
+          "index": 2,
+          "issues": [
+            "investor_psychology_not_observed_in_market_inputs"
+          ]
+        }
+      ]
+    },
+    {
+      "condition": "specialist_panel",
+      "new_policy_errors": {
+        "1": [
+          "counter_condition_weakens_opposite_direction; investor_psychology_not_observed_in_market_inputs"
+        ],
+        "7": [
+          "investor_psychology_not_observed_in_market_inputs"
+        ]
+      },
+      "retained_horizons": [
+        "30"
+      ],
+      "market_findings": [
+        {
+          "index": 0,
+          "issues": []
+        },
+        {
+          "index": 1,
+          "issues": []
+        },
+        {
+          "index": 2,
+          "issues": [
+            "investor_psychology_not_observed_in_market_inputs"
+          ]
+        }
+      ]
+    }
+  ],
+  "input_audit": {
+    "path": "benchmarks/runs/samsung_semantic_news_20261020_v1/input_audit.json",
+    "sha256": "bf541db88c3d591110fe4a09dd371cdbf8f6c1fbcb7f01fa25cc95df2f3ce6c0"
+  }
+}

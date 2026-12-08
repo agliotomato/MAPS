@@ -1,0 +1,636 @@
+{
+  "format": "maps_historical_version_audit_v1",
+  "review_date_kst": "2026-10-18",
+  "recorded_at_kst": "2026-10-18T00:19:47.414684+09:00",
+  "case_id": "MAPS-V2-20251103-005930",
+  "cutoff": "2025-11-03T09:00:00+09:00",
+  "is_model_input": false,
+  "execution_enabled": false,
+  "status": "pre_cutoff_identical_pdf_evidence_verified_human_acceptance_pending",
+  "supplements": "docs/results/representative_pdf_review_20261017.json",
+  "historical_evidence_verified": {
+    "pdfs": 2,
+    "denominator": 2,
+    "meaning": "Identical official-origin PDF bytes existed at documented archive captures strictly before cutoff; not continuous revision-history proof or human approval."
+  },
+  "human_approved_documents": 0,
+  "selected_document_count": 2,
+  "eligible_packets": 0,
+  "total_packets": 40,
+  "pdf_comparisons": [
+    {
+      "id": "samsung",
+      "archive_file": "outputs/historical_version_audit_20261018_v1/samsung_wayback_20251030152026.pdf",
+      "archive_url": "https://web.archive.org/web/20251030152026id_/https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_3Q_conference_eng.pdf",
+      "current_official_file": "outputs/representative_pdf_review_20261017_v1/samsung_2025_3q.pdf",
+      "capture_utc": "2025-10-30T15:20:26+00:00",
+      "capture_kst": "2025-10-31T00:20:26+09:00",
+      "strictly_before_cutoff": true,
+      "bytes_identical": true,
+      "sha256": "4f92fd0526f3f6ef5912027ff3eeca93c278eb237354091f0fb9e2615e6f5fde",
+      "cdx_sha1_base32_matches": true,
+      "returned_capture_count": 10,
+      "returned_pre_cutoff_capture_count": 1,
+      "returned_unique_digest_count": 1,
+      "latest_returned_pre_cutoff_capture": "20251030152026",
+      "full_uninterrupted_revision_history_proven": false
+    },
+    {
+      "id": "fomc",
+      "archive_file": "outputs/historical_version_audit_20261018_v1/fomc_wayback_20251029184121.pdf",
+      "archive_url": "https://web.archive.org/web/20251029184121id_/https://www.federalreserve.gov/monetarypolicy/files/monetary20251029a1.pdf",
+      "current_official_file": "outputs/representative_pdf_review_20261017_v1/fomc_20251029.pdf",
+      "capture_utc": "2025-10-29T18:41:21+00:00",
+      "capture_kst": "2025-10-30T03:41:21+09:00",
+      "strictly_before_cutoff": true,
+      "bytes_identical": true,
+      "sha256": "a7ed111aafc91558c58ff47d594b6198bf616c9ffc48b3e61da640ba939a8efe",
+      "cdx_sha1_base32_matches": true,
+      "returned_capture_count": 15,
+      "returned_pre_cutoff_capture_count": 6,
+      "returned_unique_digest_count": 1,
+      "latest_returned_pre_cutoff_capture": "20251031105640",
+      "full_uninterrupted_revision_history_proven": false
+    }
+  ],
+  "html_comparison_ref": "outputs/historical_version_audit_20261018_v1/content_comparison.json",
+  "html_comparison_counts": {
+    "samsung_selected_paragraphs": 5,
+    "samsung_snapshots": 2,
+    "samsung_paragraph_matches": 10,
+    "fomc_snapshots": 2,
+    "fomc_body_matches": 2,
+    "fomc_normalized_body_characters": 1954
+  },
+  "corrections": [
+    {
+      "id": "S-C01",
+      "source": "https://kind.krx.co.kr/external/2025/10/30/000065/20251023000264/99626.htm",
+      "supporting_source": "https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/3644/",
+      "correction_date": "2025-10-30",
+      "original_disclosure_date": "2025-10-14",
+      "scope": "consolidated preliminary earnings disclosure, not evidence of subsequent PDF replacement",
+      "unit": "KRW trillion",
+      "quarterly_revenue_before": "86.00",
+      "quarterly_revenue_after": "86.06",
+      "quarterly_operating_profit_before": "12.10",
+      "quarterly_operating_profit_after": "12.17",
+      "rounded_after_matches_summary": true,
+      "before_cutoff": true
+    },
+    {
+      "id": "S-C02",
+      "source": "https://kind.krx.co.kr/external/2026/01/29/000009/20260116000124/99618.htm",
+      "correction_date": "2026-01-29",
+      "original_disclosure_date": "2025-10-30",
+      "scope": "capital expenditure plan updated to result in a separate disclosure; not the 3Q PDF correction",
+      "before_cutoff": false,
+      "allowed_in_forecast_input": false
+    },
+    {
+      "id": "S-C03",
+      "scope": "direct correction/replacement of 2025_3Q_conference_eng.pdf",
+      "status": "not_found_in_inspected_pages_and_targeted_searches",
+      "complete_absence_certified": false
+    },
+    {
+      "id": "F-C01",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "visible_last_update": "2025-10-29",
+      "status": "no_specific_correction_notice_found_in_inspected_statement_and_targeted_official_domain_searches",
+      "complete_absence_certified": false
+    }
+  ],
+  "archive_investigation": {
+    "availability_api_empty_responses": 4,
+    "empty_does_not_prove_no_captures": true,
+    "cdx_requests": 6,
+    "downloaded_pdf_captures": 2,
+    "downloaded_html_captures": 4,
+    "html_gzip_payloads": 3,
+    "decoded_visible_text_replacement_character_count": 0,
+    "raw_payloads_preserved": true,
+    "fraser_notice_date": "2025-10-30",
+    "fraser_notice_scope": "meeting collection, not verified per-file ingest date",
+    "fraser_direct_fetch_failures": 2,
+    "fraser_independent_pdf_obtained": false,
+    "samsung_3643_page_role": "related current page dated 2025-10-30, not accepted as original 2025-10-14 filing despite candidate filename"
+  },
+  "pending": [
+    "Human content/publication/historical-version decisions for two selected documents: 16 questions and 6 category decisions remain pending.",
+    "Samsung summary caveats: external review pending, intersegment sales, precise HBM4 forward-looking wording.",
+    "Representative 252-session price and calendar publication/revision evidence and KOSPI operation notices.",
+    "Existing corporate-action official-data waits remain; representative Samsung training window includes three of four pending dividend dates.",
+    "Team exposure declarations, adoption of retrospective-comparison protocol, and prospective evaluation design."
+  ],
+  "new_exposure_event": {
+    "id": "E12",
+    "date_kst": "2026-10-18",
+    "first_exposure_at": null,
+    "status": "AI archival-source review; no human approval",
+    "scope": [
+      "current reports and prior audit inputs",
+      "official-origin archived PDFs and HTML, archive indexes and metadata",
+      "Samsung correction tables including post-cutoff January 2026 capex update",
+      "FRASER current notices and official correction searches; unrelated later search results also surfaced"
+    ],
+    "is_unseen_holdout_certification": false,
+    "prior_E01_to_E11_modified": false,
+    "model_payload_loaded": false
+  },
+  "execution": {
+    "direct_network_attempts": 23,
+    "direct_http_200": 21,
+    "direct_failures": 2,
+    "automatic_retries": 0,
+    "web_tool_calls": 10,
+    "web_search_queries": 21,
+    "web_open_items": 11,
+    "web_click_items": 3,
+    "web_find_items": 3,
+    "web_underlying_http_requests": null,
+    "web_service_cost": null,
+    "experimental_model_api_calls": 0,
+    "arima_fits": 0,
+    "new_forecasts": 0,
+    "new_gold_labels": 0,
+    "new_scores": 0,
+    "experimental_api_cost_usd": 0,
+    "experiment_failures": 0,
+    "human_reviews": 0,
+    "independent_ai_reviews": 0,
+    "new_pdf_renders": 0,
+    "previous_visual_review_reused": "10 relevant pages from 2026-10-17; archived PDFs are byte-identical",
+    "production_regression_rerun": false,
+    "external_messages_sent": 0
+  },
+  "input_files": [
+    {
+      "path": "C:/Users/skht0/MAPS/benchmarks/contribution_protocol_v2.json",
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "prior_sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/evaluation_input_provenance_20261017.json",
+      "sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1",
+      "prior_sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/packet_source_crosswalk_20261017.json",
+      "sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45",
+      "prior_sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/document_human_checklist_20261017.json",
+      "sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d",
+      "prior_sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/representative_case_evidence_20261017.json",
+      "sha256": "a43059fde9600ee57e901f1a1f75cc5d7a7b41f3f987290b59f0e7c92fdf3c7c",
+      "prior_sha256": "a43059fde9600ee57e901f1a1f75cc5d7a7b41f3f987290b59f0e7c92fdf3c7c",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/REPRESENTATIVE_CASE_EVIDENCE_20261017.md",
+      "sha256": "3e5e011a632e5bcfd173085a188fad888ba16051286a87e6ba278ac468a6cd1c",
+      "prior_sha256": "3e5e011a632e5bcfd173085a188fad888ba16051286a87e6ba278ac468a6cd1c",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/samsung_q3.web.json",
+      "sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+      "prior_sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e",
+      "prior_sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007",
+      "prior_sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/fed_oct_statement.html",
+      "sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+      "prior_sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+      "unchanged": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0",
+      "prior_sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0",
+      "unchanged": true
+    },
+    {
+      "path": "docs/results/representative_pdf_review_20261017.json",
+      "sha256": "ea40f57c1ed66212b4e0849ed7777997b1d44b04b9240a05af6e7ce9fe482ab7",
+      "prior_sha256": null,
+      "snapshot_kind": "current_input_snapshot"
+    },
+    {
+      "path": "docs/REPRESENTATIVE_PDF_REVIEW_20261017.md",
+      "sha256": "a10434759f34ed7f1615aa58ea3ee04226da918d81b5f9f574b7e64fa907fba8",
+      "prior_sha256": null,
+      "snapshot_kind": "current_input_snapshot"
+    },
+    {
+      "path": "reports/graduation/DAILY_UPDATE_20261017.md",
+      "sha256": "2099f97c032f497b64c8c6f97882f9aa1e7e3ee2a57e5630335ab3207bb783d5",
+      "prior_sha256": null,
+      "snapshot_kind": "current_input_snapshot"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/samsung_2025_3q.pdf",
+      "sha256": "4f92fd0526f3f6ef5912027ff3eeca93c278eb237354091f0fb9e2615e6f5fde",
+      "prior_sha256": null,
+      "snapshot_kind": "current_input_snapshot"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/fomc_20251029.pdf",
+      "sha256": "a7ed111aafc91558c58ff47d594b6198bf616c9ffc48b3e61da640ba939a8efe",
+      "prior_sha256": null,
+      "snapshot_kind": "current_input_snapshot"
+    }
+  ],
+  "new_evidence_files": [
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/archive_availability_receipts.json",
+      "bytes": 4901,
+      "sha256": "3e7a4dab10c2da160ea1bb3fcec61807ec2f2eb912c63bdbdd26c9a2383f026f"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/archived_html_receipts.json",
+      "bytes": 10176,
+      "sha256": "043bfa90ed0aed9e8e10e1ad5bd9740169c5e19663326059ff5e2c07534da8f1"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "bytes": 6778,
+      "sha256": "5d0f9505465763adec72787f098e4435864ffdf8d57d168ed2695e71515a566f"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/content_comparison.json",
+      "bytes": 7354,
+      "sha256": "4eabc06298fba1b22d161ab2621ada32baab32ecdb73ab9ae7a0c468bafae1a9"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/expanded_cdx_receipts.json",
+      "bytes": 15471,
+      "sha256": "a50375c333c17a5d02f80f4c1904226b801ceabcbd7ff2240529bb993eb3b864"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fed_statement_current.html",
+      "bytes": 82538,
+      "sha256": "b31739ab060ebf87ce7d666182280f91f81d86ea4191bbda40c79b987ae6ac10"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_cdx.json",
+      "bytes": 216,
+      "sha256": "dab93e94960e418773c2d895069c14a6211df21d3ae321b13eb8a1eb446751bd"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.decoded.html",
+      "bytes": 80972,
+      "sha256": "7ef3c15e83bb46099e3117bb555c9f2f39721d36e04b114d974b7270498c473e"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.html",
+      "bytes": 12536,
+      "sha256": "b5d24026eeb52486aa067c9dc0aa641ec8ebf3838790261d8b8b29bf559147c1"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "bytes": 11168,
+      "sha256": "a3f7c926834466c1fff80e91b529f9364405c964897371b3ba996807af7641dd"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.decoded.html",
+      "bytes": 80642,
+      "sha256": "1425a827c101819f0b8bdcb6d57a41da4f62dc8467237819aab1d20685f0cc66"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.html",
+      "bytes": 12504,
+      "sha256": "08f98fe29f441e2b84066585e9fb46d48d34df135c3b411a7315d7dcadc85ec3"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "bytes": 11168,
+      "sha256": "a3f7c926834466c1fff80e91b529f9364405c964897371b3ba996807af7641dd"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_pre_cutoff.json",
+      "bytes": 2049,
+      "sha256": "b936b87e7150a5fd978af05a457145b3de9c9f4989e27ff8c3a7c1bc902f615f"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_wayback_available.json",
+      "bytes": 145,
+      "sha256": "4138351933517330a9a243da550c863a65600eed448a7381b0b24c6b6ea741d2"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_pdf_all_captures.json",
+      "bytes": 2400,
+      "sha256": "92d49af8af7d5296511b5231687271af276131381cd5151c5fbd5c309a7bc325"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_pdf_wayback_available.json",
+      "bytes": 142,
+      "sha256": "a6b2f97258dc4948b9ae7d631d27b2815f0cc02b577593ef1a88e7bd9b6a9d44"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_wayback_20251029184121.pdf",
+      "bytes": 172946,
+      "sha256": "a7ed111aafc91558c58ff47d594b6198bf616c9ffc48b3e61da640ba939a8efe"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/html_decoding_manifest.json",
+      "bytes": 2286,
+      "sha256": "976243226de16245f3aec99c4edbdb52041d25ebb0a0c9698b38eb3c0a94040a"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/input_snapshot.json",
+      "bytes": 4579,
+      "sha256": "57e74269b115b95aeff024ff7407058d8a246222568bc1b5d8aecb0d06b40d1f"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/official_and_cdx_receipts.json",
+      "bytes": 5334,
+      "sha256": "dc3cfc31e2baead0d88d416ded2d774f5e66709b472474bb30e64503fe4f8e70"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_20251014_initial_candidate.html",
+      "bytes": 411297,
+      "sha256": "3124eec03efcf1079dba0236c5224b96afa1c296c705fe2f734cd80fc62e880a"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_20251014_initial_candidate.visible.txt",
+      "bytes": 11930,
+      "sha256": "af759c06da91cd217a82c3129058fb19df6482513849ba7b9b25c673feacb473"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_20251030_correction.html",
+      "bytes": 426256,
+      "sha256": "0c5d86af9f21be80d96353ad3ff8f11aed946f946eb9d4386cbfa8067da635e4"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_20260129_capex_correction.html",
+      "bytes": 15546,
+      "sha256": "5a244e14fd2b51ef4a6a6ad82e3bf8e78b1923b3824d9f4114e61379ad7aac35"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_cdx.json",
+      "bytes": 236,
+      "sha256": "30c00b0e55f1328913b884352ecd8b21ff9fd84d3d2980423675a56bdc2fe907"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_kind_20251030_correction.html",
+      "bytes": 29165,
+      "sha256": "05ff107a9db3becf5a43989f57c555ecb593f1103b07567c16af964e5706a7b4"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.decoded.html",
+      "bytes": 149912,
+      "sha256": "cb5f03fbb6a3aaa54dd7605a285538a7fc6e314c994fd15a094dca75d2fc3b36"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.html",
+      "bytes": 149912,
+      "sha256": "cb5f03fbb6a3aaa54dd7605a285538a7fc6e314c994fd15a094dca75d2fc3b36"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "bytes": 9131,
+      "sha256": "eca7b4d155121f670ebd7bf2f133ecffe372fe6b1e135de9cfda812845340586"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.decoded.html",
+      "bytes": 149541,
+      "sha256": "671f3888142f02890dcbff5d99158ccc59e09d5bee499de8329776fb13f3d76a"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.html",
+      "bytes": 32845,
+      "sha256": "d68575eee00c2251a4f912a3dea83555fbfa54e7a938fb1c9b454fec1d01de98"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "bytes": 9131,
+      "sha256": "eca7b4d155121f670ebd7bf2f133ecffe372fe6b1e135de9cfda812845340586"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_pre_cutoff.json",
+      "bytes": 1536,
+      "sha256": "a76f655dab3d7341bd18116f2254daf99b899e15676fc5614fd49444fab313d7"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_wayback_available.json",
+      "bytes": 156,
+      "sha256": "d2919b20a7db834d6d8579092898e7cc073d7f0dc525cc28daca4b6690b476c8"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_pdf_all_captures.json",
+      "bytes": 1820,
+      "sha256": "315227f5a4ef3125e544f5e4ded6ea733398f766c06559b7b93bf37973dab5b5"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_pdf_wayback_available.json",
+      "bytes": 162,
+      "sha256": "0a40269c5521b934c8f1ae0eeeb4732258db201625ffabba6ae467120b9ce962"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_wayback_20251030152026.pdf",
+      "bytes": 2413000,
+      "sha256": "4f92fd0526f3f6ef5912027ff3eeca93c278eb237354091f0fb9e2615e6f5fde"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/web_research_log.json",
+      "bytes": 170029,
+      "sha256": "aa207965095b72aab68dacddbbcd651d29f1438c5932b0920b95f1d874cd9952"
+    }
+  ],
+  "network_receipts": [
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archive_availability_receipts.json",
+      "requested_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fimages.samsung.com%2Fis%2Fcontent%2Fsamsung%2Fassets%2Fglobal%2Fir%2Fdocs%2F2025_3Q_conference_eng.pdf&timestamp=20251102235959",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archive_availability_receipts.json",
+      "requested_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.federalreserve.gov%2Fmonetarypolicy%2Ffiles%2Fmonetary20251029a1.pdf&timestamp=20251102235959",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archive_availability_receipts.json",
+      "requested_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fnews.samsung.com%2Fglobal%2Fsamsung-electronics-announces-third-quarter-2025-results&timestamp=20251102235959",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archive_availability_receipts.json",
+      "requested_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.federalreserve.gov%2Fnewsevents%2Fpressreleases%2Fmonetary20251029a.htm&timestamp=20251102235959",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archived_html_receipts.json",
+      "requested_url": "https://web.archive.org/web/20251030014038id_/https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archived_html_receipts.json",
+      "requested_url": "https://web.archive.org/web/20251101092021id_/https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archived_html_receipts.json",
+      "requested_url": "https://web.archive.org/web/20251029182359id_/https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archived_html_receipts.json",
+      "requested_url": "https://web.archive.org/web/20251101134143id_/https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "requested_url": "https://web.archive.org/web/20251030152026id_/https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_3Q_conference_eng.pdf",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "requested_url": "https://web.archive.org/web/20251029184121id_/https://www.federalreserve.gov/monetarypolicy/files/monetary20251029a1.pdf",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "requested_url": "https://kind.krx.co.kr/external/2025/10/30/000065/20251023000264/99626.htm",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "requested_url": "https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/3643/",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/expanded_cdx_receipts.json",
+      "requested_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fimages.samsung.com%2Fis%2Fcontent%2Fsamsung%2Fassets%2Fglobal%2Fir%2Fdocs%2F2025_3Q_conference_eng.pdf&output=json&filter=statuscode%3A200&from=20251001&to=20261017151349&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/expanded_cdx_receipts.json",
+      "requested_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.federalreserve.gov%2Fmonetarypolicy%2Ffiles%2Fmonetary20251029a1.pdf&output=json&filter=statuscode%3A200&from=20251001&to=20261017151349&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/expanded_cdx_receipts.json",
+      "requested_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fnews.samsung.com%2Fglobal%2Fsamsung-electronics-announces-third-quarter-2025-results&output=json&filter=statuscode%3A200&from=20251001&to=20251102235959&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/expanded_cdx_receipts.json",
+      "requested_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.federalreserve.gov%2Fnewsevents%2Fpressreleases%2Fmonetary20251029a.htm&output=json&filter=statuscode%3A200&from=20251001&to=20251102235959&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/official_and_cdx_receipts.json",
+      "requested_url": "https://fraser.stlouisfed.org/news",
+      "http_status": null,
+      "error": "RemoteDisconnected: Remote end closed connection without response",
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/official_and_cdx_receipts.json",
+      "requested_url": "https://fraser.stlouisfed.org/title/federal-open-market-committee-meeting-minutes-transcripts-documents-677/meeting-october-28-29-2025-707800",
+      "http_status": null,
+      "error": "TimeoutError: The read operation timed out",
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/official_and_cdx_receipts.json",
+      "requested_url": "https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/3644/",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/official_and_cdx_receipts.json",
+      "requested_url": "https://kind.krx.co.kr/external/2026/01/29/000009/20260116000124/99618.htm",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/official_and_cdx_receipts.json",
+      "requested_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/official_and_cdx_receipts.json",
+      "requested_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fimages.samsung.com%2Fis%2Fcontent%2Fsamsung%2Fassets%2Fglobal%2Fir%2Fdocs%2F2025_3Q_conference_eng.pdf&output=json&filter=statuscode%3A200&to=20251102235959&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest&collapse=digest",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    },
+    {
+      "receipt_file": "outputs/historical_version_audit_20261018_v1/official_and_cdx_receipts.json",
+      "requested_url": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.federalreserve.gov%2Fmonetarypolicy%2Ffiles%2Fmonetary20251029a1.pdf&output=json&filter=statuscode%3A200&to=20251102235959&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest&collapse=digest",
+      "http_status": 200,
+      "error": null,
+      "attempts": 1
+    }
+  ],
+  "validation": {
+    "pre_existing_input_hashes_matched": 11,
+    "input_snapshots_total": 16,
+    "new_evidence_files_hashed": 39,
+    "pdf_byte_equality_checks": 2,
+    "sha1_base32_index_matches": 6,
+    "strict_capture_boundary_checks": 6,
+    "samsung_paragraph_matches": 10,
+    "fomc_body_matches": 2,
+    "final_validation_ref": "docs/results/historical_version_validation_20261018.json"
+  }
+}

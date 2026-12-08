@@ -1,0 +1,104 @@
+{
+  "review_type": "AI reading of deduplicated final explanations, roles, and rejected repair texts; not human or exhaustive semantic certification",
+  "reviewed_workflows": 9,
+  "reviewed_periods": 27,
+  "automatic_accepted_periods": 22,
+  "rejected_periods": 5,
+  "human_reviews": 0,
+  "target_findings": [
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "ff9713a0e349118c47d4c8b31793ed00010ddeff6d03dd219dafc7593a440329"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "status": "resolved_in_this_actual_run",
+      "finding": "RSI is stated separately as nondirectional; price/MA support and MACD opposition have explicit subjects. All three numeric outputs accepted."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "2f071a35d1c88d231ea909f3513b0428fdf14f0cdfa172138a43112f253da05a"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "status": "review_meaning_correct",
+      "finding": "MACD downward momentum is explicitly reviewed against positive forecasts. d1 nevertheless rejected for fabricated volatility increase."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "d2be04265f4615ab90e01a3c2547f9444f60b7e69425568d1da16bfbb9f7fa97"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "status": "review_meaning_correct",
+      "finding": "Overbought RSI adjustment risk is opposing positive forecasts; no delay/RSI same-direction conflict claim."
+    }
+  ],
+  "remaining_failures": [
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+        "sha256": "2541565fde5360711671b552698c6114e2893b7dce615e490b8e76e9b4491297"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "field": "opposition_review",
+      "quote": "RSI가 중립 구간에 있어 방향성을 제시하지 않으며, 이는 하락 전망에 대한 반대 근거로 작용할 수 있습니다.",
+      "finding": "Explicit logical error, not normal-language false positive. A nondirectional RSI is again assigned opposition."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "ca19aa552a91832f7e167cc64d638417667c80ffb02c3185763cb3230ceb2aeb"
+      },
+      "horizons": [
+        "d1"
+      ],
+      "field": "limitations",
+      "quote": "단기적인 주가 변동성도 높아",
+      "finding": "No comparison reference in this assertion; the counter condition was repaired successfully, volatility wording was not."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "2f071a35d1c88d231ea909f3513b0428fdf14f0cdfa172138a43112f253da05a"
+      },
+      "horizons": [
+        "d1"
+      ],
+      "field": "magnitude_assumption",
+      "quote": "단기 변동성 증가와 상충된 기술적 신호를 고려하여",
+      "finding": "Unobserved volatility increase retained; repaired counter itself is consistent."
+    }
+  ],
+  "accepted_but_incomplete_review": [
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "6e910f0b14e0f07c924c8812a26762ef6584fcb19ecd24badcef82fab8099a30"
+      },
+      "horizons": [
+        "d1"
+      ],
+      "field": "opposition_review",
+      "quote": "RSI가 중립 구간에 있어 방향성을 제공하지 않으며, MACD와 시그널선의 관계가 하락 모멘텀을 시사한다.",
+      "finding": "Forecast is negative and selected 1-day positive return is opposing. Review only repeats nondirectional RSI and supportive downward MACD, omitting selected positive-price opposition. New guard covers exclusively future conditional support, not this present-tense omission."
+    }
+  ],
+  "limitation": "Bounded checks and AI diagnosis. Old target phrases not reproduced is not proof all future paraphrases are handled. Magnitude calibration and future predictive validity not evaluated here."
+}

@@ -1,0 +1,28 @@
+{
+  "basis": "KST request reservation date; eventual usage cost allocated to the same request date",
+  "prior_20261020": {
+    "actual_calls": 1729,
+    "known_usage_cost_usd": "50.6362525"
+  },
+  "new_calls_by_date": {
+    "2026-10-20": {
+      "actual_calls": 57,
+      "known_usage_cost_usd": "1.6952500"
+    },
+    "2026-10-21": {
+      "actual_calls": 25,
+      "known_usage_cost_usd": "0.6492875"
+    }
+  },
+  "cumulative_day_by_date": {
+    "2026-10-20": {
+      "actual_calls": 1786,
+      "known_usage_cost_usd": "52.3315025"
+    },
+    "2026-10-21": {
+      "actual_calls": 25,
+      "known_usage_cost_usd": "0.6492875"
+    }
+  },
+  "note": "The historical repeat summarizer day_* fields aggregate its diagnostic chain under October 20; use this timestamp-based artifact for daily reporting."
+}

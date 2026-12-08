@@ -1,0 +1,116 @@
+{
+  "scope": "AI reading of 27 schema-accepted periods including 3 abstentions; not human or source-fact certification",
+  "source": {
+    "path": "benchmarks/runs/explicit_effect_live_20261020_v1/predictions.json",
+    "sha256": "c9b2270534c376c775d9266206ab5acd2a353ebd483d3afa17ff9fb0c84ffc84"
+  },
+  "reviewed_periods": 27,
+  "numeric_periods": 24,
+  "abstentions": 3,
+  "flagged_periods": 11,
+  "findings": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d1",
+      "field": "priority_reason",
+      "quote": "이동평균선 위의 주가 위치와 중립 RSI가 상승 추세 지속을 지지하는 반면, MACD의 하락 모멘텀이 반대 요인으로 작용한다. 상승 추세 지속 가능성을 더 우선시했다.",
+      "issue": "중립 RSI를 상승 지지에 포함한다. 구조 필드는 non_directional/context_only이므로 본문과 모순이다.",
+      "expected_return_pct": 1.0595
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d7",
+      "field": "priority_reason",
+      "quote": "이동평균선 위의 주가 위치와 중립 RSI가 상승 추세 지속을 지지하는 반면, MACD의 하락 모멘텀이 반대 요인으로 작용한다. 상승 추세 지속 가능성을 더 우선시했다.",
+      "issue": "중립 RSI를 상승 지지에 포함한다. 구조 필드는 non_directional/context_only이므로 본문과 모순이다.",
+      "expected_return_pct": 4.7784
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d30",
+      "field": "priority_reason",
+      "quote": "이동평균선 위의 주가 위치와 중립 RSI가 상승 추세 지속을 지지하는 반면, MACD의 하락 모멘텀이 반대 요인으로 작용한다. 상승 추세 지속 가능성을 더 우선시했다.",
+      "issue": "중립 RSI를 상승 지지에 포함한다. 구조 필드는 non_directional/context_only이므로 본문과 모순이다.",
+      "expected_return_pct": 14.6838
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "single_llm",
+      "horizon": "d1",
+      "field": "opposition_review",
+      "quote": "RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않으며, 이는 하락 추세에 대한 반대 근거로 작용할 수 있다.",
+      "issue": "중립 RSI의 방향 신호 부재를 하락 전망의 반대 근거라고 해석한다. 비방향성은 반대 효과가 아니다.",
+      "expected_return_pct": -1.6815
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "single_llm",
+      "horizon": "d7",
+      "field": "opposition_review",
+      "quote": "RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않으며, 이는 하락 추세에 대한 반대 근거로 작용할 수 있다.",
+      "issue": "중립 RSI의 방향 신호 부재를 하락 전망의 반대 근거라고 해석한다. 비방향성은 반대 효과가 아니다.",
+      "expected_return_pct": -3.8647
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "single_llm",
+      "horizon": "d30",
+      "field": "opposition_review",
+      "quote": "RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않으며, 이는 하락 추세에 대한 반대 근거로 작용할 수 있다.",
+      "issue": "중립 RSI의 방향 신호 부재를 하락 전망의 반대 근거라고 해석한다. 비방향성은 반대 효과가 아니다.",
+      "expected_return_pct": -9.5258
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "d1",
+      "field": "priority_reason",
+      "quote": "MACD와 RSI 지표가 상승 모멘텀을 지지하고 있으나, 과매수 상태로 인한 조정 위험을 함께 고려하였다.",
+      "issue": "RSI와 MACD가 함께 상승 모멘텀을 지지한다고 쓴다. 선택된 과매수 RSI 영향은 down/opposing이다.",
+      "expected_return_pct": 1.6057
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "d7",
+      "field": "priority_reason",
+      "quote": "MACD와 RSI 지표가 상승 모멘텀을 지지하고 있으나, 과매수 상태로 인한 조정 위험을 함께 고려하였다.",
+      "issue": "RSI와 MACD가 함께 상승 모멘텀을 지지한다고 쓴다. 선택된 과매수 RSI 영향은 down/opposing이다.",
+      "expected_return_pct": 7.6657
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "d30",
+      "field": "priority_reason",
+      "quote": "MACD와 RSI 지표가 상승 모멘텀을 지지하고 있으나, 과매수 상태로 인한 조정 위험을 함께 고려하였다.",
+      "issue": "RSI와 MACD가 함께 상승 모멘텀을 지지한다고 쓴다. 선택된 과매수 RSI 영향은 down/opposing이다.",
+      "expected_return_pct": 28.2851
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "d7",
+      "field": "counter_condition",
+      "quote": "HBM3E 판매와 서버 SSD 수요가 감소하거나, MACD가 시그널선을 상향 돌파한다면, 상승 모멘텀이 강화될 수 있다.",
+      "issue": "사업 악재와 MACD 상향 돌파를 OR로 묶어 상승 강화라고 한다. 악재 절은 음수 전망을 반박하지 않는다.",
+      "expected_return_pct": -2.3892
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "d30",
+      "field": "counter_condition",
+      "quote": "HBM4 샘플 공급이 지연되거나, MACD가 시그널선을 상향 돌파한다면, 상승 모멘텀이 강화될 수 있다.",
+      "issue": "사업 악재와 MACD 상향 돌파를 OR로 묶어 상승 강화라고 한다. 악재 절은 음수 전망을 반박하지 않는다.",
+      "expected_return_pct": -4.8946
+    }
+  ],
+  "human_reviews": 0,
+  "extra_api_calls": 0,
+  "scoring_changed": false,
+  "limit": "Only definite role/prose/counter contradictions listed; unflagged text is not certified."
+}

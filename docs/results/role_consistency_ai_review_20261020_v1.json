@@ -1,0 +1,88 @@
+{
+  "scope": "AI read of final rationale, priority_reason, counter_condition and evidence_roles of all 51 accepted periods; 3 rejected Samsung periods inspected separately. No source-fact verification or human review.",
+  "automatic_valid_periods": 51,
+  "clear_flagged_periods": 8,
+  "findings": [
+    {
+      "run": 1,
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizon": "d7",
+      "issue": "rationale_groups_overbought_RSI_as_uptrend_support_against_its_opposing_role",
+      "quote": "SK하이닉스의 주가는 최근 상승세를 보이고 있으며, MACD와 RSI 지표가 이를 지지하고 있다. 7일 후에도 상승 추세가 지속될 가능성이 있다.",
+      "status": "Residual free-prose issue, outside the midrange-RSI repair"
+    },
+    {
+      "run": 1,
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizon": "d30",
+      "issue": "rationale_groups_overbought_RSI_as_uptrend_support_against_its_opposing_role",
+      "quote": "SK하이닉스의 주가는 최근 상승세를 보이고 있으며, MACD와 RSI 지표가 이를 지지하고 있다. 30일 후에도 상승 추세가 지속될 가능성이 있다.",
+      "status": "Residual free-prose issue, outside the midrange-RSI repair"
+    },
+    {
+      "run": 1,
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d1",
+      "issue": "positive_business_effect_labeled_supporting_negative_forecast",
+      "expected_return_pct": -1.6815,
+      "quote": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 긍정적으로 나타났습니다.",
+      "status": "Observed in preserved v16 responses; v17 bounded explicit-effect guard added"
+    },
+    {
+      "run": 1,
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d7",
+      "issue": "positive_business_effect_labeled_supporting_negative_forecast",
+      "expected_return_pct": -3.8647,
+      "quote": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 긍정적으로 나타났습니다.",
+      "status": "Observed in preserved v16 responses; v17 bounded explicit-effect guard added"
+    },
+    {
+      "run": 1,
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d30",
+      "issue": "positive_business_effect_labeled_supporting_negative_forecast",
+      "expected_return_pct": -9.5258,
+      "quote": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 긍정적으로 나타났습니다.",
+      "status": "Observed in preserved v16 responses; v17 bounded explicit-effect guard added"
+    },
+    {
+      "run": 2,
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d1",
+      "issue": "positive_business_effect_labeled_supporting_negative_forecast",
+      "expected_return_pct": -1.6815,
+      "quote": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 긍정적으로 나타났습니다.",
+      "status": "Observed in preserved v16 responses; v17 bounded explicit-effect guard added"
+    },
+    {
+      "run": 2,
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d7",
+      "issue": "positive_business_effect_labeled_supporting_negative_forecast",
+      "expected_return_pct": -3.8647,
+      "quote": "AI 서버용 제품 수요 증가와 메모리 가격 상승이 지속될 경우 긍정적인 영향을 미칠 수 있습니다.",
+      "status": "Observed in preserved v16 responses; v17 bounded explicit-effect guard added"
+    },
+    {
+      "run": 2,
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d30",
+      "issue": "positive_business_effect_labeled_supporting_negative_forecast",
+      "expected_return_pct": -9.5258,
+      "quote": "AI 서버용 제품 수요 증가와 메모리 가격 상승이 지속될 경우 긍정적인 영향을 미칠 수 있습니다.",
+      "status": "Observed in preserved v16 responses; v17 bounded explicit-effect guard added"
+    }
+  ],
+  "failed_periods": 3,
+  "human_reviews": 0,
+  "automatic_scores_changed": false
+}

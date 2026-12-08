@@ -1,0 +1,75 @@
+{
+  "scope": "AI read all 26 accepted period texts and one rejected patch; additional inspection of initial counters and Samsung delivered return-window quote; no human/source-fact certification",
+  "source": {
+    "path": "benchmarks/runs/semantic_scope_live_20261020_v2/predictions.json",
+    "sha256": "7e893c08d70e206fabeedebb1192e38ee33a529125ca39d17873703e22234b5e"
+  },
+  "reviewed_accepted_periods": 26,
+  "numeric": 26,
+  "abstained": 0,
+  "reviewed_failed_periods": 1,
+  "known_target_contradictions_found_in_accepted": 0,
+  "findings": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "d30",
+      "field": "rationale / priority_reason / evidence_roles.reason",
+      "issue": "observed_interval_mislabeled_as_calendar_days",
+      "quote": "최근 30일 동안 주가는 12.991% 상승",
+      "delivered_quote": "20구간 (2025-10-14 → 2025-11-11) 12.991%",
+      "assessment": "20 delivered observation intervals span 28 calendar days, not 30. Existing prose gap remains; raw result not rescored."
+    }
+  ],
+  "failed_periods": [
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "d1",
+      "final_rejection": "rsi_and_macd_joint_directional_attribution",
+      "classification": "validator_false_positive_on_correct_repair",
+      "field": "magnitude_assumption",
+      "quote": "단기적으로는 RSI의 과매수 상태와 MACD의 상승 모멘텀이 상충하므로, 상승 가능성을 제한적으로 보았다.",
+      "assessment": "Delivered RSI 83.33 supports reversal-risk down; positive MACD supports up. Explicit conflict is coherent, not a joint up/down attribution. Broad joint predicate rule rejects it. Counter error was repaired; d7/d30 survived."
+    }
+  ],
+  "unverified_counter_rewrites": [
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "single_llm",
+      "horizons": [
+        "d1",
+        "d7"
+      ],
+      "original": "주가가 20일 이동평균을 상회하거나 MACD가 시그널을 상회하는 경우, 하락 압력이 약화될 수 있다.",
+      "assessment": "Coherent bullish invalidation of negative forecast; MA event grammar recognizes above/up words but omits 상회, while MACD recognizes it. Two normal counters replaced by code options."
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizons": [
+        "d30"
+      ],
+      "original": "HBM4 출하가 예상보다 빠르게 진행되거나, MACD가 시그널을 상향 돌파하면 하락 추세가 약화될 수 있다.",
+      "assessment": "Plausible explicit positive business scenario against negative forecast; early shipment effect outside bounded grammar, so not frozen and replaced."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizons": [
+        "d30"
+      ],
+      "original": "HBM4 양산이 지연되거나 실패할 경우, 상승 전망이 약화될 수 있다.",
+      "assessment": "Plausible negative business scenario against positive forecast; mass-production delay/failure outside bounded grammar, so not frozen and replaced."
+    }
+  ],
+  "unverified_means_not_proven_wrong": true,
+  "contract_focus_notes": [
+    "Samsung A d1 opposition_review names downward MACD as opposing an upward trend although final forecast is negative; factually coherent but review focus is not the opposing role of the selected forecast.",
+    "SK Nov21 A d1/d7 mention above MA30/MA60 in rationale but opposition_review only addresses neutral RSI; selected-role arithmetic consistency alone is not complete consideration of available opposition."
+  ],
+  "human_reviews": 0,
+  "additional_API_calls": 0,
+  "scoring_modified": false,
+  "limit": "No detected target contradiction in accepted text is bounded AI observation. A new RSI false positive and four normal/plausible initial counters rewritten as unverified prevent a blanket normal-preservation claim."
+}

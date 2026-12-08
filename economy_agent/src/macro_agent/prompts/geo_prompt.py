@@ -20,6 +20,7 @@ geo_prompt.py
 
 from __future__ import annotations
 
+import retrieval_time as rt
 import logging
 
 from langchain_core.language_models import BaseChatModel
@@ -282,7 +283,7 @@ def build_geo_chain_input(
     from datetime import date
 
     return {
-        "current_date":   current_date or date.today().isoformat(),
+        "current_date":   current_date or rt.now().date().isoformat(),
         "focus_regions":  focus_regions,
         "news_context":   news_context[:5000],    # 뉴스 5K
         "report_context": report_context[:3000],  # KCIF 리포트 3K (높은 신뢰도)

@@ -1,0 +1,820 @@
+{
+  "format": "maps_holiday_rule_carryover_audit_v1",
+  "review_date_kst": "2026-10-18",
+  "recorded_at_kst": "2026-10-18T00:53:39.069158+09:00",
+  "case_id": "MAPS-V2-20251103-005930",
+  "cutoff": "2025-11-03T09:00:00+09:00",
+  "calendar_audit_range": {
+    "start": "2024-10-18",
+    "end": "2025-12-03"
+  },
+  "training_window": {
+    "code": "005930",
+    "analysis_date": "2025-11-03",
+    "start": "2024-10-18",
+    "end": "2025-10-31",
+    "expected": 252,
+    "observed": 252,
+    "missing_dates": [],
+    "legacy_valid_rows": 59,
+    "legacy_missing_rows": 193,
+    "raw_date_close_sha256": "c7212931800a94242d7fa80c5aa32b44d7dab557006809693c439d4814be039e",
+    "historical_eligible": false
+  },
+  "reused_target_schedule": [
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-04",
+      "scheduled_target": "2025-11-04",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-10",
+      "scheduled_target": "2025-11-10",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-12-03",
+      "scheduled_target": "2025-12-03",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    }
+  ],
+  "status": "15_date_and_applicable_rule_links_verified_historical_payload_and_human_approval_pending",
+  "is_model_input": false,
+  "execution_enabled": false,
+  "eligible_packets": 0,
+  "total_packets": 40,
+  "representative_eligible": false,
+  "representative_normalized_approved": 0,
+  "representative_normalized_total": 4,
+  "human_approved_documents": 0,
+  "total_documents": 13,
+  "new_unique_holiday_links": 15,
+  "prior_direct_notice_holiday_links": 4,
+  "total_holiday_basis_links": 19,
+  "total_holiday_dates_in_scope": 19,
+  "annual_announcement_archive_verified": 1,
+  "annual_announcement_years": 2,
+  "annual_attachment_archive_same_bytes_verified": 0,
+  "annual_attachments": 2,
+  "historical_krx_calendar_payload_verified": 0,
+  "historical_krx_calendar_years": 2,
+  "source_records_ref": "outputs/holiday_rule_carryover_audit_20261018_v1/source_records.json",
+  "date_crosswalk_ref": "outputs/holiday_rule_carryover_audit_20261018_v1/holiday_date_rule_crosswalk.json",
+  "rule_comparison_ref": "outputs/holiday_rule_carryover_audit_20261018_v1/rule_version_comparison.json",
+  "archive_2024_html": {
+    "url": "https://web.archive.org/web/20230705115043id_/https://www.kasi.re.kr/kor/publication/post/newsMaterial/29633",
+    "final_url": "https://web.archive.org/web/20230705115043id_/https://www.kasi.re.kr/kor/publication/post/newsMaterial/29633",
+    "status": 200,
+    "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi2024_archive_20230705.html",
+    "sha256": "c35e031f47873f8019ae8199b76e8fca2ac1f6459c8fd662f9582d5e560fa875",
+    "sha1_base32": "NATO2TFFWWOWCORIEJC2ZFMBPJQYS4X4",
+    "cdx_digest": "NATO2TFFWWOWCORIEJC2ZFMBPJQYS4X4",
+    "capture_utc": "2023-07-05T11:50:43Z",
+    "retrieved_at_utc": "2026-10-17T15:49:31.704956+00:00"
+  },
+  "archive_2025_and_attachments": "Specified exact/wildcard CDX queries returned empty lists; not proof of universal absence",
+  "limitations": [
+    "Current official historical rule text and historical same-byte archive are distinct",
+    "HWP extracted table text, no human/visual signoff",
+    "2025 attachment name final revision2: exact changes/date/current bytes at cutoff unverified",
+    "Gazette viewer metadata linked but docData bodies all zeros; no gazette PDF content claimed",
+    "Preliminary calendarData page excluded as final source",
+    "No approval of halt/resume, corporate-action completeness or 252price vintage"
+  ],
+  "pending_independent": [
+    "Prepare reviewer supplement linking15dates and source IDs without changing approval fields",
+    "Inspect official screen12003 definition, market scope and publication/correction routes",
+    "Investigate2025 KASA original attachment/version history and gazette re-publication; do not repeat already empty CDX or zero-body request without new route"
+  ],
+  "pending_external_or_human": [
+    "Human decision on newly linked calendar/rules",
+    "Cutoff-before bytes for2025annual attachment and historical KRX annual payload",
+    "252price first dissemination and correction archives",
+    "Document13 human reviews, trading status and corporate action approvals",
+    "Samsung4exdividend; SKHynix73fractionalshares, remaining deliveries,2/6payout explanation",
+    "Team exposure declarations and retrospective comparison protocol"
+  ],
+  "new_exposure_event": {
+    "id": "E14",
+    "record_date": "2026-10-18",
+    "exact_first_exposure_time": null,
+    "category": "holiday_publication_rule_version_and_preperiod_carryover_audit",
+    "case_ids": [
+      "MAPS-V2-20251103-005930"
+    ],
+    "scope": "Read historical and current2026government/KRX rule texts and amendment lists,2024/2025annual announcements/attachments, archive HTML and search snippets incl2026/2027. Review evidence only; no model payload loading or rawCSV parsing. Historical research does not restore unseen evaluation status.",
+    "raw_csv_content_parsed": false,
+    "model_payload_loaded": false,
+    "old_ledgers_modified": false
+  },
+  "execution": {
+    "direct_requests": 50,
+    "http200": 46,
+    "http405": 3,
+    "timeout": 1,
+    "known_unusable_http200_bodies": 3,
+    "known_unusable_http200_details": [
+      "government error body1",
+      "gazette all-zero response2"
+    ],
+    "automatic_retries": 0,
+    "method_corrections": "GET405 routes corrected to observed POST methods; included in50",
+    "web_tool_calls": 7,
+    "web_operations": {
+      "search_queries": 16,
+      "opens": 8,
+      "finds": 2,
+      "clicks": 2
+    },
+    "dependency_setup": "olefile0.47 installed into temporary directory for HWP reading; pip network subrequests unmeasured and excluded from50 evidence requests",
+    "raw_price_parses": 0,
+    "arima_fits": 0,
+    "model_experiment_calls": 0,
+    "new_predictions": 0,
+    "new_labels": 0,
+    "new_scores": 0,
+    "additional_project_experiment_api_cost_usd": 0,
+    "web_service_cost_measured": false,
+    "experiment_failures": 0,
+    "experiment_failure_reason": "not run",
+    "human_reviews": 0,
+    "independent_ai_reviews": 0,
+    "external_messages": 0,
+    "reused": "Prior252window completeness, planned1/7/30targets,4directclosure notices and6operatingnotices; no numerical re-run"
+  },
+  "input_files": [
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "bytes": 24439,
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0"
+    },
+    {
+      "path": "docs/results/evaluation_input_provenance_20261017.json",
+      "bytes": 157027,
+      "sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1"
+    },
+    {
+      "path": "docs/results/packet_source_crosswalk_20261017.json",
+      "bytes": 423089,
+      "sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45"
+    },
+    {
+      "path": "docs/results/document_human_checklist_20261017.json",
+      "bytes": 143042,
+      "sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d"
+    },
+    {
+      "path": "docs/results/representative_case_evidence_20261017.json",
+      "bytes": 19646,
+      "sha256": "a43059fde9600ee57e901f1a1f75cc5d7a7b41f3f987290b59f0e7c92fdf3c7c"
+    },
+    {
+      "path": "docs/results/evaluation_input_audit_20261017.json",
+      "bytes": 64735,
+      "sha256": "7b4e1402c1fb68819509dc9c3fb2239e55c1eb28fe594ddc0555f740e4ba432c"
+    },
+    {
+      "path": "docs/results/historical_version_audit_20261018.json",
+      "bytes": 30118,
+      "sha256": "53d3f130a0c39fcd0c4989808dbb2dc5aa7a97d532f2ad946ba98a9b869f583b"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+      "bytes": 66821,
+      "sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_price_receipts.json",
+      "bytes": 1479,
+      "sha256": "b4159859a6f2a628f10fb4537df7ff019b6735085f19446de0af462bd458e560"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+      "bytes": 2351,
+      "sha256": "dd343d48ba84b7bd6f2491b5aa8f954165097556681813d8ea614d25022a9eef"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+      "bytes": 2496,
+      "sha256": "4bd6612a53cf6aa864e6d9951b67bf8079f2845399d862bd5e8c48e7582de17d"
+    },
+    {
+      "path": "docs/results/representative_price_calendar_audit_20261018.json",
+      "bytes": 24316,
+      "sha256": "5c2028a69704287e30d2d61bace4eae8129ca4f27468e1db6381b0528590ff27"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_event_crosswalk.json",
+      "bytes": 8602,
+      "sha256": "271f194cf0f1054ee993fc580b783d75732dfd260c59f1868b91dd178f0c4f42"
+    },
+    {
+      "path": "docs/REPRESENTATIVE_PRICE_CALENDAR_AUDIT_20261018.md",
+      "bytes": 15166,
+      "sha256": "3828ed1c1b9a0bc44431087e82ca198b822e4e425bdfeaf11b668e4350806c65"
+    }
+  ],
+  "network_receipts": [
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/announcement_archive_receipts.json",
+      "bytes": 682,
+      "sha256": "df58ffbd6ad5f40080f0c67b2ee342a84c30ccd959544e66a48d47cf0482f1f7"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/announcement_expanded_cdx_receipts.json",
+      "bytes": 1509,
+      "sha256": "160d332e32f09a5b8baa81934ff5678c1ca16fc92c9db64afbb5b910b11b15c8"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette_js_receipts.json",
+      "bytes": 346,
+      "sha256": "db44eff3da9a903a5cb290d2fe45268befd7d8c127048adb37b23c3197d3bd25"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette_pdf_receipts.json",
+      "bytes": 1491,
+      "sha256": "0c4695df7210670172567c89ffaa3c381c6cfcffad31522e9e3e987cfc9e62e7"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_attachment_post_receipts.json",
+      "bytes": 1331,
+      "sha256": "3b768cb5299123c57d5954d7e61752b5224a4ca348198899a023feff3bd28317"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_attachment_receipts.json",
+      "bytes": 1831,
+      "sha256": "5ad01a94842c4b22fcc78050db7ba7bc52c3eb43651b50e7bca9b00fde981f60"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_bbs_receipts.json",
+      "bytes": 325,
+      "sha256": "0610ae566206b7e4be2e91b611816c6e3fa310183a52335cac46cc248437236c"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_branch_receipts.json",
+      "bytes": 1226,
+      "sha256": "de553414acb2f884e75cf7cee68b431232929863eb78f008d5b2ca1d6325623f"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_history_receipts.json",
+      "bytes": 2311,
+      "sha256": "a0736da6b4c7a889b86d00e7f80a8c457053b1c133e0ae561e8959a4ebcd27aa"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_view_receipts.json",
+      "bytes": 1811,
+      "sha256": "b9d105f7f8deefb3930b8e9f4f75df1f6f796f9f83041b6ec10569345dc4d255"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_tree_receipts.json",
+      "bytes": 1326,
+      "sha256": "ef1fa59523e212f94a31e29292e094ce52cb0eea2bf768df7e4b58f11cbbd61d"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/law_almanac_archive_receipts.json",
+      "bytes": 19276,
+      "sha256": "06e145c695059d7ea62cb91909502aa98058e7897c646c59ac03c1f820b2c47b"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/official_detail_receipts.json",
+      "bytes": 2256,
+      "sha256": "6d2c4cb427176f3e6e877345140af9d331b688f8bcb1cb74cea89fbd24aa3d3a"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/official_receipts.json",
+      "bytes": 3448,
+      "sha256": "61499226e6e3e43dc900a3e37f4dd12de23843119568d3e0793d6fd66195d2aa"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/portal_gazette_receipts.json",
+      "bytes": 10028,
+      "sha256": "aae040b77e073425b2dc0e323d3fe9fafbc88de68889b147026a70ed9edb1a1d"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/public_portal_post_receipts.json",
+      "bytes": 3203,
+      "sha256": "d6aa66202037e209ec4bf0aca1a87e9ce36d54ab7db8e8a6493088e5b9e2469e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/rule_gazette_detail_receipts.json",
+      "bytes": 5307,
+      "sha256": "2a6af6020c164d92905a8f2aad0d5544dccef655dbd47e09ce57e2d2b92f02a6"
+    }
+  ],
+  "validation_ref": "docs/results/holiday_rule_carryover_validation_20261018.json",
+  "new_evidence_files": [
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/almanac2024.html",
+      "bytes": 63992,
+      "sha256": "537a2a3597fd3002052a404a7c3f781eeea7e9888726e428eab0c21b3f0f7535"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/almanac2024.txt",
+      "bytes": 4326,
+      "sha256": "9886a75fca8b9191651126abdd2c896796c4f903ac292192d8bea652f130e600"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/almanac2025.html",
+      "bytes": 64029,
+      "sha256": "95e878992d2a17351f6e3f42bc7e265e5a8627d2ef52f59abfffeeca11aac023"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/almanac2025.txt",
+      "bytes": 4324,
+      "sha256": "bc0cac295050b6adf8171a38d8d8e1844d8f2d639ade8b7441dc5ccde62084c9"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/announcement2024_cdx.json",
+      "bytes": 474,
+      "sha256": "b5f91e4921d3b935d8756b64e7a2548d59c2b73801961d7660be2cf6165393af"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/announcement2025_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/announcement_archive_receipts.json",
+      "bytes": 682,
+      "sha256": "df58ffbd6ad5f40080f0c67b2ee342a84c30ccd959544e66a48d47cf0482f1f7"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/announcement_expanded_cdx_receipts.json",
+      "bytes": 1509,
+      "sha256": "160d332e32f09a5b8baa81934ff5678c1ca16fc92c9db64afbb5b910b11b15c8"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette2024_docdata_zero_response.bin",
+      "bytes": 228887,
+      "sha256": "ade7a5675e05bda9f22ab4d7d032b6b57af737fba0042e39c3dda154412c6aeb"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette2024_inner.html",
+      "bytes": 26052,
+      "sha256": "15db2ec6ff5db51520b174a04cc5aee7de061e30cc2e8b718f76987b46c51e5c"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette2024_inner.txt",
+      "bytes": 827,
+      "sha256": "a74cfbabc0e4bd688ad3a2053980f083d129f3af32bbe7ff03bedabb824df64d"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette2024_viewer.html",
+      "bytes": 26544,
+      "sha256": "4b6e98bf3fe0c3786a2c02e780afe3b777c64e76a2e545f02520e700a47c4267"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette2024_viewer.txt",
+      "bytes": 118,
+      "sha256": "2e94c61bb09d5c929d45dbdc71d6ce8c298ce3dbea958f832c14e2014d5b02de"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette2025_docdata_zero_response.bin",
+      "bytes": 162018,
+      "sha256": "b8e15e9a98b457beec4368ca465f45c0cf3166c37ac0fbf8b6a000366f046a1e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette2025_inner.html",
+      "bytes": 26037,
+      "sha256": "5d706a3c77175c29afac92682526ab8a36118a7feee999f6510b169411fb9c73"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette2025_inner.txt",
+      "bytes": 827,
+      "sha256": "a74cfbabc0e4bd688ad3a2053980f083d129f3af32bbe7ff03bedabb824df64d"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette2025_viewer.html",
+      "bytes": 26505,
+      "sha256": "c9047de7ab95a94d25205602a548895319fa815ea35224c44846dbcead2d0616"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette2025_viewer.txt",
+      "bytes": 118,
+      "sha256": "2e94c61bb09d5c929d45dbdc71d6ce8c298ce3dbea958f832c14e2014d5b02de"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette_js_receipts.json",
+      "bytes": 346,
+      "sha256": "db44eff3da9a903a5cb290d2fe45268befd7d8c127048adb37b23c3197d3bd25"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette_pdf_receipts.json",
+      "bytes": 1491,
+      "sha256": "0c4695df7210670172567c89ffaa3c381c6cfcffad31522e9e3e987cfc9e62e7"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette_service_js.js",
+      "bytes": 22064,
+      "sha256": "bf0c472e824132af2fb90ab2d654aec6e306442a25a99ca1c89b6a69c00d9959"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gazette_yex_service.js",
+      "bytes": 2278373,
+      "sha256": "b9b8277a6494628ae5f1d305b1b761cc91be0dcdcc4ba232832c65b746315d8e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_holiday_amendments.html",
+      "bytes": 65332,
+      "sha256": "a96ab18d9477ec80831c568db7aca50e44ac9efdd8920f3e3627999cb22b237c"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_holiday_amendments.txt",
+      "bytes": 17448,
+      "sha256": "73624f84a3143d4cf3c15acadef83a3e2db7398b8acb3e0dc9c62e9292ad8b41"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_holiday_rule_20230504.html",
+      "bytes": 145111,
+      "sha256": "ee5907379efc149d386b1446940a4cf60a6980ba9ae5eb2c587079fe38fe23d4"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_holiday_rule_20230504.txt",
+      "bytes": 3611,
+      "sha256": "7fb630731d0edfc18ea934e9fa278be2dbc1e53b4e52e9fffde422d92f461f69"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_holiday_rule_body.html",
+      "bytes": 454,
+      "sha256": "2954ba9341bff477923ae2073c15b07cd0d241a2d63fae3957e0d0ea5a521ded"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_holiday_rule_body.txt",
+      "bytes": 5,
+      "sha256": "54a0e8c17ebb21a11f8a25b8042786ef7efe52441e6cc87e92c67e0c4c0c6e78"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_post.html",
+      "bytes": 21883,
+      "sha256": "28c06708162ac28146fdb60bc6c2a3fac14f053a51f1d9edda82c4df86bf6f5e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_post.txt",
+      "bytes": 3944,
+      "sha256": "7a74ac8f3bf86cb886c0eb1d9203d7f9368d3297ecd71d99af2534768fd93fc4"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_print.html",
+      "bytes": 7346,
+      "sha256": "84f8a34e94b0628e501507b9a5fa4dd2943cfeb6d87061204ccc519d2e07d1ba"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_print.txt",
+      "bytes": 229,
+      "sha256": "838629d1b8a14dd19e721d2eb1895a79c9ed2eeac754a9729438fb7d6b7b3b89"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/government_2024_announcement.html",
+      "bytes": 160180,
+      "sha256": "810f0206a6e69926d883a0e8e0573ef8ec7c0d65bf32e7684fc75a0f2503edbd"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/government_2024_announcement.txt",
+      "bytes": 13576,
+      "sha256": "3b69aa04f93ee3f56b05249bf5daa5136820ecfd54ab56c24701a797527d1988"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/holiday_article2.html",
+      "bytes": 70155,
+      "sha256": "acabac18f0ef4599e8d05ef560056478beeece68e94903dbd69c0bc2bf37c325"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/holiday_article2.txt",
+      "bytes": 1870,
+      "sha256": "8e966d4cc6e960b9e8e43f1517f655aa855528e9413a9603d6535e4b06691bf7"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/holiday_article3.html",
+      "bytes": 70155,
+      "sha256": "f225e8c1f364720d44fb73e9a6010e2d76e7727f29fc9809fbb789e9bb3297ce"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/holiday_article3.txt",
+      "bytes": 1870,
+      "sha256": "8e966d4cc6e960b9e8e43f1517f655aa855528e9413a9603d6535e4b06691bf7"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/holiday_date_rule_crosswalk.json",
+      "bytes": 17954,
+      "sha256": "b7ea1e849f89df1dd33a7bb53e1c30c4cea0a9e6b7a37fecfdc5e47c3806c5d7"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/hwp_text_extraction.json",
+      "bytes": 725,
+      "sha256": "ed23fedaa4b10d417821082889001d884885d04e67a776c02e23233a2a6ad201"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi2024_archive_20230705.html",
+      "bytes": 56486,
+      "sha256": "c35e031f47873f8019ae8199b76e8fca2ac1f6459c8fd662f9582d5e560fa875"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi2024_archive_20230705.txt",
+      "bytes": 7180,
+      "sha256": "784bafadf1be659e48aef2b02ad800158022eea9c07a221a96f0c7dbc1dfc885"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi2024_hwp_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi2025_alias_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi2025_hwp_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement.html",
+      "bytes": 56120,
+      "sha256": "d5624eeda4727e371f40d91b07874a3328818122419bfa09911aa56b48642b27"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement.txt",
+      "bytes": 6721,
+      "sha256": "5763e4623d5f930009a918adbf1fa2c3039e0d69b9271da2a6a4b5676f307f97"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement_attachment.hwp",
+      "bytes": 101888,
+      "sha256": "db7e179369e266f2fd157dd4c377f5aa7cf32eafceadc4352931f577bf33098e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement_attachment.txt",
+      "bytes": 14724,
+      "sha256": "f0691d144c114897c71e630ab8f183b5a7b72af608449077f3121ab521ed48d0"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_attachment_get_405.html",
+      "bytes": 2288,
+      "sha256": "b9629544c123d1e99ce3db1f428edfe264a07e6feeaa0346ebfcffe5d8c27941"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement.html",
+      "bytes": 55679,
+      "sha256": "8344d7a12dde79820e90e13b374b3ded02f019052e7a1ada68e0ed310aacbe5d"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement.txt",
+      "bytes": 6279,
+      "sha256": "990bf845942ef541113197f67cb0cca3e0f7b3b734bd26e5941695b304cc55d0"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.hwp",
+      "bytes": 212992,
+      "sha256": "2b3618f9f0a309c40af8977d87aea8af7889314c2a4986d59472eae96650bcc2"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.txt",
+      "bytes": 14524,
+      "sha256": "b0ed0461897c0372716bec6feb686295e9604a58286b21b45379c6066dc29261"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_attachment_get_405.html",
+      "bytes": 2288,
+      "sha256": "b9629544c123d1e99ce3db1f428edfe264a07e6feeaa0346ebfcffe5d8c27941"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_calendar.html",
+      "bytes": 81709,
+      "sha256": "746652a37681c7ef5e178ff712e91a3893064ac60013c36cdffedbb3f525afcc"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_calendar.txt",
+      "bytes": 11807,
+      "sha256": "e6e623b16042ad8d0c71e8f7f4e1cbcf01d7b39b5c14389264ce9c382ac1f0cb"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_almanac.html",
+      "bytes": 63955,
+      "sha256": "08225d246faa264f5ba2f3551186b654018e1b01daf5de2cdaf86883c279413b"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_almanac.txt",
+      "bytes": 4345,
+      "sha256": "f0a14ebc9c650e2853340254e35817a73f8135abc891c05d8ad5dd7f40600ee1"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_attachment_post_receipts.json",
+      "bytes": 1331,
+      "sha256": "3b768cb5299123c57d5954d7e61752b5224a4ca348198899a023feff3bd28317"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_attachment_receipts.json",
+      "bytes": 1831,
+      "sha256": "5ad01a94842c4b22fcc78050db7ba7bc52c3eb43651b50e7bca9b00fde981f60"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_bbs_common.js",
+      "bytes": 3993,
+      "sha256": "a4749f97f66396288717feaed76928d4f782fb528dc8e2833a04a32801c00313"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_bbs_receipts.json",
+      "bytes": 325,
+      "sha256": "0610ae566206b7e4be2e91b611816c6e3fa310183a52335cac46cc248437236c"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_branch_receipts.json",
+      "bytes": 1226,
+      "sha256": "de553414acb2f884e75cf7cee68b431232929863eb78f008d5b2ca1d6325623f"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_branch_session.html",
+      "bytes": 14855,
+      "sha256": "f3917ebb88389dfaef8309dbbd154c351909e90dc67f727f902a8311eccc4501"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_history_receipts.json",
+      "bytes": 2311,
+      "sha256": "a0736da6b4c7a889b86d00e7f80a8c457053b1c133e0ae561e8959a4ebcd27aa"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_history_session.html",
+      "bytes": 14855,
+      "sha256": "f3917ebb88389dfaef8309dbbd154c351909e90dc67f727f902a8311eccc4501"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.html",
+      "bytes": 486468,
+      "sha256": "e8ee57be79b8725a6db410e2be34957dfd11c1f3d0d4b4bea2ab6b555f8143ac"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.txt",
+      "bytes": 226667,
+      "sha256": "97a5ae899e8c4966d0ce5c15f624905eba8d7c03a3eabe572ff3dbee6f79f93e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.html",
+      "bytes": 449852,
+      "sha256": "006349fdeebfac7c098e9eb5d56136ed809e1affe12085e26cadcf5a438b7bf7"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.txt",
+      "bytes": 186109,
+      "sha256": "62ebeca63f482d80d31cae0526515af31497c10c08fbf5e3d25bf38ee8fcdb32"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.html",
+      "bytes": 447463,
+      "sha256": "9c2e555f8355f2dc2eeab7608cf32319a227104320cdb76f8d8ab4388030806b"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.txt",
+      "bytes": 188248,
+      "sha256": "2064795e52e83e81bd603f602a75e163457f2a7c42e14bf69c3db6a4df171a7c"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_session.html",
+      "bytes": 14855,
+      "sha256": "f3917ebb88389dfaef8309dbbd154c351909e90dc67f727f902a8311eccc4501"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_view.html",
+      "bytes": 453176,
+      "sha256": "2a63168ecbe910d180db792772511727770f8bd384a5d7c41f6fd1d87a316896"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_view.txt",
+      "bytes": 190083,
+      "sha256": "6a057a409f737b8cb957a93650a29b6cbf3791ee5bb4489f9a03c9e51a0dba3c"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_view_receipts.json",
+      "bytes": 1811,
+      "sha256": "b9d105f7f8deefb3930b8e9f4f75df1f6f796f9f83041b6ec10569345dc4d255"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_main_post.html",
+      "bytes": 17942,
+      "sha256": "52b3e7d9d4e8756964875640eb152760c06270b5dfd6bfb239a6f20faea177ba"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_portal_session.html",
+      "bytes": 14334,
+      "sha256": "919193f3143684ac2a5da589be49d5636b13724591ca87a504445f12b80ff7d7"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_revision54_article5.txt",
+      "bytes": 504,
+      "sha256": "43e1f572e4f68e8077ccacee6c896e1acc90adc8d10304f7ec16ddf89b2321ad"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_revision55_article5.txt",
+      "bytes": 504,
+      "sha256": "43e1f572e4f68e8077ccacee6c896e1acc90adc8d10304f7ec16ddf89b2321ad"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_revision56_article5.txt",
+      "bytes": 504,
+      "sha256": "43e1f572e4f68e8077ccacee6c896e1acc90adc8d10304f7ec16ddf89b2321ad"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_rule_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_rule_portal.html",
+      "bytes": 14481,
+      "sha256": "37b32d43257004a3a695e85205fc3bb8d81211c6de6cb8071e876f5e70b69028"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_rule_portal.txt",
+      "bytes": 1291,
+      "sha256": "be1d423d9ade06c0ddf1b418d2470c6b2e641f273061489684fdc25bcf54f79a"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_tree_204789005.html",
+      "bytes": 4439,
+      "sha256": "d07a330aa2882b50d9e88233d686ebe3070931133fce4f36a7c8066a3a5c3fde"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_tree_kospi.html",
+      "bytes": 7874,
+      "sha256": "86ca5062dba01ed7dc5ab5ccd7f735d6c72465c15b49bd5adbe85498135f6835"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_tree_receipts.json",
+      "bytes": 1326,
+      "sha256": "ef1fa59523e212f94a31e29292e094ce52cb0eea2bf768df7e4b58f11cbbd61d"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_tree_root.html",
+      "bytes": 703,
+      "sha256": "671f8bcc5724711600a54f1b64e6c720dc2213bf5f356925eb86e4e02d33051e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_tree_session.html",
+      "bytes": 14855,
+      "sha256": "f3917ebb88389dfaef8309dbbd154c351909e90dc67f727f902a8311eccc4501"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/law_almanac_archive_receipts.json",
+      "bytes": 19276,
+      "sha256": "06e145c695059d7ea62cb91909502aa98058e7897c646c59ac03c1f820b2c47b"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/official_detail_receipts.json",
+      "bytes": 2256,
+      "sha256": "6d2c4cb427176f3e6e877345140af9d331b688f8bcb1cb74cea89fbd24aa3d3a"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/official_receipts.json",
+      "bytes": 3448,
+      "sha256": "61499226e6e3e43dc900a3e37f4dd12de23843119568d3e0793d6fd66195d2aa"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/portal_gazette_receipts.json",
+      "bytes": 10028,
+      "sha256": "aae040b77e073425b2dc0e323d3fe9fafbc88de68889b147026a70ed9edb1a1d"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/public_portal_post_receipts.json",
+      "bytes": 3203,
+      "sha256": "d6aa66202037e209ec4bf0aca1a87e9ce36d54ab7db8e8a6493088e5b9e2469e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/rule_gazette_detail_receipts.json",
+      "bytes": 5307,
+      "sha256": "2a6af6020c164d92905a8f2aad0d5544dccef655dbd47e09ce57e2d2b92f02a6"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/rule_version_comparison.json",
+      "bytes": 2215,
+      "sha256": "55d1b14c6a4d9ca477fc23ede0bf2e577c0a4562211a263f18fe9d626c1bcccc"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/source_records.json",
+      "bytes": 5020,
+      "sha256": "226b4c5b8c5977aa927b96952972913486e05d8b1e9c076717d173565fd7edb9"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/web_research_log.json",
+      "bytes": 185619,
+      "sha256": "76a783a3f6fe2cdcf710e755598d9cc17bebf57e2854fc714c6b2b067ff4dcf0"
+    }
+  ]
+}

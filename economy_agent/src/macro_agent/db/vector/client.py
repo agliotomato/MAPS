@@ -83,6 +83,9 @@ def get_collection() -> chromadb.Collection:
     client = get_chroma_client()
     embedding_fn = get_embedding_function()
 
+    from retrieval_time import cutoff
+    if cutoff() is not None:
+        return client.get_collection(name=_COLLECTION_NAME, embedding_function=embedding_fn)
     collection = client.get_or_create_collection(
         name=_COLLECTION_NAME,
         embedding_function=embedding_fn,

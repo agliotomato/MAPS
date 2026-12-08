@@ -1,0 +1,28 @@
+{
+  "scope": "AI read all27 accepted period texts and initial correction errors; focused RSI/MACD conflicts, counter events and opposition roles; no human source-fact certification",
+  "source": {
+    "path": "benchmarks/runs/observed_conflict_live_20261021_v1/predictions.json",
+    "sha256": "2cbc28d5294d9c70d0c4309fc35d8371b172986457c0188a7c33d084c708d09f"
+  },
+  "reviewed_accepted_periods": 27,
+  "numeric": 27,
+  "abstained": 0,
+  "reviewed_failed_periods": 0,
+  "target_rsi_conflict_or_counter_contradictions_in_accepted": 0,
+  "findings": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "d1",
+      "field": "opposition_review",
+      "quote": "MACD가 시그널 라인을 상향 돌파하면 상승 모멘텀이 강화될 수 있습니다.",
+      "issue": "opposition_review_supports_positive_forecast",
+      "assessment": "Final forecast is positive. This future upside condition supports it instead of discussing selected negative current MACD. counter_condition was correctly repaired, but sibling opposition_review remains incoherent with its purpose."
+    }
+  ],
+  "unknown_event_note": "Samsung C d30 global economic uncertainty has no explicit directional effect, so its mixed counter was unverified and replaced. Production delay/failure is now recognized; do not call the whole counter proven normal.",
+  "human_reviews": 0,
+  "additional_API_calls": 0,
+  "scoring_modified": false,
+  "limit": "27/27 automatic acceptance is not complete semantic approval or forecasting superiority. One opposition-review defect remains."
+}

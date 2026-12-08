@@ -1,0 +1,19 @@
+{
+  "checked_at_kst": "2026-10-18T22:13:15.883788+09:00",
+  "status": "live_in_progress_after_chat_wait_interruption",
+  "completed_cases": 169,
+  "planned_cases": 300,
+  "completed_case_calls": 1859,
+  "completed_case_usage_cost_usd": "2.31023610",
+  "additional_authorized_cap_usd": "15",
+  "halt_exists": false,
+  "comparison_exists": false,
+  "active_case": "case-0169",
+  "last_event": "reserved",
+  "last_event_at": "2026-10-18T13:13:15.722694+00:00",
+  "process_id": 30932,
+  "duplicate_run_started": false,
+  "new_inference_requests_by_status_check": 0,
+  "labels_read_by_status_check": false,
+  "next_action": "Continue observing the existing process. Do not rerun. Score the fixed cohort after 300 cases complete."
+}

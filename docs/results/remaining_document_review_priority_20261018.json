@@ -1,0 +1,2819 @@
+{
+  "format": "maps.remaining-document-review-priority.v1",
+  "review_date_kst": "2026-10-18",
+  "recorded_at_kst": "2026-10-18T02:50:37.749121+09:00",
+  "status": "inventory_and_priority_prepared_review_pending",
+  "is_model_input": false,
+  "execution_enabled": false,
+  "parent_checklist_ref": "docs/results/document_human_checklist_20261017.json",
+  "excluded_document_ids": [
+    "samsung_q3",
+    "fed_oct_statement"
+  ],
+  "priority_policy": {
+    "first": "sk_q3: first Hynix case documentation gap relative to prepared Samsung/FOMC supplement",
+    "remaining_sort": [
+      "case_link_count descending",
+      "original HTML missing first on tie",
+      "shared FOMC first on tie",
+      "first cutoff ascending",
+      "document id ascending"
+    ],
+    "meaning": "Review work order only; no predictive-performance weighting, no case exclusion or approval.",
+    "preparatory_work_independent_of_rank": [
+      "samsung_fy25",
+      "samsung_q1_guidance",
+      "samsung_q4_guidance",
+      "sk_q1_26"
+    ],
+    "skip_blocked_rule": "If historical retrieval is waiting, record the exact gap and advance to the next document; local content/format checks can continue."
+  },
+  "documents": [
+    {
+      "priority_rank": 1,
+      "id": "sk_q3",
+      "title": "SK하이닉스 2025년 3분기 실적 발표",
+      "family": "earnings",
+      "parent_pointer": "/documents/1",
+      "review_focus": "매출·영업이익·순이익 및 K-IFRS 잠정치, HBM4 출하/다음 해 투자 계획, AI Summary와 기사 본문 구분",
+      "priority_reason": "첫 하이닉스 사례의 문서 검수 경로를 마련해 이미 준비된 삼성/10월 FOMC 보충표와 연결",
+      "case_link_count": 9,
+      "first_cutoff": "2025-11-03T09:00:00+09:00",
+      "last_cutoff": "2026-01-23T09:00:00+09:00",
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20251103-000660",
+          "cutoff": "2025-11-03T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251103-000660",
+          "summary_copy_pointer": "/cases/1/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251112-000660",
+          "cutoff": "2025-11-12T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251112-000660",
+          "summary_copy_pointer": "/cases/4/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251121-000660",
+          "cutoff": "2025-11-21T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251121-000660",
+          "summary_copy_pointer": "/cases/7/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251202-000660",
+          "cutoff": "2025-12-02T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251202-000660",
+          "summary_copy_pointer": "/cases/10/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251211-000660",
+          "cutoff": "2025-12-11T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251211-000660",
+          "summary_copy_pointer": "/cases/13/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251222-000660",
+          "cutoff": "2025-12-22T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251222-000660",
+          "summary_copy_pointer": "/cases/16/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260105-000660",
+          "cutoff": "2026-01-05T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260105-000660",
+          "summary_copy_pointer": "/cases/19/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260114-000660",
+          "cutoff": "2026-01-14T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260114-000660",
+          "summary_copy_pointer": "/cases/22/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260123-000660",
+          "cutoff": "2026-01-23T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260123-000660",
+          "summary_copy_pointer": "/cases/25/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "official_url": "https://news.skhynix.com/en/sk-hynix-announces-3q25-financial-results/",
+      "raw_source": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/sk_q3.html",
+        "sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132",
+        "format": "origin_html",
+        "selector": "https://news.skhynix.com/en/sk-hynix-announces-3q25-financial-results/"
+      },
+      "raw_inspection": {
+        "exists": true,
+        "bytes": 146991,
+        "sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132",
+        "matches_parent_hash": true,
+        "html_marker": true,
+        "official_url_in_html": true,
+        "receipt_match": true
+      },
+      "supporting_extracts": [
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+          "sha256": "79afa3d2513665c0ef2904d52c9fe303d53c34f1402383f09a7aee08a0bb9923",
+          "anchors": [
+            {
+              "text": "Seoul, October 29, 2025",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "24.4489",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "11.3834",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "12.5975",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "preliminary",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "fourth quarter",
+              "lines": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "checked_anchors": [
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+          "line": 1,
+          "find_text": "Seoul, October 29, 2025"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+          "line": 1,
+          "find_text": "24.4489"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+          "line": 1,
+          "find_text": "11.3834"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+          "line": 1,
+          "find_text": "12.5975"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+          "line": 1,
+          "find_text": "preliminary"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+          "line": 1,
+          "find_text": "fourth quarter"
+        }
+      ],
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/1/content",
+        "line": 66,
+        "utf8_sha256": "1b82dd091b903e1e08955ac7ce784422702ca91dfea3a30dcdd0226618a31527"
+      },
+      "publication": {
+        "original_value": "2025-10-29",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2025-10-29T00:00:00+09:00",
+        "end_exclusive": "2025-10-30T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2025-10-29T00:00:00+09:00",
+          "available_until": "2025-10-30T00:00:00+09:00",
+          "precision": "date",
+          "publication_timezone": "Asia/Seoul"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "publication_conflict": null,
+      "retrieved_at": "2026-10-08T01:30:25.128852+00:00",
+      "collection_receipt": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/receipts.json",
+        "pointer": "/1",
+        "record": {
+          "id": "sk_q3",
+          "url": "https://news.skhynix.com/en/sk-hynix-announces-3q25-financial-results/",
+          "retrieved_at": "2026-10-08T01:30:25.128852+00:00",
+          "saved": true,
+          "http_status": 200,
+          "final_url": "https://news.skhynix.com/en/sk-hynix-announces-3q25-financial-results/",
+          "bytes": 146991,
+          "content_type": "text/html; charset=UTF-8",
+          "sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132"
+        }
+      },
+      "source_note_ref": null,
+      "current_html_metadata_note": null,
+      "original_html_gap": false,
+      "historical_version_status": "pending_not_linked_in_inspected_records",
+      "correction_history_status": "pending_not_certified",
+      "human_review_status": "pending",
+      "question_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2",
+        "V1",
+        "V2"
+      ],
+      "approval_categories": {
+        "content": "pending",
+        "availability": "pending",
+        "historical_version": "pending"
+      },
+      "pending": [
+        "기존 C1~C4 내용·한계 사람 판정",
+        "A1~A2 발표 표시·원 시간대·전체 범위 사람 판정",
+        "V1 cutoff 이전 동일 판본/선택 내용의 보존 증거와 비교 기록",
+        "V2 정정·교체 조사 범위와 선택 판본 고정",
+        "검수자·판정시각·정규화 파일 해시 및 승인 근거"
+      ],
+      "next_action": "보존 HTML의 본문·요약 위치를 대조한 뒤 첫 cutoff 이전 동일 원문/공식 배포·아카이브와 정정 근거를 찾음",
+      "normalization": {
+        "planned_relative_path": "documents/sk_q3.json",
+        "file_exists": false,
+        "observed_file_sha256": null,
+        "payload_ref": null,
+        "status": "pending_content_and_metadata_review"
+      }
+    },
+    {
+      "priority_rank": 2,
+      "id": "fed_dec25",
+      "title": "2025년 12월 FOMC 정책 성명",
+      "family": "fomc",
+      "parent_pointer": "/documents/9",
+      "review_focus": "금리 인하와 유지 결정 구분, 14:00 EST 원 시간대와 성명 본문 범위",
+      "priority_reason": "연결 10건 기준. 동률이면 원 HTML 부족, 공통 FOMC, 이른 첫 cutoff 순",
+      "case_link_count": 10,
+      "first_cutoff": "2025-12-11T09:00:00+09:00",
+      "last_cutoff": "2026-01-23T09:00:00+09:00",
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20251211-005930",
+          "cutoff": "2025-12-11T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251211-005930",
+          "summary_copy_pointer": "/cases/12/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251211-000660",
+          "cutoff": "2025-12-11T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251211-000660",
+          "summary_copy_pointer": "/cases/13/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251222-005930",
+          "cutoff": "2025-12-22T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251222-005930",
+          "summary_copy_pointer": "/cases/15/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251222-000660",
+          "cutoff": "2025-12-22T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251222-000660",
+          "summary_copy_pointer": "/cases/16/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260105-005930",
+          "cutoff": "2026-01-05T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260105-005930",
+          "summary_copy_pointer": "/cases/18/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260105-000660",
+          "cutoff": "2026-01-05T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260105-000660",
+          "summary_copy_pointer": "/cases/19/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260114-005930",
+          "cutoff": "2026-01-14T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260114-005930",
+          "summary_copy_pointer": "/cases/21/evidence/2/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260114-000660",
+          "cutoff": "2026-01-14T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260114-000660",
+          "summary_copy_pointer": "/cases/22/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260123-005930",
+          "cutoff": "2026-01-23T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260123-005930",
+          "summary_copy_pointer": "/cases/24/evidence/2/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260123-000660",
+          "cutoff": "2026-01-23T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260123-000660",
+          "summary_copy_pointer": "/cases/25/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "official_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+      "raw_source": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_dec25.raw",
+        "sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918",
+        "format": "origin_html",
+        "selector": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm"
+      },
+      "raw_inspection": {
+        "exists": true,
+        "bytes": 82679,
+        "sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918",
+        "matches_parent_hash": true,
+        "html_marker": true,
+        "official_url_in_html": true,
+        "receipt_match": true
+      },
+      "supporting_extracts": [
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+          "sha256": "e65ec987cc0ea8d9f63ab0dd647b99905c1cf664cf218f1188fa8307da04a2d8",
+          "anchors": [
+            {
+              "text": "December 10, 2025",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "For release at 2:00 p.m. EST",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "lower the target range",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "3-1/2 to 3‑3/4",
+              "lines": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "checked_anchors": [
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+          "line": 1,
+          "find_text": "December 10, 2025"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+          "line": 1,
+          "find_text": "For release at 2:00 p.m. EST"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+          "line": 1,
+          "find_text": "lower the target range"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+          "line": 1,
+          "find_text": "3-1/2 to 3‑3/4"
+        }
+      ],
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/12/content",
+        "line": 553,
+        "utf8_sha256": "487908dfeca231c7ac7b90def65f43b7e2d7f3d6d27dc2c3a51e998fb9c8a2a5"
+      },
+      "publication": {
+        "original_value": "2025-12-10T14:00:00-05:00",
+        "original_precision": "minute",
+        "original_timezone": "America/New_York",
+        "start_inclusive": "2025-12-10T14:00:00-05:00",
+        "end_exclusive": "2025-12-10T14:01:00-05:00",
+        "packet_field_candidate": {
+          "available_at": "2025-12-10T14:00:00-05:00",
+          "available_until": "2025-12-10T14:01:00-05:00",
+          "precision": "minute",
+          "publication_timezone": "America/New_York"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "publication_conflict": null,
+      "retrieved_at": "2026-10-08T02:14:37.663594+00:00",
+      "collection_receipt": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/receipts.json",
+        "pointer": "/6",
+        "record": {
+          "id": "fed_dec25",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+          "retrieved_at": "2026-10-08T02:14:37.663594+00:00",
+          "saved": true,
+          "http_status": 200,
+          "final_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+          "sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918",
+          "bytes": 82679
+        }
+      },
+      "source_note_ref": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/source_notes.json",
+        "pointer": "/6"
+      },
+      "current_html_metadata_note": null,
+      "original_html_gap": false,
+      "historical_version_status": "pending_not_linked_in_inspected_records",
+      "correction_history_status": "pending_not_certified",
+      "human_review_status": "pending",
+      "question_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2",
+        "V1",
+        "V2"
+      ],
+      "approval_categories": {
+        "content": "pending",
+        "availability": "pending",
+        "historical_version": "pending"
+      },
+      "pending": [
+        "기존 C1~C4 내용·한계 사람 판정",
+        "A1~A2 발표 표시·원 시간대·전체 범위 사람 판정",
+        "V1 cutoff 이전 동일 판본/선택 내용의 보존 증거와 비교 기록",
+        "V2 정정·교체 조사 범위와 선택 판본 고정",
+        "검수자·판정시각·정규화 파일 해시 및 승인 근거"
+      ],
+      "next_action": "보존 HTML의 본문·요약 위치를 대조한 뒤 첫 cutoff 이전 동일 원문/공식 배포·아카이브와 정정 근거를 찾음",
+      "normalization": {
+        "planned_relative_path": "documents/fed_dec25.json",
+        "file_exists": false,
+        "observed_file_sha256": null,
+        "payload_ref": null,
+        "status": "pending_content_and_metadata_review"
+      }
+    },
+    {
+      "priority_rank": 3,
+      "id": "fed_mar26",
+      "title": "2026년 3월 FOMC 정책 성명",
+      "family": "fomc",
+      "parent_pointer": "/documents/11",
+      "review_focus": "금리 유지·중동 영향의 불확실성 표현, 14:00 EDT, EST와 오프셋 구분",
+      "priority_reason": "연결 10건 기준. 동률이면 원 HTML 부족, 공통 FOMC, 이른 첫 cutoff 순",
+      "case_link_count": 10,
+      "first_cutoff": "2026-03-19T09:00:00+09:00",
+      "last_cutoff": "2026-04-28T09:00:00+09:00",
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20260319-005930",
+          "cutoff": "2026-03-19T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260319-005930",
+          "summary_copy_pointer": "/cases/39/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260319-000660",
+          "cutoff": "2026-03-19T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260319-000660",
+          "summary_copy_pointer": "/cases/40/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260330-005930",
+          "cutoff": "2026-03-30T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260330-005930",
+          "summary_copy_pointer": "/cases/42/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260330-000660",
+          "cutoff": "2026-03-30T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260330-000660",
+          "summary_copy_pointer": "/cases/43/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260408-005930",
+          "cutoff": "2026-04-08T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260408-005930",
+          "summary_copy_pointer": "/cases/45/evidence/2/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260408-000660",
+          "cutoff": "2026-04-08T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260408-000660",
+          "summary_copy_pointer": "/cases/46/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260417-005930",
+          "cutoff": "2026-04-17T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260417-005930",
+          "summary_copy_pointer": "/cases/48/evidence/2/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260417-000660",
+          "cutoff": "2026-04-17T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260417-000660",
+          "summary_copy_pointer": "/cases/49/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260428-005930",
+          "cutoff": "2026-04-28T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260428-005930",
+          "summary_copy_pointer": "/cases/51/evidence/2/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260428-000660",
+          "cutoff": "2026-04-28T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260428-000660",
+          "summary_copy_pointer": "/cases/52/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "official_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+      "raw_source": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_mar26.raw",
+        "sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953",
+        "format": "origin_html",
+        "selector": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm"
+      },
+      "raw_inspection": {
+        "exists": true,
+        "bytes": 82190,
+        "sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953",
+        "matches_parent_hash": true,
+        "html_marker": true,
+        "official_url_in_html": true,
+        "receipt_match": true
+      },
+      "supporting_extracts": [
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+          "sha256": "1edc5c89556bbc9d23598eaea5cab848d38b760aba3dd9725305c2de1f03710d",
+          "anchors": [
+            {
+              "text": "March 18, 2026",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "For release at 2:00 p.m. EDT",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "maintain the target range",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "3‑1/2 to 3‑3/4",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "Middle East",
+              "lines": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "checked_anchors": [
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+          "line": 1,
+          "find_text": "March 18, 2026"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+          "line": 1,
+          "find_text": "For release at 2:00 p.m. EDT"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+          "line": 1,
+          "find_text": "maintain the target range"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+          "line": 1,
+          "find_text": "3‑1/2 to 3‑3/4"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+          "line": 1,
+          "find_text": "Middle East"
+        }
+      ],
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/14/content",
+        "line": 627,
+        "utf8_sha256": "08e734dcd2b2eea4b0438351663b4e3b5b7170a03ef00bb3c1bd3b9fcea6e51e"
+      },
+      "publication": {
+        "original_value": "2026-03-18T14:00:00-04:00",
+        "original_precision": "minute",
+        "original_timezone": "America/New_York",
+        "start_inclusive": "2026-03-18T14:00:00-04:00",
+        "end_exclusive": "2026-03-18T14:01:00-04:00",
+        "packet_field_candidate": {
+          "available_at": "2026-03-18T14:00:00-04:00",
+          "available_until": "2026-03-18T14:01:00-04:00",
+          "precision": "minute",
+          "publication_timezone": "America/New_York"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "publication_conflict": null,
+      "retrieved_at": "2026-10-08T02:14:38.645052+00:00",
+      "collection_receipt": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/receipts.json",
+        "pointer": "/8",
+        "record": {
+          "id": "fed_mar26",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+          "retrieved_at": "2026-10-08T02:14:38.645052+00:00",
+          "saved": true,
+          "http_status": 200,
+          "final_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+          "sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953",
+          "bytes": 82190
+        }
+      },
+      "source_note_ref": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/source_notes.json",
+        "pointer": "/8"
+      },
+      "current_html_metadata_note": null,
+      "original_html_gap": false,
+      "historical_version_status": "pending_not_linked_in_inspected_records",
+      "correction_history_status": "pending_not_certified",
+      "human_review_status": "pending",
+      "question_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2",
+        "V1",
+        "V2"
+      ],
+      "approval_categories": {
+        "content": "pending",
+        "availability": "pending",
+        "historical_version": "pending"
+      },
+      "pending": [
+        "기존 C1~C4 내용·한계 사람 판정",
+        "A1~A2 발표 표시·원 시간대·전체 범위 사람 판정",
+        "V1 cutoff 이전 동일 판본/선택 내용의 보존 증거와 비교 기록",
+        "V2 정정·교체 조사 범위와 선택 판본 고정",
+        "검수자·판정시각·정규화 파일 해시 및 승인 근거"
+      ],
+      "next_action": "보존 HTML의 본문·요약 위치를 대조한 뒤 첫 cutoff 이전 동일 원문/공식 배포·아카이브와 정정 근거를 찾음",
+      "normalization": {
+        "planned_relative_path": "documents/fed_mar26.json",
+        "file_exists": false,
+        "observed_file_sha256": null,
+        "payload_ref": null,
+        "status": "pending_content_and_metadata_review"
+      }
+    },
+    {
+      "priority_rank": 4,
+      "id": "samsung_fy25",
+      "title": "삼성전자 2025년 4분기 및 연간 실적",
+      "family": "earnings",
+      "parent_pointer": "/documents/3",
+      "review_focus": "4분기·연간·DS 수치 구분, 01-08 잠정치와 01-29 발표 구분, 공유 웹 추출 컨테이너의 정확한 기사 선택",
+      "priority_reason": "연결 9건 기준. 동률이면 원 HTML 부족, 공통 FOMC, 이른 첫 cutoff 순",
+      "case_link_count": 9,
+      "first_cutoff": "2026-02-03T09:00:00+09:00",
+      "last_cutoff": "2026-04-28T09:00:00+09:00",
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20260203-005930",
+          "cutoff": "2026-02-03T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260203-005930",
+          "summary_copy_pointer": "/cases/27/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260212-005930",
+          "cutoff": "2026-02-12T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260212-005930",
+          "summary_copy_pointer": "/cases/30/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260226-005930",
+          "cutoff": "2026-02-26T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260226-005930",
+          "summary_copy_pointer": "/cases/33/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260310-005930",
+          "cutoff": "2026-03-10T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260310-005930",
+          "summary_copy_pointer": "/cases/36/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260319-005930",
+          "cutoff": "2026-03-19T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260319-005930",
+          "summary_copy_pointer": "/cases/39/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260330-005930",
+          "cutoff": "2026-03-30T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260330-005930",
+          "summary_copy_pointer": "/cases/42/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260408-005930",
+          "cutoff": "2026-04-08T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260408-005930",
+          "summary_copy_pointer": "/cases/45/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260417-005930",
+          "cutoff": "2026-04-17T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260417-005930",
+          "summary_copy_pointer": "/cases/48/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260428-005930",
+          "cutoff": "2026-04-28T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260428-005930",
+          "summary_copy_pointer": "/cases/51/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "official_url": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results",
+      "raw_source": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+        "sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+        "format": "web_tool_extract_not_origin_html",
+        "selector": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results"
+      },
+      "raw_inspection": {
+        "exists": true,
+        "bytes": 33797,
+        "sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+        "matches_parent_hash": true,
+        "json_root_type": "string",
+        "physical_file_lines": 1,
+        "decoded_url_lines": [
+          163,
+          164
+        ],
+        "selector": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results",
+        "original_html_preserved_in_linked_record": false
+      },
+      "supporting_extracts": [
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+          "sha256": "1a2d4d41893d3963670a2cb9f6066ae0f7b9ce777681914b8ad64809e0fb8e9c",
+          "anchors": [
+            {
+              "text": "January 29, 2026",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "93.8",
+              "lines": [
+                2,
+                3
+              ]
+            },
+            {
+              "text": "20.1",
+              "lines": [
+                2,
+                3
+              ]
+            },
+            {
+              "text": "333.6",
+              "lines": [
+                3
+              ]
+            },
+            {
+              "text": "43.6",
+              "lines": [
+                3
+              ]
+            },
+            {
+              "text": "44.0",
+              "lines": [
+                4
+              ]
+            },
+            {
+              "text": "16.4",
+              "lines": [
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "checked_anchors": [
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+          "line": 1,
+          "find_text": "January 29, 2026"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+          "line": 2,
+          "find_text": "93.8"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+          "line": 3,
+          "find_text": "93.8"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+          "line": 2,
+          "find_text": "20.1"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+          "line": 3,
+          "find_text": "20.1"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+          "line": 3,
+          "find_text": "333.6"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+          "line": 3,
+          "find_text": "43.6"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+          "line": 4,
+          "find_text": "44.0"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+          "line": 4,
+          "find_text": "16.4"
+        }
+      ],
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/6/content",
+        "line": 292,
+        "utf8_sha256": "d906b1f97e503de6969d4ad9bfc52438e5e3aba1da4dd1998d8bfef3b27c9fdd"
+      },
+      "publication": {
+        "original_value": "2026-01-29",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-01-29T00:00:00+09:00",
+        "end_exclusive": "2026-01-30T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-01-29T00:00:00+09:00",
+          "available_until": "2026-01-30T00:00:00+09:00",
+          "precision": "date",
+          "publication_timezone": "Asia/Seoul"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "publication_conflict": null,
+      "retrieved_at": "2026-10-08T02:19:08.413500+00:00",
+      "collection_receipt": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/receipts.json",
+        "pointer": "/0",
+        "record": {
+          "id": "samsung_fy25",
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results",
+          "retrieved_at": "2026-10-08T02:14:17.100857+00:00",
+          "saved": false,
+          "error_type": "ReadTimeout"
+        }
+      },
+      "source_note_ref": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/source_notes.json",
+        "pointer": "/0"
+      },
+      "current_html_metadata_note": null,
+      "original_html_gap": true,
+      "historical_version_status": "pending_not_linked_in_inspected_records",
+      "correction_history_status": "pending_not_certified",
+      "human_review_status": "pending",
+      "question_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2",
+        "V1",
+        "V2"
+      ],
+      "approval_categories": {
+        "content": "pending",
+        "availability": "pending",
+        "historical_version": "pending"
+      },
+      "pending": [
+        "원 HTML 또는 공식 대체 원문·회수 영수증과 기존 웹 추출문의 대응 확보",
+        "기존 C1~C4 내용·한계 사람 판정",
+        "A1~A2 발표 표시·원 시간대·전체 범위 사람 판정",
+        "V1 cutoff 이전 동일 판본/선택 내용의 보존 증거와 비교 기록",
+        "V2 정정·교체 조사 범위와 선택 판본 고정",
+        "검수자·판정시각·정규화 파일 해시 및 승인 근거"
+      ],
+      "next_action": "공유 컨테이너의 URL로 해당 기사를 고정하고 원 HTML/공식 대체 원문·영수증 확보 및 당시 판본 연결",
+      "normalization": {
+        "planned_relative_path": "documents/samsung_fy25.json",
+        "file_exists": false,
+        "observed_file_sha256": null,
+        "payload_ref": null,
+        "status": "pending_content_and_metadata_review"
+      }
+    },
+    {
+      "priority_rank": 5,
+      "id": "fed_jan26",
+      "title": "2026년 1월 FOMC 정책 성명",
+      "family": "fomc",
+      "parent_pointer": "/documents/10",
+      "review_focus": "금리 유지와 조건부 경제 평가, 14:00 EST, 후속 성명·회의록과 구분",
+      "priority_reason": "연결 8건 기준. 동률이면 원 HTML 부족, 공통 FOMC, 이른 첫 cutoff 순",
+      "case_link_count": 8,
+      "first_cutoff": "2026-02-03T09:00:00+09:00",
+      "last_cutoff": "2026-03-10T09:00:00+09:00",
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20260203-005930",
+          "cutoff": "2026-02-03T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260203-005930",
+          "summary_copy_pointer": "/cases/27/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260203-000660",
+          "cutoff": "2026-02-03T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260203-000660",
+          "summary_copy_pointer": "/cases/28/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260212-005930",
+          "cutoff": "2026-02-12T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260212-005930",
+          "summary_copy_pointer": "/cases/30/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260212-000660",
+          "cutoff": "2026-02-12T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260212-000660",
+          "summary_copy_pointer": "/cases/31/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260226-005930",
+          "cutoff": "2026-02-26T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260226-005930",
+          "summary_copy_pointer": "/cases/33/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260226-000660",
+          "cutoff": "2026-02-26T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260226-000660",
+          "summary_copy_pointer": "/cases/34/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260310-005930",
+          "cutoff": "2026-03-10T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260310-005930",
+          "summary_copy_pointer": "/cases/36/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260310-000660",
+          "cutoff": "2026-03-10T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260310-000660",
+          "summary_copy_pointer": "/cases/37/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "official_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+      "raw_source": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_jan26.raw",
+        "sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f",
+        "format": "origin_html",
+        "selector": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm"
+      },
+      "raw_inspection": {
+        "exists": true,
+        "bytes": 82109,
+        "sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f",
+        "matches_parent_hash": true,
+        "html_marker": true,
+        "official_url_in_html": true,
+        "receipt_match": true
+      },
+      "supporting_extracts": [
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+          "sha256": "6feb0a5315a4d0a2f2a56e74d3a428f7ffa57581237aef90223b6e45d565942e",
+          "anchors": [
+            {
+              "text": "January 28, 2026",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "For release at 2:00 p.m. EST",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "maintain the target range",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "3‑1/2 to 3‑3/4",
+              "lines": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "checked_anchors": [
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+          "line": 1,
+          "find_text": "January 28, 2026"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+          "line": 1,
+          "find_text": "For release at 2:00 p.m. EST"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+          "line": 1,
+          "find_text": "maintain the target range"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+          "line": 1,
+          "find_text": "3‑1/2 to 3‑3/4"
+        }
+      ],
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/13/content",
+        "line": 590,
+        "utf8_sha256": "e60cb4c47d540e5f3be10b3dbdfdc773d8c2a88d4ddab9e1672c023937d7b998"
+      },
+      "publication": {
+        "original_value": "2026-01-28T14:00:00-05:00",
+        "original_precision": "minute",
+        "original_timezone": "America/New_York",
+        "start_inclusive": "2026-01-28T14:00:00-05:00",
+        "end_exclusive": "2026-01-28T14:01:00-05:00",
+        "packet_field_candidate": {
+          "available_at": "2026-01-28T14:00:00-05:00",
+          "available_until": "2026-01-28T14:01:00-05:00",
+          "precision": "minute",
+          "publication_timezone": "America/New_York"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "publication_conflict": null,
+      "retrieved_at": "2026-10-08T02:14:38.264561+00:00",
+      "collection_receipt": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/receipts.json",
+        "pointer": "/7",
+        "record": {
+          "id": "fed_jan26",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+          "retrieved_at": "2026-10-08T02:14:38.264561+00:00",
+          "saved": true,
+          "http_status": 200,
+          "final_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+          "sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f",
+          "bytes": 82109
+        }
+      },
+      "source_note_ref": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/source_notes.json",
+        "pointer": "/7"
+      },
+      "current_html_metadata_note": null,
+      "original_html_gap": false,
+      "historical_version_status": "pending_not_linked_in_inspected_records",
+      "correction_history_status": "pending_not_certified",
+      "human_review_status": "pending",
+      "question_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2",
+        "V1",
+        "V2"
+      ],
+      "approval_categories": {
+        "content": "pending",
+        "availability": "pending",
+        "historical_version": "pending"
+      },
+      "pending": [
+        "기존 C1~C4 내용·한계 사람 판정",
+        "A1~A2 발표 표시·원 시간대·전체 범위 사람 판정",
+        "V1 cutoff 이전 동일 판본/선택 내용의 보존 증거와 비교 기록",
+        "V2 정정·교체 조사 범위와 선택 판본 고정",
+        "검수자·판정시각·정규화 파일 해시 및 승인 근거"
+      ],
+      "next_action": "보존 HTML의 본문·요약 위치를 대조한 뒤 첫 cutoff 이전 동일 원문/공식 배포·아카이브와 정정 근거를 찾음",
+      "normalization": {
+        "planned_relative_path": "documents/fed_jan26.json",
+        "file_exists": false,
+        "observed_file_sha256": null,
+        "payload_ref": null,
+        "status": "pending_content_and_metadata_review"
+      }
+    },
+    {
+      "priority_rank": 6,
+      "id": "sk_fy25",
+      "title": "SK하이닉스 2025년 4분기 및 연간 실적",
+      "family": "earnings",
+      "parent_pointer": "/documents/7",
+      "review_focus": "연간/4분기의 매출·영업이익·순이익 구분, 회사의 수요 설명과 주가 원인 추론 분리",
+      "priority_reason": "연결 8건 기준. 동률이면 원 HTML 부족, 공통 FOMC, 이른 첫 cutoff 순",
+      "case_link_count": 8,
+      "first_cutoff": "2026-02-03T09:00:00+09:00",
+      "last_cutoff": "2026-04-17T09:00:00+09:00",
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20260203-000660",
+          "cutoff": "2026-02-03T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260203-000660",
+          "summary_copy_pointer": "/cases/28/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260212-000660",
+          "cutoff": "2026-02-12T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260212-000660",
+          "summary_copy_pointer": "/cases/31/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260226-000660",
+          "cutoff": "2026-02-26T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260226-000660",
+          "summary_copy_pointer": "/cases/34/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260310-000660",
+          "cutoff": "2026-03-10T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260310-000660",
+          "summary_copy_pointer": "/cases/37/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260319-000660",
+          "cutoff": "2026-03-19T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260319-000660",
+          "summary_copy_pointer": "/cases/40/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260330-000660",
+          "cutoff": "2026-03-30T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260330-000660",
+          "summary_copy_pointer": "/cases/43/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260408-000660",
+          "cutoff": "2026-04-08T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260408-000660",
+          "summary_copy_pointer": "/cases/46/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260417-000660",
+          "cutoff": "2026-04-17T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260417-000660",
+          "summary_copy_pointer": "/cases/49/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "official_url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/",
+      "raw_source": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_fy25.raw",
+        "sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864",
+        "format": "origin_html",
+        "selector": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/"
+      },
+      "raw_inspection": {
+        "exists": true,
+        "bytes": 154554,
+        "sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864",
+        "matches_parent_hash": true,
+        "html_marker": true,
+        "official_url_in_html": true,
+        "receipt_match": true
+      },
+      "supporting_extracts": [
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+          "sha256": "1e741a9cf66715de36429291d24f8b3e5fd7da097c3f35a7c6a9f842dac864d1",
+          "anchors": [
+            {
+              "text": "Seoul, January 28, 2026",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "97.1467",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "47.2063",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "42.9479",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "32.8267",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "19.1696",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "15.2460",
+              "lines": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "checked_anchors": [
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+          "line": 1,
+          "find_text": "Seoul, January 28, 2026"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+          "line": 1,
+          "find_text": "97.1467"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+          "line": 1,
+          "find_text": "47.2063"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+          "line": 1,
+          "find_text": "42.9479"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+          "line": 1,
+          "find_text": "32.8267"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+          "line": 1,
+          "find_text": "19.1696"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+          "line": 1,
+          "find_text": "15.2460"
+        }
+      ],
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/10/content",
+        "line": 459,
+        "utf8_sha256": "6d4ba1a7924bb7488b2d9854292eb28a3c8114c8beb9e91f24f26355181485d2"
+      },
+      "publication": {
+        "original_value": "2026-01-28",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-01-28T00:00:00+09:00",
+        "end_exclusive": "2026-01-29T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-01-28T00:00:00+09:00",
+          "available_until": "2026-01-29T00:00:00+09:00",
+          "precision": "date",
+          "publication_timezone": "Asia/Seoul"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "publication_conflict": null,
+      "retrieved_at": "2026-10-08T02:14:37.102996+00:00",
+      "collection_receipt": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/receipts.json",
+        "pointer": "/4",
+        "record": {
+          "id": "sk_fy25",
+          "url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/",
+          "retrieved_at": "2026-10-08T02:14:37.102996+00:00",
+          "saved": true,
+          "http_status": 200,
+          "final_url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/",
+          "sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864",
+          "bytes": 154554
+        }
+      },
+      "source_note_ref": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/source_notes.json",
+        "pointer": "/4"
+      },
+      "current_html_metadata_note": null,
+      "original_html_gap": false,
+      "historical_version_status": "pending_not_linked_in_inspected_records",
+      "correction_history_status": "pending_not_certified",
+      "human_review_status": "pending",
+      "question_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2",
+        "V1",
+        "V2"
+      ],
+      "approval_categories": {
+        "content": "pending",
+        "availability": "pending",
+        "historical_version": "pending"
+      },
+      "pending": [
+        "기존 C1~C4 내용·한계 사람 판정",
+        "A1~A2 발표 표시·원 시간대·전체 범위 사람 판정",
+        "V1 cutoff 이전 동일 판본/선택 내용의 보존 증거와 비교 기록",
+        "V2 정정·교체 조사 범위와 선택 판본 고정",
+        "검수자·판정시각·정규화 파일 해시 및 승인 근거"
+      ],
+      "next_action": "보존 HTML의 본문·요약 위치를 대조한 뒤 첫 cutoff 이전 동일 원문/공식 배포·아카이브와 정정 근거를 찾음",
+      "normalization": {
+        "planned_relative_path": "documents/sk_fy25.json",
+        "file_exists": false,
+        "observed_file_sha256": null,
+        "payload_ref": null,
+        "status": "pending_content_and_metadata_review"
+      }
+    },
+    {
+      "priority_rank": 7,
+      "id": "fed_apr26",
+      "title": "2026년 4월 FOMC 정책 성명",
+      "family": "fomc",
+      "parent_pointer": "/documents/12",
+      "review_focus": "금리 유지·에너지 가격·물가 설명, 14:00 EDT, 이후 실현 결과를 소급하지 않음",
+      "priority_reason": "연결 4건 기준. 동률이면 원 HTML 부족, 공통 FOMC, 이른 첫 cutoff 순",
+      "case_link_count": 4,
+      "first_cutoff": "2026-05-11T09:00:00+09:00",
+      "last_cutoff": "2026-05-20T09:00:00+09:00",
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20260511-005930",
+          "cutoff": "2026-05-11T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260511-005930",
+          "summary_copy_pointer": "/cases/54/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260511-000660",
+          "cutoff": "2026-05-11T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260511-000660",
+          "summary_copy_pointer": "/cases/55/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260520-005930",
+          "cutoff": "2026-05-20T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260520-005930",
+          "summary_copy_pointer": "/cases/57/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260520-000660",
+          "cutoff": "2026-05-20T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260520-000660",
+          "summary_copy_pointer": "/cases/58/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "official_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+      "raw_source": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_apr26.raw",
+        "sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05",
+        "format": "origin_html",
+        "selector": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm"
+      },
+      "raw_inspection": {
+        "exists": true,
+        "bytes": 82414,
+        "sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05",
+        "matches_parent_hash": true,
+        "html_marker": true,
+        "official_url_in_html": true,
+        "receipt_match": true
+      },
+      "supporting_extracts": [
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+          "sha256": "775f7fa2f115790811b18b9fa5eb76e7e74ce1b9e901fdaec9304d03ff17c9a4",
+          "anchors": [
+            {
+              "text": "April 29, 2026",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "For release at 2:00 p.m. EDT",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "maintain the target range",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "3‑1/2 to 3‑3/4",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "global energy prices",
+              "lines": [
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "checked_anchors": [
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+          "line": 1,
+          "find_text": "April 29, 2026"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+          "line": 1,
+          "find_text": "For release at 2:00 p.m. EDT"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+          "line": 1,
+          "find_text": "maintain the target range"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+          "line": 1,
+          "find_text": "3‑1/2 to 3‑3/4"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+          "line": 1,
+          "find_text": "global energy prices"
+        }
+      ],
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/15/content",
+        "line": 665,
+        "utf8_sha256": "fb9763929c89028e432fd1c48ef5ba810b97cdaafd65e097b3a6c79d36e6c62d"
+      },
+      "publication": {
+        "original_value": "2026-04-29T14:00:00-04:00",
+        "original_precision": "minute",
+        "original_timezone": "America/New_York",
+        "start_inclusive": "2026-04-29T14:00:00-04:00",
+        "end_exclusive": "2026-04-29T14:01:00-04:00",
+        "packet_field_candidate": {
+          "available_at": "2026-04-29T14:00:00-04:00",
+          "available_until": "2026-04-29T14:01:00-04:00",
+          "precision": "minute",
+          "publication_timezone": "America/New_York"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "publication_conflict": null,
+      "retrieved_at": "2026-10-08T02:14:38.737820+00:00",
+      "collection_receipt": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/receipts.json",
+        "pointer": "/9",
+        "record": {
+          "id": "fed_apr26",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+          "retrieved_at": "2026-10-08T02:14:38.737820+00:00",
+          "saved": true,
+          "http_status": 200,
+          "final_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+          "sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05",
+          "bytes": 82414
+        }
+      },
+      "source_note_ref": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/source_notes.json",
+        "pointer": "/9"
+      },
+      "current_html_metadata_note": null,
+      "original_html_gap": false,
+      "historical_version_status": "pending_not_linked_in_inspected_records",
+      "correction_history_status": "pending_not_certified",
+      "human_review_status": "pending",
+      "question_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2",
+        "V1",
+        "V2"
+      ],
+      "approval_categories": {
+        "content": "pending",
+        "availability": "pending",
+        "historical_version": "pending"
+      },
+      "pending": [
+        "기존 C1~C4 내용·한계 사람 판정",
+        "A1~A2 발표 표시·원 시간대·전체 범위 사람 판정",
+        "V1 cutoff 이전 동일 판본/선택 내용의 보존 증거와 비교 기록",
+        "V2 정정·교체 조사 범위와 선택 판본 고정",
+        "검수자·판정시각·정규화 파일 해시 및 승인 근거"
+      ],
+      "next_action": "보존 HTML의 본문·요약 위치를 대조한 뒤 첫 cutoff 이전 동일 원문/공식 배포·아카이브와 정정 근거를 찾음",
+      "normalization": {
+        "planned_relative_path": "documents/fed_apr26.json",
+        "file_exists": false,
+        "observed_file_sha256": null,
+        "payload_ref": null,
+        "status": "pending_content_and_metadata_review"
+      }
+    },
+    {
+      "priority_rank": 8,
+      "id": "samsung_q1_guidance",
+      "title": "삼성전자 2026년 1분기 잠정 실적 가이던스",
+      "family": "guidance",
+      "parent_pointer": "/documents/6",
+      "review_focus": "잠정 범위·중앙값과 04-30 후속 실적 구분, 공유 웹 추출 컨테이너에서 해당 기사만 선택",
+      "priority_reason": "연결 3건 기준. 동률이면 원 HTML 부족, 공통 FOMC, 이른 첫 cutoff 순",
+      "case_link_count": 3,
+      "first_cutoff": "2026-04-08T09:00:00+09:00",
+      "last_cutoff": "2026-04-28T09:00:00+09:00",
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20260408-005930",
+          "cutoff": "2026-04-08T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260408-005930",
+          "summary_copy_pointer": "/cases/45/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260417-005930",
+          "cutoff": "2026-04-17T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260417-005930",
+          "summary_copy_pointer": "/cases/48/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260428-005930",
+          "cutoff": "2026-04-28T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260428-005930",
+          "summary_copy_pointer": "/cases/51/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "official_url": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-first-quarter-2026",
+      "raw_source": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+        "sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+        "format": "web_tool_extract_not_origin_html",
+        "selector": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-first-quarter-2026"
+      },
+      "raw_inspection": {
+        "exists": true,
+        "bytes": 33797,
+        "sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+        "matches_parent_hash": true,
+        "json_root_type": "string",
+        "physical_file_lines": 1,
+        "decoded_url_lines": [
+          286,
+          287
+        ],
+        "selector": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-first-quarter-2026",
+        "original_html_preserved_in_linked_record": false
+      },
+      "supporting_extracts": [
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+          "sha256": "916765d540ebe0830f931c64632aa3a0b2c9f3a957f172d7cfca7521b07b5d7a",
+          "anchors": [
+            {
+              "text": "April 7, 2026",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "133",
+              "lines": [
+                3
+              ]
+            },
+            {
+              "text": "57.2",
+              "lines": [
+                4
+              ]
+            },
+            {
+              "text": "132 trillion to 134",
+              "lines": [
+                6
+              ]
+            },
+            {
+              "text": "57.1 trillion to 57.3",
+              "lines": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "checked_anchors": [
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+          "line": 1,
+          "find_text": "April 7, 2026"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+          "line": 3,
+          "find_text": "133"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+          "line": 4,
+          "find_text": "57.2"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+          "line": 6,
+          "find_text": "132 trillion to 134"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+          "line": 7,
+          "find_text": "57.1 trillion to 57.3"
+        }
+      ],
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/9/content",
+        "line": 418,
+        "utf8_sha256": "b61fb37464db775dec165582f5fff377f9eab66aab502efb42e0b53fcddde79a"
+      },
+      "publication": {
+        "original_value": "2026-04-07",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-04-07T00:00:00+09:00",
+        "end_exclusive": "2026-04-08T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-04-07T00:00:00+09:00",
+          "available_until": "2026-04-08T00:00:00+09:00",
+          "precision": "date",
+          "publication_timezone": "Asia/Seoul"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "publication_conflict": null,
+      "retrieved_at": "2026-10-08T02:19:08.413500+00:00",
+      "collection_receipt": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/receipts.json",
+        "pointer": "/2",
+        "record": {
+          "id": "samsung_q1_guidance",
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-first-quarter-2026",
+          "retrieved_at": "2026-10-08T02:14:17.102913+00:00",
+          "saved": false,
+          "error_type": "ReadTimeout"
+        }
+      },
+      "source_note_ref": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/source_notes.json",
+        "pointer": "/3"
+      },
+      "current_html_metadata_note": null,
+      "original_html_gap": true,
+      "historical_version_status": "pending_not_linked_in_inspected_records",
+      "correction_history_status": "pending_not_certified",
+      "human_review_status": "pending",
+      "question_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2",
+        "V1",
+        "V2"
+      ],
+      "approval_categories": {
+        "content": "pending",
+        "availability": "pending",
+        "historical_version": "pending"
+      },
+      "pending": [
+        "원 HTML 또는 공식 대체 원문·회수 영수증과 기존 웹 추출문의 대응 확보",
+        "기존 C1~C4 내용·한계 사람 판정",
+        "A1~A2 발표 표시·원 시간대·전체 범위 사람 판정",
+        "V1 cutoff 이전 동일 판본/선택 내용의 보존 증거와 비교 기록",
+        "V2 정정·교체 조사 범위와 선택 판본 고정",
+        "검수자·판정시각·정규화 파일 해시 및 승인 근거"
+      ],
+      "next_action": "공유 컨테이너의 URL로 해당 기사를 고정하고 원 HTML/공식 대체 원문·영수증 확보 및 당시 판본 연결",
+      "normalization": {
+        "planned_relative_path": "documents/samsung_q1_guidance.json",
+        "file_exists": false,
+        "observed_file_sha256": null,
+        "payload_ref": null,
+        "status": "pending_content_and_metadata_review"
+      }
+    },
+    {
+      "priority_rank": 9,
+      "id": "sk_q1_26",
+      "title": "SK하이닉스 2026년 1분기 실적",
+      "family": "earnings",
+      "parent_pointer": "/documents/8",
+      "review_focus": "목록 04-22와 본문 04-23의 날짜 차이, 매출·영업이익·순이익, AI Summary 혼입 방지",
+      "priority_reason": "연결 3건 기준. 동률이면 원 HTML 부족, 공통 FOMC, 이른 첫 cutoff 순",
+      "case_link_count": 3,
+      "first_cutoff": "2026-04-28T09:00:00+09:00",
+      "last_cutoff": "2026-05-20T09:00:00+09:00",
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20260428-000660",
+          "cutoff": "2026-04-28T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260428-000660",
+          "summary_copy_pointer": "/cases/52/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260511-000660",
+          "cutoff": "2026-05-11T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260511-000660",
+          "summary_copy_pointer": "/cases/55/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260520-000660",
+          "cutoff": "2026-05-20T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260520-000660",
+          "summary_copy_pointer": "/cases/58/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "official_url": "https://news.skhynix.com/en/q1-2026-business-results/",
+      "raw_source": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_q1_26.raw",
+        "sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399",
+        "format": "origin_html",
+        "selector": "https://news.skhynix.com/en/q1-2026-business-results/"
+      },
+      "raw_inspection": {
+        "exists": true,
+        "bytes": 149645,
+        "sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399",
+        "matches_parent_hash": true,
+        "html_marker": true,
+        "official_url_in_html": true,
+        "receipt_match": true
+      },
+      "supporting_extracts": [
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+          "sha256": "199a640bab694da6e3d6d35c56d7c472e232e585efdb107fc5a9deae463ffd9c",
+          "anchors": [
+            {
+              "text": "Seoul, April 23, 2026",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "52.5763",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "37.6103",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "40.3459",
+              "lines": [
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/discovery/sk_release_index.raw",
+          "sha256": "a6f5332b58f97c36fe5f5487c378d3b6baec8c32607445f5cc6c793943f3afd1",
+          "anchors": [
+            {
+              "text": "q1-2026-business-results",
+              "lines": [
+                425
+              ]
+            },
+            {
+              "text": "April 22, 2026",
+              "lines": [
+                436,
+                467
+              ]
+            }
+          ]
+        }
+      ],
+      "checked_anchors": [
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+          "line": 1,
+          "find_text": "Seoul, April 23, 2026"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+          "line": 1,
+          "find_text": "52.5763"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+          "line": 1,
+          "find_text": "37.6103"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+          "line": 1,
+          "find_text": "40.3459"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/discovery/sk_release_index.raw",
+          "line": 425,
+          "find_text": "q1-2026-business-results"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/discovery/sk_release_index.raw",
+          "line": 436,
+          "find_text": "April 22, 2026"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/discovery/sk_release_index.raw",
+          "line": 467,
+          "find_text": "April 22, 2026"
+        }
+      ],
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/11/content",
+        "line": 502,
+        "utf8_sha256": "ae694ef6bf5b144df71786f269558a6bcab9da74e8b7dce15e2f1ab602ca9b8c"
+      },
+      "publication": {
+        "original_value": "2026-04-23",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-04-23T00:00:00+09:00",
+        "end_exclusive": "2026-04-24T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-04-23T00:00:00+09:00",
+          "available_until": "2026-04-24T00:00:00+09:00",
+          "precision": "date",
+          "publication_timezone": "Asia/Seoul"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "publication_conflict": {
+        "index_date": "2026-04-22",
+        "body_date": "2026-04-23",
+        "resolved_exact_publication_time": false
+      },
+      "retrieved_at": "2026-10-08T02:14:37.585305+00:00",
+      "collection_receipt": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/receipts.json",
+        "pointer": "/5",
+        "record": {
+          "id": "sk_q1_26",
+          "url": "https://news.skhynix.com/en/q1-2026-business-results/",
+          "retrieved_at": "2026-10-08T02:14:37.585305+00:00",
+          "saved": true,
+          "http_status": 200,
+          "final_url": "https://news.skhynix.com/en/q1-2026-business-results/",
+          "sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399",
+          "bytes": 149645
+        }
+      },
+      "source_note_ref": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/source_notes.json",
+        "pointer": "/5"
+      },
+      "current_html_metadata_note": null,
+      "original_html_gap": false,
+      "historical_version_status": "pending_not_linked_in_inspected_records",
+      "correction_history_status": "pending_not_certified",
+      "human_review_status": "pending",
+      "question_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2",
+        "V1",
+        "V2"
+      ],
+      "approval_categories": {
+        "content": "pending",
+        "availability": "pending",
+        "historical_version": "pending"
+      },
+      "pending": [
+        "목록/본문 날짜 차이의 공식 설명·정확한 공개시각은 대기; 기존 더 늦은 날짜 적용 유지",
+        "기존 C1~C4 내용·한계 사람 판정",
+        "A1~A2 발표 표시·원 시간대·전체 범위 사람 판정",
+        "V1 cutoff 이전 동일 판본/선택 내용의 보존 증거와 비교 기록",
+        "V2 정정·교체 조사 범위와 선택 판본 고정",
+        "검수자·판정시각·정규화 파일 해시 및 승인 근거"
+      ],
+      "next_action": "보존 HTML의 본문·요약 위치를 대조한 뒤 첫 cutoff 이전 동일 원문/공식 배포·아카이브와 정정 근거를 찾음",
+      "normalization": {
+        "planned_relative_path": "documents/sk_q1_26.json",
+        "file_exists": false,
+        "observed_file_sha256": null,
+        "payload_ref": null,
+        "status": "pending_content_and_metadata_review"
+      }
+    },
+    {
+      "priority_rank": 10,
+      "id": "samsung_q4_guidance",
+      "title": "삼성전자 2025년 4분기 잠정 실적 가이던스",
+      "family": "guidance",
+      "parent_pointer": "/documents/5",
+      "review_focus": "잠정 대표값·범위·중앙값 구분, 01-29 실적을 01-14·01-23 사례에 소급하지 않음",
+      "priority_reason": "연결 2건 기준. 동률이면 원 HTML 부족, 공통 FOMC, 이른 첫 cutoff 순",
+      "case_link_count": 2,
+      "first_cutoff": "2026-01-14T09:00:00+09:00",
+      "last_cutoff": "2026-01-23T09:00:00+09:00",
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20260114-005930",
+          "cutoff": "2026-01-14T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260114-005930",
+          "summary_copy_pointer": "/cases/21/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260123-005930",
+          "cutoff": "2026-01-23T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260123-005930",
+          "summary_copy_pointer": "/cases/24/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "official_url": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-fourth-quarter-2025",
+      "raw_source": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_q4_guidance.web.json",
+        "sha256": "83c666b8e6198364d82c604d32dec06de8759d9c406858e3a5a9240b18c9b0d1",
+        "format": "web_tool_extract_not_origin_html",
+        "selector": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-fourth-quarter-2025"
+      },
+      "raw_inspection": {
+        "exists": true,
+        "bytes": 4429,
+        "sha256": "83c666b8e6198364d82c604d32dec06de8759d9c406858e3a5a9240b18c9b0d1",
+        "matches_parent_hash": true,
+        "json_root_type": "string",
+        "physical_file_lines": 1,
+        "decoded_url_lines": [
+          1,
+          2
+        ],
+        "selector": "https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-fourth-quarter-2025",
+        "original_html_preserved_in_linked_record": false
+      },
+      "supporting_extracts": [
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+          "sha256": "3a370ef3ae86608a3542e5c77eb0d63eee7d1a3e06d5149ad1dbb7d3607581cc",
+          "anchors": [
+            {
+              "text": "January 8, 2026",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "Approximately 93",
+              "lines": [
+                3
+              ]
+            },
+            {
+              "text": "Approximately 20",
+              "lines": [
+                4
+              ]
+            },
+            {
+              "text": "92 trillion to 94",
+              "lines": [
+                6
+              ]
+            },
+            {
+              "text": "19.9 trillion to 20.1",
+              "lines": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "checked_anchors": [
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+          "line": 1,
+          "find_text": "January 8, 2026"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+          "line": 3,
+          "find_text": "Approximately 93"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+          "line": 4,
+          "find_text": "Approximately 20"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+          "line": 6,
+          "find_text": "92 trillion to 94"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+          "line": 7,
+          "find_text": "19.9 trillion to 20.1"
+        }
+      ],
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/8/content",
+        "line": 377,
+        "utf8_sha256": "0ee34aa58c1ab4e0e2ef6be98d529f1d3fe1ebeba8979390bb3d4f3ebd2187f6"
+      },
+      "publication": {
+        "original_value": "2026-01-08",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-01-08T00:00:00+09:00",
+        "end_exclusive": "2026-01-09T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-01-08T00:00:00+09:00",
+          "available_until": "2026-01-09T00:00:00+09:00",
+          "precision": "date",
+          "publication_timezone": "Asia/Seoul"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "publication_conflict": null,
+      "retrieved_at": "2026-10-08T02:19:25.140826+00:00",
+      "collection_receipt": null,
+      "source_note_ref": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/source_notes.json",
+        "pointer": "/2"
+      },
+      "current_html_metadata_note": null,
+      "original_html_gap": true,
+      "historical_version_status": "pending_not_linked_in_inspected_records",
+      "correction_history_status": "pending_not_certified",
+      "human_review_status": "pending",
+      "question_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2",
+        "V1",
+        "V2"
+      ],
+      "approval_categories": {
+        "content": "pending",
+        "availability": "pending",
+        "historical_version": "pending"
+      },
+      "pending": [
+        "원 HTML 또는 공식 대체 원문·회수 영수증과 기존 웹 추출문의 대응 확보",
+        "기존 C1~C4 내용·한계 사람 판정",
+        "A1~A2 발표 표시·원 시간대·전체 범위 사람 판정",
+        "V1 cutoff 이전 동일 판본/선택 내용의 보존 증거와 비교 기록",
+        "V2 정정·교체 조사 범위와 선택 판본 고정",
+        "검수자·판정시각·정규화 파일 해시 및 승인 근거"
+      ],
+      "next_action": "공유 컨테이너의 URL로 해당 기사를 고정하고 원 HTML/공식 대체 원문·영수증 확보 및 당시 판본 연결",
+      "normalization": {
+        "planned_relative_path": "documents/samsung_q4_guidance.json",
+        "file_exists": false,
+        "observed_file_sha256": null,
+        "payload_ref": null,
+        "status": "pending_content_and_metadata_review"
+      }
+    },
+    {
+      "priority_rank": 11,
+      "id": "samsung_q1_26",
+      "title": "삼성전자 2026년 1분기 실적",
+      "family": "earnings",
+      "parent_pointer": "/documents/4",
+      "review_focus": "연결/DS 수치와 HBM4·SOCAMM2 실적/전망 구분, datePublished·dateModified의 역할 검수",
+      "priority_reason": "연결 2건 기준. 동률이면 원 HTML 부족, 공통 FOMC, 이른 첫 cutoff 순",
+      "case_link_count": 2,
+      "first_cutoff": "2026-05-11T09:00:00+09:00",
+      "last_cutoff": "2026-05-20T09:00:00+09:00",
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20260511-005930",
+          "cutoff": "2026-05-11T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260511-005930",
+          "summary_copy_pointer": "/cases/54/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260520-005930",
+          "cutoff": "2026-05-20T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260520-005930",
+          "summary_copy_pointer": "/cases/57/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "official_url": "https://news.samsung.com/global/samsung-electronics-announces-first-quarter-2026-results",
+      "raw_source": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/samsung_q1_26.raw",
+        "sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad",
+        "format": "origin_html",
+        "selector": "https://news.samsung.com/global/samsung-electronics-announces-first-quarter-2026-results"
+      },
+      "raw_inspection": {
+        "exists": true,
+        "bytes": 142243,
+        "sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad",
+        "matches_parent_hash": true,
+        "html_marker": true,
+        "official_url_in_html": true,
+        "receipt_match": true
+      },
+      "supporting_extracts": [
+        {
+          "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+          "sha256": "f5a5de4e48a6518e0b3407ef5b133eef67a21e3e37efeac4e0cc7cce20bce93f",
+          "anchors": [
+            {
+              "text": "2026-04-30T08:55:00+09:00",
+              "lines": [
+                1
+              ]
+            },
+            {
+              "text": "133.9",
+              "lines": [
+                3
+              ]
+            },
+            {
+              "text": "57.2",
+              "lines": [
+                3
+              ]
+            },
+            {
+              "text": "81.7",
+              "lines": [
+                3
+              ]
+            },
+            {
+              "text": "53.7",
+              "lines": [
+                3
+              ]
+            },
+            {
+              "text": "HBM4",
+              "lines": [
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "checked_anchors": [
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+          "line": 1,
+          "find_text": "2026-04-30T08:55:00+09:00"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+          "line": 3,
+          "find_text": "133.9"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+          "line": 3,
+          "find_text": "57.2"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+          "line": 3,
+          "find_text": "81.7"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+          "line": 3,
+          "find_text": "53.7"
+        },
+        {
+          "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+          "line": 3,
+          "find_text": "HBM4"
+        }
+      ],
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/7/content",
+        "line": 335,
+        "utf8_sha256": "0bfb2c41aa83a9d24ff2f8b420b63f6dfc29fbb6e4104b713dc527f50063c2e8"
+      },
+      "publication": {
+        "original_value": "2026-04-30",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2026-04-30T00:00:00+09:00",
+        "end_exclusive": "2026-05-01T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2026-04-30T00:00:00+09:00",
+          "available_until": "2026-05-01T00:00:00+09:00",
+          "precision": "date",
+          "publication_timezone": "Asia/Seoul"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "publication_conflict": null,
+      "retrieved_at": "2026-10-08T02:14:17.101919+00:00",
+      "collection_receipt": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/receipts.json",
+        "pointer": "/1",
+        "record": {
+          "id": "samsung_q1_26",
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-first-quarter-2026-results",
+          "retrieved_at": "2026-10-08T02:14:17.101919+00:00",
+          "saved": true,
+          "http_status": 200,
+          "final_url": "https://news.samsung.com/global/samsung-electronics-announces-first-quarter-2026-results",
+          "sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad",
+          "bytes": 142243
+        }
+      },
+      "source_note_ref": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/source_notes.json",
+        "pointer": "/1"
+      },
+      "current_html_metadata_note": {
+        "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/samsung_q1_26.raw",
+        "line": 106,
+        "kind": "current_html_metadata_only",
+        "datePublished": "2026-04-30T08:55:00+09:00",
+        "dateModified": "2026-04-30T08:55:18+09:00",
+        "difference_seconds": 18.0,
+        "original_minute_precision_promoted": false,
+        "historical_first_publication_authenticated": false
+      },
+      "original_html_gap": false,
+      "historical_version_status": "pending_not_linked_in_inspected_records",
+      "correction_history_status": "pending_not_certified",
+      "human_review_status": "pending",
+      "question_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "A1",
+        "A2",
+        "V1",
+        "V2"
+      ],
+      "approval_categories": {
+        "content": "pending",
+        "availability": "pending",
+        "historical_version": "pending"
+      },
+      "pending": [
+        "현재 HTML의 게시·수정 메타데이터 18초 차이의 의미와 과거 판본 대기; 날짜 단위 유지",
+        "기존 C1~C4 내용·한계 사람 판정",
+        "A1~A2 발표 표시·원 시간대·전체 범위 사람 판정",
+        "V1 cutoff 이전 동일 판본/선택 내용의 보존 증거와 비교 기록",
+        "V2 정정·교체 조사 범위와 선택 판본 고정",
+        "검수자·판정시각·정규화 파일 해시 및 승인 근거"
+      ],
+      "next_action": "보존 HTML의 본문·요약 위치를 대조한 뒤 첫 cutoff 이전 동일 원문/공식 배포·아카이브와 정정 근거를 찾음",
+      "normalization": {
+        "planned_relative_path": "documents/samsung_q1_26.json",
+        "file_exists": false,
+        "observed_file_sha256": null,
+        "payload_ref": null,
+        "status": "pending_content_and_metadata_review"
+      }
+    }
+  ],
+  "counts": {
+    "remaining_documents": 11,
+    "origin_html_documents": 8,
+    "web_extract_only_documents": 3,
+    "unique_raw_files": 10,
+    "document_case_links": 68,
+    "distinct_cases": 36,
+    "pending_questions": 88,
+    "pending_categories": 33,
+    "remaining_human_approved_documents": 0,
+    "global_human_approved_documents": 0,
+    "global_documents": 13,
+    "historical_evidence_newly_connected": 0,
+    "eligible_packets": 0,
+    "total_packets": 40,
+    "input_files": 31,
+    "previous_hash_matches": 27,
+    "new_snapshots": 4
+  },
+  "input_files": [
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/receipts.json",
+      "bytes": 1192,
+      "sha256": "64c23444a899128339fa281a6c555395126bdca26e2c987afd3fd44ce0d145cb",
+      "previous_sha256": null,
+      "basis": "new_snapshot"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/sk_q3.html",
+      "bytes": 146991,
+      "sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132",
+      "previous_sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+      "bytes": 5652,
+      "sha256": "79afa3d2513665c0ef2904d52c9fe303d53c34f1402383f09a7aee08a0bb9923",
+      "previous_sha256": "79afa3d2513665c0ef2904d52c9fe303d53c34f1402383f09a7aee08a0bb9923",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/discovery/sk_release_index.raw",
+      "bytes": 146243,
+      "sha256": "a6f5332b58f97c36fe5f5487c378d3b6baec8c32607445f5cc6c793943f3afd1",
+      "previous_sha256": "a6f5332b58f97c36fe5f5487c378d3b6baec8c32607445f5cc6c793943f3afd1",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_apr26.raw",
+      "bytes": 82414,
+      "sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05",
+      "previous_sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_dec25.raw",
+      "bytes": 82679,
+      "sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918",
+      "previous_sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_jan26.raw",
+      "bytes": 82109,
+      "sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f",
+      "previous_sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_mar26.raw",
+      "bytes": 82190,
+      "sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953",
+      "previous_sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/receipts.json",
+      "bytes": 4555,
+      "sha256": "ae2630a7dcc77ce15366c525c9199040136427e4fcaa23c3db7265e6e193aba5",
+      "previous_sha256": null,
+      "basis": "new_snapshot"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/samsung_q1_26.raw",
+      "bytes": 142243,
+      "sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad",
+      "previous_sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_fy25.raw",
+      "bytes": 154554,
+      "sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864",
+      "previous_sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_q1_26.raw",
+      "bytes": 149645,
+      "sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399",
+      "previous_sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_q4_guidance.web.json",
+      "bytes": 4429,
+      "sha256": "83c666b8e6198364d82c604d32dec06de8759d9c406858e3a5a9240b18c9b0d1",
+      "previous_sha256": "83c666b8e6198364d82c604d32dec06de8759d9c406858e3a5a9240b18c9b0d1",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+      "bytes": 33797,
+      "sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+      "previous_sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/source_notes.json",
+      "bytes": 7162,
+      "sha256": "0be4e0ed21d8d9c3cffa598e4e67c7158d60f45e36b69cc632648325a20c2933",
+      "previous_sha256": null,
+      "basis": "new_snapshot"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+      "bytes": 2362,
+      "sha256": "775f7fa2f115790811b18b9fa5eb76e7e74ce1b9e901fdaec9304d03ff17c9a4",
+      "previous_sha256": "775f7fa2f115790811b18b9fa5eb76e7e74ce1b9e901fdaec9304d03ff17c9a4",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+      "bytes": 2658,
+      "sha256": "e65ec987cc0ea8d9f63ab0dd647b99905c1cf664cf218f1188fa8307da04a2d8",
+      "previous_sha256": "e65ec987cc0ea8d9f63ab0dd647b99905c1cf664cf218f1188fa8307da04a2d8",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+      "bytes": 2099,
+      "sha256": "6feb0a5315a4d0a2f2a56e74d3a428f7ffa57581237aef90223b6e45d565942e",
+      "previous_sha256": "6feb0a5315a4d0a2f2a56e74d3a428f7ffa57581237aef90223b6e45d565942e",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+      "bytes": 2182,
+      "sha256": "1edc5c89556bbc9d23598eaea5cab848d38b760aba3dd9725305c2de1f03710d",
+      "previous_sha256": "1edc5c89556bbc9d23598eaea5cab848d38b760aba3dd9725305c2de1f03710d",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+      "bytes": 631,
+      "sha256": "1a2d4d41893d3963670a2cb9f6066ae0f7b9ce777681914b8ad64809e0fb8e9c",
+      "previous_sha256": "1a2d4d41893d3963670a2cb9f6066ae0f7b9ce777681914b8ad64809e0fb8e9c",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+      "bytes": 7435,
+      "sha256": "f5a5de4e48a6518e0b3407ef5b133eef67a21e3e37efeac4e0cc7cce20bce93f",
+      "previous_sha256": "f5a5de4e48a6518e0b3407ef5b133eef67a21e3e37efeac4e0cc7cce20bce93f",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+      "bytes": 616,
+      "sha256": "916765d540ebe0830f931c64632aa3a0b2c9f3a957f172d7cfca7521b07b5d7a",
+      "previous_sha256": "916765d540ebe0830f931c64632aa3a0b2c9f3a957f172d7cfca7521b07b5d7a",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+      "bytes": 614,
+      "sha256": "3a370ef3ae86608a3542e5c77eb0d63eee7d1a3e06d5149ad1dbb7d3607581cc",
+      "previous_sha256": "3a370ef3ae86608a3542e5c77eb0d63eee7d1a3e06d5149ad1dbb7d3607581cc",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+      "bytes": 7510,
+      "sha256": "1e741a9cf66715de36429291d24f8b3e5fd7da097c3f35a7c6a9f842dac864d1",
+      "previous_sha256": "1e741a9cf66715de36429291d24f8b3e5fd7da097c3f35a7c6a9f842dac864d1",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+      "bytes": 6928,
+      "sha256": "199a640bab694da6e3d6d35c56d7c472e232e585efdb107fc5a9deae463ffd9c",
+      "previous_sha256": "199a640bab694da6e3d6d35c56d7c472e232e585efdb107fc5a9deae463ffd9c",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "bytes": 93887,
+      "sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e",
+      "previous_sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "bytes": 24439,
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "previous_sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "docs/results/document_evidence_supplement_20261018.json",
+      "bytes": 83786,
+      "sha256": "465d3c91877ec68219298fbc4f9aba5daa2573b2f37c2e326065a16e20e0ecf6",
+      "previous_sha256": null,
+      "basis": "new_snapshot"
+    },
+    {
+      "path": "docs/results/document_human_checklist_20261017.json",
+      "bytes": 143042,
+      "sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d",
+      "previous_sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "docs/results/historical_version_audit_20261018.json",
+      "bytes": 30118,
+      "sha256": "53d3f130a0c39fcd0c4989808dbb2dc5aa7a97d532f2ad946ba98a9b869f583b",
+      "previous_sha256": "53d3f130a0c39fcd0c4989808dbb2dc5aa7a97d532f2ad946ba98a9b869f583b",
+      "basis": "matched_previous_record"
+    },
+    {
+      "path": "docs/results/packet_source_crosswalk_20261017.json",
+      "bytes": 423089,
+      "sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45",
+      "previous_sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45",
+      "basis": "matched_previous_record"
+    }
+  ],
+  "inspection_scope": {
+    "basis": "Linked parent checklist/packet source records, current local raw/extract/summary files and saved collection receipts. Existing MAPS docs/results and outputs searched for these 11 document IDs; no new network/archive query.",
+    "absence_claim": "No qualifying pre-cutoff vintage evidence is linked in this inspected inventory; not a claim that no archive exists anywhere.",
+    "full_content_comparison_performed": false,
+    "all_local_pdfs_inspected": false
+  },
+  "new_exposure_event": {
+    "id": "E19",
+    "record_date": "2026-10-18",
+    "exact_first_exposure_time": null,
+    "scope": "Read 11-document checklist questions, saved source metadata/receipts and extraction locators; parsed raw HTML and shared JSON string containers to check format/URLs. Financial/policy values and later-report titles were visible; not an unseen evaluation.",
+    "old_ledgers_modified": false,
+    "model_payload_loaded": false,
+    "new_price_or_forecast_parsing": false
+  },
+  "execution": {
+    "network_calls": 0,
+    "new_downloads": 0,
+    "external_messages": 0,
+    "model_experiment_calls": 0,
+    "arima_fits": 0,
+    "new_predictions": 0,
+    "new_labels": 0,
+    "new_scores": 0,
+    "project_experiment_api_cost_usd": 0,
+    "experiment_failures": 0,
+    "experiment_failure_reason": "not run",
+    "human_reviews": 0,
+    "independent_ai_reviews": 0,
+    "new_normalized_files": 0
+  },
+  "validation_ref": "docs/results/remaining_document_review_priority_validation_20261018.json"
+}

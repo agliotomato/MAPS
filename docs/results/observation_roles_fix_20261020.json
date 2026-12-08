@@ -1,0 +1,853 @@
+{
+  "scope": "Same 3 gold-exposed development cases, B/C only. New integration generation followed by frozen-number repair and disclosed local normalization. No fresh 40-case evaluation.",
+  "completed_kst": "2026-10-20T10:53:03.526321+09:00",
+  "baseline": {
+    "path": "benchmarks/runs/evidence_balance_three_cases_20261020_v4/predictions.json",
+    "sha256": "d11e4fd2b86eba5d61f72d697342c4389bb5fc2d0d2d65508452581bdde62e89"
+  },
+  "final": {
+    "path": "benchmarks/runs/observation_roles_three_cases_20261020_v5/predictions.json",
+    "sha256": "83219e7f723c300a84f748d1c2f3bd353ded6126ed656abd252902557dacb2dd"
+  },
+  "policy": "evidence_roles_v10",
+  "tests": {
+    "passed": 90,
+    "kind": "offline/mock regression, not 90 live predictions"
+  },
+  "runs": [
+    {
+      "path": "benchmarks/runs/observation_roles_three_cases_20261020_v1",
+      "policy": "evidence_roles_v6",
+      "calls": 11,
+      "cost_usd": "0.4552750",
+      "invalid_horizons": 13,
+      "full_failures": 3,
+      "partial_failures": 2,
+      "exact_analyst_replay_reads": 24,
+      "frozen_integration_objects": 0,
+      "local_only": false,
+      "artifacts": {
+        "plan": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v1/plan.json",
+          "sha256": "38703c27d401858563ef51a93997806e1a419d772752cb479eb006568f719372"
+        },
+        "predictions": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v1/predictions.json",
+          "sha256": "0b592ae21ca6f5e151d49f09bd1f2df0ca6842c44fdc2141e521c07ea5ee048e"
+        },
+        "scores": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v1/scores.json",
+          "sha256": "4b369144c93adde9407b0b497bad304a6cbb1669b82d3becb314077e7aaee56b"
+        },
+        "summary": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v1/summary.json",
+          "sha256": "9e6b132316f61479924c3efcbfb8c60eb454633c65944f38e3a977f94bdea791"
+        },
+        "audit": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v1/audit.json",
+          "sha256": "293f3d3c3814a43a56986282a7fbe07ee93eb9af30401b1a832d07ad2fc2c4c2"
+        },
+        "generation_complete": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v1/generation_complete.json",
+          "sha256": "fa3e032716a60595f4e219564e20a803e0e37939c940dcc0a7898d7c1d4e514d"
+        }
+      }
+    },
+    {
+      "path": "benchmarks/runs/observation_roles_three_cases_20261020_v2",
+      "policy": "evidence_roles_v7",
+      "calls": 12,
+      "cost_usd": "0.5291625",
+      "invalid_horizons": 5,
+      "full_failures": 1,
+      "partial_failures": 2,
+      "exact_analyst_replay_reads": 24,
+      "frozen_integration_objects": 0,
+      "local_only": false,
+      "artifacts": {
+        "plan": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v2/plan.json",
+          "sha256": "bd9537df18c9d6516d4b90c5125b6702cd9745d719f20f1eefce0877150adf3b"
+        },
+        "predictions": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v2/predictions.json",
+          "sha256": "507ffe0e84c339563570bf61221e5fe783126c95cc54013786fadd70d81137bb"
+        },
+        "scores": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v2/scores.json",
+          "sha256": "74929666566db781361a062fb28be3f36f75b701ce32d0dad613898bc8b77d4f"
+        },
+        "summary": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v2/summary.json",
+          "sha256": "fd28104cbd147d0777d04d80f81428c213975c5f2a3f7094f74207e7eaa154b8"
+        },
+        "audit": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v2/audit.json",
+          "sha256": "9cc4bec59e597195e0000bdba169bcca412576dcd3f30502a1d0bf3e428a5c51"
+        },
+        "generation_complete": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v2/generation_complete.json",
+          "sha256": "e94d7cb6bb0115cca0904c6ffcad79272465e44b299b6d41546835899509bc47"
+        }
+      }
+    },
+    {
+      "path": "benchmarks/runs/observation_roles_three_cases_20261020_v3",
+      "policy": "evidence_roles_v8",
+      "calls": 3,
+      "cost_usd": "0.1203175",
+      "invalid_horizons": 1,
+      "full_failures": 0,
+      "partial_failures": 1,
+      "exact_analyst_replay_reads": 24,
+      "frozen_integration_objects": 6,
+      "local_only": false,
+      "artifacts": {
+        "plan": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v3/plan.json",
+          "sha256": "ce788ca17db6f8efebab8114944f5fdd9b1b675c070302f34ab61fcf0dfc3f85"
+        },
+        "predictions": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v3/predictions.json",
+          "sha256": "c04ef6698e5b47ef57e03f797a3ab6a5bb8942b1c16cb1a92cf03e1215875b15"
+        },
+        "scores": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v3/scores.json",
+          "sha256": "60b4c19ec0bc1f54491560abf8a67acad34c6fcb98e37a5522072fc930b5d170"
+        },
+        "summary": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v3/summary.json",
+          "sha256": "81cafa2acea155696a98badeb4164bcfadc4949c9a1fd189e86707630b3a548a"
+        },
+        "audit": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v3/audit.json",
+          "sha256": "e242e37deb4f4af8f12b86939cbb39d8777dbd045e9c85934158e7c793cd033a"
+        },
+        "generation_complete": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v3/generation_complete.json",
+          "sha256": "1d7f1fa85327422776709d81101bb1e75f65379ea3ddd9709c1660eef427ab1c"
+        }
+      }
+    },
+    {
+      "path": "benchmarks/runs/observation_roles_three_cases_20261020_v4",
+      "policy": "evidence_roles_v9",
+      "calls": 3,
+      "cost_usd": "0.123315",
+      "invalid_horizons": 3,
+      "full_failures": 0,
+      "partial_failures": 2,
+      "exact_analyst_replay_reads": 24,
+      "frozen_integration_objects": 6,
+      "local_only": false,
+      "artifacts": {
+        "plan": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v4/plan.json",
+          "sha256": "87550ee59fd5a54022b93a30c5b11a450877cbe1481996e4bba272190d35ad82"
+        },
+        "predictions": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v4/predictions.json",
+          "sha256": "c0bbf27117d0e3e4bc89ea2f3f8b4a99eb049c7448b185305cfa247fc4659073"
+        },
+        "scores": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v4/scores.json",
+          "sha256": "065fb3c93f4d9a03fc31da019bdd163db4496e5c649e5a860c03b3caab757fc7"
+        },
+        "summary": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v4/summary.json",
+          "sha256": "cb3ddd2aef99d688a848ae4211407a8794fa695bb7188ba219dc38bc85ffca57"
+        },
+        "audit": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v4/audit.json",
+          "sha256": "97cc1ffe09269269c5808768fd92a6a5968f4548246bd2ef2b3476c50ac191c7"
+        },
+        "generation_complete": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v4/generation_complete.json",
+          "sha256": "4cb879d61f19649472fd7c1e7bd32da4f70f1f444740ff884345d1a651d3067e"
+        }
+      }
+    },
+    {
+      "path": "benchmarks/runs/observation_roles_three_cases_20261020_v5",
+      "policy": "evidence_roles_v10",
+      "calls": 0,
+      "cost_usd": "0",
+      "invalid_horizons": 0,
+      "full_failures": 0,
+      "partial_failures": 0,
+      "exact_analyst_replay_reads": 24,
+      "frozen_integration_objects": 6,
+      "local_only": true,
+      "artifacts": {
+        "plan": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v5/plan.json",
+          "sha256": "150cdf4d5335260c1afcce80c05cf6f4adc71f6f045ea878f217d759923c4aec"
+        },
+        "predictions": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v5/predictions.json",
+          "sha256": "83219e7f723c300a84f748d1c2f3bd353ded6126ed656abd252902557dacb2dd"
+        },
+        "scores": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v5/scores.json",
+          "sha256": "a47fdaafba90e4d584fdcf466e4035d84611e7ca76610e4b9b08e194e65a8297"
+        },
+        "summary": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v5/summary.json",
+          "sha256": "c8edb9f9a6b64797171b44da463769cc24aebd078db18b99236a18b3147d016e"
+        },
+        "audit": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v5/audit.json",
+          "sha256": "5fe47a8313770b14e7c70a5906df8e298a38b5eb1eef58a266888ed6c82f4fc2"
+        },
+        "generation_complete": {
+          "path": "benchmarks/runs/observation_roles_three_cases_20261020_v5/generation_complete.json",
+          "sha256": "b027cc52174b05f2ca9f56567da850411638b167ce9bcb99e0a906d34d36d77b"
+        }
+      }
+    }
+  ],
+  "performance": {
+    "generic_panel": {
+      "total_horizons": 9,
+      "old_correct": 6,
+      "new_correct": 6,
+      "old_valid": 7,
+      "new_valid": 9,
+      "common_n": 7,
+      "common_old_mae_pp": 14.912855112079166,
+      "common_new_mae_pp": 12.153669397793452,
+      "new_all_mae_pp": 11.374745004221364,
+      "all_previously_correct_preserved": true
+    },
+    "specialist_panel": {
+      "total_horizons": 9,
+      "old_correct": 7,
+      "new_correct": 7,
+      "old_valid": 9,
+      "new_valid": 9,
+      "common_n": 9,
+      "common_old_mae_pp": 12.488545004221363,
+      "common_new_mae_pp": 13.881645004221363,
+      "new_all_mae_pp": 13.881645004221363,
+      "all_previously_correct_preserved": true
+    }
+  },
+  "comparisons": [
+    {
+      "case_id": "MAPS-V2-20260105-005930",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "actual_return_pct": 8.093385214007782,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0939
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0939
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 6.999485214007782,
+      "new_absolute_error_pp": 6.999485214007782,
+      "old_multiple": 0.5,
+      "new_multiple": 0.5,
+      "historical_std_return_pct": 2.187763
+    },
+    {
+      "case_id": "MAPS-V2-20260105-005930",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "actual_return_pct": 8.01556420233463,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 2.3125
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.625
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 5.70306420233463,
+      "new_absolute_error_pp": 3.3905642023346303,
+      "old_multiple": 0.5,
+      "new_multiple": 1.0,
+      "historical_std_return_pct": 4.625047
+    },
+    {
+      "case_id": "MAPS-V2-20260105-005930",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "actual_return_pct": 31.59533073929961,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.7647
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 14.2942
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 26.830630739299608,
+      "new_absolute_error_pp": 17.30113073929961,
+      "old_multiple": 0.5,
+      "new_multiple": 1.5,
+      "historical_std_return_pct": 9.529449
+    },
+    {
+      "case_id": "MAPS-V2-20260105-005930",
+      "condition": "specialist_panel",
+      "horizon": "1",
+      "actual_return_pct": 8.093385214007782,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0939
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0939
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 6.999485214007782,
+      "new_absolute_error_pp": 6.999485214007782,
+      "old_multiple": 0.5,
+      "new_multiple": 0.5,
+      "historical_std_return_pct": 2.187763
+    },
+    {
+      "case_id": "MAPS-V2-20260105-005930",
+      "condition": "specialist_panel",
+      "horizon": "7",
+      "actual_return_pct": 8.01556420233463,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.625
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.625
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 3.3905642023346303,
+      "new_absolute_error_pp": 3.3905642023346303,
+      "old_multiple": 1.0,
+      "new_multiple": 1.0,
+      "historical_std_return_pct": 4.625047
+    },
+    {
+      "case_id": "MAPS-V2-20260105-005930",
+      "condition": "specialist_panel",
+      "horizon": "30",
+      "actual_return_pct": 31.59533073929961,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 14.2942
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 14.2942
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 17.30113073929961,
+      "new_absolute_error_pp": 17.30113073929961,
+      "old_multiple": 1.5,
+      "new_multiple": 1.5,
+      "historical_std_return_pct": 9.529449
+    },
+    {
+      "case_id": "MAPS-V2-20260114-005930",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "actual_return_pct": 4.578488372093023,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.1107
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.1107
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 3.467788372093023,
+      "new_absolute_error_pp": 3.467788372093023,
+      "old_multiple": 0.5,
+      "new_multiple": 0.5,
+      "historical_std_return_pct": 2.221478
+    },
+    {
+      "case_id": "MAPS-V2-20260114-005930",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "actual_return_pct": 8.648255813953488,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 2.4068
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.8136
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 6.241455813953488,
+      "new_absolute_error_pp": 3.8346558139534883,
+      "old_multiple": 0.5,
+      "new_multiple": 1.0,
+      "historical_std_return_pct": 4.813586
+    },
+    {
+      "case_id": "MAPS-V2-20260114-005930",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "actual_return_pct": 31.686046511627907,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 10.1312
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 15.1967
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 21.554846511627908,
+      "new_absolute_error_pp": 16.489346511627907,
+      "old_multiple": 1.0,
+      "new_multiple": 1.5,
+      "historical_std_return_pct": 10.131153
+    },
+    {
+      "case_id": "MAPS-V2-20260114-005930",
+      "condition": "specialist_panel",
+      "horizon": "1",
+      "actual_return_pct": 4.578488372093023,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.1107
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.1107
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 3.467788372093023,
+      "new_absolute_error_pp": 3.467788372093023,
+      "old_multiple": 0.5,
+      "new_multiple": 0.5,
+      "historical_std_return_pct": 2.221478
+    },
+    {
+      "case_id": "MAPS-V2-20260114-005930",
+      "condition": "specialist_panel",
+      "horizon": "7",
+      "actual_return_pct": 8.648255813953488,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.8136
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 2.4068
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 3.8346558139534883,
+      "new_absolute_error_pp": 6.241455813953488,
+      "old_multiple": 1.0,
+      "new_multiple": 0.5,
+      "historical_std_return_pct": 4.813586
+    },
+    {
+      "case_id": "MAPS-V2-20260114-005930",
+      "condition": "specialist_panel",
+      "horizon": "30",
+      "actual_return_pct": 31.686046511627907,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 15.1967
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 5.0656
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 16.489346511627907,
+      "new_absolute_error_pp": 26.620446511627907,
+      "old_multiple": 1.5,
+      "new_multiple": 0.5,
+      "historical_std_return_pct": 10.131153
+    },
+    {
+      "case_id": "MAPS-V2-20260226-000660",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "actual_return_pct": 4.223968565815324,
+      "old": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "new": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.7199
+      },
+      "old_correct": false,
+      "new_correct": false,
+      "old_absolute_error_pp": null,
+      "new_absolute_error_pp": 5.943868565815324,
+      "old_multiple": null,
+      "new_multiple": -0.5,
+      "historical_std_return_pct": 3.439843
+    },
+    {
+      "case_id": "MAPS-V2-20260226-000660",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "actual_return_pct": -7.56385068762279,
+      "old": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 3.7893
+      },
+      "old_correct": false,
+      "new_correct": false,
+      "old_absolute_error_pp": null,
+      "new_absolute_error_pp": 11.35315068762279,
+      "old_multiple": null,
+      "new_multiple": 0.5,
+      "historical_std_return_pct": 7.578667
+    },
+    {
+      "case_id": "MAPS-V2-20260226-000660",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "actual_return_pct": -14.243614931237722,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 19.3491
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 19.3491
+      },
+      "old_correct": false,
+      "new_correct": false,
+      "old_absolute_error_pp": 33.59271493123772,
+      "new_absolute_error_pp": 33.59271493123772,
+      "old_multiple": 1.0,
+      "new_multiple": 1.0,
+      "historical_std_return_pct": 19.349132
+    },
+    {
+      "case_id": "MAPS-V2-20260226-000660",
+      "condition": "specialist_panel",
+      "horizon": "1",
+      "actual_return_pct": 4.223968565815324,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.7199
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.7199
+      },
+      "old_correct": true,
+      "new_correct": true,
+      "old_absolute_error_pp": 2.5040685658153237,
+      "new_absolute_error_pp": 2.5040685658153237,
+      "old_multiple": 0.5,
+      "new_multiple": 0.5,
+      "historical_std_return_pct": 3.439843
+    },
+    {
+      "case_id": "MAPS-V2-20260226-000660",
+      "condition": "specialist_panel",
+      "horizon": "7",
+      "actual_return_pct": -7.56385068762279,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.5787
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.5787
+      },
+      "old_correct": false,
+      "new_correct": false,
+      "old_absolute_error_pp": 15.14255068762279,
+      "new_absolute_error_pp": 15.14255068762279,
+      "old_multiple": 1.0,
+      "new_multiple": 1.0,
+      "historical_std_return_pct": 7.578667
+    },
+    {
+      "case_id": "MAPS-V2-20260226-000660",
+      "condition": "specialist_panel",
+      "horizon": "30",
+      "actual_return_pct": -14.243614931237722,
+      "old": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 29.0237
+      },
+      "new": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 29.0237
+      },
+      "old_correct": false,
+      "new_correct": false,
+      "old_absolute_error_pp": 43.26731493123772,
+      "new_absolute_error_pp": 43.26731493123772,
+      "old_multiple": 1.5,
+      "new_multiple": 1.5,
+      "historical_std_return_pct": 19.349132
+    }
+  ],
+  "code_explanation_warnings": [
+    {
+      "case_id": "MAPS-V2-20260105-005930",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "changes": [
+        {
+          "field": "priority_reason",
+          "rule": "contradictory_prose_replaced_with_disclosed_role_summary",
+          "original": "RSI 과매수와 MACD 상승 모멘텀이 단기 상승을 지지한다고 판단했습니다."
+        }
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260105-005930",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "changes": [
+        {
+          "field": "priority_reason",
+          "rule": "contradictory_prose_replaced_with_disclosed_role_summary",
+          "original": "RSI 과매수와 MACD 상승 모멘텀이 중기 상승을 지지한다고 판단했습니다."
+        }
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20260105-005930",
+      "condition": "specialist_panel",
+      "horizon": "30",
+      "changes": [
+        {
+          "field": "evidence_roles",
+          "rule": "uncertainty_is_context_not_negative_evidence",
+          "original": {
+            "basis_id": "semiconductor:1",
+            "observation_ids": [
+              "technology:samsung_q3:semiconductor@3",
+              "technology:samsung_q3:semiconductor@4"
+            ],
+            "role": "opposing",
+            "interpretation": "business_scenario",
+            "reason": "HBM4의 대량 주문 여부와 경쟁 상황은 불확실하다."
+          }
+        },
+        {
+          "field": "no_opposing_reason",
+          "original": null
+        }
+      ]
+    }
+  ],
+  "final_valid_horizons": 18,
+  "final_without_code_explanation_warning": 15,
+  "final_with_code_explanation_warning": 3,
+  "last_actual_api_policy": "evidence_roles_v9",
+  "last_actual_api_valid_horizons": 15,
+  "local_revalidation_api_calls": 0,
+  "local_revalidation_cost_usd": "0",
+  "final_new_policy_fresh_generation_tested": false,
+  "actual_new_calls": 29,
+  "actual_new_cost_usd": "1.2280700",
+  "fresh_phases": {
+    "final": 12,
+    "final_semantic_repair": 17
+  },
+  "new_usage": {
+    "prompt_tokens": 418732,
+    "completion_tokens": 25900,
+    "total_tokens": 444632,
+    "cached_tokens": 62208
+  },
+  "cost_by_condition": {
+    "generic_panel": "0.6312575",
+    "specialist_panel": "0.5968125"
+  },
+  "exact_analyst_replay_reads": 120,
+  "unique_reused_analyst_responses": 24,
+  "local_frozen_integration_objects": 18,
+  "daily_calls_before": 136,
+  "daily_calls_after": 165,
+  "daily_cost_after_usd": "4.8890550",
+  "latest_accounted_usd": "40.93547523",
+  "historical_error_increase": {
+    "old_mae_pp": 12.25192278199914,
+    "previous_mae_pp": 12.488545004221363,
+    "sk_hynix_multipliers_7d": [
+      0.3,
+      1.0
+    ],
+    "sk_hynix_multipliers_30d": [
+      0.7,
+      1.5
+    ],
+    "sk_error_increase_7d_pp": 5.3051,
+    "sk_error_increase_30d_pp": 15.4793,
+    "samsung_jan05_error_reduction_sum_pp": 18.6548,
+    "net_total_error_increase_pp": 2.1296,
+    "mean_increase_pp": 0.2366222222222222,
+    "evidence": {
+      "path": "docs/results/evidence_balance_fix_20261020.json",
+      "sha256": "73cb47631ce15cc88352b0dd2899b7c9b5b04b656bb5b61412118745920c4a1d"
+    },
+    "duplicate_business_quote": "회사는 HBM 등 고부가 제품과 서버용 일반 메모리 수요를 실적 배경으로 설명했다.",
+    "duplicate_refs": [
+      "search:sk_fy25:news@2",
+      "technology:sk_fy25:semiconductor@2"
+    ],
+    "publication": "2026-01-28",
+    "limit": "Arithmetic attribution is exact; duplicate narratives and uncalibrated horizon multipliers are observed weaknesses, not experimentally proven unique causes."
+  },
+  "current_error_increase": {
+    "total_increase_pp": 12.5379,
+    "mean_increase_pp": 1.3931,
+    "changed_periods": [
+      {
+        "case_id": "MAPS-V2-20260114-005930",
+        "condition": "specialist_panel",
+        "horizon": "7",
+        "actual_return_pct": 8.648255813953488,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.8136
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.4068
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_absolute_error_pp": 3.8346558139534883,
+        "new_absolute_error_pp": 6.241455813953488,
+        "old_multiple": 1.0,
+        "new_multiple": 0.5,
+        "historical_std_return_pct": 4.813586
+      },
+      {
+        "case_id": "MAPS-V2-20260114-005930",
+        "condition": "specialist_panel",
+        "horizon": "30",
+        "actual_return_pct": 31.686046511627907,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 15.1967
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 5.0656
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_absolute_error_pp": 16.489346511627907,
+        "new_absolute_error_pp": 26.620446511627907,
+        "old_multiple": 1.5,
+        "new_multiple": 0.5,
+        "historical_std_return_pct": 10.131153
+      }
+    ],
+    "explanation": "Only Samsung Jan14 d7/d30 changed C magnitudes: 1.0 to 0.5 and 1.5 to 0.5. The actual returns were above both forecasts, so smaller estimates worsened error. SK d7/d30 errors stayed large."
+  },
+  "AI_review": {
+    "human_reviews": 0,
+    "resolved": [
+      "Selected observations replace ambiguous bundle-only roles. RSI reversal-risk and MACD trend-continuation have separate references.",
+      "SK B d1/d7 counter conditions match each frozen sign; both predictions are valid but wrong.",
+      "Unknown business outcomes are context, not an observed adverse event. Contradictory priority prose is explicitly replaced by a code summary with raw text retained."
+    ],
+    "remaining": [
+      "Two B Samsung Jan05 priorities still lack a consistent model-authored explanation for dominance; code summaries disclose that absence.",
+      "Business scenarios and long-horizon timing/price incorporation remain uncalibrated assumptions.",
+      "No proof of expertise superiority. Three selected exposed cases and overlapping horizons are not an independent holdout.",
+      "Some counter conditions mention input MACD observations not listed among selected period roles; per-condition citation granularity is not implemented.",
+      "Latest v10 rendering/normalization was checked locally on actual saved responses; new v10 API generation was not run."
+    ]
+  },
+  "code": [
+    {
+      "path": "domain_reasoning.py",
+      "sha256": "9463fedd25d7876053515967d648915dd249e9204efc571bcc7bce37a4d260c6"
+    },
+    {
+      "path": "scripts/check_evidence_balance.py",
+      "sha256": "19182dde9684f66bbbc3c7f4447026db6d6e3227d5d29e7429ed168361dd02d3"
+    },
+    {
+      "path": "scripts/compare_retrospective_evaluations.py",
+      "sha256": "ac2ff7fe72f6e15950e37425c298236248d132930e83bd584cb1622be2cf2baf"
+    },
+    {
+      "path": "tests/test_observation_roles.py",
+      "sha256": "c3e6422b5fff039798f55aa869081cf5004d49728deb0dcb3e147998290e9b4c"
+    },
+    {
+      "path": "tests/test_evidence_balance.py",
+      "sha256": "f199d8f084558ef7d822557830f40ab81808cd300b9db58bf2233742b5f206e9"
+    },
+    {
+      "path": "tests/test_domain_reasoning.py",
+      "sha256": "9784376aee093642af6086e304c11b47e7dd1a1a94116290bbd839cb2048f012"
+    }
+  ]
+}

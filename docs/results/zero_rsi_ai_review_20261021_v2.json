@@ -1,0 +1,132 @@
+{
+  "review_type": "AI reading of all final/rejected forecast text and role reasons; direct source check for selected MA claim; not human review",
+  "reviewed_workflows": 9,
+  "reviewed_periods": 27,
+  "automatic_accepted": 23,
+  "rejected": 4,
+  "human_reviews": 0,
+  "sources": [
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+      "sha256": "67530ae306221854cae64a96cd64588bd98e246e165f06e55a8366597f62c22f"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+      "sha256": "9dae1d342b95de3db318c0256a78b3f53f6d0983182557dd2b3f6524bae53a85"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+      "sha256": "ce28301b202133f55f9937947c4a1bb973da888a10e29f8ae7e5da0bbfd51f03"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+      "sha256": "f8509785e8ec8ac731b3b3c3f5374031f1e4d641420c305e09cdf94328fb4e60"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+      "sha256": "54062b54d2bed640b974049546c239e39c94a88aae00c849d0e260d4fd65f0de"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+      "sha256": "c71b2c116621693e25357b0f01d1035d71bdf488262bc489134924ff0025556e"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+      "sha256": "3bb3488e280c9d6d5d78e55f0e9fc9baa02e59d832e54a94042a0955853298b3"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251121-000660__single_llm.json",
+      "sha256": "c45950b610a5f59e213de6c79fa6f3bceaf459c4ff3980c5265ea9fb7b289a92"
+    },
+    {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251121-000660__specialist_panel.json",
+      "sha256": "94a7af1b7a5c594213dd9fcc63f9280b51a1df4e435abaea420188befa041827"
+    }
+  ],
+  "target_findings": [
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "67530ae306221854cae64a96cd64588bd98e246e165f06e55a8366597f62c22f"
+      },
+      "horizons": [
+        "d7"
+      ],
+      "raw_scale_multiple": 0,
+      "final_return_pct": 0.0,
+      "original_counter": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 조정 위험이 낮아질 수 있다.",
+      "final_counter": "코드 제공 조건(미검증): 향후 MACD가 시그널 위에 머물면 상방 압력이 지속되어 0% 보합(횡보) 가설이 약해질 수 있다.",
+      "finding": "Fresh zero-return case exercises code-supplied balance counter successfully; number, references and effects unchanged. This is code-assisted repair, not learned independent counterfactual reasoning."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "54062b54d2bed640b974049546c239e39c94a88aae00c849d0e260d4fd65f0de"
+      },
+      "horizons": [
+        "d7",
+        "d30"
+      ],
+      "finding": "Original targeted neutral-RSI magnitude error does not recur. MACD downside and neutral RSI remain separate, and an ambiguous collective summary is removed with disclosure."
+    }
+  ],
+  "failures": [
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "ce28301b202133f55f9937947c4a1bb973da888a10e29f8ae7e5da0bbfd51f03"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "classification": "AI-confirmed normal-comparison false positive",
+      "finding": "Magnitude considers opposing overbought RSI/MACD and explicitly prioritizes RSI elsewhere; broad joint-attribution rule rejects it. Same failure under v25."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "c71b2c116621693e25357b0f01d1035d71bdf488262bc489134924ff0025556e"
+      },
+      "horizons": [
+        "d1"
+      ],
+      "classification": "AI-confirmed uncertainty-disclaimer false positive",
+      "finding": "Information about whether earnings exceeded expectations is explicitly lacking; consensus parser misreads this as an asserted beat. Same failure under v25."
+    }
+  ],
+  "remaining_observations": [
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "54062b54d2bed640b974049546c239e39c94a88aae00c849d0e260d4fd65f0de"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "finding": "Selected source is one 2024-11-13 close of 50,600, while its role reason claims current 20/30/60 MA position. Current MA observations exist elsewhere; this is an evidence-link mismatch."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "3bb3488e280c9d6d5d78e55f0e9fc9baa02e59d832e54a94042a0955853298b3"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "finding": "MACD-first wording jointly treats volatility as downside momentum; the bounded volatility-first guard misses it."
+    }
+  ],
+  "diagnostic": {
+    "path": "docs/results/zero_rsi_remaining_diagnostic_20261021_v1.json",
+    "sha256": "74adf1830f7faabb84e45ec24635a51bd51f3dcd991054f4f41d9d32c86b2b33"
+  },
+  "targeted_closure": true,
+  "all_prose_certified": false,
+  "repeat_gate_passed": false
+}

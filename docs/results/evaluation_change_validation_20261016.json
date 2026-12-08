@@ -1,0 +1,50 @@
+{
+  "checked_on": "2026-10-16",
+  "scope": "offline_contract_and_planning_checks_not_predictive_performance",
+  "full_regression": {
+    "tests": 65,
+    "failures": 0,
+    "log": "outputs/horizon_change_tests_final.log",
+    "state": "before final singular-day parser adjustment"
+  },
+  "targeted_after_parser_adjustment": {
+    "tests": 5,
+    "failures": 0,
+    "log": "outputs/horizon_parser_tests.log",
+    "new_unique_test": 1,
+    "overlap_with_full_regression": 4
+  },
+  "mock_cli": {
+    "conditions": 10,
+    "callbacks": 20,
+    "failures": 0,
+    "model_calls": 0,
+    "cost_usd": 0,
+    "output": "outputs/comparison_1_7_30_20261016/results.json"
+  },
+  "preserved_against_git_HEAD": [
+    "benchmarks/contribution_protocol_v1.json",
+    "benchmarks/contribution_engine_golden.json",
+    "tests/fixtures/financial.json",
+    "tests/fixtures/paired.json"
+  ],
+  "archive_audit_sources_unchanged": 8,
+  "initial_failure_and_resolution": "First 64-test pass attempt had 1 failure: saved input hash reflected 7/14/30 features. Synthetic 1-day fixture now recomputes the current input hash; saved originals remain unchanged. Next full run 65/65 passed.",
+  "limitations": [
+    "No live model, DB, collection or actual direction scoring.",
+    "No new real 1-day forecast; historical fixtures add explicit synthetic abstention only.",
+    "No implementation or empirical validation of new MCC/NA/bootstrap statistics or ARIMA."
+  ],
+  "code_sha256": {
+    "benchmarks/contribution.py": "a409615c3df094617186d325d5c6f8f520bc9f736f8b1e90d8b9f37f22baf0fd",
+    "benchmarks/contribution_protocol_v2.json": "7a80a42a1d1da50835efddc535005c29573ce2c0731a5d1ae517e20c9cca9b2a",
+    "evidence_contract.py": "e46fba8cc8ef49b1692149ce82c402431e60f2bd68baa7bd9bb3d4193590ac9f",
+    "independent_reasoning.py": "27b0dde56bff85b4a2c0e92e38a0150ac65d35267b584d5290b7218c0e4f7454",
+    "integration_tools.py": "40f5466b14820f49b916ae724ccb919e9ae4e68b3ad880f0f24c2529c0f263d9",
+    "peer_review.py": "f42c519f445936a77cc4482445ffbdc80d23ea2d5846a602ddfd7cb896adcd61",
+    "semiconductor_agent_design/app/forecast/price_forecast.py": "cac821114d56d0baab5b332c279e8773664b42501c88b1c0b03a5c6ab55eabdc",
+    "tests/current_horizon_fixture.py": "04f7230b11336a913ba66ade3fb189c6cb53686acd3fa572d2c2f3a08f3d5328",
+    "tests/test_contribution.py": "dcec522b122e4639646a9fa3396c66978cb4eb55dee9a637073286024f86e7b7",
+    "tests/test_independent_reasoning.py": "302a4860f80c7a03b3ee5c27fe4411e2d7c6e31021b91be49d6b35bab235c39d"
+  }
+}

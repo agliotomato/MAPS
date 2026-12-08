@@ -1,0 +1,185 @@
+{
+  "scope": "Post-hoc descriptive diagnostic using stored final JSON direction before semantic/evidence checks. No new generation; not eligible MAPS answers and not the primary metric. ABSTAIN stays invalid in all-n accuracy. No inference about causal effect of guards.",
+  "n": 300,
+  "raw_direction_metrics": {
+    "A": {
+      "n": 300,
+      "correct_n": 151,
+      "valid_n": 300,
+      "mcc_all": 0.0022222716065844234,
+      "mcc_na_reasons": [],
+      "accuracy_all": 0.5033333333333333,
+      "accuracy_valid": 0.5033333333333333,
+      "coverage": 1.0,
+      "abstention_rate": 0.0,
+      "failure_rate": 0.0,
+      "invalid_counts": {
+        "abstained": 0,
+        "generation_failed": 0,
+        "malformed_report": 0,
+        "validation_failed": 0,
+        "missing_response": 0,
+        "generation_or_validation_failed": 0
+      },
+      "invalid_rates": {
+        "abstained": 0.0,
+        "generation_failed": 0.0,
+        "malformed_report": 0.0,
+        "validation_failed": 0.0,
+        "missing_response": 0.0,
+        "generation_or_validation_failed": 0.0
+      },
+      "gold_counts": {
+        "UP": 149,
+        "NON_UP": 151
+      },
+      "prediction_counts": {
+        "UP": 30,
+        "NON_UP": 270,
+        "INVALID": 0
+      },
+      "confusion": {
+        "UP": {
+          "UP": 15,
+          "NON_UP": 134,
+          "INVALID": 0
+        },
+        "NON_UP": {
+          "UP": 15,
+          "NON_UP": 136,
+          "INVALID": 0
+        },
+        "INVALID": {
+          "UP": 0,
+          "NON_UP": 0,
+          "INVALID": 0
+        }
+      }
+    },
+    "B": {
+      "n": 300,
+      "correct_n": 156,
+      "valid_n": 297,
+      "mcc_all": 0.049261179642063,
+      "mcc_na_reasons": [],
+      "accuracy_all": 0.52,
+      "accuracy_valid": 0.5252525252525253,
+      "coverage": 0.99,
+      "abstention_rate": 0.01,
+      "failure_rate": 0.0,
+      "invalid_counts": {
+        "abstained": 3,
+        "generation_failed": 0,
+        "malformed_report": 0,
+        "validation_failed": 0,
+        "missing_response": 0,
+        "generation_or_validation_failed": 0
+      },
+      "invalid_rates": {
+        "abstained": 0.01,
+        "generation_failed": 0.0,
+        "malformed_report": 0.0,
+        "validation_failed": 0.0,
+        "missing_response": 0.0,
+        "generation_or_validation_failed": 0.0
+      },
+      "gold_counts": {
+        "UP": 149,
+        "NON_UP": 151
+      },
+      "prediction_counts": {
+        "UP": 115,
+        "NON_UP": 182,
+        "INVALID": 3
+      },
+      "confusion": {
+        "UP": {
+          "UP": 60,
+          "NON_UP": 86,
+          "INVALID": 3
+        },
+        "NON_UP": {
+          "UP": 55,
+          "NON_UP": 96,
+          "INVALID": 0
+        },
+        "INVALID": {
+          "UP": 0,
+          "NON_UP": 0,
+          "INVALID": 0
+        }
+      }
+    },
+    "C": {
+      "n": 300,
+      "correct_n": 159,
+      "valid_n": 297,
+      "mcc_all": 0.06963386719495597,
+      "mcc_na_reasons": [],
+      "accuracy_all": 0.53,
+      "accuracy_valid": 0.5353535353535354,
+      "coverage": 0.99,
+      "abstention_rate": 0.01,
+      "failure_rate": 0.0,
+      "invalid_counts": {
+        "abstained": 3,
+        "generation_failed": 0,
+        "malformed_report": 0,
+        "validation_failed": 0,
+        "missing_response": 0,
+        "generation_or_validation_failed": 0
+      },
+      "invalid_rates": {
+        "abstained": 0.01,
+        "generation_failed": 0.0,
+        "malformed_report": 0.0,
+        "validation_failed": 0.0,
+        "missing_response": 0.0,
+        "generation_or_validation_failed": 0.0
+      },
+      "gold_counts": {
+        "UP": 149,
+        "NON_UP": 151
+      },
+      "prediction_counts": {
+        "UP": 114,
+        "NON_UP": 183,
+        "INVALID": 3
+      },
+      "confusion": {
+        "UP": {
+          "UP": 61,
+          "NON_UP": 85,
+          "INVALID": 3
+        },
+        "NON_UP": {
+          "UP": 53,
+          "NON_UP": 98,
+          "INVALID": 0
+        },
+        "INVALID": {
+          "UP": 0,
+          "NON_UP": 0,
+          "INVALID": 0
+        }
+      }
+    }
+  },
+  "abstain_to_fall_compatibility": {
+    "A": {
+      "accuracy": 0.5033333333333333,
+      "mcc": 0.0022222716065844234,
+      "macro_f1": 0.40683926272907023
+    },
+    "B": {
+      "accuracy": 0.52,
+      "mcc": 0.03953663608269315,
+      "macro_f1": 0.512987012987013
+    },
+    "C": {
+      "accuracy": 0.53,
+      "mcc": 0.06015958886502113,
+      "macro_f1": 0.5227403504417191
+    }
+  }
+}

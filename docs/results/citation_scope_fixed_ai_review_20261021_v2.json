@@ -1,0 +1,100 @@
+{
+  "policy": "evidence_roles_v28",
+  "review_type": "assistant qualitative reading, not independent or human adjudication",
+  "read_periods": 27,
+  "source": {
+    "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v2/predictions.json",
+    "sha256": "dc2627838c7d698570effa728ac81286acdf8d916f22240873c8a55036e597a7"
+  },
+  "workflow_sources": [
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+      "sha256": "ce044ae7b4df68ef87c5475a62dab2c2775365e3cb439bf1d6db017225c34bd5"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+      "sha256": "a4c07829ee523fc25d6b3cb29f7a9abe92ebaec6d7780d9cf8a0472761691e62"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+      "sha256": "d518c2cd756fe45f1310947d9845529acae023a97aba04ec5ddf9d9582113f33"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+      "sha256": "ad1dda8051f2ffed64462f5f8f47231697f29e277aeb0011fc68aac0bbb551fb"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+      "sha256": "84d628657c142a511d06c27b3293a2ce2e522386b3d76cf30f9884fd6fba1837"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+      "sha256": "41d35d9584010fc77693f4b088a88955278b55a794ee16b3f680bfbafa1fd2ae"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+      "sha256": "3cf5dac0b5878e1781271d783557f2b17dc5ad4e61ebbe4958b965836a0b4c89"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v2/results/MAPS-V2-20251121-000660__single_llm.json",
+      "sha256": "37b856cd6cb305329abe770577814a3e39c062ce9246f4574da24a734af708d3"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v2/results/MAPS-V2-20251121-000660__specialist_panel.json",
+      "sha256": "9748d92525ecd68ea6c413895f02164c2fc6095a8a17adf05a6a2a4a8a53244f"
+    }
+  ],
+  "accepted_periods": 24,
+  "target_findings": "Target MA citations corrected; no targeted volatility joint attribution found. See explicit false positives and missed claims in notes; automatic acceptance is not complete validation.",
+  "notes": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizons": [
+        "1",
+        "7",
+        "30"
+      ],
+      "finding": "MA citations now correct and zero forecasts preserved. Counter OR alternatives are inconsistent: price below MA is downward, but the common result says rising probability increases. Missed by the zero-forecast event check."
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizons": [
+        "1"
+      ],
+      "finding": "Normal sentence 이는 MACD의 상승 모멘텀과 RSI의 과매수 상태를 고려한 점추정이다. was unnecessarily removed. No extra joint directional claim remains after the two observed state phrases are removed. False positive."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizons": [
+        "1",
+        "7",
+        "30"
+      ],
+      "finding": "Final repair still rejected because MACD below signal limits upward momentum is misread as MACD having upward momentum. Passive Korean subject 이 in 상승 모멘텀이 제한 was not treated as the constrained object."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizons": [
+        "7",
+        "30"
+      ],
+      "finding": "Additional missed claim in rejected text: MACD downward momentum and neutral RSI limit upside. Neutral RSI does not justify this directional limitation."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizons": [
+        "30"
+      ],
+      "finding": "Same 12.991% return for October14-November11 (28 calendar days) described as recent 30 days."
+    }
+  ],
+  "human_reviews": 0,
+  "external_claims_exhaustively_verified": false,
+  "numerical_validity_is_not_complete_semantic_validation": true,
+  "forecast_superiority_established": false
+}

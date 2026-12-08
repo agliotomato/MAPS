@@ -1,0 +1,117 @@
+{
+  "version": "maps_contribution_v3_domain_impact",
+  "contract_version": "domain_impact_v1",
+  "status": "one_historical_development_case_executed_main_evaluation_pending",
+  "execution_enabled": false,
+  "question": "Do source-linked specialist domain analyses improve the integrator's price direction and expected return estimates over a single model and a generic panel?",
+  "previous_protocol": "contribution_protocol_v2.json",
+  "cohort": "Retain the 40 planned company/date candidates from v2, subject to unchanged historical eligibility and exposure review. No case replacement or gold release in this revision.",
+  "time": {
+    "cutoff": "09:00 Asia/Seoul for historical evaluation",
+    "horizons_calendar_days": [
+      1,
+      7,
+      30
+    ],
+    "primary_horizon": 7,
+    "base": "Last verified trading-session close strictly before cutoff date",
+    "target": "First verified trading-session close on or after cutoff date plus horizon",
+    "return_unit": "percent",
+    "formula": "100 * (target_close / base_close - 1)",
+    "intraday_live_diagnostic": "A current production run is a development diagnostic, not a certified 09:00 historical case. Scheduled post-close operation remains a separate choice."
+  },
+  "implemented_conditions": [
+    "single_llm",
+    "generic_panel",
+    "specialist_panel"
+  ],
+  "adapter": "benchmarks.contribution.run_domain_condition",
+  "shared_pipeline": "domain_reasoning.run_pipeline",
+  "generation": {
+    "model_snapshot": "gpt-4o",
+    "resolved_snapshot_required_before_main_evaluation": true,
+    "development_resolved_snapshot": "gpt-4o-2024-08-06",
+    "temperature": 0,
+    "seed": 20260929,
+    "max_tokens": 3000,
+    "retries": 0,
+    "reason_for_model_change": "Mini development responses confused source facts and field roles; this change is a quality diagnostic, not evidence of predictive superiority. Apply the same selected model to all A/B/C conditions."
+  },
+  "expert_contract": "No stock direction or return target. At most four source-linked domain findings, conditional impact, counter-condition, timing uncertainty and missing data.",
+  "integration": "Condensed source-linked findings plus dated HBM product references retained across compression; withheld findings keep audit IDs/reasons but their invalid text is not sent as final basis.",
+  "controls": {
+    "model_settings": "Use this version's generation settings for all three conditions; pin and verify the resolved snapshot before main evaluation.",
+    "max_tokens_per_call": 3000,
+    "retries": 0,
+    "single_calls": 1,
+    "generic_calls": 5,
+    "specialist_calls": 5,
+    "generic_specialist": "Identical four evidence partitions, schemas, validators, calls and token caps; only analyst role instructions differ.",
+    "source_policy": "Same raw source union and date/materiality exclusions; derived engine forecasts and event outcomes are excluded with provenance logged.",
+    "compression": "The representation is compressed in both panels. A causal claim for compression requires a separate full-analysis control, not implemented by these three conditions.",
+    "known_semantic_guard": "Both panels withhold observed FX-decrease/export-competitiveness inversion and unsupported market-psychology channels; bounded pattern check, not general fact verification."
+  },
+  "outputs": {
+    "direction": "UP for positive estimated return; NON_UP for zero or negative; ABSTAIN with null return",
+    "numeric": "Expected return point estimate in percent, not calibrated probability or confidence interval",
+    "audit": "Full input/output, exact citations, hashes, validation errors, refusals, calls, usage, unresolved costs, abstention and failure"
+  },
+  "scoring": {
+    "direction": [
+      "whole-denominator Accuracy",
+      "MCC with documented invalid policy",
+      "coverage",
+      "abstention/failure"
+    ],
+    "magnitude": [
+      "MAE in percentage points",
+      "RMSE in percentage points",
+      "numerical coverage"
+    ],
+    "interpretation": "Report conditional numeric errors with coverage; never count missing forecasts as zero return. Date-cluster uncertainty remains necessary."
+  },
+  "remaining_before_main_evaluation": [
+    "General semantic review and quantitative calibration remain: known erroneous channels are withheld, but prompts and arithmetic do not establish causal validity or predictive accuracy.",
+    "Actual eligible historical packets and separated reviewed target closes",
+    "Finalize exposure ledger and historical publication vintages",
+    "Predefine four-role ablation, compression controls and regime analysis before running them",
+    "One-case development transport/provisional scorer is implemented; connect approved full-cohort packets to main bounded runner and reviewed golds without changing eligibility gates",
+    "Pin the request model snapshot; all 14 current development responses resolved to gpt-4o-2024-08-06 but the request still uses gpt-4o alias",
+    "Latest ledger USD 10.25403023 with prior reservations preserved; complete cohort/exposure review and main batch budget before execution"
+  ],
+  "main_evaluation_executed": false,
+  "finben_acl18": "Auxiliary public comparison only; prior runs and the old adapter are preserved.",
+  "magnitude_method": {
+    "version": "code_calculated_scale_multiple_v2",
+    "definition": "The model outputs a signed scale_multiple and its assumption; shared code computes expected return percent from the per-horizon historical standard deviation, rounded to four decimal places.",
+    "minimum_overlapping_observations": 20,
+    "reference_window": "Supplied eligible prior-date close observations only; base and target convention unchanged.",
+    "limitations": "Uncalibrated sizing assumption, not learned expected return, confidence interval or predictive improvement. Overlapping samples are not independent.",
+    "validation": "Wire schema rejects expected_return_pct from the model; code derives it and validates sign, bounds, citations and abstention. Original development outputs remain preserved."
+  },
+  "historical_market_features": {
+    "implementation": "MarketFeatureBuilder.add_price_features + integration_tools.market_indicator_sources, shared with production",
+    "observations_per_case": 252,
+    "delivered_indicators": 14,
+    "nonnull_price_volume_indicators": 10,
+    "missing_flow_indicators": 4,
+    "limitation": "Same formulas/handoff; production full-cache EMA warmup can differ. No historical flow data invented."
+  },
+  "development_check": {
+    "case_id": "MAPS-V2-20251103-005930",
+    "actual_run": "benchmarks/runs/historical_development_20261019_v1",
+    "offline_arithmetic_revision": "benchmarks/runs/historical_development_20261019_arithmetic_replay_v1",
+    "new_model_calls": 11,
+    "conditions": [
+      "single_llm",
+      "generic_panel",
+      "specialist_panel"
+    ],
+    "interpretation": "Previously exposed, unverified-vintage one-case development with provisional raw-close scores, not main evaluation. Arithmetic revision happened after outcome exposure.",
+    "final_wire_live_check": "benchmarks/runs/historical_development_20261019_v2",
+    "total_new_model_calls": 14,
+    "first_run_model_calls": 11,
+    "wire_check_model_calls": 3,
+    "reused_analyst_responses_for_wire_check": 8
+  }
+}

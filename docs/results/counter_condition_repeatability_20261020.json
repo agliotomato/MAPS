@@ -1,0 +1,691 @@
+{
+  "code_and_generation_settings_equal": true,
+  "model_settings_equal": {
+    "model_snapshot": true,
+    "temperature": true,
+    "seed": true,
+    "initial_token_limit": true,
+    "final_token_limit": true,
+    "semantic_repair_attempts": true,
+    "forecast_policy": true
+  },
+  "smoke": {
+    "path": "benchmarks/runs/counter_condition_smoke_live_20261020_v2/predictions.json",
+    "sha256": "7b8860d9e71a1169bccfa3e17dfbb69ca939452eaa63db532b33243ca535d556"
+  },
+  "full": {
+    "path": "benchmarks/runs/counter_condition_full40_live_20261020_v1/predictions.json",
+    "sha256": "512343dd2657577d1ef887099bc315b3d315c72af12248aa66b0cdb4ebfdf2dc"
+  },
+  "full_same_three_status": {
+    "valid": 23,
+    "validation_failed": 4
+  },
+  "periods": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "1",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.0595
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0595
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "7",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -2.3892
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.7784
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "30",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -4.8946
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 14.6838
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "single_llm",
+      "horizon": "1",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.6815
+      },
+      "full": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.6815
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "single_llm",
+      "horizon": "7",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -3.8647
+      },
+      "full": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -3.8647
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "single_llm",
+      "horizon": "30",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -9.5258
+      },
+      "full": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -9.5258
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizon": "1",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6815
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6815
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizon": "7",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.7293
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.7293
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizon": "30",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.5773
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.5773
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizon": "1",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizon": "7",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizon": "30",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      },
+      "full": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "1",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "7",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "30",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0595
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0595
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.7784
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 2.3892
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "smoke": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 14.6838
+      },
+      "full": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.8946
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.6815
+      },
+      "full": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.6815
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -3.8647
+      },
+      "full": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -3.8647
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -9.5258
+      },
+      "full": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -9.5258
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "1",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.0595
+      },
+      "full": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "7",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -2.3892
+      },
+      "full": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      }
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "30",
+      "smoke": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -4.8946
+      },
+      "full": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      }
+    }
+  ],
+  "calls": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "phase": "final",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "single_llm",
+      "phase": "final",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "phase": "analysis_news",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "phase": "analysis_economy",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "phase": "analysis_market",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "phase": "analysis_semiconductor",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "phase": "final",
+      "same_request": false,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "phase": "final_semantic_repair",
+      "same_request": false,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "phase": "final",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "phase": "analysis_news",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "phase": "analysis_economy",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "phase": "analysis_market",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "phase": "analysis_semiconductor",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "phase": "final",
+      "same_request": false,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "phase": "analysis_news",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "phase": "analysis_economy",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "phase": "analysis_market",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "phase": "analysis_semiconductor",
+      "same_request": true,
+      "same_response": true
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "phase": "final",
+      "same_request": false,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "phase": "final_semantic_repair",
+      "same_request": false,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "phase": "analysis_news",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "phase": "analysis_economy",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "phase": "analysis_market",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "phase": "analysis_semiconductor",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "phase": "final",
+      "same_request": false,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "phase": "analysis_news",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "phase": "analysis_economy",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "phase": "analysis_market",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "phase": "analysis_semiconductor",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "phase": "final",
+      "same_request": false,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "phase": "final_semantic_repair",
+      "same_request": false,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "phase": "analysis_news",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "phase": "analysis_economy",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "phase": "analysis_market",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "phase": "analysis_semiconductor",
+      "same_request": true,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "phase": "final",
+      "same_request": false,
+      "same_response": false
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "phase": "final_semantic_repair",
+      "same_request": false,
+      "same_response": false
+    }
+  ],
+  "identical_request_different_response_n": 26,
+  "conclusion": "Same frozen code/model settings and raw cases do not imply identical freshly generated analyst/integrator text. No causal attribution to caching or scheduling is established.",
+  "human_reviews": 0
+}

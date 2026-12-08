@@ -1,0 +1,38 @@
+{
+  "policy": "evidence_roles_v22",
+  "repetitions": 2,
+  "case_ids": [
+    "MAPS-V2-20251103-000660",
+    "MAPS-V2-20251112-005930",
+    "MAPS-V2-20251121-000660"
+  ],
+  "first_plan": {
+    "path": "benchmarks/runs/observed_conflict_plan_20261021_v1/plan.json",
+    "sha256": "f42ca19a31739f6226833ea58243b2413582a9fdaac881d6ce4317f26974ada1"
+  },
+  "previous_ledger": {
+    "path": "benchmarks/runs/semantic_scope_live_20261020_v2/summary.json",
+    "sha256": "37f1107cddf3890ddc18c48202399b21dcf9f9f13c19aa969a8f7b3c9a83e3ac"
+  },
+  "local_replay": {
+    "path": "docs/results/observed_conflict_replay_20261021_v1.json",
+    "sha256": "912de85fe696ddaf5372f98faed48c30f9c8f7d3236573944f884b90496b1582"
+  },
+  "tests": {
+    "path": "tmp/observed_conflict_tests_20261021_v1.txt",
+    "sha256": "1bd83733628172d325827c61a30843d4f135535ff8cbd5a426f1c730160408e9"
+  },
+  "unique_tests": 129,
+  "no_code_edits_between_repetitions": true,
+  "preserve_all_attempts": true,
+  "gate": [
+    "Both fresh runs 27/27 numeric, abstentions separate",
+    "Normal counter originals retained",
+    "Bad and unverified counter events not frozen as normal",
+    "Numbers/references/effects unchanged during repair",
+    "AI prose review separate from automatic acceptance"
+  ],
+  "human_reviews": 0,
+  "no_full40": true,
+  "limit": "Exposed diagnostic cases; bounded semantic checks, not untouched predictive evaluation"
+}

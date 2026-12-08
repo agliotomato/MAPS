@@ -1,0 +1,31 @@
+{
+  "version": "maps_magnitude_calibration_v1",
+  "evaluation_start": "2026-03-10T09:00:00+09:00",
+  "quarantined_dates": ["2026-01-05", "2026-01-14", "2026-02-26"],
+  "regression_ids": ["MAPS-V2-20260105-005930", "MAPS-V2-20260114-005930", "MAPS-V2-20260226-000660"],
+  "conditions": ["single_llm", "generic_panel", "specialist_panel"],
+  "horizons": ["1", "7", "30"],
+  "fit": {
+    "method": "One shared positive multiplier per horizon; minimize training absolute return error using weighted median of actual/raw ratios with abs(raw) weights. Equal weight per valid forecast, common complete A/B/C cases only. No intercept, company or condition specific fit.",
+    "factor_bounds": [0.1, 2.0],
+    "bounds_reason": "Fixed before fitting: permit shrinkage and expansion, limit extrapolation from a small cohort, preserve signs. These bounds are engineering constraints, not tuned or statistically validated parameters.",
+    "tie_rule": "If the MAE minimizer is an interval, choose the point closest to 1 before applying bounds.",
+    "min_cases": 8,
+    "min_dates": 4,
+    "insufficient_data": "identity factor 1, explicitly marked unfitted",
+    "maturity_rule": "Both prediction cutoff and target session close at 15:30 KST must strictly precede fit cutoff. Exclude every company on quarantined dates. No evaluation-date updating."
+  },
+  "application": {
+    "formula": "round(raw_expected_return_pct * factor, 4); cap losses at -100; retain +/-0.0001 if rounding would erase a nonzero sign",
+    "preserve": "Raw reports, evidence, directions, invalid/abstained rows and input hashes; store calibrated predictions separately with raw value and model provenance.",
+    "deployment": "Offline candidate only. No production default or prompt change based on this exposed retrospective evaluation. Latest policy needs separate validation."
+  },
+  "evaluation": {
+    "primary": "specialist_panel 7-day paired MAE on all eligible March-May cases",
+    "secondary": "All three conditions, each horizon and pooled MAE/RMSE, direction hits, coverage, abstentions/failures, date-block paired errors; zero-return MAE as a non-directional sanity baseline",
+    "regression": "For each exposed diagnostic date, independently refit the same rule on strictly earlier mature labels, excluding all three quarantined dates; apply to the latest saved B/C predictions. Never use the global March fit to back-predict January.",
+    "no_retuning": true,
+    "untouched_holdout": false,
+    "limitations": "All 40 labels were exposed in earlier diagnostics; chronological separation prevents fitting on these evaluation labels but does not undo prior project-level exposure or model historical knowledge. Historical price vintages are unverified. Same-company targets overlap, two companies on a date are correlated; no independent 144-sample claim. Full40 uses signed_scalar_partial_v2, latest3 uses evidence_roles_v10."
+  }
+}

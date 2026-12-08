@@ -1,0 +1,4036 @@
+{
+  "scope": "Exposed three-case fresh output-contract smoke; no superiority claim",
+  "policy": "evidence_roles_v16",
+  "gate_passed": true,
+  "gate_rule": "All 27 periods valid, including both Nov21 SK one-day B/C and every previously valid period; numeric/reference invariants and wire/receipt audit pass.",
+  "audit": {
+    "costs": {
+      "single_llm": {
+        "calls": 4,
+        "blocked_callbacks": 0,
+        "known_usage_cost_usd": "0.2622250",
+        "unknown_reserved_usd": "0",
+        "tokens": {
+          "prompt_tokens": 87638,
+          "completion_tokens": 5913,
+          "total_tokens": 93551,
+          "cached_tokens": 12800
+        },
+        "http_status": {
+          "200": 4
+        },
+        "phases": {
+          "final": 3,
+          "final_semantic_repair": 1
+        }
+      },
+      "generic_panel": {
+        "calls": 17,
+        "blocked_callbacks": 0,
+        "known_usage_cost_usd": "0.4743550",
+        "unknown_reserved_usd": "0",
+        "tokens": {
+          "prompt_tokens": 154958,
+          "completion_tokens": 12584,
+          "total_tokens": 167542,
+          "cached_tokens": 31104
+        },
+        "http_status": {
+          "200": 17
+        },
+        "phases": {
+          "analysis_news": 3,
+          "analysis_economy": 3,
+          "analysis_market": 3,
+          "analysis_semiconductor": 3,
+          "final": 3,
+          "final_semantic_repair": 2
+        }
+      },
+      "specialist_panel": {
+        "calls": 18,
+        "blocked_callbacks": 0,
+        "known_usage_cost_usd": "0.5122600",
+        "unknown_reserved_usd": "0",
+        "tokens": {
+          "prompt_tokens": 168476,
+          "completion_tokens": 12819,
+          "total_tokens": 181295,
+          "cached_tokens": 29696
+        },
+        "http_status": {
+          "200": 18
+        },
+        "phases": {
+          "analysis_news": 3,
+          "analysis_economy": 3,
+          "analysis_market": 3,
+          "analysis_semiconductor": 3,
+          "final": 3,
+          "final_semantic_repair": 3
+        }
+      }
+    },
+    "phase_counts": {
+      "final": 9,
+      "final_semantic_repair": 6,
+      "analysis_news": 6,
+      "analysis_economy": 6,
+      "analysis_market": 6,
+      "analysis_semiconductor": 6
+    },
+    "failure_summary": {
+      "workflows": 9,
+      "complete_workflows": 9,
+      "fully_failed_workflows": 0,
+      "partially_failed_workflows": 0,
+      "workflows_with_failures": 0,
+      "horizons": {
+        "1": {
+          "n": 9,
+          "valid_n": 9,
+          "abstained_n": 0,
+          "failed_n": 0,
+          "failure_reasons": {}
+        },
+        "7": {
+          "n": 9,
+          "valid_n": 9,
+          "abstained_n": 0,
+          "failed_n": 0,
+          "failure_reasons": {}
+        },
+        "30": {
+          "n": 9,
+          "valid_n": 9,
+          "abstained_n": 0,
+          "failed_n": 0,
+          "failure_reasons": {}
+        }
+      },
+      "failure_details": []
+    },
+    "explanation_normalizations": [],
+    "initial_cross_basis_observation_errors": [],
+    "wire": {
+      "scope": "recorded payload and raw output audit; not factual or predictive certification",
+      "final_input_checks": [
+        {
+          "case_id": "MAPS-V2-20251121-000660",
+          "condition": "specialist_panel",
+          "required_compact_market_facts": 11,
+          "preserved_compact_market_facts": 11,
+          "withheld_findings": 3
+        },
+        {
+          "case_id": "MAPS-V2-20251103-000660",
+          "condition": "generic_panel",
+          "required_compact_market_facts": 11,
+          "preserved_compact_market_facts": 11,
+          "withheld_findings": 2
+        },
+        {
+          "case_id": "MAPS-V2-20251103-000660",
+          "condition": "specialist_panel",
+          "required_compact_market_facts": 11,
+          "preserved_compact_market_facts": 11,
+          "withheld_findings": 2
+        },
+        {
+          "case_id": "MAPS-V2-20251112-005930",
+          "condition": "generic_panel",
+          "required_compact_market_facts": 11,
+          "preserved_compact_market_facts": 11,
+          "withheld_findings": 2
+        },
+        {
+          "case_id": "MAPS-V2-20251121-000660",
+          "condition": "generic_panel",
+          "required_compact_market_facts": 11,
+          "preserved_compact_market_facts": 11,
+          "withheld_findings": 3
+        },
+        {
+          "case_id": "MAPS-V2-20251112-005930",
+          "condition": "specialist_panel",
+          "required_compact_market_facts": 11,
+          "preserved_compact_market_facts": 11,
+          "withheld_findings": 1
+        }
+      ],
+      "phase_counts": {
+        "final": 9,
+        "final_semantic_repair": 6,
+        "analysis_news": 6,
+        "analysis_economy": 6,
+        "analysis_market": 6,
+        "analysis_semiconductor": 6
+      },
+      "withheld_issue_counts": {
+        "unchanged_volatility_does_not_establish_increased_risk": 1,
+        "volatility_level_requires_explicit_reference": 4,
+        "rsi_threshold_alone_is_not_invalidation": 2,
+        "investor_psychology_not_observed_in_cited_inputs": 4,
+        "investor_psychology_not_observed_in_market_inputs": 3
+      },
+      "raw_directions": {},
+      "raw_direction_sign_inconsistencies": [],
+      "derived_directions": {
+        "UP": 21,
+        "NON_UP": 6
+      },
+      "wire_policy_counts": {
+        "evidence_roles_v16": 9
+      },
+      "unreadable_final_outputs": [],
+      "per_horizon_validation_errors": [],
+      "failed_workflows": []
+    },
+    "actual_calls": 39,
+    "same_frozen_raw_packets": true,
+    "latest_role_payload_hashes_verified": true,
+    "receipt_accounting_verified": true,
+    "summary": {
+      "mode": "live",
+      "actual_api_calls": 39,
+      "attempted_requests": 39,
+      "blocked_requests": 0,
+      "unknown_cost_requests": 0,
+      "opening_accounted_usd": "76.50009273",
+      "known_usage_cost_usd": "1.2488400",
+      "unknown_reserved_usd": "0.00",
+      "accounted_usd": "77.74893273",
+      "max_requests": 42,
+      "actual_api_cost_usd": "1.2488400",
+      "cost_basis": "usage_times_frozen_rates_not_provider_invoice",
+      "reused_model_responses": 0,
+      "halted_reasons": [],
+      "workflows_finished": 9,
+      "shards_completed": 3,
+      "scope": "user_authorized_retrospective_reconstruction",
+      "shard_summaries": [
+        {
+          "path": "benchmarks/runs/role_consistency_repeat_live_20261020_v1/shard_1/summary.json",
+          "sha256": "4f552b1a1adbb0f5d4998bf455cff8ab18857028f4c3085abd7b4b9f5f8c4134"
+        },
+        {
+          "path": "benchmarks/runs/role_consistency_repeat_live_20261020_v1/shard_2/summary.json",
+          "sha256": "d1b87cb8d4ba1741c6e50b9fccf6ccfa4e0d32301d7400614a2a882b89aaef1b"
+        },
+        {
+          "path": "benchmarks/runs/role_consistency_repeat_live_20261020_v1/shard_3/summary.json",
+          "sha256": "b583217cfde841c2105637d149235d5e5c987f8bbd8da1c5bf3c71a64efefda6"
+        }
+      ],
+      "failure_summary": {
+        "workflows": 9,
+        "complete_workflows": 9,
+        "fully_failed_workflows": 0,
+        "partially_failed_workflows": 0,
+        "workflows_with_failures": 0,
+        "horizons": {
+          "1": {
+            "n": 9,
+            "valid_n": 9,
+            "abstained_n": 0,
+            "failed_n": 0,
+            "failure_reasons": {}
+          },
+          "7": {
+            "n": 9,
+            "valid_n": 9,
+            "abstained_n": 0,
+            "failed_n": 0,
+            "failure_reasons": {}
+          },
+          "30": {
+            "n": 9,
+            "valid_n": 9,
+            "abstained_n": 0,
+            "failed_n": 0,
+            "failure_reasons": {}
+          }
+        },
+        "failure_details": []
+      },
+      "by_condition_failures": {
+        "single_llm": {
+          "workflows": 3,
+          "complete_workflows": 3,
+          "fully_failed_workflows": 0,
+          "partially_failed_workflows": 0,
+          "workflows_with_failures": 0,
+          "horizons": {
+            "1": {
+              "n": 3,
+              "valid_n": 3,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "7": {
+              "n": 3,
+              "valid_n": 3,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "30": {
+              "n": 3,
+              "valid_n": 3,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            }
+          },
+          "failure_details": []
+        },
+        "generic_panel": {
+          "workflows": 3,
+          "complete_workflows": 3,
+          "fully_failed_workflows": 0,
+          "partially_failed_workflows": 0,
+          "workflows_with_failures": 0,
+          "horizons": {
+            "1": {
+              "n": 3,
+              "valid_n": 3,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "7": {
+              "n": 3,
+              "valid_n": 3,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "30": {
+              "n": 3,
+              "valid_n": 3,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            }
+          },
+          "failure_details": []
+        },
+        "specialist_panel": {
+          "workflows": 3,
+          "complete_workflows": 3,
+          "fully_failed_workflows": 0,
+          "partially_failed_workflows": 0,
+          "workflows_with_failures": 0,
+          "horizons": {
+            "1": {
+              "n": 3,
+              "valid_n": 3,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "7": {
+              "n": 3,
+              "valid_n": 3,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "30": {
+              "n": 3,
+              "valid_n": 3,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            }
+          },
+          "failure_details": []
+        }
+      }
+    }
+  },
+  "previous": {
+    "path": "benchmarks/runs/reference_role_smoke_live_20261020_v2/predictions.json",
+    "sha256": "d9e509fcf663c605689eb4d994a81f5243d1c7b2c5cae950453c5485d14e4a96"
+  },
+  "current": {
+    "path": "benchmarks/runs/role_consistency_repeat_live_20261020_v1/predictions.json",
+    "sha256": "0d40431852a0a800b7864ed60ec0e8ddd0c417b0b51eb1b33ea7f86b02629736"
+  },
+  "source": {
+    "path": "scripts/summarize_counter_condition_smoke.py",
+    "sha256": "eb1aab7430af5337eba6492abf1186b8ea15235fc0c7a3a259f8c7eac1c2a9d5"
+  },
+  "initial_valid_periods": 13,
+  "accepted_repaired_periods": 14,
+  "final_status": {
+    "valid": 27
+  },
+  "previous_valid_periods": 21,
+  "previous_valid_still_valid": 21,
+  "previous_valid_direction_changes": 0,
+  "comparison": {
+    "single_llm": {
+      "1": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 2,
+            "valid_n": 3,
+            "mcc_all": 0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.6666666666666666,
+            "accuracy_valid": 0.6666666666666666,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 4.070126981252996,
+            "rmse_percentage_points": 4.689525186521884,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 2,
+            "valid_n": 3,
+            "mcc_all": 0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.6666666666666666,
+            "accuracy_valid": 0.6666666666666666,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 4.070126981252996,
+            "rmse_percentage_points": 4.689525186521884,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "7": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 2,
+            "valid_n": 3,
+            "mcc_all": 0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.6666666666666666,
+            "accuracy_valid": 0.6666666666666666,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 5.1998471705633955,
+            "rmse_percentage_points": 6.94634388774051,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 2,
+            "valid_n": 3,
+            "mcc_all": 0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.6666666666666666,
+            "accuracy_valid": 0.6666666666666666,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 5.1998471705633955,
+            "rmse_percentage_points": 6.94634388774051,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "30": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 3,
+            "mcc_all": -0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.3333333333333333,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 2,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 16.701908989403897,
+            "rmse_percentage_points": 19.02034986501803,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 3,
+            "mcc_all": -0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.3333333333333333,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 2,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 16.701908989403897,
+            "rmse_percentage_points": 19.02034986501803,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "all": {
+        "old_raw": {
+          "direction": {
+            "n": 9,
+            "correct_n": 5,
+            "valid_n": 9,
+            "mcc_all": 0.15811388300841897,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.5555555555555556,
+            "accuracy_valid": 0.5555555555555556,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 4,
+              "NON_UP": 5
+            },
+            "prediction_counts": {
+              "UP": 6,
+              "NON_UP": 3,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 3,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 3,
+                "NON_UP": 2,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 9,
+            "numeric_n": 9,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 8.657294380406762,
+            "rmse_percentage_points": 12.000236787517492,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 9,
+            "correct_n": 5,
+            "valid_n": 9,
+            "mcc_all": 0.15811388300841897,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.5555555555555556,
+            "accuracy_valid": 0.5555555555555556,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 4,
+              "NON_UP": 5
+            },
+            "prediction_counts": {
+              "UP": 6,
+              "NON_UP": 3,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 3,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 3,
+                "NON_UP": 2,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 9,
+            "numeric_n": 9,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 8.657294380406762,
+            "rmse_percentage_points": 12.000236787517492,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      }
+    },
+    "generic_panel": {
+      "1": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": 0.25,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.5,
+            "coverage": 0.6666666666666666,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.3333333333333333,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 1,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.3333333333333333,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 1
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 1
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 2,
+            "numeric_coverage": 0.6666666666666666,
+            "mae_percentage_points": 2.4800910848392146,
+            "rmse_percentage_points": 2.589358719971999,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 2,
+            "valid_n": 3,
+            "mcc_all": 0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.6666666666666666,
+            "accuracy_valid": 0.6666666666666666,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 4.070126981252996,
+            "rmse_percentage_points": 4.689525186521884,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "7": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": 0.25,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.5,
+            "coverage": 0.6666666666666666,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.3333333333333333,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 1,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.3333333333333333,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 1
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 1
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 2,
+            "numeric_coverage": 0.6666666666666666,
+            "mae_percentage_points": 6.141928111361731,
+            "rmse_percentage_points": 8.178059405653014,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 2,
+            "valid_n": 3,
+            "mcc_all": 0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.6666666666666666,
+            "accuracy_valid": 0.6666666666666666,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 5.1998471705633955,
+            "rmse_percentage_points": 6.94634388774051,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "30": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": -0.25,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.5,
+            "coverage": 0.6666666666666666,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.3333333333333333,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 1,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.3333333333333333,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 2,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 1
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 1
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 2,
+            "numeric_coverage": 0.6666666666666666,
+            "mae_percentage_points": 19.50187241580462,
+            "rmse_percentage_points": 21.93247728371825,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 3,
+            "mcc_all": -0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.3333333333333333,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 2,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 16.701908989403897,
+            "rmse_percentage_points": 19.02034986501803,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "all": {
+        "old_raw": {
+          "direction": {
+            "n": 9,
+            "correct_n": 3,
+            "valid_n": 6,
+            "mcc_all": 0.07905694150420949,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.5,
+            "coverage": 0.6666666666666666,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.3333333333333333,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 3,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.3333333333333333,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 4,
+              "NON_UP": 5
+            },
+            "prediction_counts": {
+              "UP": 6,
+              "NON_UP": 0,
+              "INVALID": 3
+            },
+            "confusion": {
+              "UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 1
+              },
+              "NON_UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 2
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 9,
+            "numeric_n": 6,
+            "numeric_coverage": 0.6666666666666666,
+            "mae_percentage_points": 9.374630537335188,
+            "rmse_percentage_points": 13.596801021121376,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 9,
+            "correct_n": 5,
+            "valid_n": 9,
+            "mcc_all": 0.15811388300841897,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.5555555555555556,
+            "accuracy_valid": 0.5555555555555556,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 4,
+              "NON_UP": 5
+            },
+            "prediction_counts": {
+              "UP": 6,
+              "NON_UP": 3,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 3,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 3,
+                "NON_UP": 2,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 9,
+            "numeric_n": 9,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 8.657294380406762,
+            "rmse_percentage_points": 12.000236787517492,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      }
+    },
+    "specialist_panel": {
+      "1": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": 0.25,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.5,
+            "coverage": 0.6666666666666666,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.3333333333333333,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 1,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.3333333333333333,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 1
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 1
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 2,
+            "numeric_coverage": 0.6666666666666666,
+            "mae_percentage_points": 2.4800910848392146,
+            "rmse_percentage_points": 2.589358719971999,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 3,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.3333333333333333,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 3,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 2,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 5.191126981252997,
+            "rmse_percentage_points": 6.482014742848995,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "7": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": 0.25,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.5,
+            "coverage": 0.6666666666666666,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.3333333333333333,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 1,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.3333333333333333,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 1
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 1
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 2,
+            "numeric_coverage": 0.6666666666666666,
+            "mae_percentage_points": 7.825928243767798,
+            "rmse_percentage_points": 10.555793042306577,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 3,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.3333333333333333,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 3,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 2,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 9.064513837230061,
+            "rmse_percentage_points": 10.89434144714295,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "30": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": -0.25,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.5,
+            "coverage": 0.6666666666666666,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.3333333333333333,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 1,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.3333333333333333,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 2,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 1
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 1
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 2,
+            "numeric_coverage": 0.6666666666666666,
+            "mae_percentage_points": 28.269226999677308,
+            "rmse_percentage_points": 28.29765530818412,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 2,
+            "valid_n": 3,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.6666666666666666,
+            "accuracy_valid": 0.6666666666666666,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 2,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 3,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 2,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 22.0016208983356,
+            "rmse_percentage_points": 23.74256013628073,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "all": {
+        "old_raw": {
+          "direction": {
+            "n": 9,
+            "correct_n": 3,
+            "valid_n": 6,
+            "mcc_all": 0.07905694150420949,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.5,
+            "coverage": 0.6666666666666666,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.3333333333333333,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 3,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.3333333333333333,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 4,
+              "NON_UP": 5
+            },
+            "prediction_counts": {
+              "UP": 6,
+              "NON_UP": 0,
+              "INVALID": 3
+            },
+            "confusion": {
+              "UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 1
+              },
+              "NON_UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 2
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 9,
+            "numeric_n": 6,
+            "numeric_coverage": 0.6666666666666666,
+            "mae_percentage_points": 12.85841544276144,
+            "rmse_percentage_points": 17.501303201699997,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 9,
+            "correct_n": 4,
+            "valid_n": 9,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.4444444444444444,
+            "accuracy_valid": 0.4444444444444444,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 4,
+              "NON_UP": 5
+            },
+            "prediction_counts": {
+              "UP": 9,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 4,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 5,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 9,
+            "numeric_n": 9,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 12.085753905606218,
+            "rmse_percentage_points": 15.539330235656397,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      }
+    }
+  },
+  "common_valid_comparison": {
+    "single_llm": {
+      "1": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 2,
+            "valid_n": 3,
+            "mcc_all": 0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.6666666666666666,
+            "accuracy_valid": 0.6666666666666666,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 4.070126981252996,
+            "rmse_percentage_points": 4.689525186521884,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 2,
+            "valid_n": 3,
+            "mcc_all": 0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.6666666666666666,
+            "accuracy_valid": 0.6666666666666666,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 4.070126981252996,
+            "rmse_percentage_points": 4.689525186521884,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "7": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 2,
+            "valid_n": 3,
+            "mcc_all": 0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.6666666666666666,
+            "accuracy_valid": 0.6666666666666666,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 5.1998471705633955,
+            "rmse_percentage_points": 6.94634388774051,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 2,
+            "valid_n": 3,
+            "mcc_all": 0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.6666666666666666,
+            "accuracy_valid": 0.6666666666666666,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 2
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 5.1998471705633955,
+            "rmse_percentage_points": 6.94634388774051,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "30": {
+        "old_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 3,
+            "mcc_all": -0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.3333333333333333,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 2,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 16.701908989403897,
+            "rmse_percentage_points": 19.02034986501803,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 3,
+            "correct_n": 1,
+            "valid_n": 3,
+            "mcc_all": -0.5,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.3333333333333333,
+            "accuracy_valid": 0.3333333333333333,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 2,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 3,
+            "numeric_n": 3,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 16.701908989403897,
+            "rmse_percentage_points": 19.02034986501803,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "all": {
+        "old_raw": {
+          "direction": {
+            "n": 9,
+            "correct_n": 5,
+            "valid_n": 9,
+            "mcc_all": 0.15811388300841897,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.5555555555555556,
+            "accuracy_valid": 0.5555555555555556,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 4,
+              "NON_UP": 5
+            },
+            "prediction_counts": {
+              "UP": 6,
+              "NON_UP": 3,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 3,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 3,
+                "NON_UP": 2,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 9,
+            "numeric_n": 9,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 8.657294380406762,
+            "rmse_percentage_points": 12.000236787517492,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 9,
+            "correct_n": 5,
+            "valid_n": 9,
+            "mcc_all": 0.15811388300841897,
+            "mcc_na_reasons": [],
+            "accuracy_all": 0.5555555555555556,
+            "accuracy_valid": 0.5555555555555556,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 4,
+              "NON_UP": 5
+            },
+            "prediction_counts": {
+              "UP": 6,
+              "NON_UP": 3,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 3,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 3,
+                "NON_UP": 2,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 9,
+            "numeric_n": 9,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 8.657294380406762,
+            "rmse_percentage_points": 12.000236787517492,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      }
+    },
+    "generic_panel": {
+      "1": {
+        "old_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 2.4800910848392146,
+            "rmse_percentage_points": 2.589358719971999,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 2.4800910848392146,
+            "rmse_percentage_points": 2.589358719971999,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "7": {
+        "old_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 6.141928111361731,
+            "rmse_percentage_points": 8.178059405653014,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 6.141928111361731,
+            "rmse_percentage_points": 8.178059405653014,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "30": {
+        "old_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 19.50187241580462,
+            "rmse_percentage_points": 21.93247728371825,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 19.50187241580462,
+            "rmse_percentage_points": 21.93247728371825,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "all": {
+        "old_raw": {
+          "direction": {
+            "n": 6,
+            "correct_n": 3,
+            "valid_n": 6,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 3,
+              "NON_UP": 3
+            },
+            "prediction_counts": {
+              "UP": 6,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 6,
+            "numeric_n": 6,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 9.374630537335188,
+            "rmse_percentage_points": 13.596801021121376,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 6,
+            "correct_n": 3,
+            "valid_n": 6,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 3,
+              "NON_UP": 3
+            },
+            "prediction_counts": {
+              "UP": 6,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 6,
+            "numeric_n": 6,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 9.374630537335188,
+            "rmse_percentage_points": 13.596801021121376,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      }
+    },
+    "specialist_panel": {
+      "1": {
+        "old_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 2.4800910848392146,
+            "rmse_percentage_points": 2.589358719971999,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 2.4800910848392146,
+            "rmse_percentage_points": 2.589358719971999,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "7": {
+        "old_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 7.825928243767798,
+            "rmse_percentage_points": 10.555793042306577,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 7.825928243767798,
+            "rmse_percentage_points": 10.555793042306577,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "30": {
+        "old_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 28.269226999677308,
+            "rmse_percentage_points": 28.29765530818412,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 2,
+            "correct_n": 1,
+            "valid_n": 2,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 1,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 2,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 1,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 2,
+            "numeric_n": 2,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 28.269226999677308,
+            "rmse_percentage_points": 28.29765530818412,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      },
+      "all": {
+        "old_raw": {
+          "direction": {
+            "n": 6,
+            "correct_n": 3,
+            "valid_n": 6,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 3,
+              "NON_UP": 3
+            },
+            "prediction_counts": {
+              "UP": 6,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 6,
+            "numeric_n": 6,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 12.85841544276144,
+            "rmse_percentage_points": 17.501303201699997,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "new_raw": {
+          "direction": {
+            "n": 6,
+            "correct_n": 3,
+            "valid_n": 6,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction"
+            ],
+            "accuracy_all": 0.5,
+            "accuracy_valid": 0.5,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 3,
+              "NON_UP": 3
+            },
+            "prediction_counts": {
+              "UP": 6,
+              "NON_UP": 0,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 3,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 6,
+            "numeric_n": 6,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 12.85841544276144,
+            "rmse_percentage_points": 17.501303201699997,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      }
+    }
+  },
+  "periods": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "1",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0595
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0595
+      },
+      "initial_counter": "MACD가 시그널선을 상향 돌파하면 상승 추세가 강화될 수 있습니다.",
+      "final_counter": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "7",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.7784
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.7784
+      },
+      "initial_counter": "MACD가 시그널선을 상향 돌파하면 상승 추세가 강화될 수 있습니다.",
+      "final_counter": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "30",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 14.6838
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 14.6838
+      },
+      "initial_counter": "MACD가 시그널선을 상향 돌파하면 상승 추세가 강화될 수 있습니다.",
+      "final_counter": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "single_llm",
+      "horizon": "1",
+      "previous_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.6815
+      },
+      "new_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.6815
+      },
+      "initial_counter": "주가가 20일 이동평균을 상회하면 단기 하락 압력이 약화될 수 있다.",
+      "final_counter": "주가가 20일 이동평균을 상회하면 단기 하락 압력이 약화될 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "single_llm",
+      "horizon": "7",
+      "previous_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -3.8647
+      },
+      "new_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -3.8647
+      },
+      "initial_counter": "주가가 20일 이동평균을 상회하면 하락 모멘텀이 약화될 수 있다.",
+      "final_counter": "주가가 20일 이동평균을 상회하면 하락 모멘텀이 약화될 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "single_llm",
+      "horizon": "30",
+      "previous_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -9.5258
+      },
+      "new_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -9.5258
+      },
+      "initial_counter": "주가가 20일 이동평균을 상회하면 하락 모멘텀이 약화될 수 있다.",
+      "final_counter": "주가가 20일 이동평균을 상회하면 하락 모멘텀이 약화될 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizon": "1",
+      "previous_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6815
+      },
+      "initial_counter": "MACD가 시그널선을 상향 돌파하면 상승 모멘텀이 강화될 수 있다.",
+      "final_counter": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizon": "7",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.7293
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.7293
+      },
+      "initial_counter": "HBM4 출하가 지연되거나 판매 확대가 예상보다 저조하면 매출 성장에 제한적일 수 있다.",
+      "final_counter": "HBM4 출하가 지연되거나 판매 확대가 예상보다 저조하면 매출 성장에 제한적일 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizon": "30",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.5773
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.5773
+      },
+      "initial_counter": "투자 확대가 계획대로 진행되지 않거나 시장 상황이 악화되면 기대한 성과를 달성하기 어려울 수 있다.",
+      "final_counter": "투자 확대가 계획대로 진행되지 않거나 시장 상황이 악화되면 기대한 성과를 달성하기 어려울 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizon": "1",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      },
+      "initial_counter": "RSI가 과매수 구간에 있으므로, 단기적으로 조정이 발생할 수 있다.",
+      "final_counter": "RSI가 과매수 구간에 있으므로, 단기적으로 조정이 발생할 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizon": "7",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      },
+      "initial_counter": "RSI가 과매수 구간에 있으므로, 중기적으로 조정이 발생할 수 있다.",
+      "final_counter": "RSI가 과매수 구간에 있으므로, 중기적으로 조정이 발생할 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizon": "30",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      },
+      "initial_counter": "RSI가 과매수 구간에 있으므로, 장기적으로 조정이 발생할 수 있다.",
+      "final_counter": "RSI가 과매수 구간에 있으므로, 장기적으로 조정이 발생할 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      },
+      "initial_counter": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+      "final_counter": "인용된 MACD가 시그널 아래로 내려가면 상승 가설은 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      },
+      "initial_counter": "HBM4 출하가 지연되거나 RSI가 70 이하로 내려가면 상승 모멘텀이 약화될 수 있다.",
+      "final_counter": "인용된 MACD가 시그널 아래로 내려가면 상승 가설은 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      },
+      "initial_counter": "HBM4 출하가 지연되거나 RSI가 70 이하로 내려가면 상승 모멘텀이 약화될 수 있다.",
+      "final_counter": "인용된 MACD가 시그널 아래로 내려가면 상승 가설은 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "1",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      },
+      "initial_counter": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+      "final_counter": "인용된 MACD가 시그널 아래로 내려가면 상승 가설은 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "7",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      },
+      "initial_counter": "HBM4 출하가 지연되거나 RSI가 70 이하로 내려가면 상승 모멘텀이 약화될 수 있다.",
+      "final_counter": "인용된 MACD가 시그널 아래로 내려가면 상승 가설은 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "30",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      },
+      "initial_counter": "HBM4 출하가 지연되거나 RSI가 70 이하로 내려가면 상승 모멘텀이 약화될 수 있다.",
+      "final_counter": "인용된 MACD가 시그널 아래로 내려가면 상승 가설은 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0595
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0595
+      },
+      "initial_counter": "HBM3E와 서버 SSD 수요가 감소하거나 MACD가 시그널선을 상향 돌파하면, 상승 모멘텀이 약화될 수 있다.",
+      "final_counter": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.7784
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.7784
+      },
+      "initial_counter": "HBM3E와 서버 SSD 수요가 감소하거나 MACD가 시그널선을 상향 돌파하면, 상승 모멘텀이 약화될 수 있다.",
+      "final_counter": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 14.6838
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 14.6838
+      },
+      "initial_counter": "HBM3E와 서버 SSD 수요가 감소하거나 MACD가 시그널선을 상향 돌파하면, 상승 모멘텀이 약화될 수 있다.",
+      "final_counter": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "previous_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "new_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.6815
+      },
+      "initial_counter": "MACD가 시그널 라인을 상향 돌파하면 상승 모멘텀이 강화될 수 있습니다.",
+      "final_counter": "MACD가 시그널 라인을 상향 돌파하면 상승 모멘텀이 강화될 수 있습니다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "previous_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "new_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -3.8647
+      },
+      "initial_counter": "MACD가 시그널 라인을 상향 돌파하면 상승 모멘텀이 강화될 수 있습니다.",
+      "final_counter": "MACD가 시그널 라인을 상향 돌파하면 상승 모멘텀이 강화될 수 있습니다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "previous_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "new_prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -9.5258
+      },
+      "initial_counter": "MACD가 시그널 라인을 상향 돌파하면 상승 모멘텀이 강화될 수 있습니다.",
+      "final_counter": "MACD가 시그널 라인을 상향 돌파하면 상승 모멘텀이 강화될 수 있습니다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "1",
+      "previous_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0595
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0595
+      },
+      "initial_counter": "MACD가 시그널 라인을 상향 돌파하여 상승 모멘텀이 강화된다면, 주가 상승 가능성이 높아질 수 있습니다.",
+      "final_counter": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "7",
+      "previous_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.7784
+      },
+      "initial_counter": "HBM3E 판매와 서버 SSD 수요가 감소하거나 정체된다면, DS 부문의 매출 성장에 부정적인 영향을 미칠 수 있습니다.",
+      "final_counter": "HBM3E 판매와 서버 SSD 수요가 감소하거나 정체된다면, DS 부문의 매출 성장에 부정적인 영향을 미칠 수 있습니다.",
+      "errors": []
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "30",
+      "previous_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "new_prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 14.6838
+      },
+      "initial_counter": "HBM4의 양산이 지연되거나 실패한다면, 첨단 제품 공급 확대 계획에 차질이 생길 수 있습니다.",
+      "final_counter": "HBM4의 양산이 지연되거나 실패한다면, 첨단 제품 공급 확대 계획에 차질이 생길 수 있습니다.",
+      "errors": []
+    }
+  ],
+  "numeric_predictions_changed_by_repair": 0,
+  "initial_valid_periods_changed_by_repair": 0,
+  "human_reviews": 0,
+  "api_response_reuse": 0,
+  "calibration_fitted": false
+}

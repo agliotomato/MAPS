@@ -1,13 +1,11 @@
 # Python 3.12: application orchestration and offline regression tests.
 # Database/retrieval runtime dependencies are in requirements-runtime.txt.
+-r exhibition/requirements.txt
 autogen-agentchat==0.7.5
 autogen-ext[openai]==0.7.5
-openai==2.41.0
-pydantic==2.13.4
 numpy==2.4.6
 pandas==3.0.3
-httpx==0.28.1
-python-dotenv==1.2.2
+statsmodels==0.15.0
 jsonschema==4.26.0
 requests>=2.32,<3
 SQLAlchemy>=2,<3

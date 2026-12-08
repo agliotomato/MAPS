@@ -1,0 +1,53 @@
+{
+  "policy": "evidence_roles_v32",
+  "repetitions": 2,
+  "case_ids": [
+    "MAPS-V2-20251103-000660",
+    "MAPS-V2-20251112-005930",
+    "MAPS-V2-20251121-000660"
+  ],
+  "first_plan": {
+    "path": "benchmarks/runs/conflict_counter_plan_20261021_v1/plan.json",
+    "sha256": "af0819b7ef395fba3c7c89958e97af0ba7f1596f0267901aef3d9ccd5b5c3d65"
+  },
+  "previous_ledger": {
+    "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v2/summary.json",
+    "sha256": "1e1852b00f7096de244b13a389ab63c2734d57f9e28a7fcf4d9c7c4d244a461e"
+  },
+  "local_replay": {
+    "path": "docs/results/conflict_counter_replay_20261021_v1.json",
+    "sha256": "c402ae81536c1001d166818e563e995161d9d3b50b3d20cde9ed707eda1b112c"
+  },
+  "tests": [
+    {
+      "path": "tmp/conflict_counter_tests_20261021_v1.txt",
+      "sha256": "16d02a43afa3ed1f790e3959a9e2a0e3e9d40c3ddf8c6f5cbdc15777d0e2dfa3"
+    }
+  ],
+  "unique_tests": 140,
+  "new_test_source": {
+    "path": "tests/test_conflict_counter.py",
+    "sha256": "e404da21be2f750e7a4e3211b3f68e55a4faa7c567080f99fe0de32ecf29f2d8"
+  },
+  "no_code_edits_between_repetitions": true,
+  "preserve_all_attempts": true,
+  "gate": [
+    "Five saved short RSI/MACD conflicts preserved verbatim; neutral or same-direction conflicts and joint directional assertions rejected.",
+    "Three saved zero-return OR outcomes detected before freezing; independent conditional sentences keep their own outcomes.",
+    "Three saved volatility magnitude failures repaired while preserving the normal disclaimer and frozen multiplier; no invented selection reason.",
+    "216 saved periods: 204 accepted, 12 deliberately rejected point-only citations; no API calls or gold labels in fixes.",
+    "Read all 54 actual final/rejected periods; separate validity, abstention, prediction performance and code-assisted text.",
+    "Preserve all validator-clean fields and reasons; scoped checks are not semantic certification."
+  ],
+  "human_reviews": 0,
+  "no_full40": true,
+  "offline_expected_rejections": 12,
+  "offline_authored_citation_repairs": 3,
+  "stop_rule": "Exactly two fresh same-version runs; no further paid reruns or source changes during this pair. Preserve and report all observed failures. Halt on unknown transport cost for reconciliation.",
+  "untouched_holdout": false,
+  "historical_vintages_verified": false,
+  "mock": {
+    "path": "benchmarks/runs/conflict_counter_mock_20261021_v1/summary.json",
+    "sha256": "58b152f446aedb46a52ce90669c57ed27932e6baf0dda32dc8eff7bfc257b6f8"
+  }
+}

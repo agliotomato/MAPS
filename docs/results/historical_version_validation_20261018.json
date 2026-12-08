@@ -1,0 +1,26 @@
+{
+  "format": "maps_historical_version_validation_v1",
+  "date_kst": "2026-10-18",
+  "status": "passed",
+  "new_evidence_file_hashes_and_sizes": 39,
+  "existing_input_hashes": 16,
+  "matched_prior_audit_inputs": 11,
+  "archived_payload_sha1_and_strict_capture_time_checks": 6,
+  "archived_pdf_byte_and_sha256_matches": 2,
+  "decoded_html_verified": 4,
+  "samsung_paragraph_matches": 10,
+  "fomc_bounded_body_matches": 2,
+  "local_markdown_links_checked": 27,
+  "missing_links": 0,
+  "text_replacement_characters": 0,
+  "execution_enabled": false,
+  "eligible_packets": 0,
+  "approved_documents": 0,
+  "human_review_performed": false,
+  "forecast_performance_validation": false,
+  "notes": [
+    "One-shot local validation, no production test suite rerun.",
+    "PDF visual review from previous byte-identical files reused."
+  ],
+  "git_diff_check_exit_code": 0
+}

@@ -1,0 +1,119 @@
+{
+  "scope": "AI text review of rationale, priority_reason, counter_condition and evidence_roles in all 47 accepted v18 periods. Not source-fact verification or a human review; unflagged rows are not certified.",
+  "accepted_periods": 47,
+  "flagged_periods": 8,
+  "issue_count": 9,
+  "findings": [
+    {
+      "run": 4,
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d1",
+      "expected_return_pct": 1.0595,
+      "issues": [
+        {
+          "code": "positive_return_but_flat_priority",
+          "quote": "이동평균선 위의 주가 위치가 상승 추세를 지지하지만, MACD 하락 모멘텀을 고려하여 상승보다는 보합을 우선합니다."
+        }
+      ]
+    },
+    {
+      "run": 4,
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d7",
+      "expected_return_pct": 2.3892,
+      "issues": [
+        {
+          "code": "positive_return_but_flat_priority",
+          "quote": "이동평균선 위의 주가 위치가 상승 추세를 지지하지만, MACD 하락 모멘텀을 고려하여 상승보다는 보합을 우선합니다."
+        }
+      ]
+    },
+    {
+      "run": 4,
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d30",
+      "expected_return_pct": 4.8946,
+      "issues": [
+        {
+          "code": "positive_return_but_flat_priority",
+          "quote": "이동평균선 위의 주가 위치가 상승 추세를 지지하지만, MACD 하락 모멘텀을 고려하여 상승보다는 보합을 우선합니다."
+        }
+      ]
+    },
+    {
+      "run": 4,
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "d30",
+      "expected_return_pct": 9.7892,
+      "issues": [
+        {
+          "code": "MACD_upcross_reinforces_positive_forecast_inside_mixed_counter",
+          "quote": "HBM4 샘플 공급이 대량 주문으로 이어지지 않거나, MACD가 시그널선을 상향 돌파하면 상승 가능성이 높아질 수 있다."
+        }
+      ]
+    },
+    {
+      "run": 4,
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d1",
+      "expected_return_pct": -1.6815,
+      "issues": [
+        {
+          "code": "past_uptrend_labeled_supporting_negative_forecast",
+          "quote": "과거 가격 등락이 상승 추세를 보였다."
+        }
+      ]
+    },
+    {
+      "run": 5,
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizon": "d1",
+      "expected_return_pct": -1.6815,
+      "issues": [
+        {
+          "code": "implicit_positive_business_effect_labeled_supporting_negative_forecast",
+          "quote": "AI 서버용 제품의 수요 증가와 메모리 가격 상승이 실적에 기여하고 있다."
+        }
+      ]
+    },
+    {
+      "run": 5,
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "d1",
+      "expected_return_pct": 1.6057,
+      "issues": [
+        {
+          "code": "reduced_correction_risk_is_not_counter_to_positive_forecast",
+          "quote": "RSI가 70 이하로 내려가면 과매수 상태가 해소되어 조정 압력이 줄어들 수 있다."
+        }
+      ]
+    },
+    {
+      "run": 5,
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "d1",
+      "expected_return_pct": -1.0595,
+      "issues": [
+        {
+          "code": "implicit_positive_business_effect_labeled_supporting_negative_forecast",
+          "quote": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출에 기여할 수 있다."
+        },
+        {
+          "code": "past_uptrend_labeled_supporting_negative_forecast",
+          "quote": "최근 가격 상승 추세가 지속되고 있다."
+        }
+      ]
+    }
+  ],
+  "human_reviews": 0,
+  "automatic_scores_changed": false,
+  "next_action": "Start with v5 Samsung C d1 implicit business effect and price-uptrend wrongly labeled supporting its negative forecast; compare explicit effect_direction with forecast-relative role instead of adding isolated keyword exceptions. Also give explanation repair per-field errors and fix counter/volatility explanations before full40."
+}

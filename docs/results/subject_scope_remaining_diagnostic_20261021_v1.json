@@ -1,0 +1,83 @@
+{
+  "policy": "evidence_roles_v25",
+  "diagnostic_only": true,
+  "source_edits": 0,
+  "actual_api_calls": 0,
+  "cost_usd": "0",
+  "human_reviews": 0,
+  "rows": [
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "91bb8767bb2d3c07a0a6a649470c1e4d09408b6d85db4ea6d0e0685ad77dbaef"
+      },
+      "horizon": "d7",
+      "raw_scale_multiple": 0.0,
+      "derived_return_pct": 0.0,
+      "code_counter_options": [],
+      "initial_field_errors": {
+        "counter_condition": [
+          "counter_condition_rsi_boundary_is_not_independent_invalidation",
+          "counter_condition_event_effect_unverified"
+        ]
+      },
+      "last_repair_errors": [
+        "counter_condition_rsi_boundary_is_not_independent_invalidation; counter_condition_event_effect_unverified"
+      ],
+      "final_rationale": "7일 기간 동안 SK하이닉스의 주가는 RSI 과매수 상태와 MACD의 상승 모멘텀이 상충하고 있다. 과매수 상태가 조정 위험을 높이지만, MACD의 상승 모멘텀이 이를 상쇄할 가능성이 있다. 따라서 중립적인 전망을 유지한다.",
+      "rationale_guard_issues": [],
+      "review": "Zero return has no supplied code counter. RSI crossing 70 is not an independent invalidation of a zero-return forecast; rejection retained."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "1e20109dd83775c434e87fd7e39b577a5126b14572f71fd318528cd82529d6da"
+      },
+      "horizon": "d7",
+      "raw_scale_multiple": 1.0,
+      "derived_return_pct": 4.7784,
+      "code_counter_options": [
+        "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다."
+      ],
+      "initial_field_errors": {
+        "counter_condition": [
+          "counter_condition_macd_supports_forecast",
+          "counter_condition_alternative_supports_forecast"
+        ],
+        "limitations": [
+          "neutral_rsi_cannot_support_or_oppose_direction"
+        ]
+      },
+      "last_repair_errors": null,
+      "final_rationale": "삼성전자의 주가는 이동평균선 위에 있어 상승 추세가 지속될 가능성이 있다. 그러나 MACD의 하락 모멘텀과 중립 RSI는 상승폭을 제한할 수 있다.",
+      "rationale_guard_issues": [],
+      "review": "AI-confirmed missed neutral-RSI attribution: MACD downside momentum and neutral RSI jointly limit upside. Named-MACD stripping leaves '상승폭을 제한', absent from assertion patterns; this is automatically accepted, not semantically certified."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "1e20109dd83775c434e87fd7e39b577a5126b14572f71fd318528cd82529d6da"
+      },
+      "horizon": "d30",
+      "raw_scale_multiple": 2.0,
+      "derived_return_pct": 19.5784,
+      "code_counter_options": [
+        "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다."
+      ],
+      "initial_field_errors": {
+        "counter_condition": [
+          "counter_condition_macd_supports_forecast",
+          "counter_condition_alternative_supports_forecast"
+        ],
+        "limitations": [
+          "neutral_rsi_cannot_support_or_oppose_direction"
+        ]
+      },
+      "last_repair_errors": null,
+      "final_rationale": "삼성전자의 주가는 이동평균선 위에 있어 장기적으로 상승 추세가 지속될 가능성이 있다. 그러나 MACD의 하락 모멘텀과 중립 RSI는 상승폭을 제한할 수 있다.",
+      "rationale_guard_issues": [],
+      "review": "AI-confirmed missed neutral-RSI attribution: MACD downside momentum and neutral RSI jointly limit upside. Named-MACD stripping leaves '상승폭을 제한', absent from assertion patterns; this is automatically accepted, not semantically certified."
+    }
+  ],
+  "next_scope": "Add joint-predicate vs independent-MACD minimal pairs and a zero-return counter contract before any further paid repetition."
+}

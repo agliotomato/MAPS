@@ -21,7 +21,7 @@ def bind(source):
     local = {**schema["properties"]["source_reviews"]["properties"][source["id"]], "$defs": schema["$defs"]}
     jsonschema.validate(row, local)
     final = bound.model_validate(dict(answer="범위", price_evidence="unknown", source_reviews={source["id"]: row},
-        judgment="판단 유보", confidence="Low", outlook_7d="판단 유보", outlook_14d="판단 유보",
+        judgment="판단 유보", confidence="Low", outlook_7d="판단 유보", outlook_1d="판단 유보",
         outlook_30d="판단 유보", next_checks=planned_next_checks([source])))
     return final, row, local
 

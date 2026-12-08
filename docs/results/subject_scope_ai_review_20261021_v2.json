@@ -1,0 +1,140 @@
+{
+  "repetition": 2,
+  "automatic_accepted": 27,
+  "rejected": 0,
+  "target_findings": [
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "1e20109dd83775c434e87fd7e39b577a5126b14572f71fd318528cd82529d6da"
+      },
+      "horizons": [
+        "d1"
+      ],
+      "finding": "MA upside, MACD downside and neutral RSI are separately stated; neither ambiguous summary nor neutral-RSI direction claim occurs in the one-day rationale."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "a359dc36e03bbed6425c8533aa9e237de4ad568f06b0f563c0d871539658ccdb"
+      },
+      "horizons": [
+        "d1",
+        "d7"
+      ],
+      "finding": "Code correction removes unsupported volatility-to-sign/scale reasoning and supplies median comparison or an explicit lack-of-justification statement. Existing numeric choice remains a model assumption."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "ca25a846ca0ef4069e0ec0f3ee163d3c738ba73c7f74d1c88ed8c4637d5c1f77"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "finding": "Code-provided opposition review names selected positive business evidence against the negative forecasts, with disclosure."
+    }
+  ],
+  "failures": [],
+  "remaining_observations": [
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "1e20109dd83775c434e87fd7e39b577a5126b14572f71fd318528cd82529d6da"
+      },
+      "horizons": [
+        "d7",
+        "d30"
+      ],
+      "field": "rationale",
+      "severity": "semantic_false_negative",
+      "quote": "그러나 MACD의 하락 모멘텀과 중립 RSI는 상승폭을 제한할 수 있다.",
+      "finding": "Incorrect joint attribution passes and is preserved by the clean-field lock. Named-MACD exclusion removes one trigger, while the remaining upside-limitation predicate is not recognized. Therefore 27/27 automatic acceptance is not full semantic success."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "ebd3f35ea12bcf7bab19b2216749f9d50b1a836ccdd56e5054aeebee70325359"
+      },
+      "horizons": [
+        "d7",
+        "d30"
+      ],
+      "finding": "Previously known source-window error recurs: observed 5/20 return windows are described as 7/30 days. The present task does not change the price-window contract."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "a359dc36e03bbed6425c8533aa9e237de4ad568f06b0f563c0d871539658ccdb"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "finding": "Price-role reason mentions volatility but effect_direction is down. Removing direction claims in free prose does not certify that role mapping. Source-role consistency remains a separate open item."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "34cd4adbf87e9d29a38c9d1b531c89680db624a5bd67e376413ca38b4ff9ce19"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "finding": "Code-corrected priority/magnitude fields explicitly say no new justification was invented. This is honest removal of invalid reasoning, not a completed model explanation of priority or scale; d7/d30 rationale begins with '그러나' after deletion."
+    }
+  ],
+  "review_type": "AI reading of all final/rejected forecast prose and role reasons; not human or exhaustive entailment certification",
+  "reviewed_workflows": 9,
+  "reviewed_periods": 27,
+  "human_reviews": 0,
+  "sources": [
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+      "sha256": "34cd4adbf87e9d29a38c9d1b531c89680db624a5bd67e376413ca38b4ff9ce19"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+      "sha256": "c1b15dc907c3bb4d6bdb78ad9584d8cd9bbe9fc61c138efe306bc33b898d33e7"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+      "sha256": "9814d8cc9740d6b6991983c951a0d35d463f07e5ffb89745c842bcb380a8a20a"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+      "sha256": "ebd3f35ea12bcf7bab19b2216749f9d50b1a836ccdd56e5054aeebee70325359"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+      "sha256": "1e20109dd83775c434e87fd7e39b577a5126b14572f71fd318528cd82529d6da"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+      "sha256": "ca25a846ca0ef4069e0ec0f3ee163d3c738ba73c7f74d1c88ed8c4637d5c1f77"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+      "sha256": "a359dc36e03bbed6425c8533aa9e237de4ad568f06b0f563c0d871539658ccdb"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251121-000660__single_llm.json",
+      "sha256": "fa119d0e186314520b5bd0ac276f5366bcec4634720fa4c96d9472df7b508f5b"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v2/results/MAPS-V2-20251121-000660__specialist_panel.json",
+      "sha256": "f6a1902466cfece5c7c331cf28cc266e0d5f44b534d3c6b5d407b439fb01bdad"
+    }
+  ],
+  "no_edits_between_final_repetitions": true,
+  "semantic_completion": false,
+  "diagnostic": {
+    "path": "docs/results/subject_scope_remaining_diagnostic_20261021_v1.json",
+    "sha256": "67ea8aaba4c14e4ccc75c080df1a851a2eb5a7c0e31091902a7ecca30e705b0c"
+  }
+}

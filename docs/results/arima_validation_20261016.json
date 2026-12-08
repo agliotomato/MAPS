@@ -1,0 +1,102 @@
+{
+  "checked_on": "2026-10-16",
+  "scope": "synthetic_prices_real_statsmodels_fit_and_common_scoring_not_market_performance",
+  "policy_version": "maps_arima_v1",
+  "full_regression": {
+    "tests": 105,
+    "failures": 0,
+    "arima_tests_included": 10,
+    "log": "outputs/arima_regression_20261016.log",
+    "command": "python -B -X utf8 -m unittest discover -s tests -v"
+  },
+  "targeted_regression": {
+    "tests": 10,
+    "failures": 0,
+    "command": "python -B -X utf8 -m unittest discover -s tests -p test_arima.py -v"
+  },
+  "correction_during_validation": "Initial calendar test fixture ended before its November-21 plus 30-day endpoint. Extended synthetic fixture calendar; production correctly rejected the incomplete calendar. Final targeted/full regression passed.",
+  "checks": [
+    "252-session rolling window independent of the engine short window; older rows excluded from effective input hash",
+    "Calendar-day endpoints, holiday/weekend roll and analysis-day session counted from prior close",
+    "Short/missing/stale histories fail before fitting; no imputation or shortened window",
+    "Calendar target/vintage/schema guards; no gold fields or post-cutoff timestamps",
+    "Nine candidates once each, finite/converged AICc selection, deterministic exact-score tie breaking",
+    "All candidates failed remains INVALID in the fixed scorer denominator; MCC NA, accuracy and coverage zero",
+    "Missing long-horizon calendar and bad numerical forecasts preserve independently valid horizons",
+    "Explicit condition integration; unchanged default diagnostic condition set",
+    "Real statsmodels fit on synthetic prices and common scoring integration",
+    "New ARIMA valid rows require matching frozen base, nominal and realized target dates"
+  ],
+  "standalone_cli": {
+    "cases": 1,
+    "conditions": [
+      "always_up",
+      "momentum_20",
+      "arima",
+      "hold_price"
+    ],
+    "horizons": [
+      1,
+      7,
+      30
+    ],
+    "arima_training_sessions": 252,
+    "candidate_fit_attempts": 9,
+    "valid_candidates": 7,
+    "nonconverged_candidates": 2,
+    "selected_order": [
+      1,
+      1,
+      0
+    ],
+    "valid_arima_horizons": 3,
+    "whole_workflow_failures": 0,
+    "partial_workflow_failures": 0,
+    "mock_callbacks": 0,
+    "project_llm_calls": 0,
+    "cost_usd": 0,
+    "directory": "outputs/arima_example_20261016",
+    "run_command": "python -B -X utf8 benchmarks/contribution.py --input outputs/arima_example_20261016/input.json --calendar outputs/arima_example_20261016/calendar.json --conditions arima hold_price always_up momentum_20 --output outputs/arima_example_20261016/run",
+    "score_command": "python -B -X utf8 -m benchmarks.score_forecasts --labels outputs/arima_example_20261016/labels.json --results outputs/arima_example_20261016/run/predictions.json --output outputs/arima_example_20261016/scores.json"
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "statsmodels": "0.15.0",
+    "numpy": "2.4.6",
+    "scipy": "1.18.1"
+  },
+  "project_llm_calls": 0,
+  "market_data_calls": 0,
+  "project_api_cost_usd": 0,
+  "human_performance_reviews": 0,
+  "reuse_scope": "No real prediction results reused. Regression uses existing preserved fixtures and synthetic callbacks. New CLI fits synthetic prices; labels are fabricated for plumbing only.",
+  "protocol_note": "Execution snapshot hash verified and preserved. Current protocol only adds explanatory setting-selection/rolling-refit text after execution; algorithm settings and cohort/statistical rules are unchanged.",
+  "executed_protocol_sha256": "478419d46c5730a34fede1b69b9c0023ad0482af2be11a846e57b1aa9d108874",
+  "executed_protocol_path": "outputs/arima_example_20261016/executed_protocol.json",
+  "source_sha256": {
+    "benchmarks/arima.py": "789189f7b1461098b870144103678193251381b55ae65c599da7b7a5ac75b38f",
+    "benchmarks/contribution.py": "8ee3d425fd8b656625690967c1091e2aba746def1c7fdc3ff82514d55ac60291",
+    "benchmarks/score_forecasts.py": "6e81460d79304646db5c457d8ccc4bc34d269270e90b5c9ef844cf0286348543",
+    "benchmarks/contribution_protocol_v2.json": "48c48d39de7b4d700ae6b2fa70e5df88bd79b730a8fe3d38d5facdaf84590faf",
+    "requirements.txt": "b0dac3a980ec12970c66053e69c703c12542693db7193a6ac63482b1165708dd",
+    "tests/test_arima.py": "a003e6476e3d63f927d2ce1f9ae51b24f3c42efc7983214b33752a2d7323427b"
+  },
+  "artifact_sha256": {
+    "outputs/arima_example_20261016/input.json": "89cf9e3962248037db05df7e0811c6d86c93d18d395df4030d3dafe08a102534",
+    "outputs/arima_example_20261016/calendar.json": "2e690ce5de4b3a6880fd6ede7268470772f2002348e714f536bbf50556e9bfb2",
+    "outputs/arima_example_20261016/labels.json": "a464e190b11a78cf74873281648e117392a31ab16c78ec2d348c604ad8a25934",
+    "outputs/arima_example_20261016/run/results.json": "599277e7598120643da105b9a7e1d000e05b1c1dc236f0a8cedfa74aa5b88c11",
+    "outputs/arima_example_20261016/run/predictions.json": "02a7ef9342400a6494d3ec0bdff0af8478222f17306bd8e8bd370907fcf48f23",
+    "outputs/arima_example_20261016/scores.json": "88ef06733c45c073bfb526dd9144677c3032a323f02e022224091e0ea45d809a",
+    "outputs/arima_example_20261016/executed_protocol.json": "478419d46c5730a34fede1b69b9c0023ad0482af2be11a846e57b1aa9d108874",
+    "outputs/arima_regression_20261016.log": "7012e32846cd74432c48df7c9cbf14dd3b1bb0cc9ea2ba0eb55769bd231a6ced"
+  },
+  "limitations": [
+    "252/d=1/no drift/search range are prespecified reference settings, not empirically optimized or validated on eligible development data.",
+    "No eligible actual packets: 0/40. Full 252-session windows, corporate actions and calendar vintages need official evidence and human review.",
+    "CLI LLM paths remain mock; paid execution/hidden transport retries/monetary cap runner pending.",
+    "No real stock performance, financial return, general superiority or optimal ARIMA claim."
+  ],
+  "final_evaluation_eligible": false,
+  "superiority_claim_allowed": false
+}

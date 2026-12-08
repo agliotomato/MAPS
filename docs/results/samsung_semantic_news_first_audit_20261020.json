@@ -1,0 +1,578 @@
+{
+  "scope": "N=1 exposed diagnostic, not a causal ablation or new 40-case evaluation",
+  "case_id": "MAPS-V2-20260105-005930",
+  "human_reviews": 0,
+  "summary": {
+    "policy_version": "maps_request_runner_v1",
+    "mode": "live",
+    "attempted_requests": 11,
+    "blocked_requests": 0,
+    "max_requests": 11,
+    "reused_requests": 0,
+    "unknown_cost_requests": 0,
+    "opening_accounted_usd": "36.26901523",
+    "known_usage_cost_usd": "0.2449375",
+    "unknown_reserved_usd": "0.00",
+    "accounted_usd": "36.51395273",
+    "max_cost_usd": "40.11901523",
+    "remaining_usd": "3.60506250",
+    "halted_reason": null,
+    "actual_api_calls": 11,
+    "actual_api_cost_usd": "0.2449375",
+    "cost_basis": "usage_times_frozen_rates_not_provider_invoice",
+    "final_evaluation_eligible": false,
+    "workflows": 3,
+    "failures": 1,
+    "partial_failures": 1,
+    "invalid_horizons": 4,
+    "reused_model_responses": 0
+  },
+  "cost_by_condition": {
+    "single_llm": {
+      "calls": 1,
+      "cost_usd": "0.04401",
+      "tokens": {
+        "prompt_tokens": 14600,
+        "completion_tokens": 751,
+        "total_tokens": 15351,
+        "cached_tokens": 0
+      }
+    },
+    "generic_panel": {
+      "calls": 5,
+      "cost_usd": "0.0992350",
+      "tokens": {
+        "prompt_tokens": 31250,
+        "completion_tokens": 2111,
+        "total_tokens": 33361,
+        "cached_tokens": 0
+      }
+    },
+    "specialist_panel": {
+      "calls": 5,
+      "cost_usd": "0.1016925",
+      "tokens": {
+        "prompt_tokens": 30849,
+        "completion_tokens": 2457,
+        "total_tokens": 33306,
+        "cached_tokens": 0
+      }
+    }
+  },
+  "comparisons": {
+    "single_llm": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "new": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "old_absolute_error_pp": 6.999485214007782,
+        "new_absolute_error_pp": null,
+        "old_correct": true,
+        "new_correct": false
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3125
+        },
+        "new": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "old_absolute_error_pp": 5.70306420233463,
+        "new_absolute_error_pp": null,
+        "old_correct": true,
+        "new_correct": false
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.7647
+        },
+        "new": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "old_absolute_error_pp": 26.83063073929961,
+        "new_absolute_error_pp": null,
+        "old_correct": true,
+        "new_correct": false
+      }
+    },
+    "generic_panel": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "old_absolute_error_pp": 6.999485214007782,
+        "new_absolute_error_pp": 6.999485214007782,
+        "old_correct": true,
+        "new_correct": true
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.625
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.625
+        },
+        "old_absolute_error_pp": 3.3905642023346303,
+        "new_absolute_error_pp": 3.3905642023346303,
+        "old_correct": true,
+        "new_correct": true
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 14.2942
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 14.2942
+        },
+        "old_absolute_error_pp": 17.301130739299612,
+        "new_absolute_error_pp": 17.301130739299612,
+        "old_correct": true,
+        "new_correct": true
+      }
+    },
+    "specialist_panel": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "gold": "UP",
+        "old": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.0939
+        },
+        "new": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "old_absolute_error_pp": 9.187285214007781,
+        "new_absolute_error_pp": null,
+        "old_correct": false,
+        "new_correct": false
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3125
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3125
+        },
+        "old_absolute_error_pp": 5.70306420233463,
+        "new_absolute_error_pp": 5.70306420233463,
+        "old_correct": true,
+        "new_correct": true
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 9.5294
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 9.5294
+        },
+        "old_absolute_error_pp": 22.06593073929961,
+        "new_absolute_error_pp": 22.06593073929961,
+        "old_correct": true,
+        "new_correct": true
+      }
+    }
+  },
+  "failure_summary": {
+    "workflows": 3,
+    "complete_workflows": 1,
+    "fully_failed_workflows": 1,
+    "partially_failed_workflows": 1,
+    "workflows_with_failures": 2,
+    "horizons": {
+      "1": {
+        "n": 3,
+        "valid_n": 1,
+        "abstained_n": 0,
+        "failed_n": 2,
+        "failure_reasons": {
+          "validation_failed": 2
+        }
+      },
+      "7": {
+        "n": 3,
+        "valid_n": 2,
+        "abstained_n": 0,
+        "failed_n": 1,
+        "failure_reasons": {
+          "validation_failed": 1
+        }
+      },
+      "30": {
+        "n": 3,
+        "valid_n": 2,
+        "abstained_n": 0,
+        "failed_n": 1,
+        "failure_reasons": {
+          "validation_failed": 1
+        }
+      }
+    },
+    "failure_details": [
+      {
+        "case_id": "MAPS-V2-20260105-005930",
+        "condition": "single_llm",
+        "scope": "full",
+        "failed_horizons": [
+          "1",
+          "7",
+          "30"
+        ],
+        "errors": {
+          "1": [
+            "investor_psychology_not_observed_in_market_inputs"
+          ],
+          "7": [
+            "investor_psychology_not_observed_in_market_inputs"
+          ],
+          "30": [
+            "investor_psychology_not_observed_in_market_inputs"
+          ]
+        },
+        "failure": "ValidationError",
+        "detail": "{\"1\":[\"investor_psychology_not_observed_in_market_inputs\"],\"30\":[\"investor_psychology_not_observed_in_market_inputs\"],\"7\":[\"investor_psychology_not_observed_in_market_inputs\"]}"
+      },
+      {
+        "case_id": "MAPS-V2-20260105-005930",
+        "condition": "specialist_panel",
+        "scope": "partial",
+        "failed_horizons": [
+          "1"
+        ],
+        "errors": {
+          "1": [
+            "counter_condition_weakens_opposite_direction"
+          ]
+        },
+        "failure": null,
+        "detail": "{\"1\":[\"counter_condition_weakens_opposite_direction\"]}"
+      }
+    ]
+  },
+  "input_audit": {
+    "original_input_sha256": "bda87f991ee3c074b522e0bd20fac873c957d26d99ca476b92479d5688f4a259",
+    "effective_source_sha256": "098a9c9c89b3e66adebe097e5b00d61d1cbfba207c6e742a6025efa76efcca46",
+    "same_underlying_frozen_sources": true,
+    "only_news_evidence_and_exclusions_changed": true,
+    "restored_news": {
+      "search:samsung_q3:news@1": {
+        "source_id": "search:samsung_q3:news",
+        "quote": "DS 부문 매출은 33.1조원, 영업이익은 7.0조원이었다. ",
+        "kind": "document",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 243,
+          "delivered": 243,
+          "omitted": 0
+        },
+        "metadata": {
+          "published_at": "2025-10-30T00:00:00+09:00",
+          "source_ref": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+          "version_ref": "https://web.archive.org/web/20251030014038id_/https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+          "original_id": "samsung_q3:news",
+          "availability_basis": "Recorded official publication interval retained; this version was independently observed by 2025-10-30T01:40:38+00:00 in verified archive capture cb5f03fbb6a3aaa54dd7605a285538a7fc6e314c994fd15a094dca75d2fc3b36. Both publication interval and capture precede every assigned cutoff; capture is NOT first release.",
+          "precision": "date"
+        },
+        "company_scope": {
+          "companies": [
+            "삼성전자"
+          ],
+          "basis": "body_name_mentions",
+          "verified": false
+        }
+      },
+      "search:samsung_q3:news@2": {
+        "source_id": "search:samsung_q3:news",
+        "quote": "회사는 HBM3E 판매 확대, 서버 SSD 수요와 일회성 비용 감소를 설명했다. ",
+        "kind": "document",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 243,
+          "delivered": 243,
+          "omitted": 0
+        },
+        "metadata": {
+          "published_at": "2025-10-30T00:00:00+09:00",
+          "source_ref": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+          "version_ref": "https://web.archive.org/web/20251030014038id_/https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+          "original_id": "samsung_q3:news",
+          "availability_basis": "Recorded official publication interval retained; this version was independently observed by 2025-10-30T01:40:38+00:00 in verified archive capture cb5f03fbb6a3aaa54dd7605a285538a7fc6e314c994fd15a094dca75d2fc3b36. Both publication interval and capture precede every assigned cutoff; capture is NOT first release.",
+          "precision": "date"
+        },
+        "company_scope": {
+          "companies": [
+            "삼성전자"
+          ],
+          "basis": "body_name_mentions",
+          "verified": false
+        }
+      },
+      "search:samsung_q3:news@3": {
+        "source_id": "search:samsung_q3:news",
+        "quote": "HBM4는 주요 고객에게 샘플을 공급 중이라고 밝혔다. ",
+        "kind": "document",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 243,
+          "delivered": 243,
+          "omitted": 0
+        },
+        "metadata": {
+          "published_at": "2025-10-30T00:00:00+09:00",
+          "source_ref": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+          "version_ref": "https://web.archive.org/web/20251030014038id_/https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+          "original_id": "samsung_q3:news",
+          "availability_basis": "Recorded official publication interval retained; this version was independently observed by 2025-10-30T01:40:38+00:00 in verified archive capture cb5f03fbb6a3aaa54dd7605a285538a7fc6e314c994fd15a094dca75d2fc3b36. Both publication interval and capture precede every assigned cutoff; capture is NOT first release.",
+          "precision": "date"
+        },
+        "company_scope": {
+          "companies": [
+            "삼성전자"
+          ],
+          "basis": "body_name_mentions",
+          "verified": false
+        }
+      },
+      "search:samsung_q3:news@4": {
+        "source_id": "search:samsung_q3:news",
+        "quote": "2026년 HBM4 양산에 집중하고 HBM 판매 기반과 첨단 제품 공급을 확대한다는 계획은 당시 전망이며 실현된 성과로 취급하지 않는다.",
+        "kind": "document",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 243,
+          "delivered": 243,
+          "omitted": 0
+        },
+        "metadata": {
+          "published_at": "2025-10-30T00:00:00+09:00",
+          "source_ref": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+          "version_ref": "https://web.archive.org/web/20251030014038id_/https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+          "original_id": "samsung_q3:news",
+          "availability_basis": "Recorded official publication interval retained; this version was independently observed by 2025-10-30T01:40:38+00:00 in verified archive capture cb5f03fbb6a3aaa54dd7605a285538a7fc6e314c994fd15a094dca75d2fc3b36. Both publication interval and capture precede every assigned cutoff; capture is NOT first release.",
+          "precision": "date"
+        },
+        "company_scope": {
+          "companies": [
+            "삼성전자"
+          ],
+          "basis": "body_name_mentions",
+          "verified": false
+        }
+      }
+    },
+    "prior_news_n": 1,
+    "new_news_n": 5,
+    "old_role_hashes": {
+      "news": "25f1b52bb30752b38c7055a19adee4274adbcee0883a960612e00cd31bfe9350",
+      "economy": "8f90410e77a46e1a3d386c49bbca0d8e8bf77aff0fe41aa3c06920812e3469a7",
+      "market": "aadadb3d00cff46ccc09ab0d65df34147f7fecd0f4bfcbe6e120f1bba5c7b312",
+      "semiconductor": "b603591718533e210103dc1e9a5bbe7b20bbefe6186b14e8795e3602708c308e"
+    },
+    "new_role_hashes": {
+      "news": "53db996da5047fb1249ca8953b0ff86efb2169a67be861996a50e89ce07df131",
+      "economy": "92c650e5b04d76ca9e4f42909c86cddd0235c2398cd5f825c8b6afb8bd717b55",
+      "market": "9126cbf6fd4da9b06ec614b9843adbf596b226e96bb321a39407ca6b19720f32",
+      "semiconductor": "cbbe181b206e7a4fd1081b3a313349334e6b78629f21b9ed505f2ec50cf0b1b8"
+    },
+    "new_market_state": {
+      "version": "market_reading_v1",
+      "as_of": "2026-01-02",
+      "metrics": {
+        "MA20": {
+          "value": 110375.0,
+          "evidence_id": "market:indicator:005930:MA20@0"
+        },
+        "MA30": {
+          "value": 106880.0,
+          "evidence_id": "market:indicator:005930:MA30@0"
+        },
+        "MA60": {
+          "value": 102895.0,
+          "evidence_id": "market:indicator:005930:MA60@0"
+        },
+        "RSI14": {
+          "value": 76.9028871391,
+          "evidence_id": "market:indicator:005930:RSI14@0"
+        },
+        "MACD": {
+          "value": 5066.0829074653,
+          "evidence_id": "market:indicator:005930:MACD@0"
+        },
+        "MACD_Signal": {
+          "value": 3394.0145993337,
+          "evidence_id": "market:indicator:005930:MACD_Signal@0"
+        },
+        "MACD_Hist": {
+          "value": 1672.0683081316,
+          "evidence_id": "market:indicator:005930:MACD_Hist@0"
+        },
+        "Volume": {
+          "value": 30463279,
+          "evidence_id": "market:indicator:005930:Volume@0"
+        },
+        "Volume_Ratio_20D": {
+          "value": 1.5426933135,
+          "evidence_id": "market:indicator:005930:Volume_Ratio_20D@0"
+        },
+        "Volatility_20D": {
+          "value": 0.0267190391,
+          "evidence_id": "market:indicator:005930:Volatility_20D@0"
+        }
+      },
+      "price_vs_ma": {
+        "MA20": "above",
+        "MA30": "above",
+        "MA60": "above"
+      },
+      "macd_vs_signal": "above",
+      "rsi_zone": "above_70",
+      "limitation": "Snapshot arithmetic, not a forecast; crossover timing and reversal occurrence are not established. RSI 30/70 are descriptive conventions, not calibrated return thresholds."
+    },
+    "excluded_derived_ids": [],
+    "new_future_market_data": false,
+    "historical_vintages_verified": false
+  },
+  "same_paired_role_inputs": true,
+  "compact_market_facts_preserved_B_C": 11,
+  "frozen_code_unchanged_after_run": 17,
+  "baseline_artifacts_preserved": [
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/predictions.json",
+      "sha256": "e5f35e739ca892b603d82038e0aebb3675d445d6230b7a60fd102b8ff211fff4"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/scores.json",
+      "sha256": "db6c6f11f7c0ce4eb5396222628390f6c5b41aa42b206075f6d75adc880a245e"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/summary.json",
+      "sha256": "710b8c523f61e920b71ca33b2e83a5fd0162a2f275777079bb366a7c510aa3a0"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/plan.json",
+      "sha256": "447f53a38afebb34791240849e83aa07f89736e200c722949045e7107f5e75f7"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/input_audit.json",
+      "sha256": "37ab9ca5da0061a5004890887c1f2c018c0eb41c5c1adc0d73f174629f79adae"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/generation_complete.json",
+      "sha256": "13de6e38edc49b120b723008c9821d3a810afcb2c8f8e2efe56bf02f2b748e29"
+    },
+    {
+      "path": "benchmarks/runs/samsung_market_reading_20261020_v1/transport/requests.jsonl",
+      "sha256": "9791f2839b3274fd0a4bbeb7b74bd0d616a9b19b877b5f4c50be1ec054f0d7e2"
+    }
+  ],
+  "semantic_checks": {
+    "single_llm": {
+      "1": [
+        "investor_psychology_not_observed_in_market_inputs"
+      ],
+      "7": [
+        "investor_psychology_not_observed_in_market_inputs"
+      ],
+      "30": [
+        "investor_psychology_not_observed_in_market_inputs"
+      ]
+    },
+    "generic_panel": {},
+    "specialist_panel": {
+      "1": [
+        "counter_condition_weakens_opposite_direction"
+      ]
+    }
+  },
+  "semantic_scope": "Bounded code checks only; human/AI meaning review and general forecast quality remain separate.",
+  "sources": [
+    {
+      "path": "benchmarks/runs/samsung_semantic_news_20261020_v1/plan.json",
+      "sha256": "a14007ab83c1437f56da26d2e364888710f743b8b8007ece520db0e81e69a98a"
+    },
+    {
+      "path": "benchmarks/runs/samsung_semantic_news_20261020_v1/input_audit.json",
+      "sha256": "bf541db88c3d591110fe4a09dd371cdbf8f6c1fbcb7f01fa25cc95df2f3ce6c0"
+    },
+    {
+      "path": "benchmarks/runs/samsung_semantic_news_20261020_v1/predictions.json",
+      "sha256": "e2f4432040af2539418f4abb4ad4391affeb636d2d8e55c2a71104c03dc8d579"
+    },
+    {
+      "path": "benchmarks/runs/samsung_semantic_news_20261020_v1/scores.json",
+      "sha256": "0d5354f29af95adc8d305eadcde9b2590969a86a1967f4df06bafbeb8f3704b3"
+    },
+    {
+      "path": "benchmarks/runs/samsung_semantic_news_20261020_v1/summary.json",
+      "sha256": "ab0600a5d14215f109744365f0d7787ea796dc85702af8908854a5cb1e99eaf4"
+    },
+    {
+      "path": "benchmarks/runs/samsung_semantic_news_20261020_v1/generation_complete.json",
+      "sha256": "75aa9dcfe087d9d274192f1944bf2b7349ea95f329d2c897316859aba9b05925"
+    },
+    {
+      "path": "benchmarks/runs/samsung_semantic_news_20261020_v1/transport/requests.jsonl",
+      "sha256": "d2d38e480d2df166a95272e1150791932334257c2642c0920f2b414d6da57756"
+    },
+    {
+      "path": "docs/results/seven_day_error_audit_20261020.json",
+      "sha256": "d420daa331b6b95a2355cdab01c16c68f556cb9a9accc7d46c20e0e115ae0976"
+    }
+  ]
+}

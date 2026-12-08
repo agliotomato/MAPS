@@ -110,7 +110,7 @@ class SourceReview(BaseModel):
     claim: EvidenceClaim | None = None
 
 
-OUTLOOK_FIELDS = ("outlook_7d", "outlook_14d", "outlook_30d")
+OUTLOOK_FIELDS = ("outlook_1d", "outlook_7d", "outlook_30d")
 DECISIONS = ("Bullish", "Neutral", "Bearish", "판단 유보")
 
 
@@ -132,8 +132,8 @@ class ReportDecision(BaseModel):
     model_config = ConfigDict(extra="forbid")
     judgment: Literal["Bullish", "Neutral", "Bearish", "판단 유보"]
     confidence: Literal["High", "Medium", "Low"]
+    outlook_1d: Literal["Bullish", "Neutral", "Bearish", "판단 유보"]
     outlook_7d: Literal["Bullish", "Neutral", "Bearish", "판단 유보"]
-    outlook_14d: Literal["Bullish", "Neutral", "Bearish", "판단 유보"]
     outlook_30d: Literal["Bullish", "Neutral", "Bearish", "판단 유보"]
 
     @model_validator(mode="after")
@@ -148,7 +148,7 @@ class ForecastBasis(BaseModel):
     source_id: str
     quote: str = Field(max_length=240)
     as_of: str
-    horizon_days: Literal[7, 14, 30]
+    horizon_days: Literal[1, 7, 30]
     direction: Literal["Bullish", "Neutral", "Bearish"]
     basis_kind: Literal["reported_price_outlook"] = "reported_price_outlook"
     verification: Literal["source_link_only"] = "source_link_only"
@@ -172,11 +172,11 @@ def forecast_candidates(sources, task):
         return []
     company = "(?:" + "|".join(re.escape(a) for a in sorted(aliases, key=len, reverse=True)) + ")"
     korean = (re.escape(anchor) + r"\s*기준\s+" + company +
-        r"(?:의)?\s+주가(?:는|의)?\s+향후\s+(?P<days>7|14|30)일\s*(?:동안\s*)?"
+        r"(?:의)?\s+주가(?:는|의)?\s+향후\s+(?P<days>1|7|30)일\s*(?:동안\s*)?"
         r"(?P<direction>상승|하락|횡보|중립)(?:할)?\s+(?:전망|예상)(?:이다|입니다)")
     english = (r"As of\s+" + re.escape(anchor) + r",?\s+" + company +
         r"\s+(?:stock|share) price is (?:expected|forecast) to\s+"
-        r"(?P<direction>rise|fall|remain flat)\s+(?:over|during) the next\s+(?P<days>7|14|30) (?:calendar )?days")
+        r"(?P<direction>rise|fall|remain flat)\s+(?:over|during) the next\s+(?P<days>1|7|30) (?:calendar )?days?")
     directions = {"상승": "Bullish", "rise": "Bullish", "하락": "Bearish", "fall": "Bearish",
                   "횡보": "Neutral", "중립": "Neutral", "remain flat": "Neutral"}
     candidates = []
@@ -205,9 +205,9 @@ def forecast_basis_issues(report, sources, task, analyses=()):
         return ['invalid_independent_analyses']
     bases = report.forecast_basis or {}
     issues = []
-    if set(bases) - {"7", "14", "30"}:
+    if set(bases) - {"1", "7", "30"}:
         issues.append("unknown_forecast_horizon")
-    for days, field in zip((7, 14, 30), OUTLOOK_FIELDS):
+    for days, field in zip((1, 7, 30), OUTLOOK_FIELDS):
         direction, basis = getattr(report, field), bases.get(str(days))
         value = basis.model_dump() if isinstance(basis, (ForecastBasis, InferredForecastBasis)) else basis
         if isinstance(basis, InferredForecastBasis):
@@ -241,12 +241,12 @@ def forecast_basis_issues(report, sources, task, analyses=()):
 
 
 def decision_schema(candidates=None):
-    """Nested anyOf: abstain, or the first assessed horizon at 7/14/30 days."""
+    """Nested anyOf: abstain, or the first assessed horizon at 1/7/30 days."""
     base = ReportDecision.model_json_schema()
     branches = []
     for first_assessed in (None, 0, 1, 2):
         if candidates is not None and first_assessed is not None and not any(
-                c['horizon_days'] == (7, 14, 30)[first_assessed] for c in candidates):
+                c['horizon_days'] == (1, 7, 30)[first_assessed] for c in candidates):
             continue
         branch = copy.deepcopy(base)
         props = branch["properties"]
@@ -254,7 +254,7 @@ def decision_schema(candidates=None):
         branch["properties"] = {"evidence_status": {"type": "string", "enum": [
             "insufficient_forecast_evidence" if first_assessed is None else "forecast_basis_identified"],
             "description": "Assess forecast support first, not direction. Historical observations alone or an "
-                "opinion without a matching horizon do not establish a 7/14/30-day forecast. "
+                "opinion without a matching horizon do not establish a 1/7/30-day forecast. "
                 "Read each claim's interpretation/limits before deciding. A recognized claim type, reported "
                 "status, or explicit company link does not establish forecasting evidence. "
                 "Unknown direction is insufficient_forecast_evidence, never a Neutral forecast."}, **props}
@@ -270,7 +270,7 @@ def decision_schema(candidates=None):
                 choices = []
                 for direction in props[field]['enum']:
                     indices = [i for i, c in enumerate(candidates)
-                               if c['horizon_days'] == (7, 14, 30)[index] and c['direction'] == direction]
+                               if c['horizon_days'] == (1, 7, 30)[index] and c['direction'] == direction]
                     if direction != '판단 유보' and not indices:
                         continue
                     choices.append({"type": "object", "properties": {
@@ -314,7 +314,7 @@ def next_check_options(sources):
                     time_status=time_status, action=action)
 
     options = [
-        option("verify_forecast_basis", "7·14·30일 전망에 대응하는 기간·방향 근거를 추가 확인한다. 자료가 있다는 이유만으로 전망을 확정하지 않는다."),
+        option("verify_forecast_basis", "1·7·30일 전망에 대응하는 기간·방향 근거를 추가 확인한다. 자료가 있다는 이유만으로 전망을 확정하지 않는다."),
         option("verify_schedule", "대상 기업의 공식 IR·공시에서 실적 발표 일정의 존재 여부와 일시·변경 여부를 확인한다. 예정된 발표가 있다고 전제하지 않는다.",
                time_status="unverified"),
     ]
@@ -374,8 +374,8 @@ class ProductionReport(BaseModel):
     source_reviews: list[SourceReview]
     judgment: Literal["Bullish", "Neutral", "Bearish", "판단 유보"]
     confidence: Literal["High", "Medium", "Low"]
+    outlook_1d: str
     outlook_7d: str
-    outlook_14d: str
     outlook_30d: str
     next_checks: list[NextCheck | str] = Field(min_length=1)
     forecast_basis: dict[str, ForecastBasis | InferredForecastBasis | None] | None = None
@@ -523,7 +523,7 @@ def bind_report_type(get_sources, get_task=lambda: "", get_analyses=lambda: ()):
                     candidates = forecast_candidates(sources.values(), get_task()) + inference_candidates(
                         list(sources.values()), get_task(), get_analyses())
                     bases = {}
-                    for days, field in zip((7, 14, 30), OUTLOOK_FIELDS):
+                    for days, field in zip((1, 7, 30), OUTLOOK_FIELDS):
                         row = decision.get(field)
                         if not isinstance(row, dict) or set(row) != {'direction', 'basis_index'}:
                             raise ValueError('Invalid horizon selection')
@@ -696,7 +696,7 @@ full_report/headline/summary는 생성된 분석문이므로 원문과 충돌하
 주장 후보의 interpretation에는 그 주장의 의미와 한계가 있습니다. 최종 판단 전 함께 읽으세요.
 investment_commentary/analyst_opinion의 reported는 그 의견이 게시되었다는 뜻이고,
 company_link=explicit은 의견의 대상 회사가 명시되었다는 뜻입니다. 의견의 실현이나 전망 근거 충분성을 뜻하지 않습니다.
-기간 없는 목표·의견을 7/14/30일 전망에 배정하지 마세요. 유형 분류가 성공했어도 전망 근거는 여전히 부족할 수 있습니다.
+기간 없는 목표·의견을 1/7/30일 전망에 배정하지 마세요. 유형 분류가 성공했어도 전망 근거는 여전히 부족할 수 있습니다.
 company_link의 explicit은 분석 대상 기업을 인용 본문이 직접 언급하고 해당 주장과 연결할 때만
 사용하세요. 회사명 언급은 필요조건이며 태그·인용문헌·출처 이름만으로 충분하지 않습니다.
 거시 지표·경제 전망의 잠재적 기업 영향은 직접 언급이 아닙니다. 기업을 명시하지 않은 거시 자료는
@@ -726,8 +726,8 @@ price_evidence는 유효한 가격 원본 존재 여부입니다. metadata.valid
 가장 먼저 evidence_status를 결정하세요. 기간에 대응하는 주가 전망의 근거를 식별하지 못했으면
 insufficient_forecast_evidence를 선택합니다. forecast_basis_identified는 단순히 원문이 존재한다는 뜻이 아닙니다.
 과거 하루·두 날짜의 수익률, 전망 기간이 없는 분석가 목표, 미확인 제품 주장만으로는
-7·14·30일 중립/상승/하락 전망의 근거가 생기지 않습니다. 가격 존재와 전망 가능성은 별개입니다.
-outlook_7d/outlook_14d/outlook_30d는 Bullish, Neutral, Bearish, 판단 유보 중 하나이며 자유 설명문이 아닙니다.
+1·7·30일 중립/상승/하락 전망의 근거가 생기지 않습니다. 가격 존재와 전망 가능성은 별개입니다.
+outlook_1d/outlook_7d/outlook_30d는 Bullish, Neutral, Bearish, 판단 유보 중 하나이며 자유 설명문이 아닙니다.
 전망을 입증할 자료가 부족하면 judgment='판단 유보', confidence='Low', 모든 outlook='판단 유보'입니다.
 기간별 전망이 모두 판단 유보이면 종합 judgment도 반드시 판단 유보입니다. Neutral은 판단 불가의 대체어가 아닙니다.
 Neutral은 근거를 검토한 실제 중립 전망입니다. 불확실하거나 방향 근거가 없다는 이유만으로 Neutral을 고르지 마세요.
@@ -784,8 +784,10 @@ def check_report(messages):
         if msg.source == "Integrator" and (msg.type == "TextMessage" or msg.type.startswith("StructuredMessage")):
             try:
                 raw = msg.content
-                final = (ProductionReport.model_validate_json(raw) if isinstance(raw, str)
-                         else ProductionReport.model_validate(raw))
+                from domain_reasoning import DomainReport
+                value = json.loads(raw) if isinstance(raw, str) else raw.model_dump() if isinstance(raw, BaseModel) else raw
+                final = (DomainReport.model_validate(value) if isinstance(value, dict) and value.get('contract_version') == 'domain_impact_v1'
+                         else ProductionReport.model_validate(value))
             except (ValueError, TypeError):
                 final = None
                 issues.append("invalid_final_schema")
@@ -793,6 +795,17 @@ def check_report(messages):
         issues.append("missing_tool_receipts")
     if final is None:
         issues.append("missing_structured_final")
+    elif isinstance(final, DomainReport):
+        from domain_reasoning import records_from_messages as domain_records, report_issues
+        try:
+            issues.extend(report_issues(final, list(sources.values()), task, domain_records(messages)))
+        except (ValueError, TypeError, KeyError):
+            issues.append('invalid_domain_analyses')
+        status = ('needs_review' if issues else 'failed' if len(final.forecast_errors) == 3
+                  else 'partial_failure' if final.forecast_errors else 'contract_passed')
+        return {'status': status, 'issues': issues, 'forecast_errors': final.forecast_errors,
+                'fact_accuracy': 'not_verified', 'price_evidence': price_presence(sources.values()),
+                'sources': list(sources.values()), 'contract_version': 'domain_impact_v1'}, final
     else:
         reviewed = [r.source_id for r in final.source_reviews]
         keys = [(r.source_id, claim_key(r.claim)) for r in final.source_reviews]
@@ -847,6 +860,9 @@ def check_report(messages):
 
 def checked_report_markdown(messages):
     check, final = check_report(messages)
+    if check.get('contract_version') == 'domain_impact_v1':
+        from domain_reasoning import report_markdown
+        return report_markdown(check, final)
     cell = lambda value: escape(str(value)).replace("|", "\\|").replace("\n", " ")
     parts = ["## 최종 보고서 자동 검사", f"상태: **{check['status']}** · 사실 해석 정확성 미검증",
              "출처·전달 범위·인용·기업 언급과 지원되는 주장 유형을 코드로 검사합니다. 주장 규칙의 분류와 사실 확인은 다르며 의미 정확성은 별도 검수 대상입니다.",
@@ -863,7 +879,7 @@ def checked_report_markdown(messages):
     elif final:
         parts.extend(["\n### 검사 후 모델 초안 — 의미 검수 필요", final.answer,
                       f"\n판단: {final.judgment} / 신뢰도: {final.confidence}",
-                      f"\n7일: {final.outlook_7d}\n\n14일: {final.outlook_14d}\n\n30일: {final.outlook_30d}"])
+                      f"\n1일: {final.outlook_1d}\n\n7일: {final.outlook_7d}\n\n30일: {final.outlook_30d}"])
         for days, basis in (final.forecast_basis or {}).items():
             if isinstance(basis, InferredForecastBasis):
                 from independent_reasoning import company_attribution_review

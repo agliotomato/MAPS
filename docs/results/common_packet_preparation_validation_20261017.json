@@ -1,0 +1,64 @@
+{
+  "checked_at_kst": "2026-10-17T17:34:45.671554+09:00",
+  "status": "passed",
+  "scope": "review_manifest_preparation_only_not_model_packet_creation",
+  "test_methods_passed": 9,
+  "test_methods_failed": 0,
+  "test_log": {
+    "path": "outputs/common_packet_preparation_20261017_v1/tests.log",
+    "sha256": "7ac7e0ae7dca36214034c326d68f1f42747e7255f16cc7316074556a603d08d9"
+  },
+  "prepared_review": {
+    "path": "docs/results/common_packet_preparation_20261017.json",
+    "sha256": "52cbf31c0ced3f752a3823515c67191038a72dd08677e88ccfc089f3e28bd705"
+  },
+  "script_sha256": "c47a47c7240d886b90dc3cfadb97db5583efc73a0c8955520e2d4f8449fdc0ae",
+  "tests_sha256": "5cb90e82ed4e33a3a6bf6e3cba4990a6f72e5478e580151f1d1e7d38ee486dd8",
+  "counts": {
+    "cases": 40,
+    "documents": 13,
+    "document_case_links": 85,
+    "planned_role_bindings": 170,
+    "blocking_case_counts": {
+      "model_payload_not_built": 40,
+      "common_packet_not_frozen": 40,
+      "price_availability_unverified": 40,
+      "price_vintage_unverified": 40,
+      "corporate_action_coverage_unapproved": 40,
+      "calendar_availability_or_vintage_unverified": 40,
+      "document_vintage_unverified": 40,
+      "document_content_review_pending": 40,
+      "publication_precision_mapping_pending": 40,
+      "exposure_policy_decision_pending": 40
+    }
+  },
+  "deterministic_rebuild_equal": true,
+  "existing_output_overwrite_rejected": true,
+  "production_and_previous_boundary_inputs_unchanged": true,
+  "previous_full_regression": {
+    "tests": 144,
+    "rerun_this_task": false,
+    "reason": "New standalone review preparation only; no existing production code changes."
+  },
+  "packet_exports": 0,
+  "eligible_packets": 0,
+  "execution_enabled": false,
+  "actual_model_api_calls": 0,
+  "model_response_reuse": 0,
+  "new_network_calls": 0,
+  "new_experiment_cost_usd": 0,
+  "price_rows_loaded": 0,
+  "document_bodies_loaded": 0,
+  "arima_fits": 0,
+  "gold_labels_generated": 0,
+  "human_reviews": 0,
+  "independent_ai_reviews": 0,
+  "checks": [
+    "Exact cohort and 252-session metadata retained; missing/duplicate/wrong-company/cutoff/window inputs rejected.",
+    "Same origin retained across news and semiconductor bindings; actual payload byte identity remains pending.",
+    "Minute uncertainty and named-zone DST days not promoted to exact instants/fixed-offset dates.",
+    "Corrected document time filter invoked; equal cutoff and same-day date-only sources rejected.",
+    "Review envelope and all 40 cases rejected by validate_packet; run_packets calls no runner.",
+    "Review flag changes cannot export executable packets or replace missing version references."
+  ]
+}

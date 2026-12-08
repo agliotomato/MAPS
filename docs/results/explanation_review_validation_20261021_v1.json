@@ -1,0 +1,102 @@
+{
+  "status": "passed",
+  "automatic_checks": 14,
+  "checks": [
+    {
+      "name": "archived_source_and_queue_hashes_unchanged",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "same_360_unique_company_condition_horizon_keys",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "forty_cases_three_conditions_three_horizons",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "360_original_235_attempts_316_final",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "all_six_dimensions_complete_absent_stages_na",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "per_dimension_counts_reconcile",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "all_1728_texts_accounted_in_read_batches",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "scales_unchanged_between_available_stages",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "reordered_roles_not_position_matched",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "harmful_counter_attempt_not_adopted_or_actual_offered_option",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "added_contradictory_role_preserved_as_new_error",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "calendar_dates_not_blanket_observation_conversion",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "no_outcome_fields_in_extracted_review_packet",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    },
+    {
+      "name": "ai_human_and_new_api_evidence_separated",
+      "passed": true,
+      "reviewer_type": "automatic_check"
+    }
+  ],
+  "source_code": [
+    {
+      "path": "scripts\\review_explanations_20261021.py",
+      "sha256": "f0970f32dae646dff0398c5c909c45528bf74aa6ef4d1da17e5263d8a3e760e1"
+    },
+    {
+      "path": "scripts\\adjudicate_explanations_20261021.py",
+      "sha256": "59d082a2a914ff27901bd977f07644b6cbc650f02dac348dc9801a36d74d7d23"
+    },
+    {
+      "path": "scripts\\validate_explanation_review_20261021.py",
+      "sha256": "1cc5e3adfa82e09a48febb8b03db251b4249429a48c7846e2eb26af3f842952a"
+    }
+  ],
+  "artifacts": {
+    "packet.json": "38454b6e01122f046747c66c2d9e54c3bbcc779bba4059c46d55e609f8d109ad",
+    "ai_review.json": "7e29f2597b9598acae0b0de2b2d07de389c2af53dac5d14c6cf230c03de9f84f"
+  },
+  "semantic_truth_verified": false,
+  "note": "구조·해시·단계·분모·경계 연결 검사. AI 의미 판정의 독립 정답 검증 또는 사람 검수가 아님.",
+  "deterministic_materialization_repeat": {
+    "matched": true,
+    "sha256": "7e29f2597b9598acae0b0de2b2d07de389c2af53dac5d14c6cf230c03de9f84f",
+    "new_ai_reviews": 0,
+    "new_api_calls": 0
+  }
+}

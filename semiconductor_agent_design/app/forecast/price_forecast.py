@@ -38,7 +38,7 @@ DEFAULT_COMPANIES = [
     "INTC",
 ]
 
-DEFAULT_HORIZONS = [7, 14, 30]
+DEFAULT_HORIZONS = [1, 7, 30]
 
 COMPANY_NAMES = {
     "005930": "Samsung Electronics",

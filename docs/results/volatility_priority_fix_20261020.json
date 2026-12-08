@@ -1,0 +1,328 @@
+{
+  "case_id": "MAPS-V2-20260105-005930",
+  "scope": "Exposed single-company-date retrospective diagnostic, not an independent predictive benchmark",
+  "semantic_policy": "volatility_reference_v4",
+  "human_reviews": 0,
+  "offline_tests_passed": 77,
+  "stages": [
+    {
+      "summary": {
+        "path": "benchmarks/runs/samsung_volatility_swap_20261020_v1/summary.json",
+        "sha256": "ed812b6504621e271da5f57896dd38d1e2c08f81dd1c9ec0c35a3199526ffb31"
+      },
+      "fresh_calls": 4,
+      "cost_usd": "0.1043350",
+      "reused_responses": 0,
+      "tokens": {
+        "prompt_tokens": 46802,
+        "completion_tokens": 2861,
+        "total_tokens": 49663,
+        "cached_tokens": 33024
+      }
+    },
+    {
+      "summary": {
+        "path": "benchmarks/runs/samsung_volatility_reference_20261020_v1/summary.json",
+        "sha256": "4027e2732439bd16e02efca26e4c72f900fc0cc5378ab4495e002cf6dc84bbb4"
+      },
+      "fresh_calls": 14,
+      "cost_usd": "0.3662475",
+      "reused_responses": 0,
+      "tokens": {
+        "prompt_tokens": 123555,
+        "completion_tokens": 5976,
+        "total_tokens": 129531,
+        "cached_tokens": 1920
+      }
+    },
+    {
+      "summary": {
+        "path": "benchmarks/runs/samsung_volatility_repair_20261020_v2/summary.json",
+        "sha256": "e11867a192b06fcbfb55b8c9580bd90802b697b1a6a31754d17e3672f8d5935a"
+      },
+      "fresh_calls": 3,
+      "cost_usd": "0.1135600",
+      "reused_responses": 11,
+      "tokens": {
+        "prompt_tokens": 40812,
+        "completion_tokens": 1153,
+        "total_tokens": 41965,
+        "cached_tokens": 0
+      }
+    }
+  ],
+  "actual_calls": 21,
+  "total_cost_usd": "0.5841425",
+  "opening_accounted_usd": "37.47605023",
+  "closing_accounted_usd": "38.06019273",
+  "tokens": {
+    "prompt_tokens": 211169,
+    "completion_tokens": 9990,
+    "total_tokens": 221159,
+    "cached_tokens": 34944
+  },
+  "cost_by_condition": {
+    "single_llm": {
+      "full_and_repair_calls": 3,
+      "cost_usd": "0.1331475"
+    },
+    "generic_panel": {
+      "full_and_repair_calls": 7,
+      "cost_usd": "0.1712000"
+    },
+    "specialist_panel": {
+      "full_and_repair_calls": 7,
+      "cost_usd": "0.1754600"
+    }
+  },
+  "volatility_reference": {
+    "status": "available",
+    "current_fraction": 0.026719039105941252,
+    "prior_median_fraction": 0.020612425072384307,
+    "comparison": "above",
+    "window_observations": 20,
+    "prior_windows": 231,
+    "unit": "daily_return_fraction",
+    "ddof": 1,
+    "method": "Median of prior overlapping 20-observation sample standard deviations, excluding current window endpoint",
+    "limitation": "Delivered price observations only; overlap is not independent, calendar continuity and historical vintages unverified. No calibrated risk class or direction.",
+    "as_of": "2026-01-02",
+    "prior_first_endpoint": "2025-01-17",
+    "prior_last_endpoint": "2025-12-30"
+  },
+  "same_reference_all_conditions": true,
+  "same_underlying_source_hashes": true,
+  "comparisons": {
+    "single_llm": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_error_pp": 6.999485214007782,
+        "new_error_pp": 6.999485214007782
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.625
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3125
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_error_pp": 3.3905642023346303,
+        "new_error_pp": 5.70306420233463
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 14.2942
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.7647
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_error_pp": 17.301130739299612,
+        "new_error_pp": 26.83063073929961
+      }
+    },
+    "generic_panel": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_error_pp": 6.999485214007782,
+        "new_error_pp": 6.999485214007782
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.625
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3125
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_error_pp": 3.3905642023346303,
+        "new_error_pp": 5.70306420233463
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 14.2942
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 9.5294
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_error_pp": 17.301130739299612,
+        "new_error_pp": 22.06593073929961
+      }
+    },
+    "specialist_panel": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "old": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.0939
+        },
+        "new": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.0939
+        },
+        "old_correct": false,
+        "new_correct": false,
+        "old_error_pp": 9.187285214007781,
+        "new_error_pp": 9.187285214007781
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "old": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -2.3125
+        },
+        "new": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -2.3125
+        },
+        "old_correct": false,
+        "new_correct": false,
+        "old_error_pp": 10.32806420233463,
+        "new_error_pp": 10.32806420233463
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.7647
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.7647
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_error_pp": 26.83063073929961,
+        "new_error_pp": 26.83063073929961
+      }
+    }
+  },
+  "numerical_multiplier_and_basis_preserved_periods": 9,
+  "final_failure_summary": {
+    "workflows": 3,
+    "complete_workflows": 3,
+    "fully_failed_workflows": 0,
+    "partially_failed_workflows": 0,
+    "workflows_with_failures": 0,
+    "horizons": {
+      "1": {
+        "n": 3,
+        "valid_n": 3,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      },
+      "7": {
+        "n": 3,
+        "valid_n": 3,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      },
+      "30": {
+        "n": 3,
+        "valid_n": 3,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      }
+    },
+    "failure_details": []
+  },
+  "ai_review": {
+    "completed": "B/C high/low contradiction replaced by identical past-median comparison; unchanged-volatility risk-increase example removed. Final known checks pass.",
+    "remaining": [
+      "C still links the collection of indicators to increased adjustment likelihood without quantified comparative odds. This is an unvalidated choice, not established superiority of reversal over continuation.",
+      "A still says volatility limits the upside; B/C still mention it in magnitude assumptions despite the repair instruction. Sign/magnitude weighting is not empirically calibrated or fully semantically certified.",
+      "Temporal persistence of single-point RSI/MACD and new crossing timing are not established by the arithmetic snapshot.",
+      "Same old requests can vary; four wording controls are one sample each, not a unique-cause demonstration.",
+      "Historical vintages unverified, overlapping horizons and descriptive rolling windows not independent, human reviews zero."
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "docs/results/volatility_priority_diagnosis_20261020.json",
+      "sha256": "d9f49c46eb5d984ec2b25050191028e939a6b9b97ee3554aa51453526fa8c691"
+    },
+    {
+      "path": "docs/results/samsung_volatility_first_audit_20261020.json",
+      "sha256": "936e299fcbe8f3877226c6f9ad08de1c5487166a198a1e29f723f3ebffd9331b"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_repair_20261020_v2/plan.json",
+      "sha256": "ca9053665c296c75b71fd4d74543deaa00b302003731944d21f6384de85db8cd"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_repair_20261020_v2/predictions.json",
+      "sha256": "f16bfa756825d4cc763c21bcff496c84e27870f9190f579bcf22c0581026f315"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_repair_20261020_v2/scores.json",
+      "sha256": "5b62f91bef96dce835ddffed00d497127f68032629078b7e4cc9401aa3206ab0"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_repair_20261020_v2/summary.json",
+      "sha256": "e11867a192b06fcbfb55b8c9580bd90802b697b1a6a31754d17e3672f8d5935a"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_repair_20261020_v2/audit.json",
+      "sha256": "4123e911fadd0ec100cd7d10d29772b54a07280a26ba4957fbfc622361820c6e"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "scope": "AI reading of all 26 accepted periods plus the single rejected patch; no human/source-fact certification",
+  "source": {
+    "path": "benchmarks/runs/explicit_effect_live_20261020_v2/predictions.json",
+    "sha256": "1e8b93e58feeab95fe6ddf3a8d7e99b09a5f4f184b9674e42ad0fb8ef225914d"
+  },
+  "reviewed_periods": 26,
+  "numeric_periods": 26,
+  "abstentions": 0,
+  "flagged_periods": 5,
+  "findings": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d1",
+      "field": "counter_condition",
+      "quote": "MACD가 시그널선을 상향 돌파하거나, RSI가 과매수 구간으로 진입하면 상승 추세가 강화될 수 있다.",
+      "issue": "RSI 과매수 진입만으로 상승 추세 강화 조건을 만든다. 선택한 RSI는 비방향성이고 경계 통과 단독 반박 금지 계약에도 어긋난다.",
+      "expected_return_pct": -1.0595
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "d1",
+      "field": "counter_condition",
+      "quote": "MACD 히스토그램이 양수로 전환되거나, 삼성전자의 실적이 시장 기대에 미치지 못할 경우, 주가 상승의 가능성이 제한될 수 있습니다.",
+      "issue": "MACD 히스토그램의 양수 전환과 사업 악재를 OR로 묶어 상승 가능성 제한으로 설명한다. 양수 전환 절은 상승 전망을 강화한다.",
+      "expected_return_pct": 1.0595
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "d7",
+      "field": "counter_condition",
+      "quote": "HBM4 샘플 공급이 지연되거나, MACD 히스토그램이 양수로 전환될 경우, 주가 상승의 가능성이 제한될 수 있습니다.",
+      "issue": "MACD 히스토그램의 양수 전환과 사업 악재를 OR로 묶어 상승 가능성 제한으로 설명한다. 양수 전환 절은 상승 전망을 강화한다.",
+      "expected_return_pct": 2.3892
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "d30",
+      "field": "counter_condition",
+      "quote": "HBM4 샘플 공급이 지연되거나, MACD 히스토그램이 양수로 전환될 경우, 주가 상승의 가능성이 제한될 수 있습니다.",
+      "issue": "MACD 히스토그램의 양수 전환과 사업 악재를 OR로 묶어 상승 가능성 제한으로 설명한다. 양수 전환 절은 상승 전망을 강화한다.",
+      "expected_return_pct": 4.8946
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "d30",
+      "field": "rationale",
+      "quote": "최근 30일 동안 삼성전자의 주가는 12.991% 상승했으며, 주가가 이동평균선 위에 있어 상승 추세의 지속 가능성이 있다. 그러나, MACD가 시그널 라인보다 낮아 하락 모멘텀이 지속될 가능성도 존재한다.",
+      "issue": "12.991%는 원문의 20관측 구간(2025-10-14~11-11, 28달력일) 수익률인데 최근30일 수익률로 바꿨다.",
+      "expected_return_pct": 4.8946
+    }
+  ],
+  "rejected_patch_diagnosis": {
+    "case_id": "MAPS-V2-20251112-005930",
+    "condition": "generic_panel",
+    "horizon": "d7",
+    "initial_errors": [
+      "macd_prose_contradicts_cited_current_momentum; volatility_level_requires_explicit_reference"
+    ],
+    "remaining_patch_errors": [
+      "counter_condition_weakens_opposite_direction; counter_condition_macd_supports_forecast"
+    ],
+    "frozen_scale_multiple": -0.5,
+    "initial_counter": "MACD가 시그널 라인을 상향 돌파하여 상승 모멘텀이 강화되면, 하락 예측이 약화될 수 있다.",
+    "rejected_counter": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+    "explanation": "Initial counter fits negative forecast. A repair requested for other fields copied the positive-horizon counter into d7. Per-horizon isolation held; per-field preservation is still missing."
+  },
+  "human_reviews": 0,
+  "extra_api_calls": 0,
+  "scoring_changed": false,
+  "limit": "Unflagged text is not certified. Predictive results unchanged."
+}

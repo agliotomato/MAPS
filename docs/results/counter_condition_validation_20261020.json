@@ -1,0 +1,36 @@
+{
+  "tests": {
+    "unique_passed": 105,
+    "log": {
+      "path": "tmp/counter_condition_tests_20261020_v3.txt",
+      "sha256": "65cb63b6c8d02d9a32be8931d0eb29810d825bf9587565fc9f72df87fe482851"
+    }
+  },
+  "smoke_gate": {
+    "path": "docs/results/counter_condition_smoke_20261020_v2.json",
+    "sha256": "63360c583c487d5f0a3b58bded38bf67eb44adc5e776cfd8858821c8cb81629d"
+  },
+  "full_audit": {
+    "path": "benchmarks/runs/counter_condition_full40_live_20261020_v1/latest_audit.json",
+    "sha256": "06a22584256a481ae4d8fd3d703190f8675296c2aa1b06015066d52a47a2f3d2"
+  },
+  "comparison": {
+    "path": "benchmarks/runs/counter_condition_full40_live_20261020_v1/latest_comparison.json",
+    "sha256": "c267ff6254d5bb762d9714b6e3fa3198a84deefcd5fdb9c608d1b10b843b5c95"
+  },
+  "fit_receipt": {
+    "path": "benchmarks/runs/counter_condition_full40_live_20261020_v1/calibration_fit_receipt.json",
+    "sha256": "657113c7e079cd11d5b92a06ca5fe8e2a978bdc0b12f1395c398a60b4f8d63c3"
+  },
+  "summary": {
+    "path": "docs/results/counter_condition_full40_20261020.json",
+    "sha256": "5915c9118cbeeaf3872820ca433b8e8e5b6c48d46f341c67b8a968fd70ff518e"
+  },
+  "source_snapshots_verified": 26,
+  "report_links_checked": 20,
+  "broken_links": [],
+  "inference_processes_remaining": 0,
+  "actual_api_calls_for_validation": 0,
+  "human_reviews": 0,
+  "limitations": "Automated 3-case gate did not guarantee semantic completeness or repeated full-run validity. See separate AI and repeatability audits."
+}

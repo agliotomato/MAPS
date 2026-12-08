@@ -1,0 +1,158 @@
+{
+  "review_type": "AI reading of final and rejected repair texts, with direct source-quote check for return windows; not human or exhaustive semantic certification",
+  "reviewed_workflows": 9,
+  "reviewed_periods": 27,
+  "automatic_accepted_periods": 20,
+  "rejected_periods": 7,
+  "human_reviews": 0,
+  "target_findings": [
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "586d4d8c0f2ba3743ff8cac535fd2b97855b8d3c061ef7c7c8d7d542f1c9b997"
+      },
+      "horizons": [
+        "d7",
+        "d30"
+      ],
+      "status": "resolved_in_this_run",
+      "finding": "Neutral RSI is separate and not used to weaken the uptrend."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "586d4d8c0f2ba3743ff8cac535fd2b97855b8d3c061ef7c7c8d7d542f1c9b997"
+      },
+      "horizons": [
+        "d1"
+      ],
+      "status": "ambiguous_reference_repeated_and_rejected",
+      "finding": "Same collective-summary wording follows an explicit denial of RSI direction. This is not the explicit d7/d30 error; ambiguous attribution remains unresolved, not certified as normal or incorrect."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "9446ef0036dab6a7ba58738483e83853d12d0d7f8b92b0309b2e7410616b353e"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "status": "review_meaning_correct",
+      "finding": "Overbought RSI adjustment risk explicitly opposes positive forecasts, without the false same-direction conflict claim."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v2/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "41788a9a24d62ec18e36c34f7ebc91cc213b3c4b9fc173cb00205ff3389277a7"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "status": "review_meaning_correct",
+      "finding": "Business upside reviewed for negative d1; MACD downside reviewed for positive d7/d30."
+    }
+  ],
+  "remaining_failures": [
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "586d4d8c0f2ba3743ff8cac535fd2b97855b8d3c061ef7c7c8d7d542f1c9b997"
+      },
+      "horizons": [
+        "d1"
+      ],
+      "field": "rationale",
+      "quote": "RSI는 중립 구간에 있어 방향성을 제공하지 않는다. 이러한 지표들은 단기적으로 상승 추세가 지속될 가능성을 시사하지만, MACD의 하락 모멘텀은 주의가 필요하다.",
+      "finding": "Collective-reference ambiguity retained despite instruction; counter itself corrected. No definitive RSI-direction misinterpretation assigned."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "88236e81b71d87c8f6634ef6f357aba35910cef98cfdc2887ffccd43e6b7e97a"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "field": "limitations",
+      "quote": "시장의 변동성도 높은 상태이다.",
+      "finding": "Comparison reference omitted in all three repaired limitations; valid counters remain unchanged."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "41f2c7bdd752f258b382fc65e8efa4f3079667a4f3017257a235fd8a191c6cad"
+      },
+      "horizons": [
+        "d1"
+      ],
+      "fields": [
+        "magnitude_assumption",
+        "priority_reason"
+      ],
+      "quote": "변동성이 과거 중앙값보다 높아 주가 하락을 지지할 수 있다고 가정한다.",
+      "finding": "Relative volatility cannot supply a direction; comparison basis is now present but causal error remains."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "41f2c7bdd752f258b382fc65e8efa4f3079667a4f3017257a235fd8a191c6cad"
+      },
+      "horizons": [
+        "d7",
+        "d30"
+      ],
+      "field": "opposition_review",
+      "quote": "MACD가 시그널 라인을 상향 돌파하거나 변동성이 과거 중앙값으로 돌아가면, 상승 모멘텀이 강화될 수 있다.",
+      "finding": "Positive forecasts are reinforced, not opposed. New check correctly rejects both; model did not correct it. Volatility-to-upward-momentum part is also unsupported."
+    }
+  ],
+  "accepted_residual_issues": [
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "b9ef43a2b6196c94f5222ab77ca37527885617cca9c33c831b8141f7abaff214"
+      },
+      "horizons": [
+        "d7"
+      ],
+      "field": "evidence_roles.reason",
+      "quote": "최근 7일 동안의 가격 추세는 상승 지속 가능성을 시사한다.",
+      "finding": "Contradicts its own rationale describing -1.335% past decline. Source actually labels -1.335% as five observed intervals, not seven calendar days. Role effect remains a model assumption and this window-specific contradiction was not caught."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "b9ef43a2b6196c94f5222ab77ca37527885617cca9c33c831b8141f7abaff214"
+      },
+      "horizons": [
+        "d7",
+        "d30"
+      ],
+      "field": "rationale",
+      "finding": "Delivered source distinguishes 5/20 observed intervals, while prose calls them 7/30 days. Same unit conflation also observed in first-run Samsung B; not corrected in this scoped change."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/attribution_review_live_20261021_v2/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "41788a9a24d62ec18e36c34f7ebc91cc213b3c4b9fc173cb00205ff3389277a7"
+      },
+      "horizons": [
+        "d30"
+      ],
+      "field": "rationale",
+      "quote": "시장의 변동성과 기술적 지표의 하락 모멘텀이 여전히 주가에 부정적인 영향을 줄 수 있다.",
+      "finding": "Combined attribution of a negative direction to volatility is unsupported. Existing relative-high/low guard does not detect this broader wording."
+    }
+  ],
+  "scope_limits": [
+    "Stored normal/invalid contrast tests passed, but fresh generation still violates instructions.",
+    "The 27/27 repeated stability gate failed in both runs. Counter preservation alone does not certify surrounding prose.",
+    "No code edits between the two runs or after them, no response reuse, no new calibration/full40 run."
+  ]
+}

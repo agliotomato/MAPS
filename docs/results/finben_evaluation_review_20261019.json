@@ -1,0 +1,63 @@
+{
+  "review_date": "2026-10-19",
+  "upstream_commit": "860d6a085378ee0bd2c21287d978f00393f17aaa",
+  "upstream_parser": {
+    "CHOICE_DICT": {
+      "rise": [
+        "yes",
+        "positive"
+      ],
+      "fall": [
+        "no",
+        "negative",
+        "neutral"
+      ]
+    },
+    "DEFAULT": "fall"
+  },
+  "parser_examples": [
+    {
+      "reply": "Rise",
+      "parsed": "rise"
+    },
+    {
+      "reply": "Fall",
+      "parsed": "fall"
+    },
+    {
+      "reply": "Neutral",
+      "parsed": "fall"
+    },
+    {
+      "reply": "판단 유보",
+      "parsed": "fall"
+    },
+    {
+      "reply": "Insufficient evidence",
+      "parsed": "fall"
+    },
+    {
+      "reply": "Yesterday the company reported results.",
+      "parsed": "rise"
+    },
+    {
+      "reply": "Rise or Fall cannot be determined.",
+      "parsed": "rise"
+    }
+  ],
+  "examples_are_synthetic": true,
+  "model_api_calls": 0,
+  "gold_labels_read": false,
+  "benchmark_rescored": false,
+  "source_sha256": {
+    "benchmarks\\runs\\finben_review_20261019\\eval.py": "4d673a12cf0a513f4c72916ce4a832fa1fdcf72c564dd9332313f6926fb9a71b",
+    "benchmarks\\runs\\finben_review_20261019\\evaluator.py": "f8564009eb08bad7dbbb373e576cb1d0d447ad629b8650b33d9e44725d8a8c4c",
+    "benchmarks\\runs\\finben_review_20261019\\finben_neurips2024.pdf": "4e775230757029347ea7e4672730b96d305f25f8ce6ec61719cc04628698dbbc",
+    "benchmarks\\runs\\finben_review_20261019\\flare.py": "0f50bffb750576c340a6d6b330a842aa7ada6056a8866e8fd75879266fb2e4d5",
+    "benchmarks\\runs\\finben_review_20261019\\paper.txt": "edb602284ead3a647e54ffaf2bf58201c36b260664b0fc89ffd650eefa6612e7",
+    "benchmarks\\runs\\finben_review_20261019\\run_evaluation.sh": "fc48f7486fb401934926ad3d188e48e6c5d35e3f09c9bded4f09b74caa9808d7"
+  },
+  "official_paper_acl18_test_size": 3720,
+  "project_existing_case_count": 300,
+  "conclusion": "Project A/B/C is a retrospective adapted comparison, not a replication of the full FinBen evaluation or production DB agents."
+}

@@ -1,0 +1,2101 @@
+{
+  "format": "maps.document-evidence-supplement.v1",
+  "review_date_kst": "2026-10-18",
+  "recorded_at_kst": "2026-10-18T02:28:08.995063+09:00",
+  "case_id": "MAPS-V2-20251103-005930",
+  "cutoff": "2025-11-03T09:00:00+09:00",
+  "status": "supplement_prepared_human_review_pending",
+  "is_model_input": false,
+  "execution_enabled": false,
+  "parent_checklist_ref": "docs/results/document_human_checklist_20261017.json",
+  "documents": [
+    {
+      "id": "samsung_q3",
+      "tag": "S",
+      "title": "삼성전자 2025년 3분기 실적 발표",
+      "parent_pointer": "/documents/0",
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/0/content",
+        "line": 22,
+        "utf8_sha256": "0c42f1c1093034e4d94f8b87b956cb6c86c2f8b7e5b6591b23a8e687afb3fc6a"
+      },
+      "publication": {
+        "original_value": "2025-10-30",
+        "original_precision": "day",
+        "original_timezone": "Asia/Seoul",
+        "start_inclusive": "2025-10-30T00:00:00+09:00",
+        "end_exclusive": "2025-10-31T00:00:00+09:00",
+        "packet_field_candidate": {
+          "available_at": "2025-10-30T00:00:00+09:00",
+          "available_until": "2025-10-31T00:00:00+09:00",
+          "precision": "date",
+          "publication_timezone": "Asia/Seoul"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20251103-005930",
+          "cutoff": "2025-11-03T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251103-005930",
+          "summary_copy_pointer": "/cases/0/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251112-005930",
+          "cutoff": "2025-11-12T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251112-005930",
+          "summary_copy_pointer": "/cases/3/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251121-005930",
+          "cutoff": "2025-11-21T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251121-005930",
+          "summary_copy_pointer": "/cases/6/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251202-005930",
+          "cutoff": "2025-12-02T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251202-005930",
+          "summary_copy_pointer": "/cases/9/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251211-005930",
+          "cutoff": "2025-12-11T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251211-005930",
+          "summary_copy_pointer": "/cases/12/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251222-005930",
+          "cutoff": "2025-12-22T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251222-005930",
+          "summary_copy_pointer": "/cases/15/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260105-005930",
+          "cutoff": "2026-01-05T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260105-005930",
+          "summary_copy_pointer": "/cases/18/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260114-005930",
+          "cutoff": "2026-01-14T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260114-005930",
+          "summary_copy_pointer": "/cases/21/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20260123-005930",
+          "cutoff": "2026-01-23T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20260123-005930",
+          "summary_copy_pointer": "/cases/24/evidence/0/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "source_ids": [
+        "ARCH_HTML_RECEIPTS",
+        "ARCH_PDF_RECEIPTS",
+        "CHECKLIST",
+        "COMPARE",
+        "DECODE",
+        "DOWNLOAD",
+        "EXTRACT",
+        "PDF_AUDIT",
+        "S_ARCHIVE",
+        "S_CAPEX",
+        "S_CDX",
+        "S_CORR",
+        "S_H1",
+        "S_H2",
+        "S_IR",
+        "S_OLD",
+        "S_P1",
+        "S_P2",
+        "S_P5",
+        "S_P6",
+        "S_P7",
+        "S_P8",
+        "S_P9",
+        "S_PDF",
+        "S_SUMMARY",
+        "VERSION_AUDIT"
+      ],
+      "questions": [
+        {
+          "id": "C1",
+          "category": "content",
+          "original_question": "삼성전자 2025년 3분기 실적 발표의 발행 주체·문서 종류·관측 종료일2025-09-30가 요약과 맞는가?",
+          "parent_pointer": "/documents/0/questions/0",
+          "source_ids": [
+            "S_SUMMARY",
+            "S_OLD",
+            "S_P1",
+            "S_P2",
+            "S_IR"
+          ],
+          "reused_finding": "삼성전자 3Q25 발표와 K-IFRS 연결 기준을 연결했다.",
+          "human_check": "관측 종료일 2025-09-30과 문서 종류를 확인. 외부 검토 전 발표자료를 감사 완료 확정치로 표현하지 않았는지 판정.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "C2",
+          "category": "content",
+          "original_question": "연결 매출86.1·영업이익12.2조원과 DS 매출33.1·영업이익7.0조원의 단위·범위가 맞는가?",
+          "parent_pointer": "/documents/0/questions/1",
+          "source_ids": [
+            "S_SUMMARY",
+            "S_P5",
+            "S_P6",
+            "S_P7",
+            "S_H1",
+            "S_H2"
+          ],
+          "reused_finding": "연결 매출/영업이익 86.1/12.2, DS 33.1/7.0조원은 기존 4수치 대조 결과를 재사용한다.",
+          "human_check": "3Q25 열·매출/영업이익 행·조원 단위와 부문간 거래 주석을 함께 확인. 단순 부문 합산은 금지.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "C3",
+          "category": "content",
+          "original_question": "HBM3E 판매/서버SSD 수요·일회성 비용과 HBM4 샘플/2026년 양산 계획을 구분했는가?",
+          "parent_pointer": "/documents/0/questions/2",
+          "source_ids": [
+            "S_SUMMARY",
+            "S_P8",
+            "S_P9",
+            "S_OLD",
+            "S_H1",
+            "S_H2"
+          ],
+          "reused_finding": "HBM3E·일회성 비용은 PDF, 3분기 서버 SSD·HBM4 샘플·2026 계획의 구체적 문구는 뉴스룸을 연결했다.",
+          "human_check": "3분기 실적·4분기 대응·2026 전망을 분리. PDF 9쪽 베이스다이를 HBM4 완제품 양산 증거로 바꾸지 않음.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "C4",
+          "category": "content",
+          "original_question": "원문 없는 인과·과장·중요 한계 누락, 이후 주가/실적/정책 결과, 현재 페이지 AI Summary·추천 기사 혼입이 없는가?",
+          "parent_pointer": "/documents/0/questions/3",
+          "source_ids": [
+            "S_SUMMARY",
+            "S_P2",
+            "S_P7",
+            "S_P8",
+            "S_H1",
+            "S_H2",
+            "PDF_AUDIT"
+          ],
+          "reused_finding": "외부 검토 전 단서·부문간 거래·HBM4 계획 표현은 앞선 검수의 보강 후보다.",
+          "human_check": "세 후보의 반영 여부와 문장별 출처를 사람이 결정. 기존 요약을 자동 수정하거나 정정 이력 전체 부재를 승인하지 않음.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "A1",
+          "category": "availability",
+          "original_question": "발표 표기와 원 시간대를 확인했는가? 공식 뉴스룸의 Korea on October 30, 2025 표시. 원문 HTTP 저장 2회 실패 후 공식 페이지 웹 추출본 보존. 시각은 추정하지 않음.",
+          "parent_pointer": "/documents/0/questions/4",
+          "source_ids": [
+            "S_OLD",
+            "S_IR",
+            "S_H1",
+            "S_H2",
+            "DOWNLOAD",
+            "EXTRACT"
+          ],
+          "reused_finding": "뉴스룸·IR의 2025-10-30 날짜 표시를 연결했다. 초 단위 공개시각은 확보하지 않았다.",
+          "human_check": "날짜 단위와 Asia/Seoul을 유지. PDF 생성일·Last-Modified·현재 수집시각을 최초 공개시각으로 넣지 않음.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "A2",
+          "category": "availability",
+          "original_question": "기록된 전체 공개 범위가 연결된 모든 사례의09:00 KST 이전이라는 근거가 있는가? 수집시각을 공개시각으로 대체하지 않았는가?",
+          "parent_pointer": "/documents/0/questions/5",
+          "source_ids": [
+            "CHECKLIST",
+            "S_ARCHIVE",
+            "ARCH_PDF_RECEIPTS",
+            "S_H1",
+            "S_H2",
+            "ARCH_HTML_RECEIPTS"
+          ],
+          "reused_finding": "기존 9개 사용 사례의 날짜 범위와 earliest cutoff를 연결했다. 당시 보존은 존재 시점의 보조 근거다.",
+          "human_check": "공개 범위·캡처·수집을 구분하고 모든 연결 사례에 대한 적용을 검수. 대표 1건 준비로 9건을 승인하지 않음.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "V1",
+          "category": "historical_version",
+          "original_question": "해당 cutoff 전에 존재한 원문/공식 아카이브·배포기록과 지금 보존한 내용이 같은가? 판본 식별자·보존시각·내용 비교 근거를 적었는가?",
+          "parent_pointer": "/documents/0/questions/6",
+          "source_ids": [
+            "S_PDF",
+            "S_ARCHIVE",
+            "S_CDX",
+            "ARCH_PDF_RECEIPTS",
+            "S_H1",
+            "S_H2",
+            "DECODE",
+            "COMPARE"
+          ],
+          "reused_finding": "PDF 동일 바이트 1쌍, 뉴스룸 5문단×2보존본 일치의 기존 결과를 연결했다.",
+          "human_check": "Internet Archive는 제3자 보존. PDF 동일성과 뉴스룸 선택 내용 동일성을 별도로 승인. HTML 전체 동일성으로 확대하지 않음.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "V2",
+          "category": "historical_version",
+          "original_question": "정정/수정 이력·후속 확정치와 최초 판본을 구분하고 요약이 참조한 판본을 고정했는가? 미확인 이력을 수정 없음으로 처리하지 않았는가?",
+          "parent_pointer": "/documents/0/questions/7",
+          "source_ids": [
+            "S_CORR",
+            "S_CAPEX",
+            "S_CDX",
+            "VERSION_AUDIT",
+            "S_SUMMARY"
+          ],
+          "reused_finding": "10-14 잠정 공시의 10-30 정정과 2026 시설투자 후속 정정을 분리했다.",
+          "human_check": "선택 PDF/뉴스룸 판본을 고정. PDF 교체·전체 중간 수정 이력의 완전성은 미확인으로 유지.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        }
+      ],
+      "category_decisions": {
+        "content": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null,
+          "evidence_refs": [],
+          "scope": null,
+          "notes": null
+        },
+        "availability": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null,
+          "evidence_refs": [],
+          "scope": null,
+          "notes": null
+        },
+        "historical_version": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null,
+          "evidence_refs": [],
+          "scope": null,
+          "notes": null
+        }
+      },
+      "normalization_created": false,
+      "approved": false
+    },
+    {
+      "id": "fed_oct_statement",
+      "tag": "F",
+      "title": "2025년 10월 FOMC 정책 성명",
+      "parent_pointer": "/documents/2",
+      "summary": {
+        "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+        "pointer": "/sources/2/content",
+        "line": 106,
+        "utf8_sha256": "b957f84c3f0cce12d17fa1a373355126a2942064fafa524b8da41eacea412eb2"
+      },
+      "publication": {
+        "original_value": "2025-10-29T14:00:00-04:00",
+        "original_precision": "minute",
+        "original_timezone": "America/New_York",
+        "start_inclusive": "2025-10-29T14:00:00-04:00",
+        "end_exclusive": "2025-10-29T14:01:00-04:00",
+        "packet_field_candidate": {
+          "available_at": "2025-10-29T14:00:00-04:00",
+          "available_until": "2025-10-29T14:01:00-04:00",
+          "precision": "minute",
+          "publication_timezone": "America/New_York"
+        },
+        "pending": null,
+        "historical_availability_certified": false
+      },
+      "uses": [
+        {
+          "case_id": "MAPS-V2-20251103-005930",
+          "cutoff": "2025-11-03T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251103-005930",
+          "summary_copy_pointer": "/cases/0/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251103-000660",
+          "cutoff": "2025-11-03T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251103-000660",
+          "summary_copy_pointer": "/cases/1/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251112-005930",
+          "cutoff": "2025-11-12T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251112-005930",
+          "summary_copy_pointer": "/cases/3/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251112-000660",
+          "cutoff": "2025-11-12T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251112-000660",
+          "summary_copy_pointer": "/cases/4/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251121-005930",
+          "cutoff": "2025-11-21T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251121-005930",
+          "summary_copy_pointer": "/cases/6/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251121-000660",
+          "cutoff": "2025-11-21T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251121-000660",
+          "summary_copy_pointer": "/cases/7/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251202-005930",
+          "cutoff": "2025-12-02T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251202-005930",
+          "summary_copy_pointer": "/cases/9/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        },
+        {
+          "case_id": "MAPS-V2-20251202-000660",
+          "cutoff": "2025-12-02T09:00:00+09:00",
+          "legacy_case_id": "KR-EVALUATION-20251202-000660",
+          "summary_copy_pointer": "/cases/10/evidence/1/content",
+          "recorded_time_pass": true,
+          "historical_availability_approved": false
+        }
+      ],
+      "source_ids": [
+        "ARCH_HTML_RECEIPTS",
+        "ARCH_PDF_RECEIPTS",
+        "CHECKLIST",
+        "COMPARE",
+        "DECODE",
+        "F_ARCHIVE",
+        "F_CDX",
+        "F_H1",
+        "F_H2",
+        "F_IR",
+        "F_OLD",
+        "F_P1",
+        "F_P2",
+        "F_PDF",
+        "F_SUMMARY",
+        "PDF_AUDIT",
+        "VERSION_AUDIT"
+      ],
+      "questions": [
+        {
+          "id": "C1",
+          "category": "content",
+          "original_question": "2025년 10월 FOMC 정책 성명의 발행 주체·문서 종류·관측 종료일2025-10-29가 요약과 맞는가?",
+          "parent_pointer": "/documents/2/questions/0",
+          "source_ids": [
+            "F_SUMMARY",
+            "F_OLD",
+            "F_P1",
+            "F_P2",
+            "F_IR"
+          ],
+          "reused_finding": "2025-10-29 FOMC 정책 성명과 발표 주체를 연결했다.",
+          "human_check": "성명 1~2쪽과 집행 부록 3~4쪽·나중 공개된 회의록을 구분. 관측 종료일은 성명 날짜로 검수.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "C2",
+          "category": "content",
+          "original_question": "0.25%p 인하와 목표3.75~4.00%, Miran/Schmid의 서로 다른 반대 방향이 원 성명과 같은가?",
+          "parent_pointer": "/documents/2/questions/1",
+          "source_ids": [
+            "F_SUMMARY",
+            "F_P1",
+            "F_P2",
+            "F_H1",
+            "F_H2"
+          ],
+          "reused_finding": "0.25%p 인하·3.75~4.00%와 서로 다른 반대 의견의 기존 대조 결과를 연결했다.",
+          "human_check": "Miran의 0.50%p 인하 선호와 Schmid의 동결 선호를 서로 바꾸지 않았는지 확인.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "C3",
+          "category": "content",
+          "original_question": "12월1일 자산축소 종료 결정·고용 하방 위험·높은 물가를 당시 결정/평가로 표현했는가?",
+          "parent_pointer": "/documents/2/questions/2",
+          "source_ids": [
+            "F_SUMMARY",
+            "F_P1",
+            "F_H1",
+            "F_H2"
+          ],
+          "reused_finding": "고용 하방 위험·높은 물가 및 12-01 자산축소 종료 결정의 위치를 연결했다.",
+          "human_check": "당시 평가·미래 시행 결정으로 표현됐는지 판정. 이후 실제 이행을 확인한 문장으로 바꾸지 않음.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "C4",
+          "category": "content",
+          "original_question": "원문 없는 인과·과장·중요 한계 누락, 이후 주가/실적/정책 결과, 현재 페이지 AI Summary·추천 기사 혼입이 없는가?",
+          "parent_pointer": "/documents/2/questions/3",
+          "source_ids": [
+            "F_SUMMARY",
+            "F_P1",
+            "F_P2",
+            "COMPARE",
+            "PDF_AUDIT"
+          ],
+          "reused_finding": "성명 본문 비교 범위와 기존 요약의 분석 범위 주석을 분리했다.",
+          "human_check": "한국 주가 반응을 측정하지 않는다는 문장은 프로젝트 주석. 연준 주장·부록·웹 추천 내용과 혼합하지 않음.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "A1",
+          "category": "availability",
+          "original_question": "발표 표기와 원 시간대를 확인했는가? 성명의 October 29, 2025 / For release at 2:00 p.m. EDT 표시. 회의 의사록과 구분.",
+          "parent_pointer": "/documents/2/questions/4",
+          "source_ids": [
+            "F_P1",
+            "F_IR",
+            "F_OLD",
+            "F_H1",
+            "F_H2"
+          ],
+          "reused_finding": "2025-10-29 14:00 EDT의 공식 발표 표시와 원 시간대를 연결했다.",
+          "human_check": "America/New_York·UTC-04:00·분 정밀도 유지. KST 10-30 03:00을 정확한 최초 HTTP 제공 초로 간주하지 않음.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "A2",
+          "category": "availability",
+          "original_question": "기록된 전체 공개 범위가 연결된 모든 사례의09:00 KST 이전이라는 근거가 있는가? 수집시각을 공개시각으로 대체하지 않았는가?",
+          "parent_pointer": "/documents/2/questions/5",
+          "source_ids": [
+            "CHECKLIST",
+            "F_ARCHIVE",
+            "ARCH_PDF_RECEIPTS",
+            "F_H1",
+            "F_H2",
+            "ARCH_HTML_RECEIPTS"
+          ],
+          "reused_finding": "기존 8개 사례와 발표 1분 범위, cutoff 이전 보존 시점을 연결했다.",
+          "human_check": "분 범위 전체와 각 cutoff를 확인. 캡처·현재 수집시각을 발표시각으로 바꾸거나 8건 승인으로 전파하지 않음.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "V1",
+          "category": "historical_version",
+          "original_question": "해당 cutoff 전에 존재한 원문/공식 아카이브·배포기록과 지금 보존한 내용이 같은가? 판본 식별자·보존시각·내용 비교 근거를 적었는가?",
+          "parent_pointer": "/documents/2/questions/6",
+          "source_ids": [
+            "F_PDF",
+            "F_ARCHIVE",
+            "F_CDX",
+            "ARCH_PDF_RECEIPTS",
+            "F_H1",
+            "F_H2",
+            "DECODE",
+            "COMPARE"
+          ],
+          "reused_finding": "PDF 동일 바이트 1쌍 및 HTML 2개 성명 본문 일치의 기존 결과를 연결했다.",
+          "human_check": "정규화 본문 1,954자와 PDF 전체 바이트 비교를 구분. 당시 회의록/FRASER 별도 파일 확보를 주장하지 않음.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        },
+        {
+          "id": "V2",
+          "category": "historical_version",
+          "original_question": "정정/수정 이력·후속 확정치와 최초 판본을 구분하고 요약이 참조한 판본을 고정했는가? 미확인 이력을 수정 없음으로 처리하지 않았는가?",
+          "parent_pointer": "/documents/2/questions/7",
+          "source_ids": [
+            "F_IR",
+            "F_CDX",
+            "VERSION_AUDIT",
+            "F_SUMMARY"
+          ],
+          "reused_finding": "공식 Last Update 표시와 지정 범위의 별도 정정 미발견 기록을 연결했다.",
+          "human_check": "미발견을 정정 없음 인증으로 바꾸지 않음. 중간 수정 이력의 완전성과 사람 판정은 대기.",
+          "human_review": {
+            "status": "pending",
+            "reviewer": null,
+            "reviewed_at": null,
+            "evidence_refs": [],
+            "notes": null
+          }
+        }
+      ],
+      "category_decisions": {
+        "content": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null,
+          "evidence_refs": [],
+          "scope": null,
+          "notes": null
+        },
+        "availability": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null,
+          "evidence_refs": [],
+          "scope": null,
+          "notes": null
+        },
+        "historical_version": {
+          "status": "pending",
+          "reviewer": null,
+          "reviewed_at": null,
+          "evidence_refs": [],
+          "scope": null,
+          "notes": null
+        }
+      },
+      "normalization_created": false,
+      "approved": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "CHECKLIST",
+      "path": "docs/results/document_human_checklist_20261017.json",
+      "title": "기존 13문서 사람 체크시트",
+      "kind": "prior_checklist",
+      "pointer": null,
+      "anchors": []
+    },
+    {
+      "id": "PDF_AUDIT",
+      "path": "docs/results/representative_pdf_review_20261017.json",
+      "title": "공식 PDF·요약 대조 기록",
+      "kind": "prior_ai_audit",
+      "pointer": null,
+      "anchors": []
+    },
+    {
+      "id": "VERSION_AUDIT",
+      "path": "docs/results/historical_version_audit_20261018.json",
+      "title": "당시 판본·정정 검수 기록",
+      "kind": "prior_ai_audit",
+      "pointer": null,
+      "anchors": []
+    },
+    {
+      "id": "COMPARE",
+      "path": "outputs/historical_version_audit_20261018_v1/content_comparison.json",
+      "title": "PDF·선택 문단·성명 본문 비교",
+      "kind": "prior_ai_comparison",
+      "pointer": null,
+      "anchors": []
+    },
+    {
+      "id": "DOWNLOAD",
+      "path": "outputs/representative_pdf_review_20261017_v1/download_receipts.json",
+      "title": "공식 파일 수집 영수증",
+      "kind": "collection_receipt",
+      "pointer": null,
+      "anchors": []
+    },
+    {
+      "id": "ARCH_PDF_RECEIPTS",
+      "path": "outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "title": "아카이브 PDF·정정 회수 영수증",
+      "kind": "collection_receipt",
+      "pointer": null,
+      "anchors": []
+    },
+    {
+      "id": "ARCH_HTML_RECEIPTS",
+      "path": "outputs/historical_version_audit_20261018_v1/archived_html_receipts.json",
+      "title": "아카이브 HTML 회수 영수증",
+      "kind": "collection_receipt",
+      "pointer": null,
+      "anchors": []
+    },
+    {
+      "id": "DECODE",
+      "path": "outputs/historical_version_audit_20261018_v1/html_decoding_manifest.json",
+      "title": "원응답 해제·추출 기록",
+      "kind": "derivative_manifest",
+      "pointer": null,
+      "anchors": []
+    },
+    {
+      "id": "EXTRACT",
+      "path": "outputs/representative_pdf_review_20261017_v1/pdf_extraction.json",
+      "title": "PDF 페이지·메타데이터 추출 기록",
+      "kind": "derivative_manifest",
+      "pointer": null,
+      "anchors": []
+    },
+    {
+      "id": "S_SUMMARY",
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "title": "삼성전자 2025년 3분기 실적 발표 기존 요약",
+      "kind": "legacy_summary",
+      "pointer": "/sources/0/content",
+      "anchors": [],
+      "summary_sha256": "0c42f1c1093034e4d94f8b87b956cb6c86c2f8b7e5b6591b23a8e687afb3fc6a"
+    },
+    {
+      "id": "S_OLD",
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "title": "삼성전자 2025년 3분기 실적 발표 기존 원출처 추출문",
+      "kind": "legacy_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "Korea on October 30, 2025",
+          "line": 3,
+          "find_text": "Korea on October 30, 2025"
+        },
+        {
+          "label": "86.1",
+          "line": 9,
+          "find_text": "86.1"
+        },
+        {
+          "label": "12.2",
+          "line": 9,
+          "find_text": "12.2"
+        },
+        {
+          "label": "33.1",
+          "line": 19,
+          "find_text": "33.1"
+        },
+        {
+          "label": "7.0",
+          "line": 19,
+          "find_text": "7.0"
+        },
+        {
+          "label": "HBM3E",
+          "line": 14,
+          "find_text": "HBM3E"
+        },
+        {
+          "label": "HBM4",
+          "line": 20,
+          "find_text": "HBM4"
+        }
+      ],
+      "raw_path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/samsung_q3.web.json",
+      "raw_kind": "web_tool_extract_not_origin_html",
+      "official_url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results"
+    },
+    {
+      "id": "F_SUMMARY",
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "title": "2025년 10월 FOMC 정책 성명 기존 요약",
+      "kind": "legacy_summary",
+      "pointer": "/sources/2/content",
+      "anchors": [],
+      "summary_sha256": "b957f84c3f0cce12d17fa1a373355126a2942064fafa524b8da41eacea412eb2"
+    },
+    {
+      "id": "F_OLD",
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "title": "2025년 10월 FOMC 정책 성명 기존 원출처 추출문",
+      "kind": "legacy_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "October 29, 2025",
+          "line": 1,
+          "find_text": "October 29, 2025"
+        },
+        {
+          "label": "For release at 2:00 p.m. EDT",
+          "line": 1,
+          "find_text": "For release at 2:00 p.m. EDT"
+        },
+        {
+          "label": "3-3/4 to 4",
+          "line": 1,
+          "find_text": "3-3/4 to 4"
+        },
+        {
+          "label": "December 1",
+          "line": 1,
+          "find_text": "December 1"
+        }
+      ],
+      "raw_path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/fed_oct_statement.html",
+      "raw_kind": "origin_html",
+      "official_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm"
+    },
+    {
+      "id": "S_PDF",
+      "path": "outputs/representative_pdf_review_20261017_v1/samsung_2025_3q.pdf",
+      "title": "삼성 3분기 실적 공식 PDF",
+      "kind": "official_pdf",
+      "pointer": null,
+      "anchors": [],
+      "official_url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_3Q_conference_eng.pdf",
+      "pages_total": 15
+    },
+    {
+      "id": "S_P1",
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p01.txt",
+      "title": "S PDF 물리적 1쪽 추출문",
+      "kind": "pdf_page_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "표제",
+          "line": 4,
+          "find_text": "3Q 2025 Financial Results"
+        }
+      ],
+      "pdf_ref": "S_PDF",
+      "physical_page_1based": 1
+    },
+    {
+      "id": "S_P2",
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p02.txt",
+      "title": "S PDF 물리적 2쪽 추출문",
+      "kind": "pdf_page_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "외부 검토 전",
+          "line": 2,
+          "find_text": "before the external review"
+        },
+        {
+          "label": "전망 단서",
+          "line": 4,
+          "find_text": "forward-looking statements"
+        }
+      ],
+      "pdf_ref": "S_PDF",
+      "physical_page_1based": 2,
+      "render_path": "outputs/representative_pdf_review_20261017_v1/render/samsung-02.png"
+    },
+    {
+      "id": "S_P5",
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p05.txt",
+      "title": "S PDF 물리적 5쪽 추출문",
+      "kind": "pdf_page_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "연결 기준",
+          "line": 2,
+          "find_text": "Based on consolidated"
+        },
+        {
+          "label": "매출",
+          "line": 4,
+          "find_text": "KRW86.1T"
+        },
+        {
+          "label": "영업이익",
+          "line": 8,
+          "find_text": "KRW12.2T"
+        }
+      ],
+      "pdf_ref": "S_PDF",
+      "physical_page_1based": 5,
+      "render_path": "outputs/representative_pdf_review_20261017_v1/render/samsung-05.png"
+    },
+    {
+      "id": "S_P6",
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p06.txt",
+      "title": "S PDF 물리적 6쪽 추출문",
+      "kind": "pdf_page_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "단위/기간",
+          "line": 13,
+          "find_text": "KRW trillion"
+        },
+        {
+          "label": "매출 행",
+          "line": 14,
+          "find_text": "Sales 79.1"
+        },
+        {
+          "label": "영업이익 행",
+          "line": 19,
+          "find_text": "Operating profit 9.2"
+        }
+      ],
+      "pdf_ref": "S_PDF",
+      "physical_page_1based": 6,
+      "render_path": "outputs/representative_pdf_review_20261017_v1/render/samsung-06.png"
+    },
+    {
+      "id": "S_P7",
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p07.txt",
+      "title": "S PDF 물리적 7쪽 추출문",
+      "kind": "pdf_page_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "DS 영업이익",
+          "line": 7,
+          "find_text": "DS 3.9"
+        },
+        {
+          "label": "DS 매출",
+          "line": 17,
+          "find_text": "DS 29.3"
+        },
+        {
+          "label": "부문간 거래",
+          "line": 24,
+          "find_text": "include intersegment sales"
+        }
+      ],
+      "pdf_ref": "S_PDF",
+      "physical_page_1based": 7,
+      "render_path": "outputs/representative_pdf_review_20261017_v1/render/samsung-07.png"
+    },
+    {
+      "id": "S_P8",
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p08.txt",
+      "title": "S PDF 물리적 8쪽 추출문",
+      "kind": "pdf_page_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "HBM3E 실적",
+          "line": 30,
+          "find_text": "Sequentially expanded HBM3E"
+        },
+        {
+          "label": "일회성 비용",
+          "line": 34,
+          "find_text": "partially attributable"
+        },
+        {
+          "label": "4분기 서버 대응",
+          "line": 26,
+          "find_text": "high-density eSSD"
+        },
+        {
+          "label": "2026 계획",
+          "line": 18,
+          "find_text": "Prioritize the expansion of HBM4"
+        }
+      ],
+      "pdf_ref": "S_PDF",
+      "physical_page_1based": 8,
+      "render_path": "outputs/representative_pdf_review_20261017_v1/render/samsung-08.png"
+    },
+    {
+      "id": "S_P9",
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p09.txt",
+      "title": "S PDF 물리적 9쪽 추출문",
+      "kind": "pdf_page_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "파운드리 일회성 비용",
+          "line": 19,
+          "find_text": "one-off costs subsided"
+        },
+        {
+          "label": "HBM4 베이스다이",
+          "line": 28,
+          "find_text": "HBM4 base-die"
+        }
+      ],
+      "pdf_ref": "S_PDF",
+      "physical_page_1based": 9,
+      "render_path": "outputs/representative_pdf_review_20261017_v1/render/samsung-09.png"
+    },
+    {
+      "id": "F_PDF",
+      "path": "outputs/representative_pdf_review_20261017_v1/fomc_20251029.pdf",
+      "title": "FOMC 성명 공식 PDF",
+      "kind": "official_pdf",
+      "pointer": null,
+      "anchors": [],
+      "official_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20251029a1.pdf",
+      "pages_total": 4
+    },
+    {
+      "id": "F_P1",
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "title": "F PDF 물리적 1쪽 추출문",
+      "kind": "pdf_page_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "발표 표기",
+          "line": 1,
+          "find_text": "For release at 2:00 p.m. EDT"
+        },
+        {
+          "label": "경제 평가",
+          "line": 4,
+          "find_text": "Available indicators suggest"
+        },
+        {
+          "label": "고용 위험",
+          "line": 11,
+          "find_text": "risks to employment rose"
+        },
+        {
+          "label": "금리 결정",
+          "line": 13,
+          "find_text": "decided to lower"
+        },
+        {
+          "label": "자산축소 결정",
+          "line": 16,
+          "find_text": "decided to conclude"
+        }
+      ],
+      "pdf_ref": "F_PDF",
+      "physical_page_1based": 1,
+      "render_path": "outputs/representative_pdf_review_20261017_v1/render/fomc-1.png"
+    },
+    {
+      "id": "F_P2",
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p02.txt",
+      "title": "F PDF 물리적 2쪽 추출문",
+      "kind": "pdf_page_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "Miran/Schmid 반대",
+          "line": 8,
+          "find_text": "this action were Stephen I. Miran"
+        },
+        {
+          "label": "반대 방향",
+          "line": 9,
+          "find_text": "rate by 1/2 percentage point"
+        }
+      ],
+      "pdf_ref": "F_PDF",
+      "physical_page_1based": 2,
+      "render_path": "outputs/representative_pdf_review_20261017_v1/render/fomc-2.png"
+    },
+    {
+      "id": "S_IR",
+      "path": "outputs/representative_pdf_review_20261017_v1/samsung_ir_landing.html",
+      "title": "삼성 공식 IR 안내",
+      "kind": "official_html",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "발표 날짜",
+          "line": 2133,
+          "find_text": "Oct 30. 2025"
+        },
+        {
+          "label": "PDF 링크",
+          "line": 2167,
+          "find_text": "2025_3Q_conference_eng.pdf"
+        }
+      ],
+      "official_url": "https://www.samsung.com/global/ir/reports-disclosures/public-disclosure-view.84485/"
+    },
+    {
+      "id": "F_IR",
+      "path": "outputs/representative_pdf_review_20261017_v1/fomc_landing.html",
+      "title": "연준 공식 성명 안내",
+      "kind": "official_html",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "발표일",
+          "line": 1335,
+          "find_text": "<p class=\"article__time\">October 29, 2025"
+        },
+        {
+          "label": "발표시각",
+          "line": 1338,
+          "find_text": "For release at 2:00 p.m. EDT"
+        },
+        {
+          "label": "현재 Last Update",
+          "line": 1413,
+          "find_text": "<div id=\"lastUpdate\""
+        }
+      ],
+      "official_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm"
+    },
+    {
+      "id": "S_ARCHIVE",
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_wayback_20251030152026.pdf",
+      "title": "S cutoff 이전 보존 PDF",
+      "kind": "third_party_archive_pdf",
+      "pointer": null,
+      "anchors": [],
+      "archive_url": "https://web.archive.org/web/20251030152026id_/https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_3Q_conference_eng.pdf",
+      "capture_kst": "2025-10-31T00:20:26+09:00",
+      "capture_utc": "2025-10-30T15:20:26+00:00",
+      "comparison_ref": {
+        "source_id": "VERSION_AUDIT",
+        "pointer": "/pdf_comparisons/0"
+      },
+      "receipt_ref": {
+        "source_id": "ARCH_PDF_RECEIPTS",
+        "pointer": "/0"
+      },
+      "same_pdf_sha256": "4f92fd0526f3f6ef5912027ff3eeca93c278eb237354091f0fb9e2615e6f5fde",
+      "first_publication_timestamp_proven": false
+    },
+    {
+      "id": "S_CDX",
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_pdf_all_captures.json",
+      "title": "S PDF CDX 반환 목록",
+      "kind": "archive_index",
+      "pointer": null,
+      "anchors": []
+    },
+    {
+      "id": "F_ARCHIVE",
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_wayback_20251029184121.pdf",
+      "title": "F cutoff 이전 보존 PDF",
+      "kind": "third_party_archive_pdf",
+      "pointer": null,
+      "anchors": [],
+      "archive_url": "https://web.archive.org/web/20251029184121id_/https://www.federalreserve.gov/monetarypolicy/files/monetary20251029a1.pdf",
+      "capture_kst": "2025-10-30T03:41:21+09:00",
+      "capture_utc": "2025-10-29T18:41:21+00:00",
+      "comparison_ref": {
+        "source_id": "VERSION_AUDIT",
+        "pointer": "/pdf_comparisons/1"
+      },
+      "receipt_ref": {
+        "source_id": "ARCH_PDF_RECEIPTS",
+        "pointer": "/1"
+      },
+      "same_pdf_sha256": "a7ed111aafc91558c58ff47d594b6198bf616c9ffc48b3e61da640ba939a8efe",
+      "first_publication_timestamp_proven": false
+    },
+    {
+      "id": "F_CDX",
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_pdf_all_captures.json",
+      "title": "F PDF CDX 반환 목록",
+      "kind": "archive_index",
+      "pointer": null,
+      "anchors": []
+    },
+    {
+      "id": "S_H1",
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "title": "S 당시 HTML 보존본 1 추출문",
+      "kind": "archive_html_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "발표일",
+          "line": 60,
+          "find_text": "Korea on October 30, 2025"
+        },
+        {
+          "label": "연결 실적",
+          "line": 67,
+          "find_text": "The Company posted KRW 86.1"
+        },
+        {
+          "label": "서버 SSD",
+          "line": 68,
+          "find_text": "server SSDs"
+        },
+        {
+          "label": "DS 실적",
+          "line": 72,
+          "find_text": "The DS Division posted"
+        },
+        {
+          "label": "HBM4 샘플",
+          "line": 73,
+          "find_text": "HBM4 samples"
+        },
+        {
+          "label": "2026 전망",
+          "line": 75,
+          "find_text": "Going forward in 2026"
+        }
+      ],
+      "raw_path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.html",
+      "archive_url": "https://web.archive.org/web/20251030014038id_/https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+      "receipt_ref": {
+        "source_id": "ARCH_HTML_RECEIPTS",
+        "pointer": "/0"
+      },
+      "comparison_scope": "selected_paragraphs_only",
+      "decoded_path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.decoded.html"
+    },
+    {
+      "id": "S_H2",
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "title": "S 당시 HTML 보존본 2 추출문",
+      "kind": "archive_html_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "발표일",
+          "line": 60,
+          "find_text": "Korea on October 30, 2025"
+        },
+        {
+          "label": "연결 실적",
+          "line": 67,
+          "find_text": "The Company posted KRW 86.1"
+        },
+        {
+          "label": "서버 SSD",
+          "line": 68,
+          "find_text": "server SSDs"
+        },
+        {
+          "label": "DS 실적",
+          "line": 72,
+          "find_text": "The DS Division posted"
+        },
+        {
+          "label": "HBM4 샘플",
+          "line": 73,
+          "find_text": "HBM4 samples"
+        },
+        {
+          "label": "2026 전망",
+          "line": 75,
+          "find_text": "Going forward in 2026"
+        }
+      ],
+      "raw_path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.html",
+      "archive_url": "https://web.archive.org/web/20251101092021id_/https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2025-results",
+      "receipt_ref": {
+        "source_id": "ARCH_HTML_RECEIPTS",
+        "pointer": "/1"
+      },
+      "comparison_scope": "selected_paragraphs_only",
+      "decoded_path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.decoded.html"
+    },
+    {
+      "id": "F_H1",
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "title": "F 당시 HTML 보존본 1 추출문",
+      "kind": "archive_html_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "발표일",
+          "line": 280,
+          "find_text": "October 29, 2025"
+        },
+        {
+          "label": "발표시각",
+          "line": 282,
+          "find_text": "For release at 2:00 p.m. EDT"
+        },
+        {
+          "label": "본문 시작",
+          "line": 284,
+          "find_text": "Available indicators suggest"
+        },
+        {
+          "label": "반대 의견",
+          "line": 288,
+          "find_text": "Voting for the monetary policy action"
+        }
+      ],
+      "raw_path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.html",
+      "archive_url": "https://web.archive.org/web/20251029182359id_/https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "receipt_ref": {
+        "source_id": "ARCH_HTML_RECEIPTS",
+        "pointer": "/2"
+      },
+      "comparison_scope": "bounded_statement_body_only",
+      "decoded_path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.decoded.html"
+    },
+    {
+      "id": "F_H2",
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "title": "F 당시 HTML 보존본 2 추출문",
+      "kind": "archive_html_text_extract",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "발표일",
+          "line": 280,
+          "find_text": "October 29, 2025"
+        },
+        {
+          "label": "발표시각",
+          "line": 282,
+          "find_text": "For release at 2:00 p.m. EDT"
+        },
+        {
+          "label": "본문 시작",
+          "line": 284,
+          "find_text": "Available indicators suggest"
+        },
+        {
+          "label": "반대 의견",
+          "line": 288,
+          "find_text": "Voting for the monetary policy action"
+        }
+      ],
+      "raw_path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.html",
+      "archive_url": "https://web.archive.org/web/20251101134143id_/https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "receipt_ref": {
+        "source_id": "ARCH_HTML_RECEIPTS",
+        "pointer": "/3"
+      },
+      "comparison_scope": "bounded_statement_body_only",
+      "decoded_path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.decoded.html"
+    },
+    {
+      "id": "S_CORR",
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_kind_20251030_correction.html",
+      "title": "10-30 잠정실적 원 정정표",
+      "kind": "official_correction_html",
+      "pointer": null,
+      "anchors": [
+        {
+          "label": "원 공시일",
+          "line": 31,
+          "find_text": "2025년 10월 14일"
+        },
+        {
+          "label": "정정 전",
+          "line": 47,
+          "find_text": ">86.00 <"
+        },
+        {
+          "label": "정정 후",
+          "line": 48,
+          "find_text": ">86.06 <"
+        }
+      ],
+      "official_url": "https://kind.krx.co.kr/external/2025/10/30/000065/20251023000264/99626.htm",
+      "limitation": "잠정실적 공시 정정이며 발표 PDF 자체 교체의 증명은 아님"
+    },
+    {
+      "id": "S_CAPEX",
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_20260129_capex_correction.html",
+      "title": "2026-01-29 시설투자 후속 정정",
+      "kind": "post_cutoff_official_html",
+      "pointer": null,
+      "anchors": [],
+      "official_url": "https://kind.krx.co.kr/external/2026/01/29/000009/20260116000124/99618.htm",
+      "limitation": "사후 감사 범위 구분용. 2025-11-03 모델 입력에 소급 불가"
+    }
+  ],
+  "reused_pdf_version_findings": [
+    {
+      "id": "samsung",
+      "archive_file": "outputs/historical_version_audit_20261018_v1/samsung_wayback_20251030152026.pdf",
+      "archive_url": "https://web.archive.org/web/20251030152026id_/https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_3Q_conference_eng.pdf",
+      "current_official_file": "outputs/representative_pdf_review_20261017_v1/samsung_2025_3q.pdf",
+      "capture_utc": "2025-10-30T15:20:26+00:00",
+      "capture_kst": "2025-10-31T00:20:26+09:00",
+      "strictly_before_cutoff": true,
+      "bytes_identical": true,
+      "sha256": "4f92fd0526f3f6ef5912027ff3eeca93c278eb237354091f0fb9e2615e6f5fde",
+      "cdx_sha1_base32_matches": true,
+      "returned_capture_count": 10,
+      "returned_pre_cutoff_capture_count": 1,
+      "returned_unique_digest_count": 1,
+      "latest_returned_pre_cutoff_capture": "20251030152026",
+      "full_uninterrupted_revision_history_proven": false
+    },
+    {
+      "id": "fomc",
+      "archive_file": "outputs/historical_version_audit_20261018_v1/fomc_wayback_20251029184121.pdf",
+      "archive_url": "https://web.archive.org/web/20251029184121id_/https://www.federalreserve.gov/monetarypolicy/files/monetary20251029a1.pdf",
+      "current_official_file": "outputs/representative_pdf_review_20261017_v1/fomc_20251029.pdf",
+      "capture_utc": "2025-10-29T18:41:21+00:00",
+      "capture_kst": "2025-10-30T03:41:21+09:00",
+      "strictly_before_cutoff": true,
+      "bytes_identical": true,
+      "sha256": "a7ed111aafc91558c58ff47d594b6198bf616c9ffc48b3e61da640ba939a8efe",
+      "cdx_sha1_base32_matches": true,
+      "returned_capture_count": 15,
+      "returned_pre_cutoff_capture_count": 6,
+      "returned_unique_digest_count": 1,
+      "latest_returned_pre_cutoff_capture": "20251031105640",
+      "full_uninterrupted_revision_history_proven": false
+    }
+  ],
+  "reused_content_counts": {
+    "samsung_selected_paragraphs": 5,
+    "samsung_snapshots": 2,
+    "samsung_paragraph_matches": 10,
+    "fomc_snapshots": 2,
+    "fomc_body_matches": 2,
+    "fomc_normalized_body_characters": 1954
+  },
+  "input_files": [
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/fed_oct_statement.html",
+      "bytes": 82538,
+      "sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+      "previous_record": {
+        "sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+        "ref": "docs/results/document_human_checklist_20261017.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/samsung_q3.web.json",
+      "bytes": 11396,
+      "sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+      "previous_record": {
+        "sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+        "ref": "docs/results/document_human_checklist_20261017.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "bytes": 2529,
+      "sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0",
+      "previous_record": {
+        "sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0",
+        "ref": "docs/results/document_human_checklist_20261017.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "bytes": 7503,
+      "sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007",
+      "previous_record": {
+        "sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007",
+        "ref": "docs/results/document_human_checklist_20261017.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "bytes": 93887,
+      "sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e",
+      "previous_record": {
+        "sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e",
+        "ref": "docs/results/document_human_checklist_20261017.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/inputs.document_draft.json",
+      "bytes": 223214,
+      "sha256": "92d2be06d7abd99bbd1e1c8f09a63476d948eae795494167e1a8638d29ae113a",
+      "previous_record": {
+        "sha256": "92d2be06d7abd99bbd1e1c8f09a63476d948eae795494167e1a8638d29ae113a",
+        "ref": "docs/results/document_human_checklist_20261017.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "bytes": 24439,
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "previous_record": {
+        "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+        "ref": "docs/results/historical_version_audit_20261018.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "docs/results/document_human_checklist_20261017.json",
+      "bytes": 143042,
+      "sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d",
+      "previous_record": {
+        "sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d",
+        "ref": "docs/results/historical_version_audit_20261018.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "docs/results/historical_version_audit_20261018.json",
+      "bytes": 30118,
+      "sha256": "53d3f130a0c39fcd0c4989808dbb2dc5aa7a97d532f2ad946ba98a9b869f583b",
+      "previous_record": null,
+      "hash_basis": "new_snapshot"
+    },
+    {
+      "path": "docs/results/historical_version_validation_20261018.json",
+      "bytes": 889,
+      "sha256": "9d2e24f613f1a2b99edc76ab86a96058853359f326fbcbed7400ced1c5156289",
+      "previous_record": null,
+      "hash_basis": "new_snapshot"
+    },
+    {
+      "path": "docs/results/packet_source_crosswalk_20261017.json",
+      "bytes": 423089,
+      "sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45",
+      "previous_record": {
+        "sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45",
+        "ref": "docs/results/document_human_checklist_20261017.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "docs/results/price_252_human_review_supplement_20261018.json",
+      "bytes": 57875,
+      "sha256": "ff340222d44b1194594186da5c3b38cfc2265fdc26f9f2f8068e13d1588ea868",
+      "previous_record": null,
+      "hash_basis": "new_snapshot"
+    },
+    {
+      "path": "docs/results/representative_case_evidence_20261017.json",
+      "bytes": 19646,
+      "sha256": "a43059fde9600ee57e901f1a1f75cc5d7a7b41f3f987290b59f0e7c92fdf3c7c",
+      "previous_record": {
+        "sha256": "a43059fde9600ee57e901f1a1f75cc5d7a7b41f3f987290b59f0e7c92fdf3c7c",
+        "ref": "docs/results/historical_version_audit_20261018.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "docs/results/representative_pdf_review_20261017.json",
+      "bytes": 29295,
+      "sha256": "ea40f57c1ed66212b4e0849ed7777997b1d44b04b9240a05af6e7ce9fe482ab7",
+      "previous_record": {
+        "sha256": "ea40f57c1ed66212b4e0849ed7777997b1d44b04b9240a05af6e7ce9fe482ab7",
+        "ref": "docs/results/historical_version_audit_20261018.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/archived_html_receipts.json",
+      "bytes": 10176,
+      "sha256": "043bfa90ed0aed9e8e10e1ad5bd9740169c5e19663326059ff5e2c07534da8f1",
+      "previous_record": {
+        "sha256": "043bfa90ed0aed9e8e10e1ad5bd9740169c5e19663326059ff5e2c07534da8f1",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "bytes": 6778,
+      "sha256": "5d0f9505465763adec72787f098e4435864ffdf8d57d168ed2695e71515a566f",
+      "previous_record": {
+        "sha256": "5d0f9505465763adec72787f098e4435864ffdf8d57d168ed2695e71515a566f",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/content_comparison.json",
+      "bytes": 7354,
+      "sha256": "4eabc06298fba1b22d161ab2621ada32baab32ecdb73ab9ae7a0c468bafae1a9",
+      "previous_record": {
+        "sha256": "4eabc06298fba1b22d161ab2621ada32baab32ecdb73ab9ae7a0c468bafae1a9",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.decoded.html",
+      "bytes": 80972,
+      "sha256": "7ef3c15e83bb46099e3117bb555c9f2f39721d36e04b114d974b7270498c473e",
+      "previous_record": {
+        "sha256": "7ef3c15e83bb46099e3117bb555c9f2f39721d36e04b114d974b7270498c473e",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.html",
+      "bytes": 12536,
+      "sha256": "b5d24026eeb52486aa067c9dc0aa641ec8ebf3838790261d8b8b29bf559147c1",
+      "previous_record": {
+        "sha256": "b5d24026eeb52486aa067c9dc0aa641ec8ebf3838790261d8b8b29bf559147c1",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "bytes": 11168,
+      "sha256": "a3f7c926834466c1fff80e91b529f9364405c964897371b3ba996807af7641dd",
+      "previous_record": {
+        "sha256": "a3f7c926834466c1fff80e91b529f9364405c964897371b3ba996807af7641dd",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.decoded.html",
+      "bytes": 80642,
+      "sha256": "1425a827c101819f0b8bdcb6d57a41da4f62dc8467237819aab1d20685f0cc66",
+      "previous_record": {
+        "sha256": "1425a827c101819f0b8bdcb6d57a41da4f62dc8467237819aab1d20685f0cc66",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.html",
+      "bytes": 12504,
+      "sha256": "08f98fe29f441e2b84066585e9fb46d48d34df135c3b411a7315d7dcadc85ec3",
+      "previous_record": {
+        "sha256": "08f98fe29f441e2b84066585e9fb46d48d34df135c3b411a7315d7dcadc85ec3",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "bytes": 11168,
+      "sha256": "a3f7c926834466c1fff80e91b529f9364405c964897371b3ba996807af7641dd",
+      "previous_record": {
+        "sha256": "a3f7c926834466c1fff80e91b529f9364405c964897371b3ba996807af7641dd",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_pdf_all_captures.json",
+      "bytes": 2400,
+      "sha256": "92d49af8af7d5296511b5231687271af276131381cd5151c5fbd5c309a7bc325",
+      "previous_record": {
+        "sha256": "92d49af8af7d5296511b5231687271af276131381cd5151c5fbd5c309a7bc325",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_wayback_20251029184121.pdf",
+      "bytes": 172946,
+      "sha256": "a7ed111aafc91558c58ff47d594b6198bf616c9ffc48b3e61da640ba939a8efe",
+      "previous_record": {
+        "sha256": "a7ed111aafc91558c58ff47d594b6198bf616c9ffc48b3e61da640ba939a8efe",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/html_decoding_manifest.json",
+      "bytes": 2286,
+      "sha256": "976243226de16245f3aec99c4edbdb52041d25ebb0a0c9698b38eb3c0a94040a",
+      "previous_record": {
+        "sha256": "976243226de16245f3aec99c4edbdb52041d25ebb0a0c9698b38eb3c0a94040a",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_20260129_capex_correction.html",
+      "bytes": 15546,
+      "sha256": "5a244e14fd2b51ef4a6a6ad82e3bf8e78b1923b3824d9f4114e61379ad7aac35",
+      "previous_record": {
+        "sha256": "5a244e14fd2b51ef4a6a6ad82e3bf8e78b1923b3824d9f4114e61379ad7aac35",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_kind_20251030_correction.html",
+      "bytes": 29165,
+      "sha256": "05ff107a9db3becf5a43989f57c555ecb593f1103b07567c16af964e5706a7b4",
+      "previous_record": {
+        "sha256": "05ff107a9db3becf5a43989f57c555ecb593f1103b07567c16af964e5706a7b4",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.decoded.html",
+      "bytes": 149912,
+      "sha256": "cb5f03fbb6a3aaa54dd7605a285538a7fc6e314c994fd15a094dca75d2fc3b36",
+      "previous_record": {
+        "sha256": "cb5f03fbb6a3aaa54dd7605a285538a7fc6e314c994fd15a094dca75d2fc3b36",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.html",
+      "bytes": 149912,
+      "sha256": "cb5f03fbb6a3aaa54dd7605a285538a7fc6e314c994fd15a094dca75d2fc3b36",
+      "previous_record": {
+        "sha256": "cb5f03fbb6a3aaa54dd7605a285538a7fc6e314c994fd15a094dca75d2fc3b36",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "bytes": 9131,
+      "sha256": "eca7b4d155121f670ebd7bf2f133ecffe372fe6b1e135de9cfda812845340586",
+      "previous_record": {
+        "sha256": "eca7b4d155121f670ebd7bf2f133ecffe372fe6b1e135de9cfda812845340586",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.decoded.html",
+      "bytes": 149541,
+      "sha256": "671f3888142f02890dcbff5d99158ccc59e09d5bee499de8329776fb13f3d76a",
+      "previous_record": {
+        "sha256": "671f3888142f02890dcbff5d99158ccc59e09d5bee499de8329776fb13f3d76a",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.html",
+      "bytes": 32845,
+      "sha256": "d68575eee00c2251a4f912a3dea83555fbfa54e7a938fb1c9b454fec1d01de98",
+      "previous_record": {
+        "sha256": "d68575eee00c2251a4f912a3dea83555fbfa54e7a938fb1c9b454fec1d01de98",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "bytes": 9131,
+      "sha256": "eca7b4d155121f670ebd7bf2f133ecffe372fe6b1e135de9cfda812845340586",
+      "previous_record": {
+        "sha256": "eca7b4d155121f670ebd7bf2f133ecffe372fe6b1e135de9cfda812845340586",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_pdf_all_captures.json",
+      "bytes": 1820,
+      "sha256": "315227f5a4ef3125e544f5e4ded6ea733398f766c06559b7b93bf37973dab5b5",
+      "previous_record": {
+        "sha256": "315227f5a4ef3125e544f5e4ded6ea733398f766c06559b7b93bf37973dab5b5",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_wayback_20251030152026.pdf",
+      "bytes": 2413000,
+      "sha256": "4f92fd0526f3f6ef5912027ff3eeca93c278eb237354091f0fb9e2615e6f5fde",
+      "previous_record": {
+        "sha256": "4f92fd0526f3f6ef5912027ff3eeca93c278eb237354091f0fb9e2615e6f5fde",
+        "ref": "docs/results/historical_version_audit_20261018.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/download_receipts.json",
+      "bytes": 3601,
+      "sha256": "8702942debb634e5b6906608fd53f4cbb37e121cee2c4b8031dd4afeeef86f81",
+      "previous_record": {
+        "sha256": "8702942debb634e5b6906608fd53f4cbb37e121cee2c4b8031dd4afeeef86f81",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/fomc_20251029.pdf",
+      "bytes": 172946,
+      "sha256": "a7ed111aafc91558c58ff47d594b6198bf616c9ffc48b3e61da640ba939a8efe",
+      "previous_record": {
+        "sha256": "a7ed111aafc91558c58ff47d594b6198bf616c9ffc48b3e61da640ba939a8efe",
+        "ref": "docs/results/historical_version_audit_20261018.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/fomc_landing.html",
+      "bytes": 82538,
+      "sha256": "ff2bd3388fcf7d766bb3d46eaa5a930f351bb0cd9c3fec26a78d14b434021170",
+      "previous_record": {
+        "sha256": "ff2bd3388fcf7d766bb3d46eaa5a930f351bb0cd9c3fec26a78d14b434021170",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/pdf_extraction.json",
+      "bytes": 6236,
+      "sha256": "ed8ff795644bda56457f90e21c429dcb46294b5485689b11a1e17c39aefdd478",
+      "previous_record": {
+        "sha256": "ed8ff795644bda56457f90e21c429dcb46294b5485689b11a1e17c39aefdd478",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/plain_text_manifest.json",
+      "bytes": 3917,
+      "sha256": "d2429cf6d777b5ac8cacaad48060d4ed5a3363af4bc0b9e4c40ffdb463f4f825",
+      "previous_record": {
+        "sha256": "d2429cf6d777b5ac8cacaad48060d4ed5a3363af4bc0b9e4c40ffdb463f4f825",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/fomc-1.png",
+      "bytes": 163433,
+      "sha256": "5434f392d1584f3a6988775bc3dd03c0aec25a5efcf10244d291b732846b6564",
+      "previous_record": {
+        "sha256": "5434f392d1584f3a6988775bc3dd03c0aec25a5efcf10244d291b732846b6564",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/fomc-2.png",
+      "bytes": 88520,
+      "sha256": "6208e3bdd6b9667786ffd5640f6dde9c443bfa9b8fdedec46ab17c736fdc88d0",
+      "previous_record": {
+        "sha256": "6208e3bdd6b9667786ffd5640f6dde9c443bfa9b8fdedec46ab17c736fdc88d0",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-02.png",
+      "bytes": 1324760,
+      "sha256": "df3b6655ba80bb17317cfeef3d142350d1a9ea32e230e1881a28d112676e33e1",
+      "previous_record": {
+        "sha256": "df3b6655ba80bb17317cfeef3d142350d1a9ea32e230e1881a28d112676e33e1",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-05.png",
+      "bytes": 182194,
+      "sha256": "5d15c78a449e9d86ddd615cac9a98825855d445b30d59f7011107e1ff1c5731e",
+      "previous_record": {
+        "sha256": "5d15c78a449e9d86ddd615cac9a98825855d445b30d59f7011107e1ff1c5731e",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-06.png",
+      "bytes": 366934,
+      "sha256": "9b53a726bfb20eaab86b9ecfb4beb86629c58eaeaf887f97002034d7f35476e1",
+      "previous_record": {
+        "sha256": "9b53a726bfb20eaab86b9ecfb4beb86629c58eaeaf887f97002034d7f35476e1",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-07.png",
+      "bytes": 304997,
+      "sha256": "74ac9d2cfe7b7da27c814287b3cdd8ecaf493e777d743020eeb6a5bef1b79d0e",
+      "previous_record": {
+        "sha256": "74ac9d2cfe7b7da27c814287b3cdd8ecaf493e777d743020eeb6a5bef1b79d0e",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-08.png",
+      "bytes": 294028,
+      "sha256": "a73ef52ae0fb6cc9090b5d92260f78338e9f4e6e1cb179e4884f1206c1754f37",
+      "previous_record": {
+        "sha256": "a73ef52ae0fb6cc9090b5d92260f78338e9f4e6e1cb179e4884f1206c1754f37",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-09.png",
+      "bytes": 266484,
+      "sha256": "683c35c75411ea0290b28d8ef025df04912cfb85f3c9b871df09952834bc4fd9",
+      "previous_record": {
+        "sha256": "683c35c75411ea0290b28d8ef025df04912cfb85f3c9b871df09952834bc4fd9",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/samsung_2025_3q.pdf",
+      "bytes": 2413000,
+      "sha256": "4f92fd0526f3f6ef5912027ff3eeca93c278eb237354091f0fb9e2615e6f5fde",
+      "previous_record": {
+        "sha256": "4f92fd0526f3f6ef5912027ff3eeca93c278eb237354091f0fb9e2615e6f5fde",
+        "ref": "docs/results/historical_version_audit_20261018.json/input_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/samsung_ir_landing.html",
+      "bytes": 129031,
+      "sha256": "cfec0bfa3a28ec63f3d9e77c7096b3b6ea516019f88b79e81726d71f035db1e3",
+      "previous_record": {
+        "sha256": "cfec0bfa3a28ec63f3d9e77c7096b3b6ea516019f88b79e81726d71f035db1e3",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "bytes": 1651,
+      "sha256": "b79a27e0c33d96b50ed576f11b6401f63278bd529d7147aa994fef6a3997c8da",
+      "previous_record": {
+        "sha256": "b79a27e0c33d96b50ed576f11b6401f63278bd529d7147aa994fef6a3997c8da",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p02.txt",
+      "bytes": 917,
+      "sha256": "f6727a5d0ea523bb832b2d1739fb86b7a0ad17300a4e26fbb29fade4218b7418",
+      "previous_record": {
+        "sha256": "f6727a5d0ea523bb832b2d1739fb86b7a0ad17300a4e26fbb29fade4218b7418",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p01.txt",
+      "bytes": 73,
+      "sha256": "618584156893dc71682098ddfb982fa6c0323efddc650f1f8567ec620f25010b",
+      "previous_record": {
+        "sha256": "618584156893dc71682098ddfb982fa6c0323efddc650f1f8567ec620f25010b",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p02.txt",
+      "bytes": 1382,
+      "sha256": "8f693df932a08ee866ea38b880525fd5fa738950dd00a8cb60c99e5a831bf76e",
+      "previous_record": {
+        "sha256": "8f693df932a08ee866ea38b880525fd5fa738950dd00a8cb60c99e5a831bf76e",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p05.txt",
+      "bytes": 245,
+      "sha256": "1fcd2fc736259388f35a4e4ebdb4120fe7aacc81c90b9ed811801158340126fc",
+      "previous_record": {
+        "sha256": "1fcd2fc736259388f35a4e4ebdb4120fe7aacc81c90b9ed811801158340126fc",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p06.txt",
+      "bytes": 1176,
+      "sha256": "5215120fac90a805748f120bd62d006d34c62c51e91e9e3b0eb315ff5ffe3dcb",
+      "previous_record": {
+        "sha256": "5215120fac90a805748f120bd62d006d34c62c51e91e9e3b0eb315ff5ffe3dcb",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p07.txt",
+      "bytes": 1372,
+      "sha256": "305d8d89c4273c988c2494f919df77a5b6820ac40fcb606c049ccedfe4753087",
+      "previous_record": {
+        "sha256": "305d8d89c4273c988c2494f919df77a5b6820ac40fcb606c049ccedfe4753087",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p08.txt",
+      "bytes": 1197,
+      "sha256": "ac238e7a57ec798a75d21539565e0c08fa124cc4129f93242f8051fe8834867c",
+      "previous_record": {
+        "sha256": "ac238e7a57ec798a75d21539565e0c08fa124cc4129f93242f8051fe8834867c",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p09.txt",
+      "bytes": 1184,
+      "sha256": "6128abfbfa7fe3eb803d54420da7d1f0a28ffd3b1a85991796f8f556137bafdf",
+      "previous_record": {
+        "sha256": "6128abfbfa7fe3eb803d54420da7d1f0a28ffd3b1a85991796f8f556137bafdf",
+        "ref": "docs/results/representative_pdf_review_20261017.json/new_evidence_files"
+      },
+      "hash_basis": "matched_previous_record"
+    }
+  ],
+  "counts": {
+    "documents": 2,
+    "questions": 16,
+    "category_decisions": 6,
+    "source_records": 36,
+    "input_files": 60,
+    "previous_record_matches": 57,
+    "new_snapshots": 3,
+    "human_questions_approved": 0,
+    "human_categories_approved": 0,
+    "global_documents_approved": 0,
+    "global_documents": 13,
+    "representative_normalized_approved": 0,
+    "representative_normalized_total": 4,
+    "eligible_packets": 0,
+    "total_packets": 40
+  },
+  "pending": [
+    "16질문·6영역 사람 판정",
+    "삼성 외부 검토 전 단서·부문간 거래·HBM4 계획 표현 반영 여부",
+    "최초 제공의 정확한 시각 및 전체 중간 수정 이력의 완전성 미확인",
+    "승인 대상 문장별 출처·판본·정규화 해시 고정",
+    "가격 공개·정정·판본 및 별도 기업행동 자료 대기 유지"
+  ],
+  "new_exposure_event": {
+    "id": "E18",
+    "record_date": "2026-10-18",
+    "exact_first_exposure_time": null,
+    "scope": "Existing two-document summaries, PDF extracts, archive text/receipts, correction table and two previously rendered pages were re-read. Source registry container parsed, only selected summary entries printed. Financial statement and policy numbers were visible; no stock-price CSV or new forecast.",
+    "selected_document_ids": [
+      "samsung_q3",
+      "fed_oct_statement"
+    ],
+    "old_ledgers_modified": false,
+    "model_payload_loaded": false,
+    "unseen_holdout_certified": false
+  },
+  "execution": {
+    "external_requests": 0,
+    "new_downloads": 0,
+    "external_messages": 0,
+    "new_pdf_renders": 0,
+    "existing_render_pages_reinspected": 2,
+    "model_experiment_calls": 0,
+    "arima_fits": 0,
+    "new_predictions": 0,
+    "new_labels": 0,
+    "new_scores": 0,
+    "project_experiment_api_cost_usd": 0,
+    "experiment_failures": 0,
+    "experiment_failure_reason": "not run",
+    "human_reviews": 0,
+    "independent_ai_reviews": 0,
+    "normalization_files_created": 0,
+    "prior_content_and_vintage_comparisons_reused": true
+  },
+  "validation_ref": "docs/results/document_evidence_supplement_validation_20261018.json"
+}

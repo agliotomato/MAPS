@@ -20,6 +20,7 @@ Usage:
 
 from __future__ import annotations
 
+import retrieval_time as rt
 import logging
 from typing import Any
 
@@ -61,10 +62,12 @@ class MacroAnalysisAgent:
                     "TimescaleDB 스키마 초기화 실패 (에이전트는 계속 동작): %s", exc
                 )
 
+    @rt.tool
     def invoke(
         self,
         question: str,
         sender: str = "user",
+        as_of: str = "",
     ) -> dict[str, Any]:
         """
         질문을 동기적으로 분석하여 JSON dict를 반환합니다.
@@ -90,10 +93,12 @@ class MacroAnalysisAgent:
             logger.error("MacroAnalysisAgent.invoke 예외: %s", exc, exc_info=True)
             return _fatal_error_schema(question, str(exc))
 
+    @rt.tool
     async def ainvoke(
         self,
         question: str,
         sender: str = "user",
+        as_of: str = "",
     ) -> dict[str, Any]:
         """
         질문을 비동기적으로 분석하여 JSON dict를 반환합니다.

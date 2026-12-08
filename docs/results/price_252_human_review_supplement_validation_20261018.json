@@ -1,0 +1,1372 @@
+{
+  "format": "maps.price252-human-review-supplement-validation.v1",
+  "validated_at_kst": "2026-10-18T02:22:02.150963+09:00",
+  "status": "passed",
+  "scope": "Local source-location, snapshot-preservation, link and pending-state checks only; no new price parsing, model run, human review or historical-vintage approval.",
+  "checks_total": 26,
+  "checks_passed": 26,
+  "source_records": 39,
+  "source_anchor_count": 45,
+  "source_pointer_count": 5,
+  "input_files_verified": 76,
+  "previous_manifest_hashes_verified": 34,
+  "additional_snapshot_hashes_verified": 42,
+  "local_link_occurrences": 76,
+  "checks": [
+    {
+      "id": "S01",
+      "name": "Selected questions and unique source IDs",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S02",
+      "name": "Read orders resolve and cover all source entries",
+      "passed": true,
+      "details": {
+        "source_entries": 39
+      }
+    },
+    {
+      "id": "S03",
+      "name": "Source and raw companion files exist",
+      "passed": true,
+      "details": {
+        "references": 53
+      }
+    },
+    {
+      "id": "S04",
+      "name": "Source anchor lines contain the recorded text",
+      "passed": true,
+      "details": [
+        {
+          "source_id": "SRC_K54",
+          "line": 203,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_K54",
+          "line": 306,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_K54",
+          "line": 310,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_K55",
+          "line": 202,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_K55",
+          "line": 305,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_K55",
+          "line": 309,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_K56",
+          "line": 209,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_K56",
+          "line": 304,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_K56",
+          "line": 308,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_SCREEN",
+          "line": 5,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_SCREEN",
+          "line": 7,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_SCREEN",
+          "line": 9,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_SCREEN",
+          "line": 11,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_SCREEN",
+          "line": 13,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_FAQ_SCOPE",
+          "line": 13,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_FAQ_ADJUSTED",
+          "line": 9,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_N1",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_N2",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_N3",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_N4",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_N5",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_N6",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_A2024",
+          "line": 897,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_A2025",
+          "line": 953,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_G2023",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_G2023",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_PRICE_RULES",
+          "line": 42,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_PRICE_RULES",
+          "line": 43,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CANCEL",
+          "line": 22,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CANCEL",
+          "line": 25,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA3",
+          "line": 75,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA3",
+          "line": 78,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA4",
+          "line": 75,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA4",
+          "line": 78,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA5",
+          "line": 75,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA5",
+          "line": 78,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA9",
+          "line": 74,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA9",
+          "line": 76,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA10",
+          "line": 74,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA10",
+          "line": 76,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA11",
+          "line": 74,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_CA11",
+          "line": 76,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_DIV0",
+          "line": 59,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_DIV1",
+          "line": 59,
+          "matches": true
+        },
+        {
+          "source_id": "SRC_DIV2",
+          "line": 59,
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "name": "Source JSON pointers resolve",
+      "passed": true,
+      "details": [
+        {
+          "source_id": "SRC_RECEIPT",
+          "pointer": "/0",
+          "resolved": true
+        },
+        {
+          "source_id": "SRC_WINDOW",
+          "pointer": "/windows/0",
+          "resolved": true
+        },
+        {
+          "source_id": "SRC_DATE_INDEX",
+          "pointer": "/records",
+          "resolved": true
+        },
+        {
+          "source_id": "SRC_CURRENT_CONTROLS",
+          "pointer": "/controls",
+          "resolved": true
+        },
+        {
+          "source_id": "SRC_HOLIDAY_MAP",
+          "pointer": "/new_holidays",
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "name": "All 76 input snapshots remain unchanged",
+      "passed": true,
+      "details": {
+        "files": 76
+      }
+    },
+    {
+      "id": "S07",
+      "name": "Previous 34 recorded hashes retained; other 42 are new snapshots",
+      "passed": true,
+      "details": {
+        "previous_manifest_entries": 34,
+        "additional_snapshots": 42
+      }
+    },
+    {
+      "id": "S08",
+      "name": "Every source and companion included in snapshot manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S09",
+      "name": "P01 metadata and prior date locator reused consistently",
+      "passed": true,
+      "details": {
+        "csv_reparsed": false,
+        "price_completeness_retested": false
+      }
+    },
+    {
+      "id": "S10",
+      "name": "Original 252 rows and 756 core checks remain pending",
+      "passed": true,
+      "details": {
+        "pending_cells": 756
+      }
+    },
+    {
+      "id": "S11",
+      "name": "Original 12 and supplement 5 human reviews remain unapproved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S12",
+      "name": "Requests R01-R06 remain pending; no new evidence received",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S13",
+      "name": "Execution and normalization gates remain closed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S14",
+      "name": "Six notices preserve publication precision and unapproved vintage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S15",
+      "name": "Five training notices and one target-period notice distinguished",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S16",
+      "name": "Prior 15 holiday links and four direct notice dates stay distinct",
+      "passed": true,
+      "details": {
+        "linked_holidays": 19,
+        "new_calendar_extraction": false
+      }
+    },
+    {
+      "id": "S17",
+      "name": "Rule effectivity and HWP companions retained",
+      "passed": true,
+      "details": {
+        "hwp_visual_review_performed": false
+      }
+    },
+    {
+      "id": "S18",
+      "name": "Six corporate result periods match previous ledger",
+      "passed": true,
+      "details": {
+        "major_share_event_entries_including_cancellation": 7,
+        "full_census": false
+      }
+    },
+    {
+      "id": "S19",
+      "name": "November 5 report restricted to retrospective review",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S20",
+      "name": "Three in-scope and four global ex-dividend dates remain null",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S21",
+      "name": "Three carryover topics resolve to six original notices",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S22",
+      "name": "Current adjusted control is separate from unadjusted receipt",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S23",
+      "name": "E17 discloses corporate-price exposure without CSV parse or experiment",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S24",
+      "name": "New document/report links exist and line ranges are valid",
+      "passed": true,
+      "details": {
+        "local_link_occurrences": 76,
+        "missing": []
+      }
+    },
+    {
+      "id": "S25",
+      "name": "New prose and JSON decode as UTF-8 without replacement or trailing spaces",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "S26",
+      "name": "git diff --check",
+      "passed": true,
+      "details": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "warning: in the working copy of 'docs/STATUS.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'reports/README.md', CRLF will be replaced by LF the next time Git touches it\n"
+      }
+    }
+  ],
+  "input_file_results": [
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/evaluation_input_provenance_20261017.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/packet_source_crosswalk_20261017.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/document_human_checklist_20261017.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/representative_case_evidence_20261017.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/evaluation_input_audit_20261017.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/historical_version_audit_20261018.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_price_receipts.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/representative_price_calendar_audit_20261018.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_event_crosswalk.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/REPRESENTATIVE_PRICE_CALENDAR_AUDIT_20261018.md",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/holiday_rule_carryover_audit_20261018.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/source_records.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/krx_data_feed.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/krx12003_price_policy_audit_20261018.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/policy_claim_crosswalk.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/source_records.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/close_definition_comparison.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/corporate_action_effective_audit_20261017.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/market_notice_audit_20261017.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/samsung_exdiv_audit_20261017.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/holiday_date_rule_crosswalk.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/official_notice_records.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/PRICE_LABELS_20261017.md",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "docs/results/price_252_review_checklist_20261018.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/price_252_review_checklist_20261018_v1/date_locator_index.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_notes.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_price_scope.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_adjusted_price.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_controls.json",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241031000086_body.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241217000106_body.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250116000061_body.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250430000149_body.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250520000110_body.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20251030000102_body.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement_attachment.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_post.txt",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20250228000236_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250217001201_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250516000524_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20251002000618_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250528000614_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250731000717_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20251105000599_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20250430000094_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20250731000035_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/market_notice_audit_20261017_v1/notice_20251030000075_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20230214001201_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250731000710_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20211124000009_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20240416000005_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20241223000004_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20240131000110_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241031000086_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241217000106_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250116000061_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250430000149_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250520000110_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20251030000102_body.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement_attachment.hwp",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.hwp",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_post.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement.html",
+      "size_matches": true,
+      "sha256_matches": true
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement.html",
+      "size_matches": true,
+      "sha256_matches": true
+    }
+  ],
+  "local_link_results": [
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "PRICE_252_REVIEW_CHECKLIST_20261018.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "PRICE_252_DATE_REVIEW_20261018.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "results/price_252_human_review_supplement_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "../reports/graduation/DAILY_UPDATE_20261018.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/evaluation_input_audit_20261017_v1/krx_price_receipts.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/results/evaluation_input_audit_20261017.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/price_252_review_checklist_20261018_v1/date_locator_index.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.txt",
+      "line": 203,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.txt",
+      "line": 306,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.txt",
+      "line": 202,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.txt",
+      "line": 305,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.txt",
+      "line": 209,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.txt",
+      "line": 304,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/krx12003_policy_audit_20261018_v1/screen12003_notes.txt",
+      "line": 5,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/krx12003_policy_audit_20261018_v1/faq_price_scope.txt",
+      "line": 13,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/krx12003_policy_audit_20261018_v1/faq_adjusted_price.txt",
+      "line": 9,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/krx12003_policy_audit_20261018_v1/screen12003_controls.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20241031000086_body.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20241031000086_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20241217000106_body.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20241217000106_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20250116000061_body.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20250116000061_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20250430000149_body.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20250430000149_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20250520000110_body.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20250520000110_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20251030000102_body.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_price_calendar_audit_20261018_v1/20251030000102_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement_attachment.txt",
+      "line": 897,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2024_announcement_attachment.hwp",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.txt",
+      "line": 953,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.hwp",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_post.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/gov_rule_post.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.txt",
+      "line": 310,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.txt",
+      "line": 309,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.txt",
+      "line": 308,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/holiday_date_rule_crosswalk.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/market_notice_audit_20261017_v1/notice_20250228000236_body.html",
+      "line": 22,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20250217001201_body.html",
+      "line": 75,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20250516000524_body.html",
+      "line": 75,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20251002000618_body.html",
+      "line": 75,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20250528000614_body.html",
+      "line": 74,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20250731000717_body.html",
+      "line": 74,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20251105000599_body.html",
+      "line": 74,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/market_notice_audit_20261017_v1/notice_20250430000094_body.html",
+      "line": 59,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/market_notice_audit_20261017_v1/notice_20250731000035_body.html",
+      "line": 59,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/market_notice_audit_20261017_v1/notice_20251030000075_body.html",
+      "line": 59,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20230214001201_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20250731000710_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20211124000009_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20240416000005_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20241223000004_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20240131000110_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/PRICE_LABELS_20261017.md",
+      "line": 42,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20251105000599_body.html",
+      "line": 74,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement_attachment.hwp",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/holiday_rule_carryover_audit_20261018_v1/kasi_2025_announcement.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20250731000710_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/corporate_action_effective_audit_20261017_v1/notice_20241223000004_body.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/krx12003_policy_audit_20261018_v1/screen12003_controls.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "target": "results/price_252_human_review_supplement_validation_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/results/price_252_human_review_supplement_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/results/price_252_human_review_supplement_validation_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/PRICE_252_HUMAN_REVIEW_SUPPLEMENT_20261018.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/results/price_252_human_review_supplement_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/results/price_252_human_review_supplement_validation_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../README.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\README.md",
+      "target": "graduation/DAILY_UPDATE_20261018.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    }
+  ],
+  "final_document_recheck_at_kst": "2026-10-18T02:23:21.855677+09:00",
+  "final_document_recheck_scope": "Only S24-S26 repeated after prose/link updates; source and state checks S01-S23 unchanged."
+}

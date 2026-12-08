@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "scope": "Synthetic contract and saved metadata validation; not historical certification",
+  "new_tests": 14,
+  "full_regression": {
+    "tests": 167,
+    "failures": 0,
+    "unittest_seconds": 25.45,
+    "log": "outputs/packet_publication_time_20261017_v1/regression_final.log"
+  },
+  "initial_findings": [
+    "New test initially selected the wrong role view; corrected the test to use source role.",
+    "First full regression rejected legacy overlapping parent/derived date ranges in paired prompt test. Archive retained; only in-memory synthetic sequential timestamps and SYNTHETIC_ONLY were added for prompt equality replay."
+  ],
+  "counts": {
+    "cases": 40,
+    "documents": 13,
+    "document_case_links": 85,
+    "planned_role_bindings": 170,
+    "blocking_case_counts": {
+      "model_payload_not_built": 40,
+      "common_packet_not_frozen": 40,
+      "price_availability_unverified": 40,
+      "price_vintage_unverified": 40,
+      "corporate_action_coverage_unapproved": 40,
+      "calendar_availability_or_vintage_unverified": 40,
+      "document_vintage_unverified": 40,
+      "document_content_review_pending": 40,
+      "exposure_policy_decision_pending": 40
+    }
+  },
+  "precision_candidates": {
+    "before": 8,
+    "after": 13,
+    "minute": 5,
+    "date": 8,
+    "pending_after": 0
+  },
+  "checks": {
+    "unchanged_selected_cases": 40,
+    "rebuild_equal": true,
+    "candidate_in_synthetic_packet_checks": 13,
+    "review_envelope_and_case_rejections": 41,
+    "input_and_code_hashes": 7,
+    "preserved_artifacts": 35,
+    "syntax_files": 7
+  },
+  "execution": {
+    "actual_model_api_calls": 0,
+    "actual_network_collection": 0,
+    "project_api_cost_usd": 0,
+    "actual_evaluation_packets": 0,
+    "eligible_packets": 0,
+    "real_market_arima_runs": 0,
+    "actual_gold_generation": 0,
+    "human_reviews": 0,
+    "independent_ai_reviews": 0,
+    "new_positive_control_mock_callbacks_per_run": 1,
+    "regression_mock_callbacks_total": "not separately aggregated",
+    "reuse": "Existing regression fixtures and saved metadata only; no new performance experiment"
+  },
+  "remaining": [
+    "model_payload_not_built",
+    "common_packet_not_frozen",
+    "price_availability_unverified",
+    "price_vintage_unverified",
+    "corporate_action_coverage_unapproved",
+    "calendar_availability_or_vintage_unverified",
+    "document_vintage_unverified",
+    "document_content_review_pending",
+    "exposure_policy_decision_pending"
+  ],
+  "contract_limitations": [
+    "Legacy timestamp/date packets without new fields retain explicit fixed-offset semantics; a named timezone is never inferred.",
+    "Ambiguous/nonexistent local day boundaries are rejected pending direct evidence; typical NY 23/25-hour days are supported.",
+    "Price-row and separate ARIMA-calendar availability remain exact timestamps or blocked; no guessed times.",
+    "Timestamp/version declarations do not authenticate source history."
+  ],
+  "code": [
+    {
+      "path": "evidence_time.py",
+      "sha256": "c54c47e1a1922f89d3f032a6a5b6dc38234a76cf5aa500178f538045c4a044ff"
+    },
+    {
+      "path": "benchmarks/contribution.py",
+      "sha256": "29526b7f1ab66aea6347e59d02e3a58def38d27c65c086f2fb8390b9b8f2aa9b"
+    },
+    {
+      "path": "scripts/prepare_common_packet_review_20261017.py",
+      "sha256": "f21ba0aa02717d52d2297c54df6626e52526c43ea2eeae6f9a454815c7391a99"
+    },
+    {
+      "path": "tests/test_packet_publication_time.py",
+      "sha256": "2febada492b7b817aee5b0c7094a4cc5fed8019caf088ab20fba2762fdfbc671"
+    },
+    {
+      "path": "tests/test_evidence_time.py",
+      "sha256": "d12000be5794eef855eb160857cfdbc394b89607706be9b2e729feb71aec463e"
+    },
+    {
+      "path": "tests/test_common_packet_review.py",
+      "sha256": "41c411c1852fcd954a663e072069bf42bc051221dcb305536139c7736a6b45ed"
+    },
+    {
+      "path": "tests/test_peer_review.py",
+      "sha256": "2d0dfc57b8bf8db89dcb55c685c348e05c1616b3918d24e802626b75dde7d8e3"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0"
+    },
+    {
+      "path": "docs/results/evaluation_input_provenance_20261017.json",
+      "sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1"
+    },
+    {
+      "path": "docs/results/evaluation_input_audit_20261017.json",
+      "sha256": "7b4e1402c1fb68819509dc9c3fb2239e55c1eb28fe594ddc0555f740e4ba432c"
+    }
+  ],
+  "preserved_artifacts": [
+    {
+      "path": "docs/results/arima_validation_20261016.json",
+      "sha256": "c739e2a2bdadf49f4712a8c3cfecc32e5f813f82c3b6bf06e031442f6cf2a12e"
+    },
+    {
+      "path": "docs/results/budget_handoff.json",
+      "sha256": "1e6938cf6396a3bc354872c04c4285e4095199ca4be6b5dafab286fd3dce414a"
+    },
+    {
+      "path": "docs/results/common_packet_preparation_20261017.json",
+      "sha256": "52cbf31c0ced3f752a3823515c67191038a72dd08677e88ccfc089f3e28bd705"
+    },
+    {
+      "path": "docs/results/common_packet_preparation_validation_20261017.json",
+      "sha256": "212d330b1aef32a576b630c560b6acc209acdc6f782622ffede7ed4755aa813c"
+    },
+    {
+      "path": "docs/results/corporate_action_effective_audit_20261017.json",
+      "sha256": "59cc1214c39e553110f0de868e9abe3363dfb71f7010f159d3b9ca220c393aad"
+    },
+    {
+      "path": "docs/results/corporate_action_effective_validation_20261017.json",
+      "sha256": "20427179e0614c542190670e3ba8e5a452f2f3347f948d6ad975308a4e537943"
+    },
+    {
+      "path": "docs/results/corporate_action_review_20261017.json",
+      "sha256": "b9063a3ed9e2145803919bd31357079472cdc6fe4aeb6934bc8623fc23c388ce"
+    },
+    {
+      "path": "docs/results/evaluation_change_validation_20261016.json",
+      "sha256": "008ea860aa4ab147906e58700adedc6a402d8cf0421b8f178b945ead37e5f69a"
+    },
+    {
+      "path": "docs/results/evaluation_data_audit_20261016.json",
+      "sha256": "a0562276bce5becbc3470700d29e3007c3088aabee6672817f7d5ed4be5fd685"
+    },
+    {
+      "path": "docs/results/evaluation_input_audit_20261017.json",
+      "sha256": "7b4e1402c1fb68819509dc9c3fb2239e55c1eb28fe594ddc0555f740e4ba432c"
+    },
+    {
+      "path": "docs/results/evaluation_input_provenance_20261017.json",
+      "sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1"
+    },
+    {
+      "path": "docs/results/evaluation_input_provenance_validation_20261017.json",
+      "sha256": "d04e54ae9c31fd81642a859db2ab6e1e249b2284af48547ff0acc2f897e50908"
+    },
+    {
+      "path": "docs/results/evaluation_input_validation_20261017.json",
+      "sha256": "015089c0406035847c1d46fd1f8dddea8e1626912d0cb7f73398bb3844fd9f22"
+    },
+    {
+      "path": "docs/results/evidence_time_boundary_validation_20261017.json",
+      "sha256": "c0c82c5eca81a15d0ae47beb19de96f0e446fc81ca82de15f77076e5ce18960f"
+    },
+    {
+      "path": "docs/results/final_response_validation_20261016.json",
+      "sha256": "98a09498d84b543b56bd1f086f7f01cf187d1cada40b554962ff0646de6676a9"
+    },
+    {
+      "path": "docs/results/hynix_bond_cleanup_audit_20261017.json",
+      "sha256": "36927d993cdb8a809162f6d20ff69a5e62599252391c09c4eb61bc4a9543e7d8"
+    },
+    {
+      "path": "docs/results/hynix_february_dates_audit_20261017.json",
+      "sha256": "586a63313595910a937432671e63f1748a222715723c146278fe4a42f1b72696"
+    },
+    {
+      "path": "docs/results/hynix_february_dates_validation_20261017.json",
+      "sha256": "ef764e93a51cf4b5bed187bfb7ff29eb6e184d6e5b5d1997a534dc94f9bf9f31"
+    },
+    {
+      "path": "docs/results/hynix_share_delivery_audit_20261017.json",
+      "sha256": "49612ed7e44a77d89e7a50efb8c1023f7f022ac14f35176a2b3042e012242782"
+    },
+    {
+      "path": "docs/results/hynix_share_delivery_validation_20261017.json",
+      "sha256": "a3e4a86b380021d0c335660e0890baa1510dd21d2c4e5452ffb611026b82ad0f"
+    },
+    {
+      "path": "docs/results/market_notice_audit_20261017.json",
+      "sha256": "ab901da9a271673ada76aa36bfd3fafdb8088fa059b3ef905694791bfe5cc8f3"
+    },
+    {
+      "path": "docs/results/market_notice_validation_20261017.json",
+      "sha256": "cc1d3884884f52e6ee6cf9ff62563be47b837436d0b200acea10dda9a04f20d6"
+    },
+    {
+      "path": "docs/results/migration_validation.json",
+      "sha256": "bb3b7095b5070946bc3bea9a0022cc076725667f09685d9441afc68f7a179080"
+    },
+    {
+      "path": "docs/results/peer_review_20261016.json",
+      "sha256": "f4c1f97e1f234edc05b087779baa3574a683a11672ae0d55a5766174819f4c4d"
+    },
+    {
+      "path": "docs/results/price_labels_validation_20261017.json",
+      "sha256": "61deb77098001c5c4d5d38032e0338295455d25795aa647a297b4d4c9b17190c"
+    },
+    {
+      "path": "docs/results/price_reconciliation_20261017.json",
+      "sha256": "3fd8773b51f39b5ad3118a994a3fdf86cf54877aeb6b46f2eccf8c703158597c"
+    },
+    {
+      "path": "docs/results/price_reconciliation_krx_20261017.json",
+      "sha256": "f99c035075061ee652ef86d4646193a4f6793b060f01a6dae040bf5ba145c04a"
+    },
+    {
+      "path": "docs/results/request_runner_validation_20261016.json",
+      "sha256": "a438569b1ec2aac2a875c598a3f12f9d950487a6f747bb22703e47bea70c222c"
+    },
+    {
+      "path": "docs/results/samsung_exdiv_audit_20261017.json",
+      "sha256": "c5c6a9f97a14b76c0ed18d13e47b678b1248892f8817672408f7f070e0e974bb"
+    },
+    {
+      "path": "docs/results/samsung_exdiv_validation_20261017.json",
+      "sha256": "dd8b1148bddb9964b6d9aba1cddf313f17053178d8b3cc7c40b3141bf9d94cfa"
+    },
+    {
+      "path": "docs/results/scoring_validation_20261016.json",
+      "sha256": "4881dfb5ae83453ba4d89398fbc3160a0d7c032894f3a2a1d3236ffcd82121f2"
+    },
+    {
+      "path": "docs/results/statistics_validation_20261016.json",
+      "sha256": "4b30e4ea95598cbb1810b27a3734305e629256148b2fa5c6bf06463cbf76951b"
+    },
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0"
+    },
+    {
+      "path": "benchmarks/contribution_fixture.json",
+      "sha256": "162d9f7dab03c14dbeae4e683be3f872584e271b8c44529f4e3fcbbb8c4f7952"
+    },
+    {
+      "path": "tests/fixtures/paired.json",
+      "sha256": "48855aab994388e45eb53966878f6309437aa183538652fbc33eba21baa744f0"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "docs/results/common_packet_preparation_intervals_20261017.json",
+      "sha256": "a3fa6cfa5926b4dda8a08fdcb01aa3f639a86524e6d02e3da1d2ecb9581e5dfd"
+    },
+    {
+      "path": "outputs/packet_publication_time_20261017_v1/focused.log",
+      "sha256": "673614c420170d59d91515c25fb39d870abaa9a706b1bb3c138a2a93c1ae9b4f"
+    },
+    {
+      "path": "outputs/packet_publication_time_20261017_v1/regression_final.log",
+      "sha256": "d5786c97c129deff32f184d2d16aac11e5c57453ec9e704da793849dbc57df88"
+    },
+    {
+      "path": "outputs/packet_publication_time_20261017_v1/regression.log",
+      "sha256": "19f2a5579fb3de303cf37f6316c8377846a86198121e415592da0c69237972ca"
+    },
+    {
+      "path": "outputs/packet_publication_time_20261017_v1/change.patch",
+      "sha256": "f142c9b0db5fb0352a39944840d0dc44876dd9d4f27551a2289e944418a06c13"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Only ship the exhibition and the Python modules imported by its live analysis.
+**
+!exhibition/requirements.txt
+!domain_reasoning.py
+!evidence_*.py
+!financial_claims.py
+!independent_reasoning.py
+!retrieval_time.py
+!role_prompts.py
+!benchmarks/__init__.py
+!benchmarks/arima.py
+!benchmarks/contribution.py
+!benchmarks/db_abc.py
+!benchmarks/final80_wire.py
+!benchmarks/request_runner.py
+!semiconductor_agent_design/app/config.py
+!semiconductor_agent_design/app/agent/__init__.py
+!semiconductor_agent_design/app/agent/semiconductor_event_utils.py
+!semiconductor_agent_design/app/db/postgres.py
+!semiconductor_agent_design/app/forecast/*.py
+!exhibition/*.py
+!exhibition/index.html
+!exhibition/app.js
+!exhibition/style.css
+!exhibition/case_data/*.json

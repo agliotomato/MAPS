@@ -1,0 +1,101 @@
+{
+  "date_kst": "2026-10-19T19:37:41.113079+09:00",
+  "status": "ready_for_full40_retrospective_execution",
+  "scope": "AI reviewed retrospective comparison; not authenticated point-in-time holdout",
+  "gold_cases": 40,
+  "gold_horizons": 120,
+  "model_cases": 40,
+  "conditions": 3,
+  "expected_workflows": 120,
+  "expected_requests": 440,
+  "expected_predictions": 360,
+  "gold_review": {
+    "start": "2025-10-31",
+    "end": "2026-06-19",
+    "official_daily_rows": 310,
+    "positive_traded_rows": 310,
+    "title_rows_in_window": 2451,
+    "broader_title_rows": 4885,
+    "search_pages": 52,
+    "individually_reviewed_relevant_bodies": 14,
+    "in_scope_treasury_cancellations": 2,
+    "uniform_share_unit_actions_found": 0,
+    "full_session_halts_found": 0,
+    "factor_policy": "1 for this scoped reviewed interval; no treasury cancellation ratio; exclude cash dividends",
+    "human_reviews": 0,
+    "independent_ai_reviews": 0
+  },
+  "rehearsal": {
+    "mode": "SDK MockTransport; synthetic responses with real frozen inputs and retrospective labels",
+    "simulated_requests": 440,
+    "workflows": 120,
+    "horizon_outputs": 360,
+    "workflow_failures": 0,
+    "missing_workflows": 0,
+    "statistics_date_clusters": 20,
+    "bootstrap_replicates_per_block": 10000,
+    "block_lengths": [
+      4,
+      2,
+      6
+    ],
+    "simulated_ledger_usage_usd": "1.43000",
+    "actual_model_calls": 0,
+    "actual_model_cost_usd": "0",
+    "predictions_are_model_outputs": false
+  },
+  "regression": {
+    "passed": 47,
+    "initial_errors": 3,
+    "initial_error_cause": "unittest invocation omitted tests directory from PYTHONPATH; existing sibling fixture imports",
+    "final_command": "$env:PYTHONPATH = 'C:\\Users\\skht0\\MAPS\\tests;C:\\Users\\skht0\\MAPS'; C:\\Python\\Python312\\python.exe -X utf8 -m unittest tests.test_request_runner tests.test_domain_reasoning tests.test_price_labels tests.test_historical_development tests.test_retrospective_execution"
+  },
+  "accounting": {
+    "new_model_generation_calls": 0,
+    "new_model_cost_usd": "0",
+    "prior_accounted_usd": "10.25403023",
+    "closing_accounted_usd": "10.25403023",
+    "new_model_response_reuse": 0,
+    "official_disclosure_refetches": 0,
+    "readonly_model_metadata_requests": 1,
+    "readonly_model_metadata_result": "gpt-4o-2024-08-06 present",
+    "provider_inference_verified_this_step": false,
+    "web_tool_calls": 2,
+    "web_internal_requests_and_cost_unmeasured": true,
+    "previous_cap_superseded_by_user": true,
+    "technical_440_request_worst_case_usd": "154.00",
+    "estimate_from_prior_case_usd": "7.9739",
+    "estimate_is_quote_or_guarantee": false
+  },
+  "artifacts": [
+    {
+      "path": "outputs/retrospective_execution_20261019_v1/plan.json",
+      "sha256": "aa03e99579316bbdcfc4d17c62d1902444e0e0646160aebd1aa9d54d77870e26"
+    },
+    {
+      "path": "outputs/retrospective_gold_20261019_v1/release.json",
+      "sha256": "388ecfc1ab97261b480dd544cf11cc4cd6e6e055d1dcd005c31817e8a493c989"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_mock_20261019_v1/summary.json",
+      "sha256": "fcc9745f4551bbbc531dcd1c23abda4d758e4e5738d77dadbf1c59658c3ced87"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_mock_20261019_v1/generation_complete.json",
+      "sha256": "9154c60a41a3f0c92d678738e650ace01f4faaee1c4efad969554e730f85ff28"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_mock_20261019_v1/scores.json",
+      "sha256": "9cdf8dcab0bbcc4f789a7b84ac39db50547ef2dfb0aabb600c3b6f2e9b0421de"
+    }
+  ],
+  "next_command": "C:\\Python\\Python312\\python.exe -X utf8 -m scripts.run_retrospective_evaluation --execute --plan outputs/retrospective_execution_20261019_v1/plan.json --output benchmarks/runs/retrospective_full40_live_20261019_v1",
+  "next_command_verified_scope": "CLI help, complete mock run, hashes and key/model metadata checked; paid execute not invoked",
+  "stop_policy": "SDK/HTTP retries 0; unknown cost stops further dispatches and holds reserve. Interrupted runs never auto-resume; no overwrite.",
+  "limitations": [
+    "Price vintages and revisions unauthenticated; retrospective exposed cohort",
+    "AI scoped negative review, not regulatory or exhaustive disclosure semantic certificate",
+    "Human review 0; news/semiconductor share earnings sources and four flow metrics null",
+    "No specialist superiority evidence until actual run and scoring; mock scores are not performance"
+  ]
+}

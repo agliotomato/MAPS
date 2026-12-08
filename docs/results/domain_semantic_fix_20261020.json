@@ -1,0 +1,178 @@
+{
+  "scope": "One gold-exposed Samsung diagnostic; iterative code/prompt development, no new 40-case evaluation.",
+  "case_id": "MAPS-V2-20260105-005930",
+  "stages": [
+    {
+      "run": "samsung_semantic_news_20261020_v1",
+      "summary": {
+        "path": "benchmarks/runs/samsung_semantic_news_20261020_v1/summary.json",
+        "sha256": "ab0600a5d14215f109744365f0d7787ea796dc85702af8908854a5cb1e99eaf4"
+      },
+      "actual_calls": 11,
+      "cost_usd": "0.2449375",
+      "blocked_before_http": 0,
+      "replayed_responses": 0,
+      "stored_invalid_horizons": 4
+    },
+    {
+      "run": "samsung_semantic_repair_20261020_v1",
+      "summary": {
+        "path": "benchmarks/runs/samsung_semantic_repair_20261020_v1/summary.json",
+        "sha256": "dbeeeac83c998c723a0b9bb801d9c14151b5ca3c24f9d7685422f9a365f3c5d8"
+      },
+      "actual_calls": 0,
+      "cost_usd": "0",
+      "blocked_before_http": 2,
+      "replayed_responses": 11,
+      "stored_invalid_horizons": 4
+    },
+    {
+      "run": "samsung_semantic_repair_20261020_v2",
+      "summary": {
+        "path": "benchmarks/runs/samsung_semantic_repair_20261020_v2/summary.json",
+        "sha256": "e95dd818db058d72096f28fcc6a035b408d16fab879fac26010aefb52b8ddc2a"
+      },
+      "actual_calls": 2,
+      "cost_usd": "0.0735200",
+      "blocked_before_http": 0,
+      "replayed_responses": 11,
+      "stored_invalid_horizons": 3
+    },
+    {
+      "run": "samsung_semantic_repair_20261020_v3",
+      "summary": {
+        "path": "benchmarks/runs/samsung_semantic_repair_20261020_v3/summary.json",
+        "sha256": "f98d3fea6b41c31ff0da9ccc662dd1b8f5e5d8602cb4796e7c6b6c96289495d4"
+      },
+      "actual_calls": 1,
+      "cost_usd": "0.0434875",
+      "blocked_before_http": 0,
+      "replayed_responses": 12,
+      "stored_invalid_horizons": 0
+    },
+    {
+      "run": "samsung_semantic_complete_20261020_v2",
+      "summary": {
+        "path": "benchmarks/runs/samsung_semantic_complete_20261020_v2/summary.json",
+        "sha256": "7b1ad290ed2235523f008a9a31ca46db6dc4ee8cff1e80ccf59a820c680d1d13"
+      },
+      "actual_calls": 11,
+      "cost_usd": "0.1802900",
+      "blocked_before_http": 0,
+      "replayed_responses": 0,
+      "stored_invalid_horizons": 0
+    },
+    {
+      "run": "samsung_semantic_repair_20261020_v4",
+      "summary": {
+        "path": "benchmarks/runs/samsung_semantic_repair_20261020_v4/summary.json",
+        "sha256": "3ac15851c3aaa8a8a04d7fbbc1e34d233a556e47171a5d60ecaa80bd6798b803"
+      },
+      "actual_calls": 1,
+      "cost_usd": "0.028005",
+      "blocked_before_http": 0,
+      "replayed_responses": 11,
+      "stored_invalid_horizons": 1
+    },
+    {
+      "run": "samsung_semantic_repair_20261020_v5",
+      "summary": {
+        "path": "benchmarks/runs/samsung_semantic_repair_20261020_v5/summary.json",
+        "sha256": "a9a56da90bb789ea983a98851c4cd6dbf4bbc366fce5895d25af18701d58b793"
+      },
+      "actual_calls": 1,
+      "cost_usd": "0.02744",
+      "blocked_before_http": 0,
+      "replayed_responses": 11,
+      "stored_invalid_horizons": 0
+    }
+  ],
+  "actual_api_calls": 27,
+  "cost_usd": "0.5976800",
+  "tokens": {
+    "prompt_tokens": 217128,
+    "completion_tokens": 12446,
+    "total_tokens": 229574,
+    "cached_tokens": 55680
+  },
+  "opening_usd": "36.26901523",
+  "ending_usd": "36.86669523",
+  "http_200": 27,
+  "unknown_cost_calls": 0,
+  "request_retries": 0,
+  "explicit_explanation_calls": 5,
+  "blocked_before_http": 2,
+  "final_audit": {
+    "path": "benchmarks/runs/samsung_semantic_repair_20261020_v5/audit.json",
+    "sha256": "168da812a811a9737c03d6274ae359b00db5003d02df53bfed2dd216f7eaecf5"
+  },
+  "final_predictions": {
+    "path": "benchmarks/runs/samsung_semantic_repair_20261020_v5/predictions.json",
+    "sha256": "f7863bebd1a3cb9c6fb20975a6954bd688b86303b601315a8d1f2058d9c9949e"
+  },
+  "latest_ledger": {
+    "path": "benchmarks/runs/samsung_semantic_repair_20261020_v5/summary.json",
+    "sha256": "a9a56da90bb789ea983a98851c4cd6dbf4bbc366fce5895d25af18701d58b793"
+  },
+  "final_horizons_valid": 9,
+  "final_horizons_total": 9,
+  "final_abstentions": 0,
+  "final_period_failures": 0,
+  "news_sentences_before": 1,
+  "news_sentences_after": 5,
+  "news_restore_audit": {
+    "path": "benchmarks/runs/samsung_semantic_news_20261020_v1/input_audit.json",
+    "sha256": "bf541db88c3d591110fe4a09dd371cdbf8f6c1fbcb7f01fa25cc95df2f3ce6c0"
+  },
+  "returns_unchanged_vs_start": 9,
+  "withheld_final_input_findings": {
+    "single_llm": {},
+    "generic_panel": {
+      "market:2": [
+        "investor_psychology_not_observed_in_market_inputs"
+      ]
+    },
+    "specialist_panel": {
+      "market:3": [
+        "investor_psychology_not_observed_in_market_inputs"
+      ],
+      "news:0": [
+        "investor_psychology_not_observed_in_cited_inputs"
+      ]
+    }
+  },
+  "c_final_d1": {
+    "direction": "NON_UP",
+    "expected_return_pct": -1.0939,
+    "basis_ids": [
+      "market:0",
+      "market:1",
+      "market:2"
+    ],
+    "rationale": "RSI가 70을 초과하여 과매수 상태를 나타내고 있으며, MACD가 시그널 라인보다 높은 상태가 지속되고 있어 상승 모멘텀이 유지될 가능성이 있다. 그러나 변동성이 높아 손익 변동 위험이 존재한다.",
+    "counter_condition": "RSI가 70 이상으로 유지되거나 MACD가 시그널 라인 위에 머무르면 상승 모멘텀이 지속될 수 있다.",
+    "limitations": "RSI와 MACD는 과거 데이터를 기반으로 한 지표로, 실제 가격 조정이나 상승 지속 여부를 확정하지 않는다.",
+    "scale_multiple": -0.5,
+    "magnitude_assumption": "과매수 상태와 높은 변동성으로 인해 단기적으로 조정 가능성을 고려하여 음수 배수를 적용했다."
+  },
+  "tests": {
+    "count": 65,
+    "status": "passed",
+    "kind": "offline regression and mock transport; not forecast performance"
+  },
+  "ai_review": {
+    "targeted_psychology_claims_absent_from_final": true,
+    "opposite_direction_weakening_removed": true,
+    "remaining": [
+      "B 30-day rationale asserts an unobserved consensus beat; 7-day wording also ambiguous.",
+      "A/B still conflate RSI overbought with an upward signal; C counter RSI persistence deserves further interpretation review.",
+      "Conditional mechanisms, forecast magnitudes, and measured-psychology keyword screening do not establish causal validity."
+    ]
+  },
+  "human_reviews": 0,
+  "limitations": [
+    "Historical prices are retrospective copies with unverified original vintages.",
+    "Development case outcomes already exposed; prompt/schema changes and repeated runs do not establish generalization.",
+    "Original analyses remain preserved; withheld claims are omitted from integration/display, not erased from raw logs."
+  ]
+}

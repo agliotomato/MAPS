@@ -1,0 +1,1103 @@
+{
+  "policy": "evidence_roles_v30",
+  "counts": {
+    "periods": 27,
+    "roles": 83,
+    "echo_roles": 77,
+    "echo_periods": 27
+  },
+  "rows": [
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "c099c3617dea3f468fe4080b8e7bbcd2aa2f2b24a634a8958228a733de1497d9"
+      },
+      "horizon": "d1",
+      "echo_roles": [
+        {
+          "basis_id": "market:0",
+          "observation_ids": [
+            "market:indicator:000660:RSI14@0"
+          ],
+          "interpretation": "reversal_risk",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: RSI14. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:1",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "c099c3617dea3f468fe4080b8e7bbcd2aa2f2b24a634a8958228a733de1497d9"
+      },
+      "horizon": "d7",
+      "echo_roles": [
+        {
+          "basis_id": "market:0",
+          "observation_ids": [
+            "market:indicator:000660:RSI14@0"
+          ],
+          "interpretation": "reversal_risk",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: RSI14. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:1",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "c099c3617dea3f468fe4080b8e7bbcd2aa2f2b24a634a8958228a733de1497d9"
+      },
+      "horizon": "d30",
+      "echo_roles": [
+        {
+          "basis_id": "market:0",
+          "observation_ids": [
+            "market:indicator:000660:RSI14@0"
+          ],
+          "interpretation": "reversal_risk",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: RSI14. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:1",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+        "sha256": "d31da649052832caa830fa46ad1e7a2503b7c326546dd4c1a2cdcea22c880509"
+      },
+      "horizon": "d1",
+      "echo_roles": [
+        {
+          "basis_id": "search:sk_q3:news@0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:RSI14@0"
+          ],
+          "interpretation": "reversal_risk",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: RSI14. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+        "sha256": "d31da649052832caa830fa46ad1e7a2503b7c326546dd4c1a2cdcea22c880509"
+      },
+      "horizon": "d7",
+      "echo_roles": [
+        {
+          "basis_id": "search:sk_q3:news@0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:RSI14@0"
+          ],
+          "interpretation": "reversal_risk",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: RSI14. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+        "sha256": "d31da649052832caa830fa46ad1e7a2503b7c326546dd4c1a2cdcea22c880509"
+      },
+      "horizon": "d30",
+      "echo_roles": [
+        {
+          "basis_id": "search:sk_q3:news@0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:RSI14@0"
+          ],
+          "interpretation": "reversal_risk",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: RSI14. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "2c2fe2703aacf866d7eb566a76905ea31fa3518b7f85f40b7ad56fde278ffb0d"
+      },
+      "horizon": "d1",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:2",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:0",
+          "observation_ids": [
+            "market:indicator:000660:RSI14@0"
+          ],
+          "interpretation": "reversal_risk",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: RSI14. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.6057
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "2c2fe2703aacf866d7eb566a76905ea31fa3518b7f85f40b7ad56fde278ffb0d"
+      },
+      "horizon": "d7",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:2",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:0",
+          "observation_ids": [
+            "market:indicator:000660:RSI14@0"
+          ],
+          "interpretation": "reversal_risk",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: RSI14. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 7.6657
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "2c2fe2703aacf866d7eb566a76905ea31fa3518b7f85f40b7ad56fde278ffb0d"
+      },
+      "horizon": "d30",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:2",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:0",
+          "observation_ids": [
+            "market:indicator:000660:RSI14@0"
+          ],
+          "interpretation": "reversal_risk",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: RSI14. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 28.2851
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "918617434ec45c5c69ffea771b7a0df336d3272a3a47f48d18b243c92541a701"
+      },
+      "horizon": "d1",
+      "echo_roles": [
+        {
+          "basis_id": "market:1",
+          "observation_ids": [
+            "market:indicator:005930:MACD@0",
+            "market:indicator:005930:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "918617434ec45c5c69ffea771b7a0df336d3272a3a47f48d18b243c92541a701"
+      },
+      "horizon": "d7",
+      "echo_roles": [
+        {
+          "basis_id": "market:1",
+          "observation_ids": [
+            "market:indicator:005930:MACD@0",
+            "market:indicator:005930:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "918617434ec45c5c69ffea771b7a0df336d3272a3a47f48d18b243c92541a701"
+      },
+      "horizon": "d30",
+      "echo_roles": [
+        {
+          "basis_id": "market:1",
+          "observation_ids": [
+            "market:indicator:005930:MACD@0",
+            "market:indicator:005930:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "7949b7d6a3874094090c925eeeb8f2be1e639c3ae14868ba14829cfb38b4a8f6"
+      },
+      "horizon": "d1",
+      "echo_roles": [
+        {
+          "basis_id": "search:samsung_q3:news@0",
+          "observation_ids": [
+            "search:samsung_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "search:samsung_q3:news@1",
+          "observation_ids": [
+            "search:samsung_q3:news@1"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@1. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "search:samsung_q3:news@2",
+          "observation_ids": [
+            "search:samsung_q3:news@2"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@2. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:005930:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0595
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "7949b7d6a3874094090c925eeeb8f2be1e639c3ae14868ba14829cfb38b4a8f6"
+      },
+      "horizon": "d7",
+      "echo_roles": [
+        {
+          "basis_id": "search:samsung_q3:news@0",
+          "observation_ids": [
+            "search:samsung_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "search:samsung_q3:news@1",
+          "observation_ids": [
+            "search:samsung_q3:news@1"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@1. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "search:samsung_q3:news@2",
+          "observation_ids": [
+            "search:samsung_q3:news@2"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@2. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:005930:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 2.3892
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "7949b7d6a3874094090c925eeeb8f2be1e639c3ae14868ba14829cfb38b4a8f6"
+      },
+      "horizon": "d30",
+      "echo_roles": [
+        {
+          "basis_id": "search:samsung_q3:news@0",
+          "observation_ids": [
+            "search:samsung_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "search:samsung_q3:news@1",
+          "observation_ids": [
+            "search:samsung_q3:news@1"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@1. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "search:samsung_q3:news@2",
+          "observation_ids": [
+            "search:samsung_q3:news@2"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@2. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:005930:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.8946
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "dc69c37cf06cca51a545c4cbe119eaff58a688210a47b66cf22c9710869662b8"
+      },
+      "horizon": "d1",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:samsung_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "news:1",
+          "observation_ids": [
+            "search:samsung_q3:news@2"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@2. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:005930:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 1.0595
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "dc69c37cf06cca51a545c4cbe119eaff58a688210a47b66cf22c9710869662b8"
+      },
+      "horizon": "d7",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:samsung_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "news:1",
+          "observation_ids": [
+            "search:samsung_q3:news@2"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@2. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:005930:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 2.3892
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "dc69c37cf06cca51a545c4cbe119eaff58a688210a47b66cf22c9710869662b8"
+      },
+      "horizon": "d30",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:samsung_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "news:1",
+          "observation_ids": [
+            "search:samsung_q3:news@2"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:samsung_q3:news@2. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:005930:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 4.8946
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "8bb3c3117122534424632246579d85557a4e13bee7eed188cffb720bbda2bad6"
+      },
+      "horizon": "d1",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:1",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MA20@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MA20. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.6815
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "8bb3c3117122534424632246579d85557a4e13bee7eed188cffb720bbda2bad6"
+      },
+      "horizon": "d7",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:1",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MA20@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MA20. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MA30@0",
+            "market:indicator:000660:MA60@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MA30, MA60. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -3.8647
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "8bb3c3117122534424632246579d85557a4e13bee7eed188cffb720bbda2bad6"
+      },
+      "horizon": "d30",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:1",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MA20@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MA20. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MA30@0",
+            "market:indicator:000660:MA60@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MA30, MA60. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "UP",
+        "reason": "valid",
+        "expected_return_pct": 9.5258
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+        "sha256": "7814b4b2528036b3ecbe3b9909730d508af11d0e7b7961f46daf72fb0c9c8134"
+      },
+      "horizon": "d1",
+      "echo_roles": [
+        {
+          "basis_id": "search:sk_q3:news@0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MA20@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MA20. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.6815
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+        "sha256": "7814b4b2528036b3ecbe3b9909730d508af11d0e7b7961f46daf72fb0c9c8134"
+      },
+      "horizon": "d7",
+      "echo_roles": [
+        {
+          "basis_id": "search:sk_q3:news@0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MA20@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MA20. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -3.8647
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+        "sha256": "7814b4b2528036b3ecbe3b9909730d508af11d0e7b7961f46daf72fb0c9c8134"
+      },
+      "horizon": "d30",
+      "echo_roles": [
+        {
+          "basis_id": "search:sk_q3:news@0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MA20@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MA20. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -9.5258
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "f0304831e1da47a95c00335e887bcdbaa5cf5185cf038c3247d354c8a5aad515"
+      },
+      "horizon": "d1",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:rejected:2",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -1.6815
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "f0304831e1da47a95c00335e887bcdbaa5cf5185cf038c3247d354c8a5aad515"
+      },
+      "horizon": "d7",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:rejected:2",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -3.8647
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "f0304831e1da47a95c00335e887bcdbaa5cf5185cf038c3247d354c8a5aad515"
+      },
+      "horizon": "d30",
+      "echo_roles": [
+        {
+          "basis_id": "news:0",
+          "observation_ids": [
+            "search:sk_q3:news@0"
+          ],
+          "interpretation": "business_scenario",
+          "effect_direction": "up",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: search:sk_q3:news@0. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:rejected:2",
+          "observation_ids": [
+            "market:indicator:000660:MACD@0",
+            "market:indicator:000660:MACD_Signal@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD, MACD_Signal. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        },
+        {
+          "basis_id": "market:observations",
+          "observation_ids": [
+            "market:indicator:000660:MACD_Hist@0"
+          ],
+          "interpretation": "trend_continuation",
+          "effect_direction": "down",
+          "reason": "이 역할에서 직접 선택한 관측만 설명한다: MACD_Hist. 다른 역할이나 전체 입력의 지표를 빌려 이 인용의 근거로 쓰지 않는다."
+        }
+      ],
+      "prediction": {
+        "prediction": "NON_UP",
+        "reason": "valid",
+        "expected_return_pct": -9.5258
+      }
+    }
+  ],
+  "ai_read_periods": 27,
+  "human_reviews": 0,
+  "summary": {
+    "path": "benchmarks/runs/negation_citation_live_20261021_v1/summary.json",
+    "sha256": "8f6cef48c5cb9a8259fdb1725cfce4e7ce9043956eabf60a0ab46500e35700fb"
+  },
+  "amendment_reason": "Schema reason descriptions were copied literally as analysis in actual responses. Keep first run and all costs; do not run second v30. Move instructions out of reason descriptions and reject verbatim instruction echoes before a new fixed pair."
+}

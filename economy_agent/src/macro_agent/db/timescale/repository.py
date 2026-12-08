@@ -11,6 +11,7 @@ TimescaleDB Repository — 거시경제 시계열 CRUD + ECOS/FRED 데이터 정
 
 from __future__ import annotations
 
+import retrieval_time as rt
 import json
 import logging
 from dataclasses import dataclass, field
@@ -701,11 +702,25 @@ def get_macro_ts_features(months_back: int = 36) -> dict[str, dict[str, Any]]:
     # ── DB 조회 ───────────────────────────────────────────────────────
     try:
         from datetime import datetime, timezone, timedelta
-        start_date = datetime.now(timezone.utc) - timedelta(days=30 * months_back)
+        from retrieval_time import cutoff, now, record
+        start_date = now() - timedelta(days=30 * months_back)
+        query = _MACRO_TS_FEATURES_SQL
+        params = {"start_date": start_date}
+        if cutoff() is not None:
+            # Observation month is never substituted for an unknown release time.
+            query = """WITH eligible_macro AS (
+                SELECT * FROM macro_metrics WHERE time < %(cutoff)s AND
+                CASE WHEN metadata->>'published_at' ~ '^\\d{4}-\\d{2}-\\d{2}T.*(Z|[+-]\\d{2}:\\d{2})$'
+                THEN (metadata->>'published_at')::timestamptz < %(cutoff)s
+                ELSE false END
+            ), """ + query.replace('WITH', '', 1).replace('FROM macro_metrics', 'FROM eligible_macro')
+            params['cutoff'] = cutoff()
         with get_connection() as conn:
             with conn.cursor() as cur:
-                cur.execute(_MACRO_TS_FEATURES_SQL, {"start_date": start_date})
+                cur.execute(query, params)
                 rows = [dict(r) for r in cur.fetchall()]
+                record('economy.macro.filtered_query', query_sha256=rt.digest(query),
+                       returned_metrics=len(rows), unknown_release_excluded=cutoff() is not None)
     except Exception as exc:
         logger.error(
             "get_macro_ts_features DB 조회 실패 (months_back=%d): %s",

@@ -1,0 +1,48 @@
+{
+  "checked_on": "2026-10-16",
+  "scope": "synthetic_metric_verification_not_stock_prediction_performance",
+  "legacy_comparison": {
+    "synthetic_cases": 1296,
+    "case_size": 4,
+    "defined_mcc_matches": 1092,
+    "legacy_zero_changed_to_na": 204,
+    "accuracy_and_coverage_matches": 1296,
+    "sources": {
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\score.py": "fabc13d089cc0604c935c54be18e109bd7ffa17079d7e6e88941876fef25574b",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\domestic\\score_forecasts.py": "3d733c5fbdc3092fedbf1cf0b9dd79793dcb510f298480a058e880191755c491"
+    }
+  },
+  "targeted_unittest": {
+    "tests": 9,
+    "failures": 0,
+    "command": "python -B -X utf8 -m unittest discover -s tests -p test_score_forecasts.py -v"
+  },
+  "model_calls": 0,
+  "project_cost_usd": 0,
+  "limitations": [
+    "No real forecast scoring, no gold generation, no historical-data approval.",
+    "Bootstrap and superiority rules remain unimplemented.",
+    "Arithmetic comparison loads only two pure archived functions; no archive imports, DB or network."
+  ],
+  "full_regression": {
+    "tests": 75,
+    "failures": 0,
+    "new_tests_included": 9,
+    "log": "outputs/scoring_regression_20261016.log"
+  },
+  "standalone_cli": {
+    "scope": "synthetic",
+    "cases": 4,
+    "conditions": 2,
+    "recorded_workflows": 7,
+    "expected_workflows": 8,
+    "missing_workflows": 1,
+    "scores": "outputs/scoring_example/scores.json",
+    "model_calls": 0
+  },
+  "sha256": {
+    "benchmarks/score_forecasts.py": "d0d7d2c51bd010d38a8987d735c28d9d9ce301edf99026e07184a28e04344223",
+    "tests/test_score_forecasts.py": "70962c0aeb6cad286038a56ebe76ef7055dd93c90c502efc70b215ebfa0fe78e",
+    "benchmarks/contribution_protocol_v2.json": "7a80a42a1d1da50835efddc535005c29573ce2c0731a5d1ae517e20c9cca9b2a"
+  }
+}

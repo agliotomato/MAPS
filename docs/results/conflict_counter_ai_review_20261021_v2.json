@@ -1,0 +1,127 @@
+{
+  "policy": "evidence_roles_v32",
+  "entries": [
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "ae88b75361f8405b0ce3c7af57678fd57691c1c883a8a3ddccc9ac86f7692c7a"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three automatically accepted. Normal prefix-state conflict/choice removed in d1 priority and d7 magnitude. Actual joint-direction error removed in d7 rationale, but reverse-order overbought-RSI upward causality missed in d30 rationale."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+        "sha256": "fb7db8c3326656d9ffd72ec15f6fc7934ec9f74726492dcbb05f1735cc5a780c"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted. Independent earnings/MACD and RSI risk text preserved. Smaller positive multiples change magnitude, not direction, vs repetition1."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "d93ef6999db9151644e35b0386fe5e198af3fc6879bf0cb682e70f84b8767e79"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted. RSI reversal risk distinguished from MACD/MA continuation. Relative high volatility vs past median only describes dispersion; negated direction claim preserved. Multiplier justification remains qualitative."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "301b07ae95ee277862dec0083f008877cc98c867ada4cfcb6dfc19e35eb0e906"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted. Code opposition review, directional MA/MACD and conditional business roles consistent. No recurrence of the first-run price-window role selection."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "e52e565bec14baf8c81ec8c33f55195bda0cdd972e92037abe871b0a067f520c"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted, all positive; zero-return target did not recur. Neutral-approach wording does not quantify the selected positive return."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "212400d725345197a7d065d97bcedbd53db758023ed18c3d10c4e259a7c0c8f1"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted, upward vs downward in first. Conditional earnings-beat scenario still lacks an actual consensus estimate; calling that scenario an observation is ambiguous. Scale is written as upside possibility rather than precisely quantified calibrated magnitude."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "b1848e5bde1cee845a26701dca156b0337ca3df9869679fe913933ec22d2ac6d"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted. MACD downward priority vs conditional earnings/HBM upside is coherent; first-run volatility clauses absent. Business counter remains conditional."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__single_llm.json",
+        "sha256": "0c9edca0c1b27c03c2ea6153c65edc55c8970cc21564b6bd615051e722924339"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted. Negative MACD/MA, neutral RSI and upward counter consistent; no additional directional opposition selected."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "977b82a3f7086c8d50771ed88767f2078af3bc10c937f247a23c486c2016e77f"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted, upward vs downward in first. HBM/AI-demand upside vs downward MACD kept separate. Large 30day estimate follows an unvalidated 1.5 multiplier, not a measured magnitude effect."
+    }
+  ],
+  "ai_read_periods": 27,
+  "human_reviews": 0,
+  "semantic_completion": false,
+  "new_evaluation_api_calls": 0,
+  "method": "Assistant explicitly read all accepted/rejected prose and role reasons using read_attribution_review.py and source correction audit. This is AI review, not human certification."
+}

@@ -1,0 +1,39 @@
+{
+  "policy": "evidence_roles_v23",
+  "repetitions": 2,
+  "case_ids": [
+    "MAPS-V2-20251103-000660",
+    "MAPS-V2-20251112-005930",
+    "MAPS-V2-20251121-000660"
+  ],
+  "first_plan": {
+    "path": "benchmarks/runs/attribution_review_plan_20261021_v1/plan.json",
+    "sha256": "fa0b55600522af0f584689547ce2f8a5ef7a1adc5bfc008c0937d20ad3e15c08"
+  },
+  "previous_ledger": {
+    "path": "benchmarks/runs/observed_conflict_live_20261021_v2/summary.json",
+    "sha256": "b602060fbbb2364eb7500d46617ce5da4711bcace3f9af761e6d902a4a7fdb51"
+  },
+  "local_replay": {
+    "path": "docs/results/attribution_review_replay_20261021_v1.json",
+    "sha256": "79fd3b26129aa71e9ddee92f7da030583cd25499c4ebfcda98b27d1ba47b1c16"
+  },
+  "tests": {
+    "path": "tmp/attribution_review_tests_20261021_v1.txt",
+    "sha256": "af8721daf78e9b580b220d0aeda804ae264189d930fc8a0b34bf2cbae880a04a"
+  },
+  "unique_tests": 133,
+  "no_code_edits_between_repetitions": true,
+  "preserve_all_attempts": true,
+  "gate": [
+    "Both fresh runs 27/27 numeric; report abstentions separately",
+    "Normal counters preserved and malformed counters blocked",
+    "Neutral RSI ambiguity vs explicit directional error classified; both need clear explanation",
+    "Opposition review supports chosen opposing observations, not exclusively supportive events",
+    "Numbers/references/effects frozen in repair",
+    "AI reading separate from automatic checks"
+  ],
+  "human_reviews": 0,
+  "no_full40": true,
+  "limit": "Repeatedly exposed diagnostic cases; local AI fixtures are not fresh LLM success or holdout forecast performance"
+}

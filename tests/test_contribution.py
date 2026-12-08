@@ -19,6 +19,24 @@ class ContributionTests(unittest.TestCase):
     def source(self, name):
         return next(s for s in self.packet['evidence'] if s['id'] == name)
 
+    def test_current_horizons_accept_one_day_and_reject_legacy_fourteen(self):
+        import independent_reasoning as ir
+        from evidence_contract import OUTLOOK_FIELDS, ReportDecision
+        from peer_review import HORIZONS as review_horizons
+        self.assertEqual(c.HORIZONS, (1, 7, 30))
+        self.assertEqual(engine.DEFAULT_HORIZONS, [1, 7, 30])
+        self.assertEqual(tuple(ir.Analysis.model_fields), ('d1', 'd7', 'd30'))
+        self.assertEqual(review_horizons, ('d1', 'd7', 'd30'))
+        self.assertEqual(OUTLOOK_FIELDS, ('outlook_1d', 'outlook_7d', 'outlook_30d'))
+        self.assertIn('outlook_1d', ReportDecision.model_fields)
+        report = {'predictions': {str(h): dict(direction='ABSTAIN', source_ids=[],
+            selected_hypotheses=[], observation='합성 입력', hypothesis='판단 유보',
+            counter_condition='근거 확인 필요', limitations='모델 호출 없음') for h in c.HORIZONS}}
+        self.assertEqual(set(c.FinalReport.model_validate(report).predictions), {'1', '7', '30'})
+        report['predictions']['14'] = report['predictions'].pop('1')
+        with self.assertRaises(ValueError):
+            c.FinalReport.model_validate(report)
+
     def test_cutoff_precision_and_outcome_window(self):
         c.validate_packet(self.packet)
         for when, precision in [('2026-04-01T00:00:00+00:00', 'timestamp'),

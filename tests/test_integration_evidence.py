@@ -82,6 +82,13 @@ class EvidenceTests(unittest.TestCase):
         for key in ("evidence", "limitations", "risk_flags"):
             self.assertEqual(actual[key], report[key])
         self.assertEqual(payload["data_mode"], "cached")
+        indicators = {s['id'].split(':')[-1]: s for s in payload['evidence_handoff']['sources'] if ':indicator:' in s['id']}
+        self.assertEqual(len(indicators), 14)
+        self.assertEqual(json.loads(indicators['MACD']['text'])['value'], round(features.iloc[-1]['MACD'], 10))
+        self.assertIsNone(json.loads(indicators['MA20']['text'])['value'])
+        from domain_reasoning import prepare
+        _, items, _ = prepare(payload['evidence_handoff']['sources'], '삼성전자 기준일: 2026-07-29, 1/7/30달력일')
+        self.assertTrue(any('indicator:005930:MACD@' in key for key in items))
 
         from autogen_agentchat.messages import TextMessage, ToolCallExecutionEvent
         from autogen_core.models import FunctionExecutionResult
@@ -94,6 +101,28 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(record["content"], original)
         self.assertIn("2026-07-28", rendered)
         self.assertIn("날짜를 생략한 요약", rendered)
+
+    def test_market_target_and_bounded_delivery_preserve_full_computation_inputs(self):
+        dates = pd.date_range('2025-01-01', periods=300)
+        prices = pd.DataFrame([dict(Date=day, AssetCode=code, Close=i, Source='synthetic')
+                               for code in ('005930', '000660') for i, day in enumerate(dates)])
+        reports = [market.MarketReporter().generate_report_for_asset(pd.Series({
+            'Date': dates[-1], 'AssetCode': code, 'AssetName': code, 'Market': 'TEST'}))
+            for code in ('005930', '000660')]
+        with patch.object(market, 'MarketAgent') as cls:
+            cls.return_value.run.return_value = {'price_df': prices, 'report': {'json': {'reports': reports}}}
+            payload = json.loads(analyze_market_technicals(asset_code='005930'))
+            cls.return_value.run.assert_called_once_with(collect_data=False, max_pages=50)
+            self.assertEqual(len(prices), 600)
+            source = payload['evidence_handoff']['sources'][0]
+            self.assertEqual(source['id'], 'market:price:005930')
+            self.assertEqual(source['source_scope'], dict(state='partial', unit='rows', original=300, delivered=253, omitted=47))
+            delivered = json.loads(source['text'])
+            self.assertEqual((len(delivered), delivered[0]['Close'], delivered[-1]['Close']), (253, 47, 299))
+            self.assertEqual([r['code'] for r in payload['reports']], ['005930'])
+            missing = json.loads(analyze_market_technicals(asset_code='MISSING'))
+            self.assertEqual(missing['analysis_status'], 'no_data')
+            self.assertEqual(missing['evidence_handoff']['sources'][0]['source_scope']['delivered'], 0)
 
     def test_market_missing_metadata_empty_and_failed_results(self):
         row = pd.Series({"Date": pd.Timestamp("2026-07-28"), "AssetCode": "TEST",

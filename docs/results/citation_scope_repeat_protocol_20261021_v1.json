@@ -1,0 +1,43 @@
+{
+  "policy": "evidence_roles_v27",
+  "repetitions": 2,
+  "case_ids": [
+    "MAPS-V2-20251103-000660",
+    "MAPS-V2-20251112-005930",
+    "MAPS-V2-20251121-000660"
+  ],
+  "first_plan": {
+    "path": "benchmarks/runs/citation_scope_plan_20261021_v1/plan.json",
+    "sha256": "02467621dde5346e8671906af2f368c613fb9da678a753ef5d7473db5ff866de"
+  },
+  "previous_ledger": {
+    "path": "benchmarks/runs/zero_rsi_live_20261021_v2/summary.json",
+    "sha256": "15b9417ffc0c28b34c4bd6415d3875af56bba75fa390a71625f0213494473b62"
+  },
+  "local_replay": {
+    "path": "docs/results/citation_scope_replay_20261021_v1.json",
+    "sha256": "9a2a795a0b085eab1a0df7a51e2e1b758ba71ead7b23136c805a0c478665b642"
+  },
+  "tests": {
+    "path": "tmp/citation_scope_tests_20261021_v2.txt",
+    "sha256": "bd0d51f8134eafbeb7d21277cdcfa494244970884e7eddaf26bffbd4ef5fae49"
+  },
+  "new_test_source": {
+    "path": "tests/test_citation_scope.py",
+    "sha256": "265abb96919c5968305012187a32382403f5a0dd12fe6a80c7cc0be789068055"
+  },
+  "unique_tests": 126,
+  "no_code_edits_between_repetitions": true,
+  "preserve_all_attempts": true,
+  "gate": [
+    "Both actual runs 27/27 numeric; abstention and failures separate",
+    "Normal comparison/uncertainty prose preserved; real joint effects remain rejected",
+    "MA position role reasons directly cite selected MA metrics",
+    "Reversed volatility attribution detected, retained normal prose unchanged",
+    "Numeric/reference/effect and clean field/role invariants verified",
+    "Read every final/rejected period; code replacements do not prove model reasoning"
+  ],
+  "human_reviews": 0,
+  "no_full40": true,
+  "offline_expected_rejections": 12
+}

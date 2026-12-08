@@ -1,0 +1,107 @@
+{
+  "policy": "evidence_roles_v28",
+  "review_type": "assistant qualitative reading, not independent or human adjudication",
+  "read_periods": 27,
+  "source": {
+    "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v1/predictions.json",
+    "sha256": "f4bbce5f5b6c572f99743212c3d2ab7985ad78c2ec018a5d39cf8a18f43fcec1"
+  },
+  "workflow_sources": [
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+      "sha256": "068bcafb7721e110b1b176312fd7d7a098c4ee1e8d6fd47f2040dc6f74b59448"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+      "sha256": "88dd82f72a6f6834e1f8b9bc6b1eacf10ff921b9cace58b669ac7c475d91b12e"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+      "sha256": "84ad459306617dae4d56d8ec88e8f4f7c2f33fca31f7341b4e96939a2e9b3652"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+      "sha256": "85fd63eabfd1330a23c1d7b0149a74b3bcf984f0fe08b5df33ce3eb240deb229"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+      "sha256": "21ad37a4e631918ce66208282d091660df3277685ffebfc354c9ef9f65a1963d"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+      "sha256": "9a2d12a29c999070a1693d4f9fe8266a62f87a793bdd42cf0e8defbb36738122"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+      "sha256": "6cf433709c1964c8ccd34f242ff2922c9b10f24664386c73e5fcbbb8ed0cb2e8"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+      "sha256": "0bd4e0fe36e3e127a51c55e7f11989465c193edac35e60bfda4c9e4322065f95"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_fixed_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+      "sha256": "ce7bfb6f7cc0a3325a711f1656f0e0876b40da8c69d9d1271fcea5f253da5125"
+    }
+  ],
+  "accepted_periods": 27,
+  "target_findings": "Normal C comparison/consensus wording and MA citation targets passed this run. No targeted volatility joint attribution found in final text.",
+  "notes": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizons": [
+        "1",
+        "7",
+        "30"
+      ],
+      "finding": "MA20/30/60 observations selected directly. Zero point estimates retained; zero-specific counters accepted. Zero forecasts are not abstentions."
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizons": [
+        "1",
+        "7",
+        "30"
+      ],
+      "finding": "Upward MACD and overbought RSI adjustment risk compared separately; normal priority and magnitude prose accepted."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizons": [
+        "1"
+      ],
+      "finding": "Consensus remains conditional and unknown comparison explicitly disclosed. No observed beat invented."
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizons": [
+        "7"
+      ],
+      "finding": "Opposition review repeats future MACD/MA20 reversal instead of directly reviewing selected current positive business evidence and MA30/60 position. Bounded family matching still passes it."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizons": [
+        "7"
+      ],
+      "finding": "Observed return role uses reversal_risk but reason describes continuation of the observed decline. Effect direction agrees with prose, interpretation label does not. This is outside the new MA citation check."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizons": [
+        "30"
+      ],
+      "finding": "12.991% is the 20-observation return from 2025-10-14 to 2025-11-11 (28 calendar days), described as recent 30 days. Five-observation -1.335% spans November4 to November11, so the stated seven calendar days happen to match and are not counted as an error."
+    }
+  ],
+  "human_reviews": 0,
+  "external_claims_exhaustively_verified": false,
+  "numerical_validity_is_not_complete_semantic_validation": true,
+  "forecast_superiority_established": false
+}

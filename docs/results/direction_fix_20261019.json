@@ -1,0 +1,234 @@
+{
+  "scope": "bounded diagnosis and one exposed Samsung development case, no 40-case rerun",
+  "actual_calls": 36,
+  "cost_usd": "0.5931050",
+  "accounted_usd": "18.11834023",
+  "runs": [
+    {
+      "name": "direction_controls_20261019_v1",
+      "actual_calls": 10,
+      "http_200": 10,
+      "cost_usd": "0.0975375",
+      "usage": {
+        "prompt_tokens": 14155,
+        "completion_tokens": 6215,
+        "total_tokens": 20370
+      },
+      "summary": {
+        "path": "benchmarks/runs/direction_controls_20261019_v1/summary.json",
+        "sha256": "d93b7a78051e5b6033a7ecaadd735300f46ab73921043110b86151d663563d32"
+      }
+    },
+    {
+      "name": "direction_real_controls_20261019_v1",
+      "actual_calls": 4,
+      "http_200": 4,
+      "cost_usd": "0.1154450",
+      "usage": {
+        "prompt_tokens": 33022,
+        "completion_tokens": 3289,
+        "total_tokens": 36311
+      },
+      "summary": {
+        "path": "benchmarks/runs/direction_real_controls_20261019_v1/summary.json",
+        "sha256": "7ded55350468058c24bcb0c810de768b1b9b5360cb3efbfd0cb6c4f432ee5882"
+      }
+    },
+    {
+      "name": "samsung_direction_fix_20261019_v1",
+      "actual_calls": 11,
+      "http_200": 11,
+      "cost_usd": "0.2024050",
+      "usage": {
+        "prompt_tokens": 61010,
+        "completion_tokens": 4988,
+        "total_tokens": 65998
+      },
+      "summary": {
+        "path": "benchmarks/runs/samsung_direction_fix_20261019_v1/summary.json",
+        "sha256": "7ae5ddc41f44018429e1c0708cfb005af150f3933957d7b6b3697e205e3f6095"
+      }
+    },
+    {
+      "name": "samsung_direction_fix_20261019_v2",
+      "actual_calls": 11,
+      "http_200": 11,
+      "cost_usd": "0.1777175",
+      "usage": {
+        "prompt_tokens": 64183,
+        "completion_tokens": 5550,
+        "total_tokens": 69733
+      },
+      "summary": {
+        "path": "benchmarks/runs/samsung_direction_fix_20261019_v2/summary.json",
+        "sha256": "5e5c273164a093af130fcb780fc876e7e516b39986b81cc5e3a8cf7b0076e66e"
+      }
+    }
+  ],
+  "real_controls": [
+    {
+      "id": "samsung_balanced_flat",
+      "directions": {
+        "d1": "ABSTAIN",
+        "d7": "ABSTAIN",
+        "d30": "ABSTAIN"
+      },
+      "provider_fingerprint": "fp_dbcafad8f7"
+    },
+    {
+      "id": "samsung_balanced_union",
+      "directions": {
+        "d1": "ABSTAIN",
+        "d7": "ABSTAIN",
+        "d30": "ABSTAIN"
+      },
+      "provider_fingerprint": "fp_dbcafad8f7"
+    },
+    {
+      "id": "samsung_old_flat",
+      "directions": {
+        "d1": "UP",
+        "d7": "UP",
+        "d30": "UP"
+      },
+      "provider_fingerprint": "fp_dbcafad8f7"
+    },
+    {
+      "id": "samsung_old_union",
+      "directions": {
+        "d1": "NON_UP",
+        "d7": "NON_UP",
+        "d30": "NON_UP"
+      },
+      "provider_fingerprint": "fp_dbcafad8f7"
+    }
+  ],
+  "transfer": {
+    "news": {
+      "identical_B_C": true,
+      "evidence_items": 1,
+      "payload_sha256": "ca2e03c28daff74476958d8a12426ad4f96f243780a07a2b758a452583104c54"
+    },
+    "economy": {
+      "identical_B_C": true,
+      "evidence_items": 5,
+      "payload_sha256": "e23f7984581cf2f37f32a48267add3b202c2db9af8ad2a3224677598cecfdcc3"
+    },
+    "market": {
+      "identical_B_C": true,
+      "evidence_items": 22,
+      "payload_sha256": "14046567d7dcec76c88e950b4bc4bbfc6416c77f288674327c75baa95ca471ad"
+    },
+    "semiconductor": {
+      "identical_B_C": true,
+      "evidence_items": 5,
+      "payload_sha256": "1b284bfa62b0aba169b234d75df68fa3971cd11b007f9bf9e2e028003e08a289"
+    }
+  },
+  "retained_observation_only": [],
+  "results": [
+    {
+      "condition": "single_llm",
+      "calls": 1,
+      "predictions": {
+        "1": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.0919
+        },
+        "7": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3346
+        },
+        "30": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.9121
+        }
+      }
+    },
+    {
+      "condition": "generic_panel",
+      "calls": 5,
+      "predictions": {
+        "1": {
+          "prediction": "INVALID",
+          "reason": "abstained",
+          "expected_return_pct": null
+        },
+        "7": {
+          "prediction": "INVALID",
+          "reason": "abstained",
+          "expected_return_pct": null
+        },
+        "30": {
+          "prediction": "INVALID",
+          "reason": "abstained",
+          "expected_return_pct": null
+        }
+      }
+    },
+    {
+      "condition": "specialist_panel",
+      "calls": 5,
+      "predictions": {
+        "1": {
+          "prediction": "INVALID",
+          "reason": "abstained",
+          "expected_return_pct": null
+        },
+        "7": {
+          "prediction": "INVALID",
+          "reason": "abstained",
+          "expected_return_pct": null
+        },
+        "30": {
+          "prediction": "INVALID",
+          "reason": "abstained",
+          "expected_return_pct": null
+        }
+      }
+    }
+  ],
+  "gold": {
+    "1": {
+      "direction": "NON_UP",
+      "session": "2025-11-04",
+      "return_pct": -2.4186046511627906
+    },
+    "7": {
+      "direction": "NON_UP",
+      "session": "2025-11-10",
+      "return_pct": -6.4186046511627906
+    },
+    "30": {
+      "direction": "NON_UP",
+      "session": "2025-12-03",
+      "return_pct": -2.7906976744186047
+    }
+  },
+  "failures": 0,
+  "automatic_retries": 0,
+  "reused_model_responses": 0,
+  "reused_controls": "Four real final-only controls share one preserved expert-analysis payload; both full Samsung runs regenerate all analyses",
+  "limitations": [
+    "N=1 per control cell and one shared development company/date; not an untouched holdout",
+    "Sampling can vary at temperature zero; no multi-seed estimate",
+    "All Samsung gold directions NON_UP; new A predictions wrong, B/C abstain, not accuracy improvement",
+    "Price vintages unknown, four flow fields missing, market consensus unavailable, news/semiconductor share an IR source",
+    "Conditional grammar guards and source ID validation do not certify semantic correctness; human reviews zero"
+  ],
+  "tests": {
+    "passed": 34,
+    "command": "python -X utf8 -m unittest tests.test_domain_reasoning tests.test_request_runner tests.test_historical_development tests.test_retrospective_execution"
+  },
+  "final_plan": {
+    "path": "benchmarks/runs/samsung_direction_fix_20261019_v2/plan.json",
+    "sha256": "a969ed6ab476dde769ee3c558a45ea1f2b07621cfb590c4ed580298c157526c0"
+  },
+  "failure_replay": {
+    "path": "benchmarks/runs/samsung_direction_fix_20261019_v2/failure_replay.json",
+    "sha256": "243a1c1a2fd9c889e88ee40d56833e9fcbae3a8e5533b9c822ccb380a0b2c3d3"
+  }
+}

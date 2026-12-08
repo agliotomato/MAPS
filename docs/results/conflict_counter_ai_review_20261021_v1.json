@@ -1,0 +1,127 @@
+{
+  "policy": "evidence_roles_v32",
+  "entries": [
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "2bfe33a2eb76a48c1859303f0d2560eb7ceccd26cd1fb027660dfa927dc6e60d"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted. Independent upward MACD and overbought reversal risk preserved. Assumed priority and scale are not independently validated."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+        "sha256": "1e464195c9fdf8e05a6096d3cad8e2c4d65e37671c171f6979db089eda672a41"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted. Directional roles, overbought risk and independent MACD momentum consistent. Multipliers 0.5/1/1.5 remain unvalidated magnitude choices."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "c03a12b4b38498ab1b64c087e6e4400d39890c71bb17a941ca17010e10833254"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted. Upward earnings/MACD plus downward RSI risk remain distinct. Claimed conservative magnitude is not calibrated evidence."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "8912dea8c29276ad5a6ac547ec918a802915e70e79fe315bd0d9bf1b3bf2c1d0"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three rejected patches read. Future upward MACD recovery possibility falsely treated as current upward momentum. d1/d7 genuinely omit selected MA/price opposition; d30 review still discusses upward rather than opposing downward scenario. Recent30days also mislabels the 28calendar-day observed window."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "e42011e43e40dc2a6e27def89d507d79caa84a8cc21cf93cb9b1aaceca26e225"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted, all positive; zero-return target did not recur. Large-change avoidance is vague justification for a positive half-scale return, not calibrated magnitude evidence."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "8172df581f12d4cb72c69fe08f71cfb156783fff125e89766c880633bb4cec28"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted. Downward MACD priority, positive business conditions and upward counter consistent. Conditional consensus beat remains hypothetical without observed consensus comparison."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "c701998446840c6281c6263ea59b0308baf38389706ec7eca44ec0f2da8b220c"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three automatically accepted but volatility-to-downward-direction claims remain in rationale, priority and magnitude. Both v31/v32 miss these paraphrases; accepted status is not semantic validity."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+        "sha256": "a6dd37b510fc185d39f153bfa63b60f7a11eb0806197f179e7fa11f5c2db6929"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted. Downward MACD/MA claims and upward invalidation conditions consistent. Code removes volatility and opposition explanation defects."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "96516fe0d34024b7885ef523f79a2b89caf6113155138dd33c98f56878fe5151"
+      },
+      "horizons_read": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "reviewed_final_or_rejected_patch": true,
+      "ai_assessment": "Three accepted. Downward MACD selected over positive earnings; neutral RSI does not justify direction. Code opposition review discloses intervention."
+    }
+  ],
+  "ai_read_periods": 27,
+  "human_reviews": 0,
+  "semantic_completion": false,
+  "new_evaluation_api_calls": 0,
+  "method": "Assistant explicitly read all accepted/rejected prose and role reasons using read_attribution_review.py and source correction audit. This is AI review, not human certification."
+}

@@ -1,0 +1,64 @@
+{
+  "latest_policy": "evidence_roles_v13",
+  "actual_model_policies": [
+    "evidence_roles_v11",
+    "evidence_roles_v12"
+  ],
+  "latest_policy_live_run": false,
+  "tests": {
+    "unique_selected_tests": 102,
+    "passed": true,
+    "log": {
+      "path": "tmp/reference_role_tests_20261020_v4.txt",
+      "sha256": "7bb03690ce5a692225d08dc93d46a09ba9abbf6812c93565c1c0f281dbf9fd36"
+    }
+  },
+  "mock_runs": [
+    {
+      "path": "benchmarks/runs/reference_role_smoke_mock_20261020_v1",
+      "workflows": 9,
+      "valid_periods": 27,
+      "actual_api_calls": 0,
+      "actual_cost_usd": "0"
+    },
+    {
+      "path": "benchmarks/runs/reference_role_smoke_mock_20261020_v2",
+      "workflows": 9,
+      "valid_periods": 27,
+      "actual_api_calls": 0,
+      "actual_cost_usd": "0"
+    }
+  ],
+  "actual_runs": [
+    {
+      "path": "benchmarks/runs/reference_role_smoke_live_20261020_v1/summary.json",
+      "sha256": "722ae84e5615215818ac54805a7a2492506ff16ca86d16b4c4c396c6b885736e"
+    },
+    {
+      "path": "benchmarks/runs/reference_role_smoke_live_20261020_v2/summary.json",
+      "sha256": "bc19b20ae8e7d130be5af28d4585e2e1269ef1603bd3cf0fe968d389b66585ed"
+    }
+  ],
+  "live_audit": {
+    "path": "docs/results/reference_role_smoke_20261020_v2.json",
+    "sha256": "45731672122b284d14f686997cf85d820648313bfa4661e610a8cdfb3a54c415"
+  },
+  "local_revalidation": {
+    "path": "benchmarks/runs/reference_role_local_20261020_v3/summary.json",
+    "sha256": "377fbc3923641c246db74503accb2ea2fed15c7b0a2034abd730ec1c46d019a2"
+  },
+  "preserved_valid_number_and_reference_checks": 25,
+  "prior_valid_predictions_unchanged": 21,
+  "calls_this_task": 79,
+  "known_cost_this_task_usd": "2.3757300",
+  "calls_today": 764,
+  "known_cost_today_usd": "21.7675175",
+  "latest_accounted_usd": "57.81393773",
+  "unknown_cost_requests": 0,
+  "retries": 0,
+  "reused_api_responses_in_live_runs": 0,
+  "human_reviews": 0,
+  "old_source_snapshots_verified": true,
+  "full40_rerun_after_fixes": false,
+  "calibration_fit_after_fixes": false
+}

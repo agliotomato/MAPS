@@ -12,7 +12,9 @@ Timing Readiness(0-100)를 산출합니다.
     result = agent.run(collect_data=True)
 """
 
-from datetime import datetime
+import retrieval_time as rt
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from io import StringIO
 import time
@@ -40,7 +42,7 @@ LLM_JSON_FILE = OUT_DIR / "market_agent_llm_report.json"
 INTEGRATION_PAYLOAD_FILE = OUT_DIR / "market_agent_integration_payload.json"
 
 START_DATE = "2020-01-01"
-END_DATE = datetime.today().strftime("%Y-%m-%d")
+END_DATE = (datetime.now(ZoneInfo("Asia/Seoul")) - timedelta(days=1)).strftime("%Y-%m-%d")
 
 KR_STOCKS = {
     "005930": "Samsung Electronics",
@@ -286,6 +288,8 @@ class MarketDataCollector:
                         break
 
                 if target is None or target.empty:
+                    if page == 1:
+                        break
                     continue
 
                 target["Date"] = pd.to_datetime(target[date_col], errors="coerce")
@@ -324,16 +328,47 @@ class MarketDataCollector:
                     frames.append(page_df[columns])
             except Exception as e:
                 print(f"[WARN] Naver flow page failed: {ticker}, page={page}, error={e}")
+                if page == 1:
+                    break
             time.sleep(0.15)
 
         if not frames:
-            return pd.DataFrame(columns=columns)
+            return self.fetch_naver_mobile_flow(ticker, asset_name)
         result = pd.concat(frames, ignore_index=True)
         result = result.dropna(subset=["Date", "NetBuyVolume"])
         result = result.drop_duplicates(subset=["Date", "AssetCode", "InvestorType"])
         result = result.sort_values(["Date", "AssetCode", "InvestorType"]).reset_index(drop=True)
         print(f"[OK] Naver flow: {ticker}, rows={len(result)}")
         return result
+
+    def fetch_naver_mobile_flow(self, ticker, asset_name):
+        """Public Naver daily observations; limited history is not a 20-day window."""
+        columns = ["Date", "AssetCode", "AssetName", "Market", "Source", "InvestorType", "NetBuyVolume"]
+        try:
+            response = requests.get(f"https://m.stock.naver.com/api/stock/{ticker}/trend",
+                headers={"User-Agent": "Mozilla/5.0"}, timeout=15)
+            response.raise_for_status()
+            data = response.json()
+            if not isinstance(data, list):
+                raise ValueError("Unexpected trend response")
+            ensure_output_dir()
+            (OUT_DIR / f"naver_trend_{ticker}.json").write_text(
+                json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+            rows = []
+            for item in data:
+                day = pd.to_datetime(item.get("bizdate"), format="%Y%m%d", errors="coerce")
+                if str(item.get("itemCode")) != ticker or pd.isna(day) or not (
+                        pd.Timestamp(self.start_date) <= day <= pd.Timestamp(self.end_date)):
+                    continue
+                for field, investor in [("foreignerPureBuyQuant", "Foreign"), ("organPureBuyQuant", "Institution")]:
+                    value = clean_number(item.get(field))
+                    if pd.notna(value):
+                        rows.append([day, ticker, asset_name, "KR_STOCK", "NaverFinanceMobile", investor, value])
+            print(f"[OK] Naver mobile flow: {ticker}, rows={len(rows)} (available history only)")
+            return pd.DataFrame(rows, columns=columns)
+        except Exception as exc:
+            print(f"[WARN] Naver mobile flow failed: {ticker}, {type(exc).__name__}")
+            return pd.DataFrame(columns=columns)
 
     def fetch_naver_flows(self, max_pages=250):
         frames = []
@@ -352,25 +387,45 @@ class MarketDataCollector:
         ensure_output_dir()
         print("[START] Data collection")
 
+        cached_price = pd.read_csv(PRICE_FILE, dtype={"AssetCode": str}) if PRICE_FILE.exists() else pd.DataFrame()
+        cached_flow = pd.read_csv(FLOW_FILE, dtype={"AssetCode": str}) if FLOW_FILE.exists() else pd.DataFrame()
+        # Refresh an overlapping interval, keeping historical rows and unavailable assets.
+        requested = set(self.kr_stocks) | set(self.kr_indexes) | set(self.global_assets)
+        original_start = self.start_date
+        if not cached_price.empty and requested <= set(cached_price["AssetCode"]):
+            latest = pd.to_datetime(cached_price["Date"]).groupby(cached_price["AssetCode"]).max()
+            self.start_date = max(pd.Timestamp(self.start_date), latest.loc[list(requested)].min() - pd.Timedelta(days=35)).strftime("%Y-%m-%d")
+
         kr_stock = self.fetch_fdr_kr_stock_prices()
         kr_index = self.fetch_fdr_kr_index_prices()
         global_p = self.fetch_yfinance_global_prices()
         flow_df = self.fetch_naver_flows(max_pages=max_pages)
+        self.start_date = original_start
 
         price_frames = [df for df in [kr_stock, kr_index, global_p] if df is not None and not df.empty]
+        if not cached_price.empty:
+            price_frames.insert(0, cached_price)
         price_df = pd.concat(price_frames, ignore_index=True) if price_frames else pd.DataFrame()
+        if not cached_flow.empty:
+            flow_df = pd.concat([cached_flow, flow_df], ignore_index=True)
 
         if not price_df.empty:
             price_df["Date"] = pd.to_datetime(price_df["Date"], errors="coerce")
-            price_df = price_df.dropna(subset=["Date"]).sort_values(["Date", "AssetCode"]).drop_duplicates().reset_index(drop=True)
+            price_df = price_df.dropna(subset=["Date", "Close"])
+            price_df = price_df[(price_df["Date"] <= pd.Timestamp(self.end_date)) & (price_df["Close"] > 0)]
+            price_df = price_df.drop_duplicates(["Date", "AssetCode"], keep="last").sort_values(["Date", "AssetCode"]).reset_index(drop=True)
 
         if not flow_df.empty:
             flow_df["Date"] = pd.to_datetime(flow_df["Date"], errors="coerce")
-            flow_df = flow_df.dropna(subset=["Date"]).sort_values(["Date", "AssetCode", "InvestorType"]).drop_duplicates().reset_index(drop=True)
+            flow_df = flow_df.dropna(subset=["Date", "NetBuyVolume"])
+            flow_df = flow_df[flow_df["Date"] <= pd.Timestamp(self.end_date)]
+            flow_df = flow_df.drop_duplicates(["Date", "AssetCode", "InvestorType"], keep="last").sort_values(["Date", "AssetCode", "InvestorType"]).reset_index(drop=True)
 
         ensure_output_dir()
-        price_df.to_csv(PRICE_FILE, index=False, encoding="utf-8-sig")
-        flow_df.to_csv(FLOW_FILE, index=False, encoding="utf-8-sig")
+        if not price_df.empty:
+            price_df.to_csv(PRICE_FILE, index=False, encoding="utf-8-sig")
+        if not flow_df.empty:
+            flow_df.to_csv(FLOW_FILE, index=False, encoding="utf-8-sig")
         print(f"[DONE] Data collection  price={price_df.shape}  flow={flow_df.shape}")
         return price_df, flow_df
 
@@ -386,7 +441,7 @@ class MarketFeatureBuilder:
         for n in [1, 5, 20, 60, 120, 240]:
             group[f"Return_{n}D"] = close.pct_change(n)
 
-        for w in [30, 60, 120]:
+        for w in [20, 30, 60, 120]:
             group[f"MA{w}"] = close.rolling(w).mean()
 
         group["MA30_Above_MA60"] = (group["MA30"] > group["MA60"]).astype(int)
@@ -466,6 +521,17 @@ class MarketFeatureBuilder:
         flow_df["Date"] = pd.to_datetime(flow_df["Date"], errors="coerce")
         price_df = price_df.dropna(subset=["Date"]).sort_values(["AssetCode", "Date"]).reset_index(drop=True)
         flow_df = flow_df.dropna(subset=["Date"]).sort_values(["AssetCode", "InvestorType", "Date"]).reset_index(drop=True)
+        from retrieval_time import cutoff, KST, record, digest
+        if cutoff() is not None:
+            end = cutoff().astimezone(KST).date().isoformat()
+            before = (len(price_df), len(flow_df))
+            price_df = price_df[price_df['Date'].dt.strftime('%Y-%m-%d') < end].copy()
+            flow_df = flow_df[flow_df['Date'].dt.strftime('%Y-%m-%d') < end].copy()
+            record('market.pre_feature_input', price_rows=len(price_df), flow_rows=len(flow_df),
+                excluded_price_rows=before[0]-len(price_df), excluded_flow_rows=before[1]-len(flow_df),
+                latest_price_date=price_df['Date'].max().isoformat() if len(price_df) else None,
+                price_sha256=digest(price_df.to_json(orient='records',date_format='iso')),
+                flow_sha256=digest(flow_df.to_json(orient='records',date_format='iso')))
 
         if price_df.empty:
             raise ValueError("price_df is empty")
@@ -486,7 +552,11 @@ class MarketFeatureBuilder:
             flow_wide.columns.name = None
             for c in ["Foreign", "Institution"]:
                 if c not in flow_wide.columns:
-                    flow_wide[c] = 0.0
+                    flow_wide[c] = np.nan
+            # Missing trading-day flows must break the rolling window, not bridge
+            # July cache rows into an October "20-day" statistic.
+            flow_wide = price_df[["Date", "AssetCode"]].drop_duplicates().merge(
+                flow_wide, on=["Date", "AssetCode"], how="left")
             flow_wide = flow_wide.sort_values(["AssetCode", "Date"]).reset_index(drop=True)
             flow_asset_codes = flow_wide[["AssetCode"]].copy()
             flow_feat = flow_wide.groupby("AssetCode", group_keys=False).apply(self.add_flow_features).reset_index(drop=True)
@@ -508,7 +578,8 @@ class MarketFeatureBuilder:
         feature_df = feature_df.sort_values(["Date", "AssetCode"]).reset_index(drop=True)
 
         ensure_output_dir()
-        feature_df.to_csv(FEATURE_FILE, index=False, encoding="utf-8-sig")
+        if cutoff() is None:
+            feature_df.to_csv(FEATURE_FILE, index=False, encoding="utf-8-sig")
         print(f"[DONE] Feature building  shape={feature_df.shape}")
         return feature_df
 
@@ -587,7 +658,10 @@ class MarketReporter:
 
         if f20 is None and i20 is None and t20 is None:
             return {"view": "NotAvailable", "foreign_20d": None, "institution_20d": None, "total_flow_20d": None,
-                    "evidence": [], "risk_flags": [], "limitations": ["수급 데이터 없음"]}
+                    "evidence": [], "risk_flags": [], "limitations": [
+                        "최근 수급 관측은 있으나 연속 20개 가격 관측일의 수급이 부족합니다."
+                        if safe_value(row, "Foreign") is not None or safe_value(row, "Institution") is not None
+                        else "수급 데이터 없음"]}
 
         if f20 is not None:
             evidence.append(f"외국인 20일 순매수 {fmt_num(f20)}주 {'양수' if f20 > 0 else '음수'}")
@@ -785,7 +859,7 @@ class MarketReporter:
             "data_sources": [
                 {"kind": "price", "provider": safe_value(row, "Source"), "as_of_date": as_of_date},
                 {"kind": "flow", "provider": safe_value(row, "FlowSource"),
-                 "as_of_date": as_of_date if flow["view"] != "NotAvailable" else None},
+                 "as_of_date": as_of_date if safe_value(row, "Foreign") is not None or safe_value(row, "Institution") is not None else None},
             ],
             "target": {"asset_code": row["AssetCode"], "asset_name": row["AssetName"], "market": row["Market"]},
             "stance": stance, "confidence": conf, "decision_basis": basis,
@@ -817,9 +891,10 @@ class MarketReporter:
             "n_assets": len(reports), "reports": reports,
         }
         ensure_output_dir()
-        with open(REPORT_JSON_FILE, "w", encoding="utf-8") as f:
-            json.dump(output, f, ensure_ascii=False, indent=2)
-        table_df.to_csv(REPORT_TABLE_FILE, index=False, encoding="utf-8-sig")
+        if rt.cutoff() is None:
+            with open(REPORT_JSON_FILE, "w", encoding="utf-8") as f:
+                json.dump(output, f, ensure_ascii=False, indent=2)
+            table_df.to_csv(REPORT_TABLE_FILE, index=False, encoding="utf-8-sig")
         print(f"[DONE] Rule-based reporting  assets={len(reports)}")
         return output, table_df
 
@@ -900,13 +975,27 @@ class MarketAgent:
             llm_report = self.gpt_interpreter.generate_llm_report(report_json)
         return {"json": report_json, "table": table_df, "llm_report": llm_report}
 
-    def run(self, max_pages=250, collect_data=True):
+    @rt.tool
+    def run(self, max_pages=250, collect_data=True, as_of: str = ""):
         ensure_output_dir()
+        from price_reference import active,history
+        reference=active()
+        if collect_data and rt.cutoff() is not None:
+            raise ValueError('Historical analysis cannot refresh live market data')
         if collect_data:
             price_df, flow_df = self.collect(max_pages=max_pages)
         else:
-            price_df = pd.read_csv(PRICE_FILE, dtype={"AssetCode": str})
+            if reference is not None:
+                price_df=pd.DataFrame(history())
+                for column in ('Open','High','Low','Close','Volume','Value'):
+                    if column in price_df:price_df[column]=pd.to_numeric(price_df[column],errors='raise')
+            else:
+                price_df = pd.read_csv(PRICE_FILE, dtype={"AssetCode": str})
             flow_df = pd.read_csv(FLOW_FILE, dtype={"AssetCode": str})
+        if rt.cutoff() is not None:
+            end = rt.cutoff().astimezone(rt.KST).date().isoformat()
+            price_df = price_df[pd.to_datetime(price_df['Date'],errors='coerce').dt.strftime('%Y-%m-%d') < end].copy()
+            flow_df = flow_df[pd.to_datetime(flow_df['Date'],errors='coerce').dt.strftime('%Y-%m-%d') < end].copy()
         feature_df = self.build_features(price_df=price_df, flow_df=flow_df)
         report = self.generate_report(feature_df=feature_df)
         return {"price_df": price_df, "flow_df": flow_df, "feature_df": feature_df, "report": report}

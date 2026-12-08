@@ -16,13 +16,14 @@ import sys
 import time
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / 'semiconductor_agent_design'))
 from app.forecast.price_forecast import _compute_price_features, forecast_from_inputs, select_price_history
 from role_prompts import BOUNDARY
+from evidence_time import publication_bounds, publication_before_cutoff
 
 def canonical(value):
     return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
@@ -36,14 +37,17 @@ from independent_reasoning import (Analysis, ROLES, analyst_prompt, company_attr
                                    counter_condition_issues, COUNTER_CONDITION_RULES, price_threshold_issues, PRICE_THRESHOLD_RULES,
                                    economy_support_issues, price_only_forecast_issues, MARKET_FORWARD_RULES)
 from financial_claims import financial_facts, FINANCIAL_SCOPE_RULES
+from benchmarks import arima
 
-PROTOCOL = ROOT / 'benchmarks/contribution_protocol_v1.json'
-HORIZONS = (7, 14, 30)
+PROTOCOL = ROOT / 'benchmarks/contribution_protocol_v2.json'
+HORIZONS = (1, 7, 30)
+FINAL_POLICY = 'maps_final_response_v1'
 KST = timezone(timedelta(hours=9))
 SOURCE_FIELDS = {'id', 'role', 'kind', 'origin', 'parents', 'payload', 'available_at',
                  'precision', 'source_ref', 'version_ref', 'availability_basis'}
+TIME_FIELDS = {'publication_timezone', 'available_until'}
 KINDS = {'news', 'disclosure', 'economy', 'technology', 'price', 'derived', 'event_outcome', 'engine_signal'}
-FINAL_RULES = (BOUNDARY + '제공 기준일의 직전 종가 대비 7·14·30달력일 후 방향을 판단한다. '
+FINAL_RULES = (BOUNDARY + '제공 기준일의 직전 종가 대비 1·7·30달력일 후 방향을 판단한다. '
     '목표일이 휴장일이면 이후 첫 거래일 종가다. UP은 상승, NON_UP은 비상승, ABSTAIN은 판단 유보다. '
     'observation에는 확인된 관측과 ID, hypothesis에는 조건부 전망, counter_condition에는 반대 조건, '
     'limitations에는 실제 확인하지 못한 항목을 구체적인 문장으로 쓴다. null, /, 없음은 금지한다. '
@@ -90,9 +94,9 @@ def validate_packet(packet, *, development=False):
     sources = packet['evidence']
     if not isinstance(sources, list) or not sources:
         raise ValueError('Missing evidence')
-    by_id, availability = {}, {}
+    by_id, availability, starts = {}, {}, {}
     for s in sources:
-        if (set(s) != SOURCE_FIELDS or not isinstance(s['id'], str) or not s['id']
+        if (set(s) not in (SOURCE_FIELDS, SOURCE_FIELDS | TIME_FIELDS) or not isinstance(s['id'], str) or not s['id']
                 or s['id'] in by_id or s['role'] not in ROLES or s['kind'] not in KINDS):
             raise ValueError('Invalid/duplicate source')
         if any(not isinstance(s[k], str) or not s[k].strip()
@@ -105,24 +109,40 @@ def validate_packet(packet, *, development=False):
         if s['kind'] in ('derived', 'engine_signal', 'event_outcome') and not s['parents']:
             raise ValueError('Derived evidence needs complete parent lineage')
         unknown_price_time = reconstruction and s['kind'] == 'price' and s['available_at'] is None and s['precision'] == 'unknown'
-        available = None if unknown_price_time else timestamp(s['available_at'])
+        extended = TIME_FIELDS <= set(s)
         if unknown_price_time:
-            pass  # Preserve unknown receipt time; never infer it from the trade date.
-        elif s['precision'] == 'date':
-            # A date denotes an uncertain time within that LOCAL day, not its start.
-            if available.time().isoformat() != '00:00:00':
-                raise ValueError('Date precision must record local midnight and timezone')
-            available += timedelta(days=1)
-        elif s['precision'] != 'timestamp':
-            raise ValueError('Unknown publication precision')
-        if available is not None and available >= cutoff:
-            raise ValueError('Evidence is not strictly available before cutoff')
+            if extended:
+                raise ValueError('Unknown price time cannot carry a publication interval')
+            start = end = None  # Never infer receipt time from the trade date.
+        else:
+            if (s['precision'] not in ('date', 'minute', 'timestamp')
+                    or (s['precision'] == 'minute' and not extended)):
+                raise ValueError('Unknown publication precision or missing interval metadata')
+            if extended and (not isinstance(s['publication_timezone'], str) or not s['publication_timezone']):
+                raise ValueError('Explicit IANA publication timezone required')
+            timestamp(s['available_at'])  # Packet starts are offset timestamps, even for dates.
+            start, end = publication_bounds(s['available_at'], s['precision'], s.get('publication_timezone'))
+            if extended:
+                if end is None:
+                    if s['available_until'] is not None:
+                        raise ValueError('Exact timestamp must not carry an interval end')
+                else:
+                    actual_end, _ = publication_bounds(s['available_until'], 'timestamp', s['publication_timezone'])
+                    if actual_end.astimezone(timezone.utc) != end.astimezone(timezone.utc):
+                        raise ValueError('Publication interval end differs from precision/timezone')
+            if not publication_before_cutoff(start, end, cutoff):
+                raise ValueError('Evidence is not strictly available before cutoff')
+            start = start.astimezone(timezone.utc)
+            end = end.astimezone(timezone.utc) if end else None
         if s['kind'] == 'event_outcome':
             for key in ('window_end_available_at', 'computed_at'):
-                if timestamp(s['payload'][key]) >= cutoff or timestamp(s['payload'][key]) > available:
+                if timestamp(s['payload'][key]) >= cutoff or timestamp(s['payload'][key]) > start:
                     raise ValueError('Outcome window/computation crosses cutoff')
+            if timestamp(s['payload']['window_end_available_at']) > timestamp(s['payload']['computed_at']):
+                raise ValueError('Outcome computation predates its window')
         by_id[s['id']] = s
-        availability[s['id']] = available
+        starts[s['id']] = start
+        availability[s['id']] = end if end is not None else start
     done, visiting = set(), set()
 
     def visit(source_id):
@@ -134,8 +154,11 @@ def validate_packet(packet, *, development=False):
         for parent in by_id[source_id]['parents']:
             if parent not in by_id:
                 raise ValueError('Missing parent')
-            if availability[parent] is None or availability[source_id] is None or availability[parent] > availability[source_id]:
+            if availability[parent] is None or starts[source_id] is None or availability[parent] > starts[source_id]:
                 raise ValueError('Derived source predates its parent')
+            child = by_id[source_id]
+            if child['kind'] == 'event_outcome' and availability[parent] > timestamp(child['payload']['computed_at']):
+                raise ValueError('Outcome computation predates its parent')
             visit(parent)
         visiting.remove(source_id)
         done.add(source_id)
@@ -230,12 +253,12 @@ def model_packet(packet, role=None):
             'history to max(90, h*4) calendar days before as_of, extending to the latest 61 eligible prior '
             'observations when needed and available. Fewer observations stay missing, never filled. '
             'price_windows describes the full delivered rows; 60 observed intervals can span more calendar days. '
-            'Horizon keys 7/14/30 are future calendar days.')
+            'Horizon keys 1/7/30 are future calendar days.')
     return value
 
 
 class FinalRow(BaseModel):
-    model_config = ConfigDict(extra='forbid')
+    model_config = ConfigDict(extra='forbid', strict=True)
     direction: Literal['UP', 'NON_UP', 'ABSTAIN']
     source_ids: list[str]
     selected_hypotheses: list[str]
@@ -247,7 +270,7 @@ class FinalRow(BaseModel):
 
 class FinalReport(BaseModel):
     model_config = ConfigDict(extra='forbid')
-    predictions: dict[Literal['7', '14', '30'], FinalRow]
+    predictions: dict[Literal['1', '7', '30'], FinalRow]
 
     @classmethod
     def model_json_schema(cls, **kwargs):
@@ -259,7 +282,7 @@ class FinalReport(BaseModel):
 
 
 def validate_analysis(raw, source_ids):
-    value = Analysis.model_validate_json(raw).model_dump()
+    value = Analysis.model_validate(decode_json(raw), strict=True).model_dump()
     for row in value.values():
         ids = ([row['primary_evidence_id']] if row['primary_evidence_id'] else []) + row['supporting_evidence_ids']
         if not set(ids) <= source_ids or any(not row[k].strip() for k in ('mechanism', 'counter_condition', 'missing')):
@@ -270,26 +293,57 @@ def validate_analysis(raw, source_ids):
 
 
 def validate_final(raw, source_ids, notes):
-    report = FinalReport.model_validate_json(raw).model_dump()
+    report = FinalReport.model_validate(decode_final(raw), strict=True).model_dump()
     if set(report['predictions']) != {str(h) for h in HORIZONS}:
         raise ValueError('Missing horizon')
-    candidates = {f"{n['role']}:{h}": row for n in notes for h, row in n['analysis'].items()}
     for horizon, row in report['predictions'].items():
-        ids, selected = row['source_ids'], row['selected_hypotheses']
-        if (len(set(ids)) != len(ids) or not set(ids) <= source_ids
-                or len(set(selected)) != len(selected)
-                or any(not row[k].strip() for k in ('observation', 'hypothesis', 'counter_condition', 'limitations'))
-                or (row['direction'] != 'ABSTAIN' and not ids)):
-            raise ValueError('Invalid final evidence/text')
-        for key in selected:
-            note = candidates.get(key)
-            if (note is None or not key.endswith(f':d{horizon}') or not note['primary_evidence_id']
-                    or note['primary_evidence_id'] not in ids):
-                raise ValueError('Unbound selected hypothesis')
-            direction = {'Bullish': 'UP', 'Neutral': 'NON_UP', 'Bearish': 'NON_UP'}.get(note['direction'])
-            if direction != row['direction']:
-                raise ValueError('Selected hypothesis direction differs from final')
+        validate_final_row(horizon, row, source_ids, notes)
     return report
+
+
+def decode_json(raw):
+    """No JSON repair, duplicate-key overwrite or nonfinite constants."""
+    def unique(pairs):
+        value = {}
+        for key, item in pairs:
+            if key in value:
+                raise ValueError('Duplicate JSON key: ' + key)
+            value[key] = item
+        return value
+
+    def reject_constant(value):
+        raise ValueError('Nonfinite JSON constant: ' + value)
+
+    if not isinstance(raw, str):
+        raise ValueError('Expected JSON text')
+    return json.loads(raw, object_pairs_hook=unique, parse_constant=reject_constant)
+
+
+def decode_final(raw):
+    report = decode_json(raw)
+    if (not isinstance(report, dict) or set(report) != {'predictions'}
+            or not isinstance(report['predictions'], dict)
+            or not set(report['predictions']) <= {str(h) for h in HORIZONS}):
+        raise ValueError('Expected only predictions with 1/7/30 horizon keys')
+    return report
+
+
+def validate_final_row(horizon, row, source_ids, notes):
+    candidates = {f"{n['role']}:{h}": row for n in notes for h, row in n['analysis'].items()}
+    ids, selected = row['source_ids'], row['selected_hypotheses']
+    if (len(set(ids)) != len(ids) or not set(ids) <= source_ids
+            or len(set(selected)) != len(selected)
+            or any(limitation_issues(row[k]) for k in ('observation', 'hypothesis', 'counter_condition', 'limitations'))
+            or (row['direction'] != 'ABSTAIN' and not ids)):
+        raise ValueError('Invalid final evidence/text')
+    for key in selected:
+        note = candidates.get(key)
+        if (note is None or not key.endswith(f':d{horizon}') or not note['primary_evidence_id']
+                or note['primary_evidence_id'] not in ids):
+            raise ValueError('Unbound selected hypothesis')
+        direction = {'Bullish': 'UP', 'Neutral': 'NON_UP', 'Bearish': 'NON_UP'}.get(note['direction'])
+        if direction != row['direction']:
+            raise ValueError('Selected hypothesis direction differs from final')
 
 
 def final_schema(source_ids, notes, excluded=()):
@@ -382,31 +436,74 @@ def bind_final(raw, source_ids, notes, packet=None):
     Raw provider bytes remain in raw_final. This resolves redundant references;
     it does not verify the hypothesis's facts, target relevance or reasoning.
     """
-    value = FinalReport.model_validate_json(raw).model_dump()
+    outcome = normalize_final(raw, source_ids, notes, packet)
+    if outcome['final_validation']['failed_horizons']:
+        raise ValueError('; '.join(issue for issues in outcome['final_validation']['errors'].values() for issue in issues))
+    return outcome['final'], outcome['binding_adjustments']
+
+
+def bind_final_row(horizon, row, source_ids, notes):
+    """Only deduplicate citations and add primary IDs explicitly selected by the model."""
     candidates = {f"{n['role']}:{h}":row for n in notes for h,row in n['analysis'].items()}
-    adjustments = []
-    for horizon, row in value['predictions'].items():
-        before = dict(source_ids=list(row['source_ids']), selected_hypotheses=list(row['selected_hypotheses']))
-        row['source_ids'] = list(dict.fromkeys(row['source_ids']))
-        row['selected_hypotheses'] = list(dict.fromkeys(row['selected_hypotheses']))
-        for key in row['selected_hypotheses']:
-            note = candidates.get(key)
-            direction = None if note is None else {'Bullish':'UP','Neutral':'NON_UP','Bearish':'NON_UP'}.get(note['direction'])
-            if (note is None or not key.endswith(f':d{horizon}') or direction != row['direction']
-                    or note['primary_evidence_id'] not in source_ids):
-                raise ValueError('Cannot bind unknown, wrong-horizon or contradictory hypothesis')
-            if note['primary_evidence_id'] not in row['source_ids']:
-                row['source_ids'].append(note['primary_evidence_id'])
-        after = dict(source_ids=row['source_ids'], selected_hypotheses=row['selected_hypotheses'])
-        if before != after:
-            adjustments.append(dict(horizon=horizon, before=before, after=after))
-    report = validate_final(canonical(value), source_ids, notes)
-    if packet is not None:
-        checks = final_attribution_checks(report, packet, notes)
-        issues = [f'{h}:{issue}' for h, check in checks.items() for issue in check['issues']]
-        if issues:
-            raise ValueError('company_attribution: ' + ', '.join(issues))
-    return report, adjustments
+    before = dict(source_ids=list(row['source_ids']), selected_hypotheses=list(row['selected_hypotheses']))
+    row['source_ids'] = list(dict.fromkeys(row['source_ids']))
+    row['selected_hypotheses'] = list(dict.fromkeys(row['selected_hypotheses']))
+    for key in row['selected_hypotheses']:
+        note = candidates.get(key)
+        direction = None if note is None else {'Bullish':'UP','Neutral':'NON_UP','Bearish':'NON_UP'}.get(note['direction'])
+        if (note is None or not key.endswith(f':d{horizon}') or direction != row['direction']
+                or note['primary_evidence_id'] not in source_ids):
+            raise ValueError('Cannot bind unknown, wrong-horizon or contradictory hypothesis')
+        if note['primary_evidence_id'] not in row['source_ids']:
+            row['source_ids'].append(note['primary_evidence_id'])
+    after = dict(source_ids=row['source_ids'], selected_hypotheses=row['selected_hypotheses'])
+    return [dict(horizon=horizon, before=before, after=after)] if before != after else []
+
+
+def final_validation(predictions, errors):
+    failed = [h for h, row in predictions.items() if row['reason'] not in ('valid', 'abstained')]
+    return dict(policy_version=FINAL_POLICY,
+                status='failed' if len(failed) == len(HORIZONS) else 'partial_failure' if failed else 'complete',
+                failed_horizons=failed, errors=errors)
+
+
+def normalize_final(raw, source_ids, notes, packet=None):
+    """Isolate row failures only after the entire final JSON envelope has been decoded."""
+    predictions, errors, accepted, checks, adjustments = {}, {}, {}, {}, []
+    try:
+        value = decode_final(raw)
+    except (ValueError, TypeError) as exc:
+        predictions = invalid('malformed_report')
+        errors = {str(h): [str(exc)[:2000]] for h in HORIZONS}
+    else:
+        for h in map(str, HORIZONS):
+            if h not in value['predictions']:
+                predictions[h] = dict(prediction='INVALID', reason='malformed_report')
+                errors[h] = ['Missing horizon']
+                continue
+            try:
+                row = FinalRow.model_validate(value['predictions'][h], strict=True).model_dump()
+            except ValidationError as exc:
+                predictions[h] = dict(prediction='INVALID', reason='malformed_report')
+                errors[h] = [f"{'.'.join(map(str, e['loc']))}:{e['type']}" for e in exc.errors()]
+                continue
+            try:
+                adjustments.extend(bind_final_row(h, row, source_ids, notes))
+                validate_final_row(h, row, source_ids, notes)
+                if packet is not None:
+                    checks[h] = final_attribution_checks({'predictions': {h: row}}, packet, notes)[h]
+                    if checks[h]['issues']:
+                        raise ValueError('company_attribution: ' + ', '.join(checks[h]['issues']))
+            except ValueError as exc:
+                predictions[h] = dict(prediction='INVALID', reason='validation_failed')
+                errors[h] = [str(exc)[:2000]]
+                continue
+            accepted[h] = row
+            predictions[h] = dict(prediction='INVALID' if row['direction'] == 'ABSTAIN' else row['direction'],
+                                  reason='abstained' if row['direction'] == 'ABSTAIN' else 'valid')
+    return dict(final={'predictions': accepted}, predictions=predictions,
+                final_validation=final_validation(predictions, errors),
+                final_attribution_checks=checks, binding_adjustments=adjustments)
 
 
 def invalid(reason):
@@ -416,45 +513,167 @@ def invalid(reason):
 def deterministic(packet, condition):
     predictions, forecasts = {}, {}
     for h in HORIZONS:
-        rows = history(packet, h)
-        expected = None
-        if condition == 'hold_price':
-            expected, direction = 0.0, 'NON_UP'
-        elif condition == 'always_up':
-            direction = 'UP'
-        elif condition == 'momentum_20':
-            if len(rows) < 21:
-                raise ValueError('Insufficient history for 20-session momentum')
-            direction = 'UP' if rows[-1]['close'] > rows[-21]['close'] else 'NON_UP'
-        else:
-            signals = {s['payload']['component']: s['payload']['values']
-                       for s in packet['evidence'] if s['kind'] == 'engine_signal'}
-            if condition == 'engine_price_only':
-                signals = dict(events={'event_bias': 0.0}, tech={'tech_bias': 0.0}, market={'macro_bias': 0.0})
-            if set(signals) != {'events', 'tech', 'market'}:
-                raise ValueError('Full engine requires frozen event/tech/macro inputs')
-            f = forecast_from_inputs(packet['company_code'], h, timestamp(packet['as_of']), rows,
-                                     signals['events'], signals['tech'], signals['market'])
-            if f is None:
-                raise ValueError('Insufficient engine history')
-            forecasts[str(h)] = asdict(f)
-            expected = f.expected_return
-            direction = 'UP' if expected > 0 else 'NON_UP'
-        predictions[str(h)] = dict(prediction=direction, reason='valid', expected_return=expected)
+        predictions[str(h)], forecast = deterministic_row(packet, condition, h)
+        if forecast is not None:
+            forecasts[str(h)] = forecast
     return predictions, forecasts
 
 
-def run_condition(packet, condition, generate, *, mock=False, development=False, final_token_limit=None):
+def deterministic_row(packet, condition, h):
+    rows = history(packet, h)
+    expected, forecast = None, None
+    if condition == 'hold_price':
+        expected, direction = 0.0, 'NON_UP'
+    elif condition == 'always_up':
+        direction = 'UP'
+    elif condition == 'momentum_20':
+        if len(rows) < 21:
+            raise ValueError('Insufficient history for 20-session momentum')
+        direction = 'UP' if rows[-1]['close'] > rows[-21]['close'] else 'NON_UP'
+    elif condition in ('engine_price_only', 'engine_full'):
+        signals = {s['payload']['component']: s['payload']['values']
+                   for s in packet['evidence'] if s['kind'] == 'engine_signal'}
+        if condition == 'engine_price_only':
+            signals = dict(events={'event_bias': 0.0}, tech={'tech_bias': 0.0}, market={'macro_bias': 0.0})
+        if set(signals) != {'events', 'tech', 'market'}:
+            raise ValueError('Full engine requires frozen event/tech/macro inputs')
+        f = forecast_from_inputs(packet['company_code'], h, timestamp(packet['as_of']), rows,
+                                 signals['events'], signals['tech'], signals['market'])
+        if f is None:
+            raise ValueError('Insufficient engine history')
+        forecast = asdict(f)
+        expected = f.expected_return
+        direction = 'UP' if expected > 0 else 'NON_UP'
+    else:
+        raise ValueError('Unsupported row baseline; ARIMA requires one shared fit and an explicit calendar')
+    return dict(prediction=direction, reason='valid', expected_return=expected), forecast
+
+
+def validate_deterministic_row(row, condition):
+    expected = row.get('expected_return')
+    if row.get('prediction') not in ('UP', 'NON_UP') or row.get('reason') != 'valid':
+        raise ValueError('Invalid computed direction')
+    if expected is None:
+        if condition not in ('always_up', 'momentum_20'):
+            raise ValueError('Missing numerical forecast')
+    elif not finite(expected) or row['prediction'] != ('UP' if expected > 0 else 'NON_UP'):
+        raise ValueError('Nonfinite or inconsistent numerical forecast')
+
+
+def domain_sources(packet):
+    """Map an already validated historical packet to the production receipt contract.
+
+    Legacy engine forecasts/derived outcomes are excluded from domain observations.
+    Source identities and availability records remain attached to every mapped item.
+    """
+    from evidence_contract import text_source
+    from independent_reasoning import PREFIXES
+    sources = []
+    excluded = []
+    for item in packet['evidence']:
+        if item['kind'] in ('engine_signal', 'derived', 'event_outcome'):
+            excluded.append(item['id'])
+            continue
+        payload = item['payload']
+        if item['kind'] == 'price':
+            body = canonical([dict(Date=r['trade_date'], Close=r['close'], Volume=r['volume'],
+                                   AssetCode=packet['company_code']) for r in payload['rows']])
+        else:
+            body = payload if isinstance(payload, str) else payload.get('text', canonical(payload))
+        sources.append(text_source(PREFIXES[item['role']] + item['id'], body,
+            kind='price' if item['kind'] == 'price' else 'document', metadata=dict(
+                published_at=item['available_at'], source_ref=item['source_ref'],
+                version_ref=item['version_ref'], original_id=item['id'],
+                availability_basis=item['availability_basis'], precision=item['precision'])))
+        if item['kind'] == 'price':
+            import pandas as pd
+            from market_agent.market_agent import MarketFeatureBuilder
+            from integration_tools import market_indicator_sources
+            sources[-1]['metadata']['citation_policy'] = 'observed_return_endpoints_v1'
+            features = MarketFeatureBuilder().add_price_features(pd.DataFrame(json.loads(body)))
+            sources.extend(market_indicator_sources(features, computation_scope='supplied historical price window only',
+                provenance=dict(parent_source_id=sources[-1]['id'], input_sha256=sha(payload),
+                    source_ref=item['source_ref'], version_ref=item['version_ref'],
+                    available_at=item['available_at'], availability_basis=item['availability_basis'],
+                    missing_inputs='Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows.')))
+    return sources, excluded
+
+
+async def run_domain_condition(packet, condition, generate, *, development=False, mock=False, generation=None,
+                               prior_records=None):
+    """New original-plan path; the frozen v2/ACL18 adapter below is preserved.
+
+    Uses the exact production prompts, field contract, compression and integrator.
+    A bounded generate transport must persist requests and enforce cost/retry limits.
+    This function does not release gold labels or certify historical input eligibility.
+    """
+    from domain_reasoning import run_pipeline, VERSION, FORECAST_POLICY
+    validate_packet(packet, development=development)
+    sources, excluded = domain_sources(packet)
+    task = f"{packet['company_code']} 기준일: {timestamp(packet['as_of']).astimezone(KST).date().isoformat()}, 1/7/30달력일"
+    settings = generation or json.loads(PROTOCOL.with_name('contribution_protocol_v3.json').read_text(encoding='utf-8'))['generation']
+    calls = []
+    analyses = []
+    async def ask(phase, system, payload, response_type):
+        request = dict(model=settings['model_snapshot'], temperature=settings['temperature'], seed=settings['seed'],
+            max_tokens=settings.get('final_token_limit' if phase.startswith('final') else 'initial_token_limit', 3000),
+            messages=[dict(role='system', content=system), dict(role='user', content=canonical(payload))],
+            response_format=dict(type='json_schema', json_schema=dict(name=phase, strict=True,
+                                schema=response_type.model_json_schema())))
+        call = dict(phase=phase, request=request, request_sha256=sha(request))
+        calls.append(call)
+        response = generate(deepcopy(request))
+        call['response'] = response
+        if (response.get('finish_reason') != 'stop' or response.get('refusal')
+                or not isinstance(response.get('content'), str)):
+            raise ValueError('Incomplete domain evaluation response')
+        value = decode_json(response['content'])
+        return value if phase.startswith('final') else response_type.model_validate(value).model_dump()
+    result = dict(contract_version=VERSION, case_id=packet['id'], condition=condition,
+                  original_input_sha256=sha(packet), effective_source_sha256=sha(sources),
+                  excluded_derived_ids=excluded, calls=calls, analyses=analyses, predictive_evaluation=False,
+                  execution='mock' if mock else 'injected_transport', historical_eligibility='not_certified')
+    try:
+        # Frozen evaluation plans must explicitly budget the optional extra call.
+        repair_attempts = settings.get('semantic_repair_attempts', 0)
+        if type(repair_attempts) is not int or repair_attempts not in (0, 1):
+            raise ValueError('Semantic explanation repair allows only zero or one attempt')
+        report = await run_pipeline(sources, task, ask, condition=condition, semantic_repair=repair_attempts == 1,
+                                    forecast_policy=settings.get('forecast_policy', FORECAST_POLICY),
+                                    prior_records=prior_records, emit=analyses.append)
+        predictions = {}
+        for h in HORIZONS:
+            row = getattr(report.forecasts, f'd{h}')
+            predictions[str(h)] = (dict(prediction='INVALID', reason='validation_failed') if row is None else
+                dict(prediction='INVALID' if row.direction == 'ABSTAIN' else row.direction,
+                     reason='abstained' if row.direction == 'ABSTAIN' else 'valid',
+                     expected_return_pct=row.expected_return_pct))
+        result.update(report=report.model_dump(), predictions=predictions,
+                      failure='ValidationError' if len(report.forecast_errors) == len(HORIZONS) else None,
+                      final_validation=final_validation(predictions, report.forecast_errors))
+        if report.forecast_errors:
+            result['failure_detail'] = canonical(report.forecast_errors)
+    except Exception as exc:
+        result.update(failure=type(exc).__name__, failure_detail=str(exc)[:1000], predictions=invalid('generation_or_validation_failed'))
+    return result
+
+
+def run_condition(packet, condition, generate, *, mock=False, development=False, final_token_limit=None, calendar=None):
     """generate(request) returns content, finish_reason and usage/cost receipts.
 
     The injected real transport must enforce its own HTTP call and monetary caps.
     No retry, retrieval, implicit resume or reuse is performed by this adapter.
     """
     validate_packet(packet, development=development)
-    protocol = json.loads(PROTOCOL.read_text(encoding='utf-8'))
+    protocol_bytes = PROTOCOL.read_bytes()
+    protocol = json.loads(protocol_bytes)
     if condition not in {c['id'] for c in protocol['conditions']}:
         raise ValueError('Unknown condition')
     settings = protocol['generation']
+    if protocol.get('final_response_policy', {}).get('version') != FINAL_POLICY:
+        raise ValueError('Unsupported final-response policy version')
+    if type(settings['retries']) is not int or settings['retries'] != 0:
+        raise ValueError('Frozen evaluation allows zero retries; change requires a new evaluation policy')
     if final_token_limit is not None and final_token_limit <= 0:
         raise ValueError('Positive final token cap required')
     started = time.perf_counter()
@@ -462,6 +681,9 @@ def run_condition(packet, condition, generate, *, mock=False, development=False,
     full = model_packet(effective)
     result = dict(case_id=packet['id'], condition=condition, original_input_sha256=sha(packet),
                   effective_input_sha256=sha(full), removed_source_ids=removed, analyses=[], calls=[],
+                  protocol_sha256=hashlib.sha256(protocol_bytes).hexdigest(),
+                  retry_policy=dict(max_retries=0, attempts_per_phase=1, selection='first_attempt_only',
+                                    transport_retries_verified=False),
                   raw_final=None, final=None, failure=None, predictions=invalid('not_run'))
 
     def ask(phase, system, payload, schema, tokens):
@@ -469,14 +691,18 @@ def run_condition(packet, condition, generate, *, mock=False, development=False,
             max_tokens=tokens, messages=[{'role': 'system', 'content': system},
                                          {'role': 'user', 'content': canonical(payload)}],
             response_format={'type': 'json_schema', 'json_schema': {'name': phase, 'strict': True, 'schema': schema}})
-        call = dict(phase=phase, request=request, request_sha256=sha(request), payload_sha256=sha(payload), state='started')
+        call = dict(phase=phase, attempt=1, request=request, request_sha256=sha(request), payload_sha256=sha(payload), state='started')
         result['calls'].append(call)
         start = time.perf_counter()
         try:
             response = generate(deepcopy(request))
             call['response'] = deepcopy(response)
-            if response.get('finish_reason') != 'stop' or not isinstance(response.get('content'), str):
-                raise ValueError('Incomplete response')
+            if phase == 'final' and isinstance(response, dict):
+                result['raw_final'] = response.get('content')
+            if (not isinstance(response, dict) or response.get('finish_reason') != 'stop'
+                    or response.get('refusal') or not isinstance(response.get('content'), str)
+                    or not response['content'].strip()):
+                raise ValueError('Incomplete, refused or malformed transport response')
             call['state'] = 'success'
             return response['content']
         except Exception as exc:
@@ -485,17 +711,58 @@ def run_condition(packet, condition, generate, *, mock=False, development=False,
         finally:
             call['elapsed_seconds'] = time.perf_counter() - start
 
+    failure_reason = 'generation_failed'
     try:
         if not condition.startswith(('single_', 'generic_', 'specialist_')):
-            result['predictions'], result['forecasts'] = deterministic(packet, condition)
+            if condition == 'arima':
+                result['arima_audit'] = {}
+                failure_reason = 'validation_failed'
+                context = arima.prepare(packet, calendar, protocol.get('arima_policy'), result['arima_audit'])
+                result['effective_input_sha256'] = result['arima_audit']['effective_input_sha256']
+                failure_reason = 'generation_failed'
+                fitted = arima.fit(context, result['arima_audit'])
+            result['predictions'], result['forecasts'], errors = {}, {}, {}
+            for h in map(str, HORIZONS):
+                try:
+                    if condition == 'arima':
+                        endpoint = arima.target(context, int(h))
+                        row, forecast = arima.forecast_row(fitted, endpoint)
+                    else:
+                        row, forecast = deterministic_row(packet, condition, int(h))
+                except Exception as exc:
+                    reason = 'validation_failed' if condition == 'arima' and isinstance(exc, ValueError) else 'generation_failed'
+                    result['predictions'][h] = dict(prediction='INVALID', reason=reason)
+                    errors[h] = [f'{type(exc).__name__}: {str(exc)[:2000]}']
+                    continue
+                try:
+                    validate_deterministic_row(row, condition)
+                except ValueError as exc:
+                    result['predictions'][h] = dict(prediction='INVALID', reason='validation_failed')
+                    errors[h] = [str(exc)]
+                    continue
+                result['predictions'][h] = row
+                if forecast is not None:
+                    result['forecasts'][h] = forecast
+            result['final_validation'] = final_validation(result['predictions'], errors)
         else:
             roles = [] if condition == 'single_llm' else [r for r in ROLES
                         if not (condition == 'specialist_without_news_role' and r == 'news')]
             for role in roles:
                 part = model_packet(effective, role)
+                failure_reason = 'generation_failed'
                 raw = ask('analysis_' + role, analyst_prompt('generic' if condition == 'generic_panel' else role),
                           part, Analysis.model_json_schema(), settings['initial_token_limit'])
-                analysis = validate_analysis(raw, {s['id'] for s in part['evidence']})
+                failure_reason = 'malformed_report'
+                try:
+                    # Decode/schema errors and source/semantic rejection have distinct final reasons.
+                    Analysis.model_validate(decode_json(raw), strict=True)
+                    failure_reason = 'validation_failed'
+                    analysis = validate_analysis(raw, {s['id'] for s in part['evidence']})
+                except (ValueError, TypeError) as exc:
+                    result['calls'][-1]['validation'] = dict(status='failed', reason=failure_reason,
+                                                            error_type=type(exc).__name__)
+                    raise
+                result['calls'][-1]['validation'] = dict(status='complete')
                 result['analyses'].append(dict(role=role, input_sha256=sha(part), analysis=analysis))
             result['analysis_attribution_checks'] = analysis_attribution_checks(effective, result['analyses'])
             excluded = {key: check['issues'] for key, check in result['analysis_attribution_checks'].items() if check['issues']}
@@ -504,44 +771,61 @@ def run_condition(packet, condition, generate, *, mock=False, development=False,
             payload = dict(packet=full, independent_analyses=result['analyses'], hypothesis_ids=candidates,
                            excluded_hypotheses=excluded)
             rules = FINAL_RULES + ' hypothesis_ids에 실재하는 기간별 ID만 채택하고 그 primary_evidence_id를 source_ids에도 넣는다. '
+            failure_reason = 'generation_failed'
             raw = ask('final', rules, payload, final_schema({s['id'] for s in full['evidence']}, result['analyses'], excluded), final_token_limit or settings['final_token_limit'])
-            result['raw_final'] = raw
-            draft, _ = bind_final(raw, {s['id'] for s in full['evidence']}, result['analyses'])
-            result['final_attribution_checks'] = final_attribution_checks(draft, effective, result['analyses'])
-            report, adjustments = bind_final(raw, {s['id'] for s in full['evidence']}, result['analyses'], effective)
-            result['binding_adjustments'] = adjustments
-            result['final'] = report
-            result['predictions'] = {h: dict(prediction='INVALID' if row['direction'] == 'ABSTAIN' else row['direction'],
-                reason='abstained' if row['direction'] == 'ABSTAIN' else 'valid') for h, row in report['predictions'].items()}
+            failure_reason = 'validation_failed'
+            result.update(normalize_final(raw, {s['id'] for s in full['evidence']}, result['analyses'], effective))
+            result['calls'][-1]['validation'] = deepcopy(result['final_validation'])
     except Exception as exc:
         result['failure'] = type(exc).__name__
         result['failure_detail'] = str(exc)[:2000]
-        result['predictions'] = invalid('generation_or_validation_failed')
+        result['predictions'] = invalid(failure_reason)
+        result['final_validation'] = final_validation(result['predictions'], {
+            str(h): [f'{type(exc).__name__}: {str(exc)[:2000]}'] for h in HORIZONS})
+    if result['final_validation']['status'] == 'failed' and result['failure'] is None:
+        result['failure'] = 'FinalValidationFailed'
+        result['failure_detail'] = canonical(result['final_validation']['errors'])[:2000]
     result['wall_seconds'] = time.perf_counter() - started
-    new_calls = [call for call in result['calls'] if not call.get('response', {}).get('reused')]
-    result['api_duration_sum_seconds'] = sum(call['elapsed_seconds'] for call in new_calls) if not mock else 0
+    response_of = lambda call: call['response'] if isinstance(call.get('response'), dict) else {}
+    def transport_of(call):
+        transport = response_of(call).get('transport', {})
+        return transport if isinstance(transport, dict) and transport.get('policy_version') == 'maps_request_runner_v1' else {}
+
+    blocked = [call for call in result['calls'] if transport_of(call).get('attempted') is False]
+    reused = [call for call in result['calls'] if response_of(call).get('reused')]
+    new_calls = [call for call in result['calls'] if call not in blocked and call not in reused]
+    live_calls = [call for call in new_calls if not mock and transport_of(call).get('mode') != 'mock_http']
+    simulated = [call for call in new_calls if transport_of(call).get('mode') == 'mock_http']
+    result['retry_policy']['transport_retries_verified'] = bool(new_calls) and all(
+        transport_of(call).get('retries_verified') is True
+        and transport_of(call).get('sdk_max_retries') == 0 and transport_of(call).get('http_retries') == 0
+        for call in result['calls'])
+    result['api_duration_sum_seconds'] = sum(call['elapsed_seconds'] for call in live_calls)
     result['callback_duration_sum_seconds'] = sum(c['elapsed_seconds'] for c in result['calls'])
-    receipts = [call.get('response', {}) for call in new_calls]
+    receipts = [response_of(call) for call in live_calls]
     result['accounting'] = dict(generator='mock' if mock else 'injected_transport',
-        callback_attempts=len(result['calls']), model_calls=0 if mock else len(new_calls), reused_calls=len(result['calls'])-len(new_calls),
-        usage_complete=all(r.get('usage') is not None for r in receipts) if not mock else False,
+        callback_attempts=len(result['calls']), model_calls=len(live_calls), reused_calls=len(reused),
+        blocked_requests=len(blocked), simulated_http_attempts=len(simulated),
+        usage_complete=all(r.get('usage') is not None and r.get('transport', {}).get('cost_status') != 'unknown_reserved'
+                           for r in receipts) if not mock else False,
         usage_receipts=[r.get('usage') for r in receipts],
         cost_usd=0 if mock or not receipts else (sum(r['cost_usd'] for r in receipts)
                   if all(r.get('cost_usd') is not None for r in receipts) else None),
-        unknown_usage_calls=0 if mock else sum(r.get('usage') is None for r in receipts))
+        unknown_usage_calls=0 if mock else sum(r.get('usage') is None or r.get('transport', {}).get('cost_status') == 'unknown_reserved'
+                                              for r in receipts))
     return result
 
 
-def run_comparison(packet, generate, *, mock=False, development=False, conditions=None):
+def run_comparison(packet, generate, *, mock=False, development=False, conditions=None, calendar=None):
     validate_packet(packet, development=development)
     protocol = json.loads(PROTOCOL.read_text(encoding='utf-8'))
     allowed = [c['id'] for c in protocol['conditions']]
-    order = list(conditions) if conditions is not None else allowed
+    order = list(conditions) if conditions is not None else protocol['diagnostic_condition_ids']
     if not order or len(set(order)) != len(order) or not set(order) <= set(allowed):
         raise ValueError('Invalid condition selection')
     random.Random(f"{protocol['generation']['seed']}:{packet['id']}").shuffle(order)
     start = time.perf_counter()
-    results = [run_condition(packet, name, generate, mock=mock, development=development) for name in order]
+    results = [run_condition(packet, name, generate, mock=mock, development=development, calendar=calendar) for name in order]
     by_id = {r['condition']: r for r in results}
     deltas = {}
     for pair in protocol['evaluation']['paired_deltas']:
@@ -579,20 +863,29 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--input', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--conditions', nargs='+', help='Explicit condition IDs; default is the legacy diagnostic suite')
+    parser.add_argument('--calendar', type=Path, help='Pre-cutoff maps_calendar_v1 JSON; required for arima')
     args = parser.parse_args()
     packet = json.loads(args.input.read_text(encoding='utf-8'))
+    calendar = json.loads(args.calendar.read_text(encoding='utf-8')) if args.calendar else None
     validate_packet(packet)
     args.output.mkdir(parents=True, exist_ok=False)
     (args.output / 'input.json').write_text(canonical(packet), encoding='utf-8')
-    result = run_comparison(packet, mock_generate, mock=True)
+    if calendar is not None:
+        (args.output / 'calendar.json').write_text(canonical(calendar), encoding='utf-8')
+    result = run_comparison(packet, mock_generate, mock=True, conditions=args.conditions, calendar=calendar)
+    # Ready for the standalone common scorer; no gold labels are read during prediction.
+    (args.output / 'predictions.json').write_text(json.dumps(result['results'], ensure_ascii=False, indent=2,
+                                                          allow_nan=False), encoding='utf-8')
     result['code_sha256'] = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in
-        [Path(__file__), ROOT/'independent_reasoning.py', ROOT/'role_prompts.py',
+        [Path(__file__), ROOT/'benchmarks/arima.py', ROOT/'independent_reasoning.py', ROOT/'role_prompts.py',
          ROOT/'semiconductor_agent_design/app/forecast/price_forecast.py']}
     (args.output / 'results.json').write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
     failures = sum(r['failure'] is not None for r in result['results'])
+    partial_failures = sum(r['final_validation']['status'] == 'partial_failure' for r in result['results'])
     print(canonical(dict(conditions=len(result['results']), mock_callbacks=sum(len(r['calls']) for r in result['results']),
-                         failures=failures, model_calls=0, cost_usd=0, predictive_evaluation=False)))
-    if failures:
+                         failures=failures, partial_failures=partial_failures, model_calls=0, cost_usd=0, predictive_evaluation=False)))
+    if failures or partial_failures:
         raise SystemExit(1)
 
 

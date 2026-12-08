@@ -1,0 +1,36 @@
+{
+  "policy": "evidence_roles_v19",
+  "scope": "Two fixed-code, fresh same-three-case A/B/C diagnostics after offline replay; no full40 trigger",
+  "repetitions": 2,
+  "case_ids": [
+    "MAPS-V2-20251103-000660",
+    "MAPS-V2-20251112-005930",
+    "MAPS-V2-20251121-000660"
+  ],
+  "conditions": [
+    "single_llm",
+    "generic_panel",
+    "specialist_panel"
+  ],
+  "first_plan": {
+    "path": "benchmarks/runs/explicit_effect_plan_20261020_v1/plan.json",
+    "sha256": "d62c572e20f2e6fb311912dd121f24c05af8266015eca3424f07e03672beb6f7"
+  },
+  "prior_ledger": {
+    "path": "benchmarks/runs/role_consistency_repeat_live_20261020_v5/summary.json",
+    "sha256": "61594b5d83deb0a27054b2a24b098710f230ca950edddde082d339cc34981b15"
+  },
+  "no_code_edits_between_repetitions": true,
+  "preserve_all_attempts": true,
+  "gate": [
+    "Both repetitions: all 27 periods valid",
+    "Every derived role matches declared effect and numeric sign",
+    "Repair never changes number, reference groups, effect direction or interpretation",
+    "Separate AI review of reason/priority/counter: disclose all unresolved contradictions"
+  ],
+  "limitations": [
+    "Business and unstructured price effects remain model assumptions",
+    "Automatic role mapping does not establish the truth of model prose or predictive superiority",
+    "Exposed retrospective cases; historical vintages unverified; human review absent"
+  ]
+}

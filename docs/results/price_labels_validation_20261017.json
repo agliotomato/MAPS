@@ -1,0 +1,193 @@
+{
+  "date_kst": "2026-10-17",
+  "scope": "synthetic price-label generation and common scorer integration only",
+  "policy_version": "maps_price_labels_v1",
+  "regression": {
+    "tests": 134,
+    "failures": 0,
+    "seconds": 22.821,
+    "new_price_label_tests": 16,
+    "prior_tests": 118,
+    "log": "outputs/price_labels_regression_20261017.log"
+  },
+  "independent_examples": {
+    "actual_model_calls": 0,
+    "actual_cost_usd": 0,
+    "synthetic_cases": 2,
+    "conditions": [
+      "hold_price",
+      "always_up",
+      "momentum_20",
+      "arima"
+    ],
+    "generated_workflows": 8,
+    "reference_scenarios": [
+      {
+        "scenario": "success",
+        "generate_exit": 0,
+        "score_exit": 0,
+        "status": "ready",
+        "cases": 2,
+        "blocked_cases": 0,
+        "scores_written": true
+      },
+      {
+        "scenario": "missing_target",
+        "generate_exit": 1,
+        "score_exit": 1,
+        "status": "blocked",
+        "cases": 2,
+        "blocked_cases": 1,
+        "scores_written": false
+      },
+      {
+        "scenario": "disputed_base",
+        "generate_exit": 1,
+        "score_exit": 1,
+        "status": "blocked",
+        "cases": 2,
+        "blocked_cases": 1,
+        "scores_written": false
+      },
+      {
+        "scenario": "suspension_endpoint",
+        "generate_exit": 0,
+        "score_exit": 1,
+        "status": "ready",
+        "cases": 2,
+        "blocked_cases": 0,
+        "scores_written": false
+      },
+      {
+        "scenario": "ambiguous_action",
+        "generate_exit": 1,
+        "score_exit": 1,
+        "status": "blocked",
+        "cases": 2,
+        "blocked_cases": 1,
+        "scores_written": false
+      }
+    ],
+    "arima": [
+      {
+        "case_id": "synthetic-005930",
+        "selected": {
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "aicc": -2103.7648226381543,
+          "parameters": {
+            "ar.L1": 0.616619599025582,
+            "sigma2": 1.3146326064517552e-05
+          }
+        },
+        "candidates": 9
+      },
+      {
+        "case_id": "synthetic-000660",
+        "selected": {
+          "order": [
+            1,
+            1,
+            0
+          ],
+          "aicc": -2103.7648226381543,
+          "parameters": {
+            "ar.L1": 0.616619599025582,
+            "sigma2": 1.3146326064517552e-05
+          }
+        },
+        "candidates": 9
+      }
+    ]
+  },
+  "valid_generated_workflows": 8,
+  "valid_forecasts": 24,
+  "score_denominator_per_horizon_condition": 2,
+  "actual_evaluation_eligible_packets": 0,
+  "actual_evaluation_planned_packets": 40,
+  "actual_gold_labels_released": 0,
+  "actual_model_calls": 0,
+  "additional_api_cost_usd": 0,
+  "actual_market_data_fetches": 0,
+  "real_experiment_responses_reused": 0,
+  "synthetic_reuse": "One set of eight newly computed baseline/ARIMA workflows is reused across five reference scenarios; no model inference.",
+  "human_performance_reviews": 0,
+  "independent_ai_performance_reviews": 0,
+  "arima_candidate_outcomes": [
+    {
+      "case_id": "synthetic-005930",
+      "valid": 7,
+      "failed": 2
+    },
+    {
+      "case_id": "synthetic-000660",
+      "valid": 7,
+      "failed": 2
+    }
+  ],
+  "checks": [
+    "Calendar days, prior close, fictional holiday, weekends and insufficient calendar",
+    "Raw KRW only, split/reverse/bonus/stock dividend and multiple factors",
+    "Base-exclusive/endpoint-inclusive corporate actions; cash dividends excluded",
+    "Exact Decimal-to-Fraction comparison beyond default Decimal precision",
+    "Missing/disputed/nonpositive/nonfinite/float prices block whole frozen cohort",
+    "Explicit coverage, source/version, suspension/resumption proof and contradictions",
+    "Unsupported rights/merger/spinoff and missing/inverted share factors block",
+    "No future labels in generation packet; input hashes unchanged",
+    "Scorer recomputation, artifact changes, missing-case rejection and order independence",
+    "Real ARIMA adapter and numerical fits; mismatched endpoint blocks scoring",
+    "Legacy labels and MCC/Accuracy/Coverage/statistics/request-runner regressions",
+    "Exclusive output preservation and duplicate JSON key rejection"
+  ],
+  "limits": [
+    "Synthetic data is not KRX verification or forecasting performance.",
+    "Verified/source metadata and hashes are declarations and consistency checks, not authenticity proof.",
+    "No historical input-vintage reconstruction or automatic official-source fetch.",
+    "Current fixed 40-case cohort, official price disputes, 252-session windows, corporate actions, exposure ledger and human review remain pending.",
+    "Blocked cases record their first preparation issue; valid siblings are retained but not scored.",
+    "Protocol execution remains disabled; ready gold does not authorize paid evaluation."
+  ],
+  "source_sha256": {
+    "benchmarks/price_labels.py": "c306b22098fc57d44c6acf475f3e59e11084854460bfe1b700d6651f416914a9",
+    "benchmarks/score_forecasts.py": "0890dba13f999a1cf8a350e24f999ff137f05c8f4c6757ae3780d9e6c8bcfe4c",
+    "benchmarks/contribution_protocol_v2.json": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+    "benchmarks/contribution.py": "15d3a8af9d0d311e6394e68055ac6bc0e30b7d2531efb6ca392981503e595fea",
+    "benchmarks/arima.py": "789189f7b1461098b870144103678193251381b55ae65c599da7b7a5ac75b38f",
+    "tests/test_price_labels.py": "938db49a62197e7a7454364b313450c89a05d86bb1e8bfadb3d0775cd6f2cf5b",
+    "tests/test_arima.py": "a003e6476e3d63f927d2ce1f9ae51b24f3c42efc7983214b33752a2d7323427b"
+  },
+  "artifact_sha256": {
+    "outputs/price_labels_examples_20261017/build_examples.py": "c9e8673dc9370af9d0281721a2d11ebc474e415e051d06704f7df7ef7cb5a873",
+    "outputs/price_labels_examples_20261017/run/calendars.json": "a50ead38506f16f8e7b9b9943c5dbf4cd215a0dc336d788d3505ff779e05664c",
+    "outputs/price_labels_examples_20261017/run/manifest.json": "cb860f38e84c95981cf274172abaf44975364c256c068a97d43379012f01a002",
+    "outputs/price_labels_examples_20261017/run/packets.json": "b95e2e32b00c11feb570dc2b1bf59aa57f702de25aa497967bdb026995cf0a20",
+    "outputs/price_labels_examples_20261017/run/predictions.json": "06f0d7490313e6b2158b8743e2ee6d6f5d04a4687eb81ea6db3c70dd36590b7d",
+    "outputs/price_labels_examples_20261017/run/protocol_snapshot.json": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+    "outputs/price_labels_examples_20261017/run/summary.json": "7383c57debc6741a220759b21af40990ae617c4828b18725db227eb8cf145951",
+    "outputs/price_labels_examples_20261017/run/ambiguous_action/generate.log": "49f25508fce7fa877c31a9ce1aff17e1314802b9b9e0a268549e1df17c501305",
+    "outputs/price_labels_examples_20261017/run/ambiguous_action/labels.json": "019804ce22491ce162881d6a1f343bc57cbf9ed5ddc31e87a326f1e1b659f37c",
+    "outputs/price_labels_examples_20261017/run/ambiguous_action/reference.json": "6af0a38894378bf67217ee4c52cb7826c3af83d005f858a37a9bda0fa6eef1e5",
+    "outputs/price_labels_examples_20261017/run/ambiguous_action/score.log": "b7dec76c259bd1cc033c16e37a640407b84b087259176c12e0549898368d6db3",
+    "outputs/price_labels_examples_20261017/run/disputed_base/generate.log": "0160aab3ab32f4b79f3b7bb053131df9788cefa7244899e2110eaf0ce972e071",
+    "outputs/price_labels_examples_20261017/run/disputed_base/labels.json": "95aae75e1d06ee67721bd00fa91a3256fa093e46e4a513bf54ee1e00bf41b958",
+    "outputs/price_labels_examples_20261017/run/disputed_base/reference.json": "55e50e09ce7abd83dc216c034773a1f9bc7e22652a09b87af5506b7601fcfaef",
+    "outputs/price_labels_examples_20261017/run/disputed_base/score.log": "b7dec76c259bd1cc033c16e37a640407b84b087259176c12e0549898368d6db3",
+    "outputs/price_labels_examples_20261017/run/missing_target/generate.log": "930e9f6d03700ada336dbdda85a25b62dd5b2bc2de4bb846d4a047c081f60c28",
+    "outputs/price_labels_examples_20261017/run/missing_target/labels.json": "5a4f87ea72fd85b1ea5190dbe9f4381f88df5a0cc201c5700b89cf3d78fce3d7",
+    "outputs/price_labels_examples_20261017/run/missing_target/reference.json": "c9ad5474f8edb6aa2db2654061a8abb324740ea08e9c5a24cf07acd32004e530",
+    "outputs/price_labels_examples_20261017/run/missing_target/score.log": "b7dec76c259bd1cc033c16e37a640407b84b087259176c12e0549898368d6db3",
+    "outputs/price_labels_examples_20261017/run/success/generate.log": "1d39d7b15254d290562f5f8e0505a986757ef685cbcd7ed356d2701d8ed1e341",
+    "outputs/price_labels_examples_20261017/run/success/labels.json": "1db3b1f18b0bb00debf4a08fc4cdf0c2dc5e7c21d470ea96033fc64f0d1d4852",
+    "outputs/price_labels_examples_20261017/run/success/reference.json": "a789912657db7631791673ccbc59f9ad27cb33a82cded074e8466799b27108eb",
+    "outputs/price_labels_examples_20261017/run/success/score.log": "4719b2fe2c02861125ebfe5fa6e20dd9628c9cbbcb6d81bd0d012c9c12ea47bb",
+    "outputs/price_labels_examples_20261017/run/success/scores.json": "585b42afec09683f0cd1c76ebf015d15550c6263687069982071bc6ba07b1e58",
+    "outputs/price_labels_examples_20261017/run/suspension_endpoint/generate.log": "df9f848e387b2a31e18aef8296b75f2d6c4e88eaed1ff3f37cfa5ac21b7d0e00",
+    "outputs/price_labels_examples_20261017/run/suspension_endpoint/labels.json": "5e5920e119ecf9245169ef4eb0d400c0d35aa72a054f027b2e4017f43bc6c6e9",
+    "outputs/price_labels_examples_20261017/run/suspension_endpoint/reference.json": "898a1bc841185d5bf02728d0489a461e37f4b79b0b0860bce5d911db1367676b",
+    "outputs/price_labels_examples_20261017/run/suspension_endpoint/score.log": "7d0412fcca435f439e0b4b9c6cdc0cbda04ee007697f75fd43aa4205def78c07",
+    "outputs/price_labels_regression_20261017.log": "fd604ef86fa3f57c7e66ce8bb6c0ce43ff776ce60f3a7f818387524728a47c77"
+  }
+}

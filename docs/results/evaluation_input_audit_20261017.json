@@ -1,0 +1,2128 @@
+{
+  "audit_date_kst": "2026-10-17",
+  "status": "retrospective_numerical_audit_not_historical_eligibility",
+  "sources": {
+    "prices": [
+      {
+        "code": "005930",
+        "path": "outputs\\evaluation_input_audit_20261017_v1\\krx_005930_20240901_20260619_unadjusted.csv",
+        "download_name": "data_1038_20261017.csv",
+        "source_url": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "screen": "12003 개별종목 시세 추이",
+        "query_start": "2024-09-01",
+        "query_end": "2026-06-19",
+        "adjusted": false,
+        "encoding": "cp949",
+        "retrieved_at": "2026-10-16T17:10:59.869082+00:00",
+        "sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+        "identity_evidence": "stock code/name selected and observed in visible KRX form; CSV does not contain company column",
+        "rows": 434
+      },
+      {
+        "code": "000660",
+        "path": "outputs\\evaluation_input_audit_20261017_v1\\krx_000660_20240901_20260619_unadjusted.csv",
+        "download_name": "data_0834_20261017.csv",
+        "source_url": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "screen": "12003 개별종목 시세 추이",
+        "query_start": "2024-09-01",
+        "query_end": "2026-06-19",
+        "adjusted": false,
+        "encoding": "cp949",
+        "retrieved_at": "2026-10-16T17:10:59.871269+00:00",
+        "sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+        "identity_evidence": "stock code/name selected and observed in visible KRX form; CSV does not contain company column",
+        "rows": 434
+      }
+    ],
+    "calendars": [
+      {
+        "source_page": "https://global.krx.co.kr/contents/GLB/05/0501/0501110000/GLB0501110000.jsp",
+        "year": 2024,
+        "http_status": 200,
+        "retrieved_at_utc": "2026-10-16T17:05:24.855423+00:00",
+        "path": "outputs\\evaluation_input_audit_20261017_v1\\krx_holidays_2024.json",
+        "sha256": "dd343d48ba84b7bd6f2491b5aa8f954165097556681813d8ea614d25022a9eef"
+      },
+      {
+        "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_price_validation_20261006_v1\\krx_holidays_2025.json",
+        "sha256": "4bd6612a53cf6aa864e6d9951b67bf8079f2845399d862bd5e8c48e7582de17d"
+      },
+      {
+        "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_readiness_20261007_v1\\krx_holidays_2026.json",
+        "sha256": "e60dc5a3d4f8a02afc842f34544f2edf162836bc124209b75dc7456030858dfe"
+      }
+    ],
+    "legacy_prices": {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_prices_20261008_v1\\reference_only\\whole_period.json",
+      "sha256": "a793414e1e21ef757926c6db5c3ca18c012c35ea6a639f21724de85e58ff10d3"
+    }
+  },
+  "source_hashes_checked": 6,
+  "protocol_sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+  "required_range": {
+    "start": "2024-10-18",
+    "end": "2026-06-19"
+  },
+  "companies": [
+    {
+      "code": "005930",
+      "rows": 434,
+      "first": "2024-09-02",
+      "last": "2026-06-19",
+      "expected_sessions": 434,
+      "required_scope_rows": 406,
+      "duplicates": {},
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "bar_issues": [],
+      "listed_share_changes": [
+        {
+          "observed_date": "2025-03-06",
+          "previous_date": "2025-03-05",
+          "before": 5969782550,
+          "after": 5919637922,
+          "delta": -50144628,
+          "meaning": "KRX first changed daily listed-share count; not effective date"
+        },
+        {
+          "observed_date": "2026-04-14",
+          "previous_date": "2026-04-13",
+          "before": 5919637922,
+          "after": 5846278608,
+          "delta": -73359314,
+          "meaning": "KRX first changed daily listed-share count; not effective date"
+        }
+      ],
+      "archived_comparisons": {
+        "stored": {
+          "rows": 213,
+          "fields_compared": 213,
+          "differences": [],
+          "missing": []
+        },
+        "naver": {
+          "rows": 213,
+          "fields_compared": 1065,
+          "differences": [],
+          "missing": []
+        },
+        "yahoo": {
+          "rows": 213,
+          "fields_compared": 1060,
+          "differences": [
+            {
+              "date": "2025-09-18",
+              "field": "close",
+              "archived": "80300.0",
+              "krx": 80500
+            },
+            {
+              "date": "2025-10-02",
+              "field": "close",
+              "archived": "89750.0",
+              "krx": 89000
+            },
+            {
+              "date": "2026-03-27",
+              "field": "close",
+              "archived": "180100.0",
+              "krx": 179700
+            },
+            {
+              "date": "2026-04-01",
+              "field": "close",
+              "archived": "189650.0",
+              "krx": 189600
+            },
+            {
+              "date": "2026-06-10",
+              "field": "volume",
+              "archived": "1191",
+              "krx": 27050362
+            }
+          ],
+          "missing": [
+            {
+              "date": "2025-09-19",
+              "field": "open"
+            },
+            {
+              "date": "2025-09-19",
+              "field": "high"
+            },
+            {
+              "date": "2025-09-19",
+              "field": "low"
+            },
+            {
+              "date": "2025-09-19",
+              "field": "close"
+            },
+            {
+              "date": "2025-09-19",
+              "field": "volume"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "code": "000660",
+      "rows": 434,
+      "first": "2024-09-02",
+      "last": "2026-06-19",
+      "expected_sessions": 434,
+      "required_scope_rows": 406,
+      "duplicates": {},
+      "missing_sessions": [],
+      "unexpected_sessions": [],
+      "bar_issues": [],
+      "listed_share_changes": [
+        {
+          "observed_date": "2026-02-23",
+          "previous_date": "2026-02-20",
+          "before": 728002365,
+          "after": 712702365,
+          "delta": -15300000,
+          "meaning": "KRX first changed daily listed-share count; not effective date"
+        }
+      ],
+      "archived_comparisons": {
+        "stored": {
+          "rows": 213,
+          "fields_compared": 213,
+          "differences": [],
+          "missing": []
+        },
+        "naver": {
+          "rows": 213,
+          "fields_compared": 1065,
+          "differences": [],
+          "missing": []
+        },
+        "yahoo": {
+          "rows": 213,
+          "fields_compared": 1060,
+          "differences": [
+            {
+              "date": "2025-09-18",
+              "field": "close",
+              "archived": "355500.0",
+              "krx": 353000
+            },
+            {
+              "date": "2026-03-27",
+              "field": "close",
+              "archived": "933000.0",
+              "krx": 922000
+            },
+            {
+              "date": "2026-04-01",
+              "field": "close",
+              "archived": "897000.0",
+              "krx": 893000
+            },
+            {
+              "date": "2026-06-10",
+              "field": "volume",
+              "archived": "151",
+              "krx": 4928269
+            }
+          ],
+          "missing": [
+            {
+              "date": "2025-09-19",
+              "field": "open"
+            },
+            {
+              "date": "2025-09-19",
+              "field": "high"
+            },
+            {
+              "date": "2025-09-19",
+              "field": "low"
+            },
+            {
+              "date": "2025-09-19",
+              "field": "close"
+            },
+            {
+              "date": "2025-09-19",
+              "field": "volume"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "windows": [
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "start": "2024-10-18",
+      "end": "2025-10-31",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 59,
+      "legacy_missing_rows": 193,
+      "raw_date_close_sha256": "c7212931800a94242d7fa80c5aa32b44d7dab557006809693c439d4814be039e",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-12",
+      "start": "2024-10-29",
+      "end": "2025-11-11",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 66,
+      "legacy_missing_rows": 186,
+      "raw_date_close_sha256": "8ba43c43a310e41d69c4948625ce12cb27174f4f803a2e1101dde4eea1320450",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-21",
+      "start": "2024-11-07",
+      "end": "2025-11-20",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 73,
+      "legacy_missing_rows": 179,
+      "raw_date_close_sha256": "9fdd42461f4d757837c51cc9a73ce1a2cd1cdf7e94c04e6adb9bdd3563c6d08a",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-02",
+      "start": "2024-11-18",
+      "end": "2025-12-01",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 80,
+      "legacy_missing_rows": 172,
+      "raw_date_close_sha256": "da7ee883ce82d977ac3a50d6993b258599a699e5b25a1c66dea7432350402393",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-11",
+      "start": "2024-11-27",
+      "end": "2025-12-10",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 87,
+      "legacy_missing_rows": 165,
+      "raw_date_close_sha256": "a4cdfa2de3135c2f819c08e658ada0d5f05693a0b378f603b913c7a7535a27a4",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-22",
+      "start": "2024-12-06",
+      "end": "2025-12-19",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 94,
+      "legacy_missing_rows": 158,
+      "raw_date_close_sha256": "b32283cdd02fc8607657bc679d1fa23e6c994b9b3dc20040ea543a9dfe4188b2",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-05",
+      "start": "2024-12-17",
+      "end": "2026-01-02",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 101,
+      "legacy_missing_rows": 151,
+      "raw_date_close_sha256": "c62c02f0e93d2452f73eda41278b8b0e8c3b893c63962043fbd2735a41d8b654",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-14",
+      "start": "2024-12-27",
+      "end": "2026-01-13",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 108,
+      "legacy_missing_rows": 144,
+      "raw_date_close_sha256": "4ea6e12c79eef4a12f7a3d9eaf2be3cfb6058eac8113c47056ad3a255514a142",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-23",
+      "start": "2025-01-09",
+      "end": "2026-01-22",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 115,
+      "legacy_missing_rows": 137,
+      "raw_date_close_sha256": "6b4e3c1dc994f872ed4f185e014d253a5ec28080c89405200a48da0dca91150d",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-03",
+      "start": "2025-01-20",
+      "end": "2026-02-02",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 122,
+      "legacy_missing_rows": 130,
+      "raw_date_close_sha256": "7bffc47827c33b0e7b832265cca6e67397f9fedabdcf3572649aa8fb1cfea54b",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-12",
+      "start": "2025-02-04",
+      "end": "2026-02-11",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 129,
+      "legacy_missing_rows": 123,
+      "raw_date_close_sha256": "2226e643b08166f8d18086f5c9f8d0f3a2ab56a78c10fe9287b386633cb75719",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-26",
+      "start": "2025-02-13",
+      "end": "2026-02-25",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 136,
+      "legacy_missing_rows": 116,
+      "raw_date_close_sha256": "c6939a61c03a9f38b9ceabd10b3f60c33132f8abdb022ea5ead926bd2b4d8b71",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-10",
+      "start": "2025-02-24",
+      "end": "2026-03-09",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 143,
+      "legacy_missing_rows": 109,
+      "raw_date_close_sha256": "88e1385a19c9f2202adccab3c8354ad410e411c588b0aeba59cb2b4cab1530c9",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-19",
+      "start": "2025-03-06",
+      "end": "2026-03-18",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 150,
+      "legacy_missing_rows": 102,
+      "raw_date_close_sha256": "df3825cce620b8a076fe4b6ba7a3a0e9d6c68756dc3aa9c185a42a26d86f6035",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-30",
+      "start": "2025-03-17",
+      "end": "2026-03-27",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 157,
+      "legacy_missing_rows": 95,
+      "raw_date_close_sha256": "48f0f66e43db79678e03d8de58e8c8dc82a4a11b367930804add9bea9057a64a",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-08",
+      "start": "2025-03-26",
+      "end": "2026-04-07",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 164,
+      "legacy_missing_rows": 88,
+      "raw_date_close_sha256": "aac8dd2801e26a81320b7332fdbeb12b00c4571326c295ef5eb31531ef0d6937",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-17",
+      "start": "2025-04-04",
+      "end": "2026-04-16",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 171,
+      "legacy_missing_rows": 81,
+      "raw_date_close_sha256": "37b73a9a8205f04827fcc724078ab17b7412938fa6f2b40fd1ef16db404d1513",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-28",
+      "start": "2025-04-15",
+      "end": "2026-04-27",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 178,
+      "legacy_missing_rows": 74,
+      "raw_date_close_sha256": "34a22d8d68cf8e3210edff0d9e1e73aa66af826843cb2826183f5330da840532",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-05-11",
+      "start": "2025-04-24",
+      "end": "2026-05-08",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 185,
+      "legacy_missing_rows": 67,
+      "raw_date_close_sha256": "fac81a02177ee03cb8c81842e392adbea640827fac73a4cacce0c316d2055154",
+      "historical_eligible": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-05-20",
+      "start": "2025-05-08",
+      "end": "2026-05-19",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 192,
+      "legacy_missing_rows": 60,
+      "raw_date_close_sha256": "ced4ad24db90b2d93ff525bf5e37048ea6deb2043dfab0468b8bfd1cf1e594cf",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-03",
+      "start": "2024-10-18",
+      "end": "2025-10-31",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 59,
+      "legacy_missing_rows": 193,
+      "raw_date_close_sha256": "ec7e11a0811c525f5705972bd1041ed332a5571bbba997926d387e50feccfdaf",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-12",
+      "start": "2024-10-29",
+      "end": "2025-11-11",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 66,
+      "legacy_missing_rows": 186,
+      "raw_date_close_sha256": "aae8da5d2c59ac677cf7f2975f9eceabb41351988cf2cc1689d7821062eeb046",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-21",
+      "start": "2024-11-07",
+      "end": "2025-11-20",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 73,
+      "legacy_missing_rows": 179,
+      "raw_date_close_sha256": "35b3955597c0502f7e086eba5d45e9355cc00bee2dce9f12923f61d9f005db9f",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-02",
+      "start": "2024-11-18",
+      "end": "2025-12-01",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 80,
+      "legacy_missing_rows": 172,
+      "raw_date_close_sha256": "659738c75b0b41d2822d5999086e30bfa8883863216c40b719b73bcca5494d8b",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-11",
+      "start": "2024-11-27",
+      "end": "2025-12-10",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 87,
+      "legacy_missing_rows": 165,
+      "raw_date_close_sha256": "2992973d6f0ba88277df1f5a203e2788fa02c785a99ba1089b4579a5ba594042",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-22",
+      "start": "2024-12-06",
+      "end": "2025-12-19",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 94,
+      "legacy_missing_rows": 158,
+      "raw_date_close_sha256": "22a693fbb162be72c7011c745055f55712e773cb058b4533dd3f4b2aa23f15c4",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-05",
+      "start": "2024-12-17",
+      "end": "2026-01-02",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 101,
+      "legacy_missing_rows": 151,
+      "raw_date_close_sha256": "1c5cedbf369a8aa7a4a92eb0d3bcf9be691af6a584b3bcd8846ab4bc6ea6955c",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-14",
+      "start": "2024-12-27",
+      "end": "2026-01-13",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 108,
+      "legacy_missing_rows": 144,
+      "raw_date_close_sha256": "6122704a683f996513343b955fb10bc3dcb64ac8ed4b6096eeaa66fe424f2020",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-23",
+      "start": "2025-01-09",
+      "end": "2026-01-22",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 115,
+      "legacy_missing_rows": 137,
+      "raw_date_close_sha256": "ea7573988d84b6fe3eb1195013d3e13ca4f52319a30752b68743b151a3f96003",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-03",
+      "start": "2025-01-20",
+      "end": "2026-02-02",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 122,
+      "legacy_missing_rows": 130,
+      "raw_date_close_sha256": "28c0b50ebe9655dd8d79fe11e815d86dd3c12246638c48cf3662b3b1e0678e92",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-12",
+      "start": "2025-02-04",
+      "end": "2026-02-11",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 129,
+      "legacy_missing_rows": 123,
+      "raw_date_close_sha256": "ecc17f08f4db918a700a3999cc074d2e2eb5d4e122fd8b3d5d72c62818157c14",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-26",
+      "start": "2025-02-13",
+      "end": "2026-02-25",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 136,
+      "legacy_missing_rows": 116,
+      "raw_date_close_sha256": "7ea8f7de4f92a57dab344cc4e2bcbac11470077feff88052cbc8153425af0803",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-10",
+      "start": "2025-02-24",
+      "end": "2026-03-09",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 143,
+      "legacy_missing_rows": 109,
+      "raw_date_close_sha256": "9b1d285a0e3c981dc45f96e91b3a091645fbc379b54d43d706fdbd7da731e585",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-19",
+      "start": "2025-03-06",
+      "end": "2026-03-18",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 150,
+      "legacy_missing_rows": 102,
+      "raw_date_close_sha256": "e69ce12636f44dfed3a6ba338855d36d3f7d12ff40b6cd79efe30de639f8fa74",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-30",
+      "start": "2025-03-17",
+      "end": "2026-03-27",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 157,
+      "legacy_missing_rows": 95,
+      "raw_date_close_sha256": "f572ceca4191ba0eeec9e69ec2e953a79e866a91cf765b27f1c3ea3e7cf7fd59",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-08",
+      "start": "2025-03-26",
+      "end": "2026-04-07",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 164,
+      "legacy_missing_rows": 88,
+      "raw_date_close_sha256": "c3a7977015b25473275e1cad80e61e25ae89aa6132e60a2eedc0c600a028ca36",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-17",
+      "start": "2025-04-04",
+      "end": "2026-04-16",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 171,
+      "legacy_missing_rows": 81,
+      "raw_date_close_sha256": "8c0cfd5dfdd9a187f33a48705c99b83d6f130a1f5388ff246e294057bf87914d",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-28",
+      "start": "2025-04-15",
+      "end": "2026-04-27",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 178,
+      "legacy_missing_rows": 74,
+      "raw_date_close_sha256": "5858d14253cc244c57c18a80354eba8721582171a5964406ab457c59fe067df8",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-05-11",
+      "start": "2025-04-24",
+      "end": "2026-05-08",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 185,
+      "legacy_missing_rows": 67,
+      "raw_date_close_sha256": "d43afee6fc8e3ee6a54f8e1e41df12ec455bff544ec862c7d395d2e11d0d8387",
+      "historical_eligible": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-05-20",
+      "start": "2025-05-08",
+      "end": "2026-05-19",
+      "expected": 252,
+      "observed": 252,
+      "missing_dates": [],
+      "legacy_valid_rows": 192,
+      "legacy_missing_rows": 60,
+      "raw_date_close_sha256": "5724d2612871377a0c08e6c1b534d053f1bd3b727b5083423b636e83587afd77",
+      "historical_eligible": false
+    }
+  ],
+  "endpoint_presence": [
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-04",
+      "scheduled_target": "2025-11-04",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-10",
+      "scheduled_target": "2025-11-10",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-12-03",
+      "scheduled_target": "2025-12-03",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-12",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-11-11",
+      "nominal_target": "2025-11-13",
+      "scheduled_target": "2025-11-13",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-12",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-11-11",
+      "nominal_target": "2025-11-19",
+      "scheduled_target": "2025-11-19",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-12",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-11-11",
+      "nominal_target": "2025-12-12",
+      "scheduled_target": "2025-12-12",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-21",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-11-20",
+      "nominal_target": "2025-11-22",
+      "scheduled_target": "2025-11-24",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-21",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-11-20",
+      "nominal_target": "2025-11-28",
+      "scheduled_target": "2025-11-28",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-21",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-11-20",
+      "nominal_target": "2025-12-21",
+      "scheduled_target": "2025-12-22",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-02",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-12-01",
+      "nominal_target": "2025-12-03",
+      "scheduled_target": "2025-12-03",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-02",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-12-01",
+      "nominal_target": "2025-12-09",
+      "scheduled_target": "2025-12-09",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-02",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-12-01",
+      "nominal_target": "2026-01-01",
+      "scheduled_target": "2026-01-02",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-11",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-12-10",
+      "nominal_target": "2025-12-12",
+      "scheduled_target": "2025-12-12",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-11",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-12-10",
+      "nominal_target": "2025-12-18",
+      "scheduled_target": "2025-12-18",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-11",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-12-10",
+      "nominal_target": "2026-01-10",
+      "scheduled_target": "2026-01-12",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-22",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-12-19",
+      "nominal_target": "2025-12-23",
+      "scheduled_target": "2025-12-23",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-22",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-12-19",
+      "nominal_target": "2025-12-29",
+      "scheduled_target": "2025-12-29",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-12-22",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-12-19",
+      "nominal_target": "2026-01-21",
+      "scheduled_target": "2026-01-21",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-05",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-01-02",
+      "nominal_target": "2026-01-06",
+      "scheduled_target": "2026-01-06",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-05",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-01-02",
+      "nominal_target": "2026-01-12",
+      "scheduled_target": "2026-01-12",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-05",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-01-02",
+      "nominal_target": "2026-02-04",
+      "scheduled_target": "2026-02-04",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-14",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-01-13",
+      "nominal_target": "2026-01-15",
+      "scheduled_target": "2026-01-15",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-14",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-01-13",
+      "nominal_target": "2026-01-21",
+      "scheduled_target": "2026-01-21",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-14",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-01-13",
+      "nominal_target": "2026-02-13",
+      "scheduled_target": "2026-02-13",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-23",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-01-22",
+      "nominal_target": "2026-01-24",
+      "scheduled_target": "2026-01-26",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-23",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-01-22",
+      "nominal_target": "2026-01-30",
+      "scheduled_target": "2026-01-30",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-01-23",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-01-22",
+      "nominal_target": "2026-02-22",
+      "scheduled_target": "2026-02-23",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-03",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-02-02",
+      "nominal_target": "2026-02-04",
+      "scheduled_target": "2026-02-04",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-03",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-02-02",
+      "nominal_target": "2026-02-10",
+      "scheduled_target": "2026-02-10",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-03",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-02-02",
+      "nominal_target": "2026-03-05",
+      "scheduled_target": "2026-03-05",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-12",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-02-11",
+      "nominal_target": "2026-02-13",
+      "scheduled_target": "2026-02-13",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-12",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-02-11",
+      "nominal_target": "2026-02-19",
+      "scheduled_target": "2026-02-19",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-12",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-02-11",
+      "nominal_target": "2026-03-14",
+      "scheduled_target": "2026-03-16",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-26",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-02-25",
+      "nominal_target": "2026-02-27",
+      "scheduled_target": "2026-02-27",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-26",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-02-25",
+      "nominal_target": "2026-03-05",
+      "scheduled_target": "2026-03-05",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-02-26",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-02-25",
+      "nominal_target": "2026-03-28",
+      "scheduled_target": "2026-03-30",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-10",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-03-09",
+      "nominal_target": "2026-03-11",
+      "scheduled_target": "2026-03-11",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-10",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-03-09",
+      "nominal_target": "2026-03-17",
+      "scheduled_target": "2026-03-17",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-10",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-03-09",
+      "nominal_target": "2026-04-09",
+      "scheduled_target": "2026-04-09",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-19",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-03-18",
+      "nominal_target": "2026-03-20",
+      "scheduled_target": "2026-03-20",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-19",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-03-18",
+      "nominal_target": "2026-03-26",
+      "scheduled_target": "2026-03-26",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-19",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-03-18",
+      "nominal_target": "2026-04-18",
+      "scheduled_target": "2026-04-20",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-30",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-03-27",
+      "nominal_target": "2026-03-31",
+      "scheduled_target": "2026-03-31",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-30",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-03-27",
+      "nominal_target": "2026-04-06",
+      "scheduled_target": "2026-04-06",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-03-30",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-03-27",
+      "nominal_target": "2026-04-29",
+      "scheduled_target": "2026-04-29",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-08",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-04-07",
+      "nominal_target": "2026-04-09",
+      "scheduled_target": "2026-04-09",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-08",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-04-07",
+      "nominal_target": "2026-04-15",
+      "scheduled_target": "2026-04-15",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-08",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-04-07",
+      "nominal_target": "2026-05-08",
+      "scheduled_target": "2026-05-08",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-17",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-04-16",
+      "nominal_target": "2026-04-18",
+      "scheduled_target": "2026-04-20",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-17",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-04-16",
+      "nominal_target": "2026-04-24",
+      "scheduled_target": "2026-04-24",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-17",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-04-16",
+      "nominal_target": "2026-05-17",
+      "scheduled_target": "2026-05-18",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-28",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-04-27",
+      "nominal_target": "2026-04-29",
+      "scheduled_target": "2026-04-29",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-28",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-04-27",
+      "nominal_target": "2026-05-05",
+      "scheduled_target": "2026-05-06",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-04-28",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-04-27",
+      "nominal_target": "2026-05-28",
+      "scheduled_target": "2026-05-28",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-05-11",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-05-08",
+      "nominal_target": "2026-05-12",
+      "scheduled_target": "2026-05-12",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-05-11",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-05-08",
+      "nominal_target": "2026-05-18",
+      "scheduled_target": "2026-05-18",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-05-11",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-05-08",
+      "nominal_target": "2026-06-10",
+      "scheduled_target": "2026-06-10",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-05-20",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-05-19",
+      "nominal_target": "2026-05-21",
+      "scheduled_target": "2026-05-21",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-05-20",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-05-19",
+      "nominal_target": "2026-05-27",
+      "scheduled_target": "2026-05-27",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2026-05-20",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-05-19",
+      "nominal_target": "2026-06-19",
+      "scheduled_target": "2026-06-19",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-04",
+      "scheduled_target": "2025-11-04",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-10",
+      "scheduled_target": "2025-11-10",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-12-03",
+      "scheduled_target": "2025-12-03",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-12",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-11-11",
+      "nominal_target": "2025-11-13",
+      "scheduled_target": "2025-11-13",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-12",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-11-11",
+      "nominal_target": "2025-11-19",
+      "scheduled_target": "2025-11-19",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-12",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-11-11",
+      "nominal_target": "2025-12-12",
+      "scheduled_target": "2025-12-12",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-21",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-11-20",
+      "nominal_target": "2025-11-22",
+      "scheduled_target": "2025-11-24",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-21",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-11-20",
+      "nominal_target": "2025-11-28",
+      "scheduled_target": "2025-11-28",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-11-21",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-11-20",
+      "nominal_target": "2025-12-21",
+      "scheduled_target": "2025-12-22",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-02",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-12-01",
+      "nominal_target": "2025-12-03",
+      "scheduled_target": "2025-12-03",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-02",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-12-01",
+      "nominal_target": "2025-12-09",
+      "scheduled_target": "2025-12-09",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-02",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-12-01",
+      "nominal_target": "2026-01-01",
+      "scheduled_target": "2026-01-02",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-11",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-12-10",
+      "nominal_target": "2025-12-12",
+      "scheduled_target": "2025-12-12",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-11",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-12-10",
+      "nominal_target": "2025-12-18",
+      "scheduled_target": "2025-12-18",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-11",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-12-10",
+      "nominal_target": "2026-01-10",
+      "scheduled_target": "2026-01-12",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-22",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-12-19",
+      "nominal_target": "2025-12-23",
+      "scheduled_target": "2025-12-23",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-22",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-12-19",
+      "nominal_target": "2025-12-29",
+      "scheduled_target": "2025-12-29",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2025-12-22",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-12-19",
+      "nominal_target": "2026-01-21",
+      "scheduled_target": "2026-01-21",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-05",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-01-02",
+      "nominal_target": "2026-01-06",
+      "scheduled_target": "2026-01-06",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-05",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-01-02",
+      "nominal_target": "2026-01-12",
+      "scheduled_target": "2026-01-12",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-05",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-01-02",
+      "nominal_target": "2026-02-04",
+      "scheduled_target": "2026-02-04",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-14",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-01-13",
+      "nominal_target": "2026-01-15",
+      "scheduled_target": "2026-01-15",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-14",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-01-13",
+      "nominal_target": "2026-01-21",
+      "scheduled_target": "2026-01-21",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-14",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-01-13",
+      "nominal_target": "2026-02-13",
+      "scheduled_target": "2026-02-13",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-23",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-01-22",
+      "nominal_target": "2026-01-24",
+      "scheduled_target": "2026-01-26",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-23",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-01-22",
+      "nominal_target": "2026-01-30",
+      "scheduled_target": "2026-01-30",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-01-23",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-01-22",
+      "nominal_target": "2026-02-22",
+      "scheduled_target": "2026-02-23",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-03",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-02-02",
+      "nominal_target": "2026-02-04",
+      "scheduled_target": "2026-02-04",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-03",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-02-02",
+      "nominal_target": "2026-02-10",
+      "scheduled_target": "2026-02-10",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-03",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-02-02",
+      "nominal_target": "2026-03-05",
+      "scheduled_target": "2026-03-05",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-12",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-02-11",
+      "nominal_target": "2026-02-13",
+      "scheduled_target": "2026-02-13",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-12",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-02-11",
+      "nominal_target": "2026-02-19",
+      "scheduled_target": "2026-02-19",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-12",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-02-11",
+      "nominal_target": "2026-03-14",
+      "scheduled_target": "2026-03-16",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-26",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-02-25",
+      "nominal_target": "2026-02-27",
+      "scheduled_target": "2026-02-27",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-26",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-02-25",
+      "nominal_target": "2026-03-05",
+      "scheduled_target": "2026-03-05",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-02-26",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-02-25",
+      "nominal_target": "2026-03-28",
+      "scheduled_target": "2026-03-30",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-10",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-03-09",
+      "nominal_target": "2026-03-11",
+      "scheduled_target": "2026-03-11",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-10",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-03-09",
+      "nominal_target": "2026-03-17",
+      "scheduled_target": "2026-03-17",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-10",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-03-09",
+      "nominal_target": "2026-04-09",
+      "scheduled_target": "2026-04-09",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-19",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-03-18",
+      "nominal_target": "2026-03-20",
+      "scheduled_target": "2026-03-20",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-19",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-03-18",
+      "nominal_target": "2026-03-26",
+      "scheduled_target": "2026-03-26",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-19",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-03-18",
+      "nominal_target": "2026-04-18",
+      "scheduled_target": "2026-04-20",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-30",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-03-27",
+      "nominal_target": "2026-03-31",
+      "scheduled_target": "2026-03-31",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-30",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-03-27",
+      "nominal_target": "2026-04-06",
+      "scheduled_target": "2026-04-06",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-03-30",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-03-27",
+      "nominal_target": "2026-04-29",
+      "scheduled_target": "2026-04-29",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-08",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-04-07",
+      "nominal_target": "2026-04-09",
+      "scheduled_target": "2026-04-09",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-08",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-04-07",
+      "nominal_target": "2026-04-15",
+      "scheduled_target": "2026-04-15",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-08",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-04-07",
+      "nominal_target": "2026-05-08",
+      "scheduled_target": "2026-05-08",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-17",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-04-16",
+      "nominal_target": "2026-04-18",
+      "scheduled_target": "2026-04-20",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-17",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-04-16",
+      "nominal_target": "2026-04-24",
+      "scheduled_target": "2026-04-24",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-17",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-04-16",
+      "nominal_target": "2026-05-17",
+      "scheduled_target": "2026-05-18",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-28",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-04-27",
+      "nominal_target": "2026-04-29",
+      "scheduled_target": "2026-04-29",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-28",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-04-27",
+      "nominal_target": "2026-05-05",
+      "scheduled_target": "2026-05-06",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-04-28",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-04-27",
+      "nominal_target": "2026-05-28",
+      "scheduled_target": "2026-05-28",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-05-11",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-05-08",
+      "nominal_target": "2026-05-12",
+      "scheduled_target": "2026-05-12",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-05-11",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-05-08",
+      "nominal_target": "2026-05-18",
+      "scheduled_target": "2026-05-18",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-05-11",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-05-08",
+      "nominal_target": "2026-06-10",
+      "scheduled_target": "2026-06-10",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-05-20",
+      "horizon_calendar_days": 1,
+      "base_date": "2026-05-19",
+      "nominal_target": "2026-05-21",
+      "scheduled_target": "2026-05-21",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-05-20",
+      "horizon_calendar_days": 7,
+      "base_date": "2026-05-19",
+      "nominal_target": "2026-05-27",
+      "scheduled_target": "2026-05-27",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "000660",
+      "analysis_date": "2026-05-20",
+      "horizon_calendar_days": 30,
+      "base_date": "2026-05-19",
+      "nominal_target": "2026-06-19",
+      "scheduled_target": "2026-06-19",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    }
+  ],
+  "execution_enabled": false,
+  "eligible_packets": 0,
+  "historical_vintage_verified": false,
+  "corporate_action_coverage_certified": false,
+  "official_suspension_notices_reviewed": false,
+  "arima_fit_runs": 0,
+  "model_api_calls": 0,
+  "limitations": [
+    "Collected in October 2026; observed dates are not available_at evidence.",
+    "Retrospective official holidays are not a pre-cutoff calendar vintage.",
+    "Complete positive OHLCV does not certify no intraday halt or corporate action.",
+    "Raw closes are not certified split-only ARIMA inputs until action review closes.",
+    "Endpoint presence only: no direction labels, scores or forecasts generated.",
+    "Future/outcome rows must remain outside model generation inputs."
+  ],
+  "summary": {
+    "raw_rows": 868,
+    "required_scope_rows": 812,
+    "windows": 40,
+    "complete_raw_windows": 40,
+    "complete_legacy_windows": 0,
+    "legacy_rows_min": 59,
+    "legacy_rows_max": 192,
+    "endpoint_pairs": 120,
+    "complete_endpoint_pairs": 120
+  }
+}

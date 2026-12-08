@@ -1,0 +1,2195 @@
+{
+  "format": "maps.document-evidence-supplement-validation.v1",
+  "validated_at_kst": "2026-10-18T02:33:31.655649+09:00",
+  "status": "passed",
+  "scope": "New local question/source mapping and original-state preservation only. Previous PDF byte/content and HTML paragraph comparisons reused; not rerun. No human approval, experiment, normalization or external research.",
+  "checks_total": 23,
+  "checks_passed": 23,
+  "source_records": 36,
+  "source_anchor_count": 64,
+  "source_pointer_count": 10,
+  "original_question_pointers": 16,
+  "input_file_count": 60,
+  "prior_record_hashes": 57,
+  "new_snapshot_hashes": 3,
+  "local_link_occurrences": 176,
+  "checks": [
+    {
+      "id": "D01",
+      "name": "Selected two documents and unique source IDs",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D02",
+      "name": "All 16 original question pointers and texts match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D03",
+      "name": "Question source references resolve and cover all 36 entries",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D04",
+      "name": "Source and companion files exist",
+      "passed": true,
+      "details": {
+        "file_references": 54
+      }
+    },
+    {
+      "id": "D05",
+      "name": "Recorded source anchor lines match",
+      "passed": true,
+      "details": [
+        {
+          "id": "S_OLD",
+          "line": 3,
+          "matches": true
+        },
+        {
+          "id": "S_OLD",
+          "line": 9,
+          "matches": true
+        },
+        {
+          "id": "S_OLD",
+          "line": 9,
+          "matches": true
+        },
+        {
+          "id": "S_OLD",
+          "line": 19,
+          "matches": true
+        },
+        {
+          "id": "S_OLD",
+          "line": 19,
+          "matches": true
+        },
+        {
+          "id": "S_OLD",
+          "line": 14,
+          "matches": true
+        },
+        {
+          "id": "S_OLD",
+          "line": 20,
+          "matches": true
+        },
+        {
+          "id": "F_OLD",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "id": "F_OLD",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "id": "F_OLD",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "id": "F_OLD",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "id": "S_P1",
+          "line": 4,
+          "matches": true
+        },
+        {
+          "id": "S_P2",
+          "line": 2,
+          "matches": true
+        },
+        {
+          "id": "S_P2",
+          "line": 4,
+          "matches": true
+        },
+        {
+          "id": "S_P5",
+          "line": 2,
+          "matches": true
+        },
+        {
+          "id": "S_P5",
+          "line": 4,
+          "matches": true
+        },
+        {
+          "id": "S_P5",
+          "line": 8,
+          "matches": true
+        },
+        {
+          "id": "S_P6",
+          "line": 13,
+          "matches": true
+        },
+        {
+          "id": "S_P6",
+          "line": 14,
+          "matches": true
+        },
+        {
+          "id": "S_P6",
+          "line": 19,
+          "matches": true
+        },
+        {
+          "id": "S_P7",
+          "line": 7,
+          "matches": true
+        },
+        {
+          "id": "S_P7",
+          "line": 17,
+          "matches": true
+        },
+        {
+          "id": "S_P7",
+          "line": 24,
+          "matches": true
+        },
+        {
+          "id": "S_P8",
+          "line": 30,
+          "matches": true
+        },
+        {
+          "id": "S_P8",
+          "line": 34,
+          "matches": true
+        },
+        {
+          "id": "S_P8",
+          "line": 26,
+          "matches": true
+        },
+        {
+          "id": "S_P8",
+          "line": 18,
+          "matches": true
+        },
+        {
+          "id": "S_P9",
+          "line": 19,
+          "matches": true
+        },
+        {
+          "id": "S_P9",
+          "line": 28,
+          "matches": true
+        },
+        {
+          "id": "F_P1",
+          "line": 1,
+          "matches": true
+        },
+        {
+          "id": "F_P1",
+          "line": 4,
+          "matches": true
+        },
+        {
+          "id": "F_P1",
+          "line": 11,
+          "matches": true
+        },
+        {
+          "id": "F_P1",
+          "line": 13,
+          "matches": true
+        },
+        {
+          "id": "F_P1",
+          "line": 16,
+          "matches": true
+        },
+        {
+          "id": "F_P2",
+          "line": 8,
+          "matches": true
+        },
+        {
+          "id": "F_P2",
+          "line": 9,
+          "matches": true
+        },
+        {
+          "id": "S_IR",
+          "line": 2133,
+          "matches": true
+        },
+        {
+          "id": "S_IR",
+          "line": 2167,
+          "matches": true
+        },
+        {
+          "id": "F_IR",
+          "line": 1335,
+          "matches": true
+        },
+        {
+          "id": "F_IR",
+          "line": 1338,
+          "matches": true
+        },
+        {
+          "id": "F_IR",
+          "line": 1413,
+          "matches": true
+        },
+        {
+          "id": "S_H1",
+          "line": 60,
+          "matches": true
+        },
+        {
+          "id": "S_H1",
+          "line": 67,
+          "matches": true
+        },
+        {
+          "id": "S_H1",
+          "line": 68,
+          "matches": true
+        },
+        {
+          "id": "S_H1",
+          "line": 72,
+          "matches": true
+        },
+        {
+          "id": "S_H1",
+          "line": 73,
+          "matches": true
+        },
+        {
+          "id": "S_H1",
+          "line": 75,
+          "matches": true
+        },
+        {
+          "id": "S_H2",
+          "line": 60,
+          "matches": true
+        },
+        {
+          "id": "S_H2",
+          "line": 67,
+          "matches": true
+        },
+        {
+          "id": "S_H2",
+          "line": 68,
+          "matches": true
+        },
+        {
+          "id": "S_H2",
+          "line": 72,
+          "matches": true
+        },
+        {
+          "id": "S_H2",
+          "line": 73,
+          "matches": true
+        },
+        {
+          "id": "S_H2",
+          "line": 75,
+          "matches": true
+        },
+        {
+          "id": "F_H1",
+          "line": 280,
+          "matches": true
+        },
+        {
+          "id": "F_H1",
+          "line": 282,
+          "matches": true
+        },
+        {
+          "id": "F_H1",
+          "line": 284,
+          "matches": true
+        },
+        {
+          "id": "F_H1",
+          "line": 288,
+          "matches": true
+        },
+        {
+          "id": "F_H2",
+          "line": 280,
+          "matches": true
+        },
+        {
+          "id": "F_H2",
+          "line": 282,
+          "matches": true
+        },
+        {
+          "id": "F_H2",
+          "line": 284,
+          "matches": true
+        },
+        {
+          "id": "F_H2",
+          "line": 288,
+          "matches": true
+        },
+        {
+          "id": "S_CORR",
+          "line": 31,
+          "matches": true
+        },
+        {
+          "id": "S_CORR",
+          "line": 47,
+          "matches": true
+        },
+        {
+          "id": "S_CORR",
+          "line": 48,
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "name": "Summary, receipt and comparison pointers resolve",
+      "passed": true,
+      "details": [
+        {
+          "id": "S_SUMMARY",
+          "pointer": "/sources/0/content",
+          "resolved": true
+        },
+        {
+          "id": "F_SUMMARY",
+          "pointer": "/sources/2/content",
+          "resolved": true
+        },
+        {
+          "id": "S_ARCHIVE",
+          "pointer": "/0",
+          "resolved": true
+        },
+        {
+          "id": "S_ARCHIVE",
+          "pointer": "/pdf_comparisons/0",
+          "resolved": true
+        },
+        {
+          "id": "F_ARCHIVE",
+          "pointer": "/1",
+          "resolved": true
+        },
+        {
+          "id": "F_ARCHIVE",
+          "pointer": "/pdf_comparisons/1",
+          "resolved": true
+        },
+        {
+          "id": "S_H1",
+          "pointer": "/0",
+          "resolved": true
+        },
+        {
+          "id": "S_H2",
+          "pointer": "/1",
+          "resolved": true
+        },
+        {
+          "id": "F_H1",
+          "pointer": "/2",
+          "resolved": true
+        },
+        {
+          "id": "F_H2",
+          "pointer": "/3",
+          "resolved": true
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "name": "Physical PDF page references stay within document bounds",
+      "passed": true,
+      "details": [
+        {
+          "id": "S_P1",
+          "page": 1,
+          "valid": true
+        },
+        {
+          "id": "S_P2",
+          "page": 2,
+          "valid": true
+        },
+        {
+          "id": "S_P5",
+          "page": 5,
+          "valid": true
+        },
+        {
+          "id": "S_P6",
+          "page": 6,
+          "valid": true
+        },
+        {
+          "id": "S_P7",
+          "page": 7,
+          "valid": true
+        },
+        {
+          "id": "S_P8",
+          "page": 8,
+          "valid": true
+        },
+        {
+          "id": "S_P9",
+          "page": 9,
+          "valid": true
+        },
+        {
+          "id": "F_P1",
+          "page": 1,
+          "valid": true
+        },
+        {
+          "id": "F_P2",
+          "page": 2,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "name": "Every referenced file covered by snapshot manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D09",
+      "name": "60 input files and 57 previous hashes remain unchanged",
+      "passed": true,
+      "details": {
+        "previous_hash_records": 57,
+        "new_snapshots": 3
+      }
+    },
+    {
+      "id": "D10",
+      "name": "Two original summary strings preserved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D11",
+      "name": "Supplement 16 question decisions and six category decisions pending",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D12",
+      "name": "Parent 104 questions and 39 categories remain pending",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D13",
+      "name": "Global execution/approval gates remain closed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D14",
+      "name": "Original publication precision, zones and use scopes retained",
+      "passed": true,
+      "details": [
+        {
+          "id": "samsung_q3",
+          "use_count": 9,
+          "all_recorded_ranges_before_cutoff": true
+        },
+        {
+          "id": "fed_oct_statement",
+          "use_count": 8,
+          "all_recorded_ranges_before_cutoff": true
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "name": "EDT minute interval corresponds to KST 03:00-03:01",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D16",
+      "name": "Prior PDF version results reused without approval upgrade",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D17",
+      "name": "Archive timestamps are existence evidence rather than first publication",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D18",
+      "name": "HTML comparison scopes and earlier counts retained",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D19",
+      "name": "Correction scope and pending absence-certification retained",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D20",
+      "name": "Exposure E18 and execution counts distinguish reread from experiment",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D21",
+      "name": "New local links and line targets valid",
+      "passed": true,
+      "details": {
+        "link_occurrences": 176,
+        "missing": []
+      }
+    },
+    {
+      "id": "D22",
+      "name": "New prose and JSON UTF-8 and whitespace valid",
+      "passed": true,
+      "details": null
+    },
+    {
+      "id": "D23",
+      "name": "git diff --check",
+      "passed": true,
+      "details": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "warning: in the working copy of 'docs/STATUS.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'reports/README.md', CRLF will be replaced by LF the next time Git touches it\n"
+      }
+    }
+  ],
+  "input_file_results": [
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/fed_oct_statement.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/samsung_q3.web.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/inputs.document_draft.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "docs/results/document_human_checklist_20261017.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "docs/results/historical_version_audit_20261018.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": null
+    },
+    {
+      "path": "docs/results/historical_version_validation_20261018.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": null
+    },
+    {
+      "path": "docs/results/packet_source_crosswalk_20261017.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "docs/results/price_252_human_review_supplement_20261018.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": null
+    },
+    {
+      "path": "docs/results/representative_case_evidence_20261017.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "docs/results/representative_pdf_review_20261017.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/archived_html_receipts.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/content_comparison.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.decoded.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.decoded.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_pdf_all_captures.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/fomc_wayback_20251029184121.pdf",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/html_decoding_manifest.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_20260129_capex_correction.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_kind_20251030_correction.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.decoded.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.decoded.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_pdf_all_captures.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/historical_version_audit_20261018_v1/samsung_wayback_20251030152026.pdf",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/download_receipts.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/fomc_20251029.pdf",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/fomc_landing.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/pdf_extraction.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/plain_text_manifest.json",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/fomc-1.png",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/fomc-2.png",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-02.png",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-05.png",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-06.png",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-07.png",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-08.png",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/render/samsung-09.png",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/samsung_2025_3q.pdf",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/samsung_ir_landing.html",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p02.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p01.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p02.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p05.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p06.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p07.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p08.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    },
+    {
+      "path": "outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p09.txt",
+      "bytes_match": true,
+      "sha256_match": true,
+      "prior_sha256_match": true
+    }
+  ],
+  "local_link_results": [
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "DOCUMENT_HUMAN_CHECKLIST_20261017.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "results/document_evidence_supplement_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "HISTORICAL_VERSION_AUDIT_20261018.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "../reports/graduation/DAILY_UPDATE_20261018.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 22,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "line": 3,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/samsung_2025_3q.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/results/representative_pdf_review_20261017.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p01.txt",
+      "line": 4,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p02.txt",
+      "line": 2,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p05.txt",
+      "line": 2,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p06.txt",
+      "line": 13,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p07.txt",
+      "line": 7,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p07.txt",
+      "line": 17,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p07.txt",
+      "line": 24,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p08.txt",
+      "line": 30,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/render/samsung-08.png",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p09.txt",
+      "line": 19,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "line": 14,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "line": 68,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "line": 68,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "line": 22,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "line": 75,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "line": 75,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 22,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "line": 3,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p01.txt",
+      "line": 4,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p02.txt",
+      "line": 2,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/samsung_ir_landing.html",
+      "line": 2133,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 22,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p05.txt",
+      "line": 2,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p06.txt",
+      "line": 13,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p07.txt",
+      "line": 7,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 22,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p08.txt",
+      "line": 30,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p09.txt",
+      "line": 19,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "line": 3,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 22,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p02.txt",
+      "line": 2,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p07.txt",
+      "line": 7,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/samsung_2025_3q_p08.txt",
+      "line": 30,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/results/representative_pdf_review_20261017.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "line": 3,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/samsung_ir_landing.html",
+      "line": 2133,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/download_receipts.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/pdf_extraction.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/results/document_human_checklist_20261017.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_wayback_20251030152026.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/archived_html_receipts.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/samsung_2025_3q.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_wayback_20251030152026.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_pdf_all_captures.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/html_decoding_manifest.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/content_comparison.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_kind_20251030_correction.html",
+      "line": 31,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_20260129_capex_correction.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_pdf_all_captures.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/results/historical_version_audit_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 22,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 106,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/fomc_20251029.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/results/representative_pdf_review_20261017.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/render/fomc-1.png",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "line": 13,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p02.txt",
+      "line": 8,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "line": 4,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "line": 16,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "line": 284,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "line": 284,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/content_comparison.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 106,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p02.txt",
+      "line": 8,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/fomc_landing.html",
+      "line": 1335,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 106,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p02.txt",
+      "line": 8,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 106,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 106,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p02.txt",
+      "line": 8,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/content_comparison.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/results/representative_pdf_review_20261017.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/fomc_landing.html",
+      "line": 1335,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/results/document_human_checklist_20261017.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_wayback_20251029184121.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/archived_html_receipts.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/fomc_20251029.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_wayback_20251029184121.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_pdf_all_captures.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/html_decoding_manifest.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/content_comparison.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/fomc_landing.html",
+      "line": 1335,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_pdf_all_captures.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/results/historical_version_audit_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "line": 106,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/samsung_ir_landing.html",
+      "line": 2133,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/text_plain/fomc_20251029_p01.txt",
+      "line": 1,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/download_receipts.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/pdf_extraction.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/samsung_2025_3q.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_wayback_20251030152026.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_pdf_all_captures.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/fomc_20251029.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_wayback_20251029184121.pdf",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_pdf_all_captures.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/archived_pdf_and_correction_receipts.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/results/historical_version_audit_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/archived_html_receipts.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/html_decoding_manifest.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/content_comparison.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.decoded.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_first_20251030014038.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.decoded.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_news_last_20251101092021.visible.txt",
+      "line": 60,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.decoded.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_first_20251029182359.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.decoded.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/fomc_html_last_20251101134143.visible.txt",
+      "line": 280,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_kind_20251030_correction.html",
+      "line": 31,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_kind_20251030_correction.html",
+      "line": 47,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_kind_20251030_correction.html",
+      "line": 48,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/historical_version_audit_20261018_v1/samsung_20260129_capex_correction.html",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/outputs/representative_pdf_review_20261017_v1/fomc_landing.html",
+      "line": 1413,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "C:/Users/skht0/MAPS/docs/results/historical_version_audit_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "docs\\DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "target": "results/document_evidence_supplement_validation_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/results/document_evidence_supplement_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/results/document_evidence_supplement_validation_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/DOCUMENT_EVIDENCE_SUPPLEMENT_20261018.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/results/document_evidence_supplement_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../../docs/results/document_evidence_supplement_validation_20261018.json",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\graduation\\DAILY_UPDATE_20261018.md",
+      "target": "../README.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    },
+    {
+      "from": "reports\\README.md",
+      "target": "graduation/DAILY_UPDATE_20261018.md",
+      "line": null,
+      "exists": true,
+      "line_in_range": true
+    }
+  ],
+  "final_document_recheck_at_kst": "2026-10-18T02:34:47.751110+09:00",
+  "final_document_recheck_scope": "Only D21-D23 repeated after prose and summary-link updates. D01-D20 source/state checks unchanged."
+}

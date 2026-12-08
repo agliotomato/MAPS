@@ -1,0 +1,407 @@
+{
+  "policy": "evidence_roles_v19",
+  "tests": {
+    "unique_passed": 117,
+    "log": {
+      "path": "tmp/explicit_effect_tests_20261020_v1.txt",
+      "sha256": "72d888c9405b6fa58a63224b75c8d4381d3272929b4c15e414b333535be6d92b"
+    }
+  },
+  "offline": {
+    "path": "docs/results/explicit_effect_replay_20261020_v1.json",
+    "sha256": "85e9d3baf8feb0da9327dbfede1407bb188ed0f19097bb615ca631ad45733261"
+  },
+  "repeat_audit": {
+    "path": "docs/results/explicit_effect_repeat_20261020_v1.json",
+    "sha256": "7e56f0a802dfcb181d78546fa80d0df930195e1a6ffb09ba29d8df5a2463fab0"
+  },
+  "runs": [
+    {
+      "repetition": 1,
+      "previous_v18_numeric_valid_preserved": 21,
+      "previous_v18_numeric_valid_denominator": 24,
+      "effect_provenance": {
+        "model_assumption": 31,
+        "cited_arithmetic": 42
+      },
+      "raw_explicit_effects": 73,
+      "numbers": [
+        [
+          "MAPS-V2-20251112-005930",
+          "single_llm",
+          "d1",
+          1.0595
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "single_llm",
+          "d7",
+          4.7784
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "single_llm",
+          "d30",
+          14.6838
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "single_llm",
+          "d1",
+          -1.6815
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "single_llm",
+          "d7",
+          -3.8647
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "single_llm",
+          "d30",
+          -9.5258
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "specialist_panel",
+          "d1",
+          0.0
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "specialist_panel",
+          "d7",
+          0.0
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "specialist_panel",
+          "d30",
+          0.0
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "single_llm",
+          "d1",
+          1.6057
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "single_llm",
+          "d7",
+          7.6657
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "single_llm",
+          "d30",
+          28.2851
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "generic_panel",
+          "d1",
+          1.6057
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "generic_panel",
+          "d7",
+          7.6657
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "generic_panel",
+          "d30",
+          28.2851
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "specialist_panel",
+          "d1",
+          1.6057
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "specialist_panel",
+          "d7",
+          7.6657
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "specialist_panel",
+          "d30",
+          28.2851
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "generic_panel",
+          "d1",
+          -1.0595
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "generic_panel",
+          "d7",
+          -2.3892
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "generic_panel",
+          "d30",
+          -4.8946
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "generic_panel",
+          "d1",
+          null
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "generic_panel",
+          "d7",
+          null
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "generic_panel",
+          "d30",
+          null
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "specialist_panel",
+          "d1",
+          1.0595
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "specialist_panel",
+          "d7",
+          2.3892
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "specialist_panel",
+          "d30",
+          4.8946
+        ]
+      ]
+    },
+    {
+      "repetition": 2,
+      "previous_v18_numeric_valid_preserved": 23,
+      "previous_v18_numeric_valid_denominator": 24,
+      "effect_provenance": {
+        "model_assumption": 31,
+        "cited_arithmetic": 39
+      },
+      "raw_explicit_effects": 72,
+      "numbers": [
+        [
+          "MAPS-V2-20251112-005930",
+          "single_llm",
+          "d1",
+          -1.0595
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "single_llm",
+          "d7",
+          -2.3892
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "single_llm",
+          "d30",
+          -4.8946
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "single_llm",
+          "d1",
+          -1.6815
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "single_llm",
+          "d7",
+          -3.8647
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "single_llm",
+          "d30",
+          -9.5258
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "specialist_panel",
+          "d1",
+          0.0
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "specialist_panel",
+          "d7",
+          0.0
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "specialist_panel",
+          "d30",
+          0.0
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "single_llm",
+          "d1",
+          1.6057
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "single_llm",
+          "d7",
+          7.6657
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "single_llm",
+          "d30",
+          28.2851
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "generic_panel",
+          "d1",
+          1.6057
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "generic_panel",
+          "d7",
+          7.6657
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "generic_panel",
+          "d30",
+          28.2851
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "specialist_panel",
+          "d1",
+          1.6057
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "specialist_panel",
+          "d7",
+          7.6657
+        ],
+        [
+          "MAPS-V2-20251103-000660",
+          "specialist_panel",
+          "d30",
+          28.2851
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "generic_panel",
+          "d1",
+          1.0595
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "generic_panel",
+          "d30",
+          4.8946
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "generic_panel",
+          "d1",
+          -1.6815
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "generic_panel",
+          "d7",
+          -3.8647
+        ],
+        [
+          "MAPS-V2-20251121-000660",
+          "generic_panel",
+          "d30",
+          9.5258
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "specialist_panel",
+          "d1",
+          1.0595
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "specialist_panel",
+          "d7",
+          2.3892
+        ],
+        [
+          "MAPS-V2-20251112-005930",
+          "specialist_panel",
+          "d30",
+          4.8946
+        ]
+      ]
+    }
+  ],
+  "total_accepted_effects": 143,
+  "derived_role_violations": [],
+  "accepted_neutral_rsi_effects": 15,
+  "phase_counts": {
+    "final": 18,
+    "final_semantic_repair": 10,
+    "analysis_news": 12,
+    "analysis_economy": 12,
+    "analysis_market": 12,
+    "analysis_semiconductor": 12
+  },
+  "accepted_repaired_periods": 24,
+  "request_repeatability": {
+    "paired_requests": 36,
+    "identical_requests": 27,
+    "different_responses_to_identical_requests": 27
+  },
+  "specialist_numeric_repeat": {
+    "periods": 9,
+    "unchanged": 9
+  },
+  "ai_reviews": [
+    {
+      "path": "docs/results/explicit_effect_ai_review_20261020_v1.json",
+      "sha256": "237e9fd708a2884d246d32520c56f4d614e316f4b7f5813bd07d3aa5cf621d4c"
+    },
+    {
+      "path": "docs/results/explicit_effect_ai_review_20261020_v2.json",
+      "sha256": "7bbffcac291e3ed1556b12258287adc04ffe589ce67793ab7cd67b696c9f038f"
+    }
+  ],
+  "new_api_calls": 76,
+  "new_cost_usd": "2.1647875",
+  "day_api_calls": 1648,
+  "day_cost_usd": "48.2201750",
+  "latest_accounted_usd": "84.26659523",
+  "latest_ledger": {
+    "path": "benchmarks/runs/explicit_effect_live_20261020_v2/summary.json",
+    "sha256": "42905092f2565e40376146600d4b314166f2bddd863d58991b68423aff39d797"
+  },
+  "stable_all_output_gate": false,
+  "live_response_reuse": 0,
+  "local_replay_flows": 9,
+  "human_reviews": 0,
+  "code_hashes_match": true
+}

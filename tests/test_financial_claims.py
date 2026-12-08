@@ -55,15 +55,20 @@ class FinancialClaimsTests(unittest.TestCase):
         self.assertIn(ISSUE, ir.company_attribution_review('005930', sources, final['predictions']['30']['hypothesis'])['issues'])
         self.assertIn(ISSUE, ir.company_attribution_review('005930', sources, GOOD, BAD)['issues'])
         self.assertEqual(raw, c.canonical(final))
-        with self.assertRaisesRegex(ValueError, ISSUE):
+        # Historical bytes remain unchanged; the new contract rejects their period keys.
+        with self.assertRaises(ValueError):
             c.bind_final(raw, {s['id'] for s in PACKET['evidence']}, result['analyses'], PACKET)
+        from current_horizon_fixture import with_one_day_abstention
+        current = with_one_day_abstention(result)
+        with self.assertRaisesRegex(ValueError, ISSUE):
+            c.bind_final(current['raw_final'], {s['id'] for s in PACKET['evidence']}, current['analyses'], PACKET)
 
     def test_shared_production_candidates_and_final_guard(self):
         from test_independent_reasoning import fixture
         from test_production_report import valid_final
         from evidence_contract import text_source, forecast_basis_issues
         fixtures, _, _ = fixture()
-        task = '삼성전자 2026-10-13 기준 7/14/30일(달력일) 독립 분석'
+        task = '삼성전자 2026-10-13 기준 1/7/30일(달력일) 독립 분석'
         # Operational text-source format uses the same source-bound checker.
         source = text_source('search:financial', SOURCE['payload']['text'], metadata={
             'company_codes':['005930'], 'published_at':'2026-10-12'})

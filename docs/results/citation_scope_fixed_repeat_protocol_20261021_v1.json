@@ -1,0 +1,54 @@
+{
+  "policy": "evidence_roles_v28",
+  "repetitions": 2,
+  "case_ids": [
+    "MAPS-V2-20251103-000660",
+    "MAPS-V2-20251112-005930",
+    "MAPS-V2-20251121-000660"
+  ],
+  "first_plan": {
+    "path": "benchmarks/runs/citation_scope_fixed_plan_20261021_v1/plan.json",
+    "sha256": "9195fa9f06cd296a702d4739468099b13dfde4467683f1449af7dcf8490c9c13"
+  },
+  "previous_ledger": {
+    "path": "benchmarks/runs/citation_scope_live_20261021_v1/summary.json",
+    "sha256": "3eaf3b61a4189e1531a3d72ffafa3739b8c8c029c8d7dc129314574a1c1427f0"
+  },
+  "local_replay": {
+    "path": "docs/results/citation_scope_v28_replay_20261021_v1.json",
+    "sha256": "010e279785605d86339382d3c44b0c614e2dc833d61e4e24f934f58794367d9f"
+  },
+  "tests": [
+    {
+      "path": "tmp/citation_scope_v28_tests_20261021_v1.txt",
+      "sha256": "4c6b40fabcbd911e7522a81d4eee22a154d458258a426a8009fb043b615d0780"
+    },
+    {
+      "path": "tmp/citation_scope_v28_target_tests_20261021_v2.txt",
+      "sha256": "b3377c096552ea35fe9deca51f9a7c7a7bb592da09abe75da42c874a694ab554"
+    }
+  ],
+  "new_test_source": {
+    "path": "tests/test_citation_scope.py",
+    "sha256": "df3a27c302bac9fac47931c9f3a25cf210c6ea539c35a56242a31f469bf69cb9"
+  },
+  "unique_tests": 128,
+  "no_code_edits_between_repetitions": true,
+  "preserve_all_attempts": true,
+  "gate": [
+    "Both actual runs 27/27 numeric; abstention and failures separate",
+    "Normal comparison/uncertainty prose preserved; real joint effects remain rejected",
+    "MA position role reasons directly cite selected MA metrics",
+    "Reversed volatility attribution detected, retained normal prose unchanged",
+    "Numeric/reference/effect and clean field/role invariants verified",
+    "Read every final/rejected period; code replacements do not prove model reasoning"
+  ],
+  "human_reviews": 0,
+  "no_full40": true,
+  "offline_expected_rejections": 12,
+  "test_outcome": "127 passed in full selection; one new test expected rejection for already valid MA citations, corrected its cohort assertion; all 8 targeted checks then passed with production code unchanged.",
+  "amendment": {
+    "path": "docs/results/citation_scope_protocol_amendment_20261021_v1.json",
+    "sha256": "ad929e0a4ac18491ff91d2afba98e11be7cf58fa39a156afe4c24ab2d9620a70"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "Preserved v16 pair and v17 single diagnostic before v18; no selected-success suppression",
+  "prior": {
+    "path": "docs/results/role_consistency_repeat_20261020_v1.json",
+    "sha256": "b0d9ed79d4356cf9ac5c0812e23de6c7120d927dce95f7ff8b83ba44b4d1a0b1"
+  },
+  "audit": {
+    "path": "docs/results/role_consistency_v17_smoke_20261020.json",
+    "sha256": "263333aaf2dd464f1998e553c70e66a57b4f799fb701702013eedf4b43224ebd"
+  },
+  "turn_actual_api_calls": 120,
+  "turn_known_usage_cost_usd": "3.5382725",
+  "latest_ledger": {
+    "path": "benchmarks/runs/role_consistency_repeat_live_20261020_v3/summary.json",
+    "sha256": "40a2d772608afe74238d18ce9e459324d258343cce631b8bb1d31ecedf28a0d7"
+  },
+  "latest_accounted_usd": "80.03836523"
+}

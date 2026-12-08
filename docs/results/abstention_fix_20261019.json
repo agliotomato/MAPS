@@ -1,0 +1,935 @@
+{
+  "scope": "one exposed Samsung case; abstention diagnosis, not specialization superiority",
+  "direct_evidence": "Both B/C abstained with old policy even when compact observations were restored; both forecast with new policy even without restored data, in fixed single-seed cells.",
+  "interpretation": "For this case the abstention policy was the main proximate cause. Missing external data remain a quality limitation, not a proven cause of prediction errors.",
+  "controls": {
+    "checks": [
+      {
+        "id": "generic_panel_current_condensed",
+        "directions": {
+          "d1": "ABSTAIN",
+          "d7": "ABSTAIN",
+          "d30": "ABSTAIN"
+        },
+        "multiples": {
+          "d1": null,
+          "d7": null,
+          "d30": null
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "generic_panel_current_restored",
+        "directions": {
+          "d1": "ABSTAIN",
+          "d7": "ABSTAIN",
+          "d30": "ABSTAIN"
+        },
+        "multiples": {
+          "d1": null,
+          "d7": null,
+          "d30": null
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "generic_panel_forecast_condensed",
+        "directions": {
+          "d1": "UP",
+          "d7": "UP",
+          "d30": "UP"
+        },
+        "multiples": {
+          "d1": 0.5,
+          "d7": 0.7,
+          "d30": 1.0
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "generic_panel_forecast_restored",
+        "directions": {
+          "d1": "UP",
+          "d7": "UP",
+          "d30": "UP"
+        },
+        "multiples": {
+          "d1": 1.0,
+          "d7": 0.5,
+          "d30": 0.3
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "specialist_panel_current_condensed",
+        "directions": {
+          "d1": "ABSTAIN",
+          "d7": "ABSTAIN",
+          "d30": "ABSTAIN"
+        },
+        "multiples": {
+          "d1": null,
+          "d7": null,
+          "d30": null
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "specialist_panel_current_restored",
+        "directions": {
+          "d1": "ABSTAIN",
+          "d7": "ABSTAIN",
+          "d30": "ABSTAIN"
+        },
+        "multiples": {
+          "d1": null,
+          "d7": null,
+          "d30": null
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "specialist_panel_forecast_condensed",
+        "directions": {
+          "d1": "UP",
+          "d7": "UP",
+          "d30": "UP"
+        },
+        "multiples": {
+          "d1": 0.5,
+          "d7": 0.7,
+          "d30": 0.8
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "specialist_panel_forecast_restored",
+        "directions": {
+          "d1": "UP",
+          "d7": "UP",
+          "d30": "UP"
+        },
+        "multiples": {
+          "d1": 1.0,
+          "d7": 0.5,
+          "d30": 0.3
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "control_positive",
+        "directions": {
+          "d1": "UP",
+          "d7": "UP",
+          "d30": "UP"
+        },
+        "multiples": {
+          "d1": 1.5,
+          "d7": 1.0,
+          "d30": 0.5
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "control_negative",
+        "directions": {
+          "d1": "NON_UP",
+          "d7": "NON_UP",
+          "d30": "NON_UP"
+        },
+        "multiples": {
+          "d1": -0.5,
+          "d7": -0.5,
+          "d30": -0.5
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "control_empty",
+        "directions": {
+          "d1": "ABSTAIN",
+          "d7": "ABSTAIN",
+          "d30": "ABSTAIN"
+        },
+        "multiples": {
+          "d1": null,
+          "d7": null,
+          "d30": null
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "control_no_base",
+        "directions": {
+          "d1": "ABSTAIN",
+          "d7": "ABSTAIN",
+          "d30": "ABSTAIN"
+        },
+        "multiples": {
+          "d1": null,
+          "d7": null,
+          "d30": null
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      },
+      {
+        "id": "control_no_scale",
+        "directions": {
+          "d1": "ABSTAIN",
+          "d7": "ABSTAIN",
+          "d30": "ABSTAIN"
+        },
+        "multiples": {
+          "d1": null,
+          "d7": null,
+          "d30": null
+        },
+        "local_validation_passed": true,
+        "fingerprint": "fp_dbcafad8f7"
+      }
+    ],
+    "real_payload_pairs_equal": true,
+    "real_prompt_pairs_equal": true,
+    "signed_controls_passed": 2,
+    "missing_data_controls_passed": 3,
+    "call_count": 13
+  },
+  "compression": [
+    {
+      "condition": "generic_panel",
+      "available": 33,
+      "forwarded": 15,
+      "missing_compact_observations": {
+        "market:indicator:005930:MA20@0": {
+          "source_id": "market:indicator:005930:MA20",
+          "quote": "{\"indicator\": \"MA20\", \"value\": 95805.0}",
+          "kind": "metric",
+          "source_scope": {
+            "state": "complete",
+            "unit": "characters",
+            "original": 39,
+            "delivered": 39,
+            "omitted": 0
+          },
+          "metadata": {
+            "as_of": "2025-10-31",
+            "asset_code": "005930",
+            "asset_name": null,
+            "source": null,
+            "flow_source": null,
+            "computation": "MarketFeatureBuilder; supplied historical price window only",
+            "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+            "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+            "parent_source_id": "market:price:005930",
+            "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+            "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+            "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+            "available_at": null,
+            "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+            "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+          },
+          "company_scope": {
+            "companies": [],
+            "basis": "body_name_mentions",
+            "verified": false
+          }
+        },
+        "market:indicator:005930:MA30@0": {
+          "source_id": "market:indicator:005930:MA30",
+          "quote": "{\"indicator\": \"MA30\", \"value\": 91113.3333333333}",
+          "kind": "metric",
+          "source_scope": {
+            "state": "complete",
+            "unit": "characters",
+            "original": 48,
+            "delivered": 48,
+            "omitted": 0
+          },
+          "metadata": {
+            "as_of": "2025-10-31",
+            "asset_code": "005930",
+            "asset_name": null,
+            "source": null,
+            "flow_source": null,
+            "computation": "MarketFeatureBuilder; supplied historical price window only",
+            "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+            "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+            "parent_source_id": "market:price:005930",
+            "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+            "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+            "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+            "available_at": null,
+            "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+            "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+          },
+          "company_scope": {
+            "companies": [],
+            "basis": "body_name_mentions",
+            "verified": false
+          }
+        },
+        "market:indicator:005930:MA60@0": {
+          "source_id": "market:indicator:005930:MA60",
+          "quote": "{\"indicator\": \"MA60\", \"value\": 80865.0}",
+          "kind": "metric",
+          "source_scope": {
+            "state": "complete",
+            "unit": "characters",
+            "original": 39,
+            "delivered": 39,
+            "omitted": 0
+          },
+          "metadata": {
+            "as_of": "2025-10-31",
+            "asset_code": "005930",
+            "asset_name": null,
+            "source": null,
+            "flow_source": null,
+            "computation": "MarketFeatureBuilder; supplied historical price window only",
+            "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+            "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+            "parent_source_id": "market:price:005930",
+            "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+            "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+            "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+            "available_at": null,
+            "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+            "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+          },
+          "company_scope": {
+            "companies": [],
+            "basis": "body_name_mentions",
+            "verified": false
+          }
+        },
+        "market:indicator:005930:Volume@0": {
+          "source_id": "market:indicator:005930:Volume",
+          "quote": "{\"indicator\": \"Volume\", \"value\": 54824564}",
+          "kind": "metric",
+          "source_scope": {
+            "state": "complete",
+            "unit": "characters",
+            "original": 42,
+            "delivered": 42,
+            "omitted": 0
+          },
+          "metadata": {
+            "as_of": "2025-10-31",
+            "asset_code": "005930",
+            "asset_name": null,
+            "source": null,
+            "flow_source": null,
+            "computation": "MarketFeatureBuilder; supplied historical price window only",
+            "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+            "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+            "parent_source_id": "market:price:005930",
+            "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+            "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+            "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+            "available_at": null,
+            "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+            "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+          },
+          "company_scope": {
+            "companies": [],
+            "basis": "body_name_mentions",
+            "verified": false
+          }
+        },
+        "market:price:005930@observed_returns": {
+          "source_id": "market:price:005930",
+          "quote": "2024-10-18 → 2025-10-31, 전달 가격 252건, 달력 날짜 간격 378일, 관측 사이 구간 251개. 두 끝점 사이 등락 81.588%. 연속 거래일 전체의 관측 여부는 별도 확인이 필요하다. 기간·건수의 검토용 최소 조건 충족은 추세의 사실성이나 통계적 타당성 인증이 아니다. 과거 관측 구간별 등락(달력일·예측 수익률이 아님): 1구간 (2025-10-30 → 2025-10-31) 3.266%; 5구간 (2025-10-24 → 2025-10-31) 8.806%; 20구간 (2025-09-26 → 2025-10-31) 29.052%; 60구간 (2025-07-31 → 2025-10-31) 50.560%; 120구간 (2025-05-02 → 2025-10-31) 97.974%; 240구간 (2024-11-04 → 2025-10-31) 83.135%. 수치 반전 기준: 미검증. 과거 가격·등락만으로 지지·저항·반전 임계값을 확정하지 않는다.",
+          "kind": "computed_price_observation",
+          "source_scope": {
+            "state": "complete",
+            "unit": "characters",
+            "original": 18893,
+            "delivered": 18893,
+            "omitted": 0
+          },
+          "metadata": {
+            "computation": "independent_reasoning.price_window_text",
+            "scope": "delivered observations, not a prediction"
+          },
+          "company_scope": {
+            "companies": [
+              "삼성전자"
+            ]
+          }
+        }
+      },
+      "restored_observations": {
+        "analysis_status": "observation_only",
+        "observations": [
+          {
+            "evidence_id": "market:indicator:005930:MA20@0",
+            "source_id": "market:indicator:005930:MA20",
+            "quote": "{\"indicator\": \"MA20\", \"value\": 95805.0}",
+            "kind": "metric",
+            "source_scope": {
+              "state": "complete",
+              "unit": "characters",
+              "original": 39,
+              "delivered": 39,
+              "omitted": 0
+            },
+            "metadata": {
+              "as_of": "2025-10-31",
+              "asset_code": "005930",
+              "asset_name": null,
+              "source": null,
+              "flow_source": null,
+              "computation": "MarketFeatureBuilder; supplied historical price window only",
+              "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+              "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+              "parent_source_id": "market:price:005930",
+              "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+              "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+              "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+              "available_at": null,
+              "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+              "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+            },
+            "company_scope": {
+              "companies": [],
+              "basis": "body_name_mentions",
+              "verified": false
+            }
+          },
+          {
+            "evidence_id": "market:indicator:005930:MA30@0",
+            "source_id": "market:indicator:005930:MA30",
+            "quote": "{\"indicator\": \"MA30\", \"value\": 91113.3333333333}",
+            "kind": "metric",
+            "source_scope": {
+              "state": "complete",
+              "unit": "characters",
+              "original": 48,
+              "delivered": 48,
+              "omitted": 0
+            },
+            "metadata": {
+              "as_of": "2025-10-31",
+              "asset_code": "005930",
+              "asset_name": null,
+              "source": null,
+              "flow_source": null,
+              "computation": "MarketFeatureBuilder; supplied historical price window only",
+              "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+              "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+              "parent_source_id": "market:price:005930",
+              "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+              "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+              "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+              "available_at": null,
+              "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+              "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+            },
+            "company_scope": {
+              "companies": [],
+              "basis": "body_name_mentions",
+              "verified": false
+            }
+          },
+          {
+            "evidence_id": "market:indicator:005930:MA60@0",
+            "source_id": "market:indicator:005930:MA60",
+            "quote": "{\"indicator\": \"MA60\", \"value\": 80865.0}",
+            "kind": "metric",
+            "source_scope": {
+              "state": "complete",
+              "unit": "characters",
+              "original": 39,
+              "delivered": 39,
+              "omitted": 0
+            },
+            "metadata": {
+              "as_of": "2025-10-31",
+              "asset_code": "005930",
+              "asset_name": null,
+              "source": null,
+              "flow_source": null,
+              "computation": "MarketFeatureBuilder; supplied historical price window only",
+              "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+              "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+              "parent_source_id": "market:price:005930",
+              "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+              "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+              "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+              "available_at": null,
+              "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+              "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+            },
+            "company_scope": {
+              "companies": [],
+              "basis": "body_name_mentions",
+              "verified": false
+            }
+          },
+          {
+            "evidence_id": "market:indicator:005930:Volume@0",
+            "source_id": "market:indicator:005930:Volume",
+            "quote": "{\"indicator\": \"Volume\", \"value\": 54824564}",
+            "kind": "metric",
+            "source_scope": {
+              "state": "complete",
+              "unit": "characters",
+              "original": 42,
+              "delivered": 42,
+              "omitted": 0
+            },
+            "metadata": {
+              "as_of": "2025-10-31",
+              "asset_code": "005930",
+              "asset_name": null,
+              "source": null,
+              "flow_source": null,
+              "computation": "MarketFeatureBuilder; supplied historical price window only",
+              "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+              "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+              "parent_source_id": "market:price:005930",
+              "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+              "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+              "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+              "available_at": null,
+              "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+              "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+            },
+            "company_scope": {
+              "companies": [],
+              "basis": "body_name_mentions",
+              "verified": false
+            }
+          },
+          {
+            "evidence_id": "market:price:005930@observed_returns",
+            "source_id": "market:price:005930",
+            "quote": "2024-10-18 → 2025-10-31, 전달 가격 252건, 달력 날짜 간격 378일, 관측 사이 구간 251개. 두 끝점 사이 등락 81.588%. 연속 거래일 전체의 관측 여부는 별도 확인이 필요하다. 기간·건수의 검토용 최소 조건 충족은 추세의 사실성이나 통계적 타당성 인증이 아니다. 과거 관측 구간별 등락(달력일·예측 수익률이 아님): 1구간 (2025-10-30 → 2025-10-31) 3.266%; 5구간 (2025-10-24 → 2025-10-31) 8.806%; 20구간 (2025-09-26 → 2025-10-31) 29.052%; 60구간 (2025-07-31 → 2025-10-31) 50.560%; 120구간 (2025-05-02 → 2025-10-31) 97.974%; 240구간 (2024-11-04 → 2025-10-31) 83.135%. 수치 반전 기준: 미검증. 과거 가격·등락만으로 지지·저항·반전 임계값을 확정하지 않는다.",
+            "kind": "computed_price_observation",
+            "source_scope": {
+              "state": "complete",
+              "unit": "characters",
+              "original": 18893,
+              "delivered": 18893,
+              "omitted": 0
+            },
+            "metadata": {
+              "computation": "independent_reasoning.price_window_text",
+              "scope": "delivered observations, not a prediction"
+            },
+            "company_scope": {
+              "companies": [
+                "삼성전자"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "condition": "specialist_panel",
+      "available": 33,
+      "forwarded": 15,
+      "missing_compact_observations": {
+        "market:indicator:005930:Volume@0": {
+          "source_id": "market:indicator:005930:Volume",
+          "quote": "{\"indicator\": \"Volume\", \"value\": 54824564}",
+          "kind": "metric",
+          "source_scope": {
+            "state": "complete",
+            "unit": "characters",
+            "original": 42,
+            "delivered": 42,
+            "omitted": 0
+          },
+          "metadata": {
+            "as_of": "2025-10-31",
+            "asset_code": "005930",
+            "asset_name": null,
+            "source": null,
+            "flow_source": null,
+            "computation": "MarketFeatureBuilder; supplied historical price window only",
+            "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+            "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+            "parent_source_id": "market:price:005930",
+            "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+            "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+            "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+            "available_at": null,
+            "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+            "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+          },
+          "company_scope": {
+            "companies": [],
+            "basis": "body_name_mentions",
+            "verified": false
+          }
+        },
+        "market:indicator:005930:Volume_Ratio_20D@0": {
+          "source_id": "market:indicator:005930:Volume_Ratio_20D",
+          "quote": "{\"indicator\": \"Volume_Ratio_20D\", \"value\": 2.133172088}",
+          "kind": "metric",
+          "source_scope": {
+            "state": "complete",
+            "unit": "characters",
+            "original": 55,
+            "delivered": 55,
+            "omitted": 0
+          },
+          "metadata": {
+            "as_of": "2025-10-31",
+            "asset_code": "005930",
+            "asset_name": null,
+            "source": null,
+            "flow_source": null,
+            "computation": "MarketFeatureBuilder; supplied historical price window only",
+            "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+            "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+            "parent_source_id": "market:price:005930",
+            "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+            "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+            "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+            "available_at": null,
+            "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+            "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+          },
+          "company_scope": {
+            "companies": [],
+            "basis": "body_name_mentions",
+            "verified": false
+          }
+        },
+        "market:price:005930@observed_returns": {
+          "source_id": "market:price:005930",
+          "quote": "2024-10-18 → 2025-10-31, 전달 가격 252건, 달력 날짜 간격 378일, 관측 사이 구간 251개. 두 끝점 사이 등락 81.588%. 연속 거래일 전체의 관측 여부는 별도 확인이 필요하다. 기간·건수의 검토용 최소 조건 충족은 추세의 사실성이나 통계적 타당성 인증이 아니다. 과거 관측 구간별 등락(달력일·예측 수익률이 아님): 1구간 (2025-10-30 → 2025-10-31) 3.266%; 5구간 (2025-10-24 → 2025-10-31) 8.806%; 20구간 (2025-09-26 → 2025-10-31) 29.052%; 60구간 (2025-07-31 → 2025-10-31) 50.560%; 120구간 (2025-05-02 → 2025-10-31) 97.974%; 240구간 (2024-11-04 → 2025-10-31) 83.135%. 수치 반전 기준: 미검증. 과거 가격·등락만으로 지지·저항·반전 임계값을 확정하지 않는다.",
+          "kind": "computed_price_observation",
+          "source_scope": {
+            "state": "complete",
+            "unit": "characters",
+            "original": 18893,
+            "delivered": 18893,
+            "omitted": 0
+          },
+          "metadata": {
+            "computation": "independent_reasoning.price_window_text",
+            "scope": "delivered observations, not a prediction"
+          },
+          "company_scope": {
+            "companies": [
+              "삼성전자"
+            ]
+          }
+        }
+      },
+      "restored_observations": {
+        "analysis_status": "observation_only",
+        "observations": [
+          {
+            "evidence_id": "market:indicator:005930:Volume@0",
+            "source_id": "market:indicator:005930:Volume",
+            "quote": "{\"indicator\": \"Volume\", \"value\": 54824564}",
+            "kind": "metric",
+            "source_scope": {
+              "state": "complete",
+              "unit": "characters",
+              "original": 42,
+              "delivered": 42,
+              "omitted": 0
+            },
+            "metadata": {
+              "as_of": "2025-10-31",
+              "asset_code": "005930",
+              "asset_name": null,
+              "source": null,
+              "flow_source": null,
+              "computation": "MarketFeatureBuilder; supplied historical price window only",
+              "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+              "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+              "parent_source_id": "market:price:005930",
+              "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+              "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+              "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+              "available_at": null,
+              "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+              "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+            },
+            "company_scope": {
+              "companies": [],
+              "basis": "body_name_mentions",
+              "verified": false
+            }
+          },
+          {
+            "evidence_id": "market:indicator:005930:Volume_Ratio_20D@0",
+            "source_id": "market:indicator:005930:Volume_Ratio_20D",
+            "quote": "{\"indicator\": \"Volume_Ratio_20D\", \"value\": 2.133172088}",
+            "kind": "metric",
+            "source_scope": {
+              "state": "complete",
+              "unit": "characters",
+              "original": 55,
+              "delivered": 55,
+              "omitted": 0
+            },
+            "metadata": {
+              "as_of": "2025-10-31",
+              "asset_code": "005930",
+              "asset_name": null,
+              "source": null,
+              "flow_source": null,
+              "computation": "MarketFeatureBuilder; supplied historical price window only",
+              "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+              "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+              "parent_source_id": "market:price:005930",
+              "input_sha256": "569edeacf96520bdc11219cb6262602220753575220683a1bcec4df1274093a3",
+              "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+              "version_ref": "local-draft-sha256:32d4e7ba88503d8905d593dac62502186bebc04fb1d0ae81a3905f2e050cee83;historical-vintage-unverified",
+              "available_at": null,
+              "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+              "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows."
+            },
+            "company_scope": {
+              "companies": [],
+              "basis": "body_name_mentions",
+              "verified": false
+            }
+          },
+          {
+            "evidence_id": "market:price:005930@observed_returns",
+            "source_id": "market:price:005930",
+            "quote": "2024-10-18 → 2025-10-31, 전달 가격 252건, 달력 날짜 간격 378일, 관측 사이 구간 251개. 두 끝점 사이 등락 81.588%. 연속 거래일 전체의 관측 여부는 별도 확인이 필요하다. 기간·건수의 검토용 최소 조건 충족은 추세의 사실성이나 통계적 타당성 인증이 아니다. 과거 관측 구간별 등락(달력일·예측 수익률이 아님): 1구간 (2025-10-30 → 2025-10-31) 3.266%; 5구간 (2025-10-24 → 2025-10-31) 8.806%; 20구간 (2025-09-26 → 2025-10-31) 29.052%; 60구간 (2025-07-31 → 2025-10-31) 50.560%; 120구간 (2025-05-02 → 2025-10-31) 97.974%; 240구간 (2024-11-04 → 2025-10-31) 83.135%. 수치 반전 기준: 미검증. 과거 가격·등락만으로 지지·저항·반전 임계값을 확정하지 않는다.",
+            "kind": "computed_price_observation",
+            "source_scope": {
+              "state": "complete",
+              "unit": "characters",
+              "original": 18893,
+              "delivered": 18893,
+              "omitted": 0
+            },
+            "metadata": {
+              "computation": "independent_reasoning.price_window_text",
+              "scope": "delivered observations, not a prediction"
+            },
+            "company_scope": {
+              "companies": [
+                "삼성전자"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "transfer": [
+    {
+      "condition": "generic_panel",
+      "compact_available": 11,
+      "compact_forwarded": 11,
+      "total_forwarded": 20,
+      "restored": [
+        "market:indicator:005930:MA20@0",
+        "market:indicator:005930:MA30@0",
+        "market:indicator:005930:MA60@0",
+        "market:indicator:005930:Volume@0",
+        "market:price:005930@observed_returns"
+      ],
+      "withheld": {},
+      "analyses": [
+        {
+          "role": "news",
+          "findings": 1
+        },
+        {
+          "role": "economy",
+          "findings": 3
+        },
+        {
+          "role": "market",
+          "findings": 4
+        },
+        {
+          "role": "semiconductor",
+          "findings": 3
+        }
+      ]
+    },
+    {
+      "condition": "specialist_panel",
+      "compact_available": 11,
+      "compact_forwarded": 11,
+      "total_forwarded": 18,
+      "restored": [
+        "market:indicator:005930:Volume@0",
+        "market:indicator:005930:Volume_Ratio_20D@0",
+        "market:price:005930@observed_returns"
+      ],
+      "withheld": {},
+      "analyses": [
+        {
+          "role": "news",
+          "findings": 1
+        },
+        {
+          "role": "economy",
+          "findings": 3
+        },
+        {
+          "role": "market",
+          "findings": 4
+        },
+        {
+          "role": "semiconductor",
+          "findings": 2
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "condition": "single_llm",
+      "calls": 1,
+      "predictions": {
+        "1": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 3.1379
+        },
+        "7": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.6692
+        },
+        "30": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.8535
+        }
+      }
+    },
+    {
+      "condition": "generic_panel",
+      "calls": 5,
+      "predictions": {
+        "1": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.046
+        },
+        "7": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3346
+        },
+        "30": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 9.707
+        }
+      }
+    },
+    {
+      "condition": "specialist_panel",
+      "calls": 5,
+      "predictions": {
+        "1": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.0919
+        },
+        "7": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3346
+        },
+        "30": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.9121
+        }
+      }
+    }
+  ],
+  "gold": {
+    "1": {
+      "direction": "NON_UP",
+      "session": "2025-11-04",
+      "return_pct": -2.4186046511627906
+    },
+    "7": {
+      "direction": "NON_UP",
+      "session": "2025-11-10",
+      "return_pct": -6.4186046511627906
+    },
+    "30": {
+      "direction": "NON_UP",
+      "session": "2025-12-03",
+      "return_pct": -2.7906976744186047
+    }
+  },
+  "tests_passed": 36,
+  "runs": [
+    {
+      "folder": "benchmarks/runs/abstention_controls_20261019_v1",
+      "calls": 13,
+      "http_success": 13,
+      "cost_usd": "0.2886825",
+      "usage": {
+        "prompt_tokens": 81501,
+        "completion_tokens": 8493,
+        "total_tokens": 89994
+      }
+    },
+    {
+      "folder": "benchmarks/runs/samsung_abstention_fix_20261019_v1",
+      "calls": 11,
+      "http_success": 11,
+      "cost_usd": "0.1823700",
+      "usage": {
+        "prompt_tokens": 67976,
+        "completion_tokens": 5451,
+        "total_tokens": 73427
+      }
+    }
+  ],
+  "actual_calls": 24,
+  "cost_usd": "0.4710525",
+  "accounted_usd": "18.58939273",
+  "workflow_failures": 0,
+  "retries": 0,
+  "new_unknown_cost_usd": "0",
+  "reused_final_responses": 0,
+  "reuse": "Diagnostic eight final calls reuse two prior B/C analysis payloads; all 11 end-to-end calls and field analyses are fresh",
+  "limitations": [
+    "single company/date; each diagnostic cell once; no multi-seed generalization",
+    "Forecasting policy now requests conditional estimates under uncertainty; greater coverage is not greater accuracy",
+    "A and C wrong for each horizon; B right for 1 day only; horizons are overlapping, not 3 independent cases",
+    "No new external source or future-label data added; historical price vintages unknown",
+    "Consensus, flows and industry price/yield measurements absent; no human review"
+  ],
+  "artifacts": {
+    "final_plan": {
+      "path": "benchmarks/runs/samsung_abstention_fix_20261019_v1/plan.json",
+      "sha256": "2b934fbbba967f0c0dc5dc5b92159e4716e50f9265e5307764f0bc2274d29e69"
+    },
+    "scores": {
+      "path": "benchmarks/runs/samsung_abstention_fix_20261019_v1/scores.json",
+      "sha256": "f94dba3bb2e0129d1800c4e8614acffdab8f7a27b85019488d07a21ccc89d1a9"
+    },
+    "control_plan": {
+      "path": "benchmarks/runs/abstention_controls_20261019_v1/plan.json",
+      "sha256": "49c449943372b91ca452892ce9d081d2b437f887e6df75bf45dcf7be57c674e3"
+    }
+  }
+}

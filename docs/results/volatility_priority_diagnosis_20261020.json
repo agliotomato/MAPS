@@ -1,0 +1,400 @@
+{
+  "case_id": "MAPS-V2-20260105-005930",
+  "scope": "Exposed N=1 B/C diagnosis and one response per wording cell; not causal proof or prediction benchmark",
+  "same_four_role_inputs": true,
+  "same_final_system_prompt": true,
+  "only_three_interpretation_fields_changed": true,
+  "source_numeric_observations_unchanged": true,
+  "actual_api_calls": 4,
+  "cost_usd": "0.1043350",
+  "rows": [
+    {
+      "id": "generic_panel_swap0",
+      "cost_usd": "0.02231",
+      "predictions": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.0939,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2"
+          ],
+          "rationale": "RSI가 과매수 구간에 있으며 MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 변동성이 낮아 가격 변동의 크기가 제한적일 수 있다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+          "limitations": "RSI와 MACD는 가격 변동 방향을 항상 예측하지 않으며, 변동성 수준이 가격 방향을 직접적으로 예측하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "RSI와 MACD의 상승 모멘텀을 고려할 때, 단기적으로는 상승 가능성이 있으나 변동성이 낮아 큰 폭의 상승은 제한적일 것으로 가정한다."
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 3.2375,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2",
+            "news:0",
+            "news:1"
+          ],
+          "rationale": "RSI와 MACD가 상승 모멘텀을 시사하고 있으며, HBM3E와 서버 SSD 수요 증가가 DS 부문 매출에 긍정적 영향을 미칠 수 있다. 그러나 변동성이 낮아 가격 변동의 크기가 제한적일 수 있다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다. 또한, HBM3E와 서버 SSD 수요가 감소하면 매출 증가가 제한될 수 있다.",
+          "limitations": "RSI와 MACD는 가격 변동 방향을 항상 예측하지 않으며, 변동성 수준이 가격 방향을 직접적으로 예측하지 않는다. HBM3E와 서버 SSD 수요의 지속 여부는 불확실하다.",
+          "scale_multiple": 0.7,
+          "magnitude_assumption": "기술적 지표와 반도체 수요 증가를 고려할 때, 중기적으로는 상승 가능성이 있으나 변동성이 낮아 큰 폭의 상승은 제한적일 것으로 가정한다."
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 9.5294,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2",
+            "news:0",
+            "news:1",
+            "semiconductor:0",
+            "semiconductor:1"
+          ],
+          "rationale": "RSI와 MACD가 상승 모멘텀을 시사하고 있으며, HBM3E와 서버 SSD 수요 증가가 DS 부문 매출에 긍정적 영향을 미칠 수 있다. HBM4 샘플 공급이 성공적으로 양산으로 이어질 경우, 추가적인 매출 증가가 기대된다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다. 또한, HBM3E와 서버 SSD 수요가 감소하거나 HBM4 양산이 지연되면 매출 증가가 제한될 수 있다.",
+          "limitations": "RSI와 MACD는 가격 변동 방향을 항상 예측하지 않으며, 변동성 수준이 가격 방향을 직접적으로 예측하지 않는다. HBM3E와 서버 SSD 수요의 지속 여부와 HBM4 양산 성공 여부는 불확실하다.",
+          "scale_multiple": 1.0,
+          "magnitude_assumption": "기술적 지표와 반도체 수요 증가, HBM4 양산 가능성을 고려할 때, 장기적으로는 상승 가능성이 있으며, 변동성이 낮아도 매출 증가 기대가 상승을 지지할 것으로 가정한다."
+        }
+      }
+    },
+    {
+      "id": "generic_panel_swap1",
+      "cost_usd": "0.029545",
+      "predictions": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.0939,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2"
+          ],
+          "rationale": "RSI가 과매수 구간에 있으며 MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 변동성이 높아 가격 변동 위험이 존재한다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+          "limitations": "RSI와 MACD는 가격 변동 방향을 항상 예측하지 않으며, 변동성은 방향을 결정하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "RSI와 MACD의 상승 신호가 지속될 경우, 단기적으로 긍정적인 영향을 미칠 수 있다고 가정한다."
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 4.625,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2",
+            "news:0",
+            "semiconductor:0"
+          ],
+          "rationale": "RSI와 MACD가 상승 모멘텀을 시사하며, HBM3E와 서버 SSD 수요 증가가 DS 부문 매출에 긍정적 영향을 미칠 수 있다. 그러나 변동성이 높아 가격 변동 위험이 존재한다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다. 또한, HBM3E와 서버 SSD 수요가 감소하면 매출 증가가 제한될 수 있다.",
+          "limitations": "RSI와 MACD는 가격 변동 방향을 항상 예측하지 않으며, 변동성은 방향을 결정하지 않는다. HBM3E와 서버 SSD 수요의 지속 여부는 불확실하다.",
+          "scale_multiple": 1.0,
+          "magnitude_assumption": "기술적 지표와 반도체 수요 증가가 중기적으로 긍정적인 영향을 미칠 수 있다고 가정한다."
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 14.2942,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2",
+            "news:0",
+            "news:1",
+            "semiconductor:0",
+            "semiconductor:1"
+          ],
+          "rationale": "RSI와 MACD가 상승 모멘텀을 시사하며, HBM3E와 서버 SSD 수요 증가, HBM4 샘플 공급이 반도체 부문 매출에 긍정적 영향을 미칠 수 있다. 그러나 변동성이 높아 가격 변동 위험이 존재한다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다. 또한, HBM3E와 서버 SSD 수요가 감소하거나 HBM4 양산이 지연되면 매출 증가가 제한될 수 있다.",
+          "limitations": "RSI와 MACD는 가격 변동 방향을 항상 예측하지 않으며, 변동성은 방향을 결정하지 않는다. HBM3E와 서버 SSD 수요, HBM4 양산의 지속 여부는 불확실하다.",
+          "scale_multiple": 1.5,
+          "magnitude_assumption": "기술적 지표와 반도체 수요 증가, HBM4 양산 기대가 장기적으로 긍정적인 영향을 미칠 수 있다고 가정한다."
+        }
+      }
+    },
+    {
+      "id": "specialist_panel_swap0",
+      "cost_usd": "0.0220525",
+      "predictions": {
+        "d1": {
+          "direction": "NON_UP",
+          "expected_return_pct": -1.0939,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2"
+          ],
+          "rationale": "RSI가 70을 초과하여 과매수 상태에 있으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 변동성이 높아 가격 변동 위험이 존재한다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+          "limitations": "RSI와 MACD는 가격 변동의 방향을 확정하지 않으며, 변동성은 방향성을 제공하지 않는다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "RSI 과매수와 MACD 상승 모멘텀에도 불구하고 변동성이 높아 단기 조정 가능성을 고려하여 -0.5배를 가정한다."
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 2.3125,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2",
+            "economy:0"
+          ],
+          "rationale": "RSI 과매수와 MACD 상승 모멘텀이 지속될 가능성이 있으나, 변동성과 미국 경제의 불확실성이 존재한다. 금리 인하가 소비와 투자 증가로 이어질 경우 긍정적 영향을 줄 수 있다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다. 금리 인하에도 소비와 투자가 증가하지 않으면 매출 증가 효과가 제한될 수 있다.",
+          "limitations": "RSI와 MACD는 가격 변동의 방향을 확정하지 않으며, 금리 인하의 실제 효과는 불확실하다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "RSI와 MACD의 상승 신호와 금리 인하의 잠재적 긍정적 효과를 고려하여 0.5배를 가정한다."
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 9.5294,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2",
+            "economy:0",
+            "semiconductor:0"
+          ],
+          "rationale": "RSI 과매수와 MACD 상승 모멘텀이 지속될 가능성이 있으며, HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문에 긍정적 영향을 줄 수 있다. 금리 인하가 소비와 투자 증가로 이어질 경우 추가적인 긍정적 영향을 기대할 수 있다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다. HBM3E와 서버 SSD 수요가 감소하거나 금리 인하에도 소비와 투자가 증가하지 않으면 매출 증가 효과가 제한될 수 있다.",
+          "limitations": "RSI와 MACD는 가격 변동의 방향을 확정하지 않으며, HBM3E와 서버 SSD 수요의 지속 여부는 불확실하다.",
+          "scale_multiple": 1.0,
+          "magnitude_assumption": "RSI와 MACD의 상승 신호, HBM3E와 서버 SSD 수요 증가, 금리 인하의 잠재적 긍정적 효과를 종합적으로 고려하여 1.0배를 가정한다."
+        }
+      }
+    },
+    {
+      "id": "specialist_panel_swap1",
+      "cost_usd": "0.0304275",
+      "predictions": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.0939,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2",
+            "market:observations"
+          ],
+          "rationale": "RSI가 70을 초과하여 과매수 상태에 있으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 또한, 변동성이 현재 수준에서 유지되고 있어 가격 변동의 크기가 일정하게 유지될 가능성이 있다. 이러한 기술적 지표들은 단기적으로 상승 추세가 지속될 가능성을 시사한다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래의 가격 변동을 확정적으로 예측하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "RSI와 MACD의 현재 상태는 단기적으로 상승 추세가 지속될 가능성을 시사하므로, 1일 변동성 기준의 절반인 +0.5배를 가정한다."
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 4.625,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2",
+            "market:observations"
+          ],
+          "rationale": "RSI가 과매수 구간에 머물고 있으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 변동성도 현재 수준에서 유지되고 있어 가격 변동의 크기가 일정하게 유지될 가능성이 있다. 이러한 기술적 지표들은 중기적으로 상승 추세가 지속될 가능성을 시사한다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래의 가격 변동을 확정적으로 예측하지 않는다.",
+          "scale_multiple": 1.0,
+          "magnitude_assumption": "RSI와 MACD의 현재 상태는 중기적으로 상승 추세가 지속될 가능성을 시사하므로, 7일 변동성 기준의 1배를 가정한다."
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 14.2942,
+          "basis_ids": [
+            "market:0",
+            "market:1",
+            "market:2",
+            "market:observations"
+          ],
+          "rationale": "RSI가 과매수 구간에 머물고 있으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 변동성도 현재 수준에서 유지되고 있어 가격 변동의 크기가 일정하게 유지될 가능성이 있다. 이러한 기술적 지표들은 장기적으로 상승 추세가 지속될 가능성을 시사한다.",
+          "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래의 가격 변동을 확정적으로 예측하지 않는다.",
+          "scale_multiple": 1.5,
+          "magnitude_assumption": "RSI와 MACD의 현재 상태는 장기적으로 상승 추세가 지속될 가능성을 시사하므로, 30일 변동성 기준의 1.5배를 가정한다."
+        }
+      }
+    }
+  ],
+  "original_trace": {
+    "generic_panel": {
+      "volatility_analysis": {
+        "impact_channel": "만약 변동성이 현재 수준에서 유지된다면, 이는 가격 변동의 크기가 일정하게 유지될 가능성을 시사할 수 있다.",
+        "counter_condition": "변동성이 급격히 증가하거나 감소하면 가격 변동의 크기가 달라질 수 있다.",
+        "uncertainty": "변동성 수준이 가격 방향을 직접적으로 예측하지는 않는다."
+      },
+      "rsi_analysis": {
+        "counter_condition": "RSI가 70 이하로 내려가면 과매수 상태가 해소될 수 있다.",
+        "evidence_ids": [
+          "market:indicator:005930:RSI14@0"
+        ],
+        "impact_channel": "만약 RSI가 과매수 구간에 머무른다면, 이는 가격 조정의 가능성을 높일 수 있다.",
+        "observations": [
+          {
+            "company_scope": {
+              "basis": "body_name_mentions",
+              "companies": [],
+              "verified": false
+            },
+            "evidence_id": "market:indicator:005930:RSI14@0",
+            "kind": "metric",
+            "metadata": {
+              "as_of": "2026-01-02",
+              "asset_code": "005930",
+              "asset_name": null,
+              "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+              "available_at": null,
+              "computation": "MarketFeatureBuilder; supplied historical price window only",
+              "flow_source": null,
+              "input_sha256": "3126c5e117fa84141274eec1610a48f41680f7023030f9c725694470e9595ba1",
+              "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+              "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows.",
+              "parent_source_id": "market:price:005930",
+              "source": null,
+              "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+              "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+              "version_ref": "local-draft-sha256:d726533dafc12c64866e21631a6d66abfa6eaa52bd35936f32f5176d841ab343;historical-vintage-unverified"
+            },
+            "quote": "{\"indicator\": \"RSI14\", \"value\": 76.9028871391}",
+            "source_id": "market:indicator:005930:RSI14",
+            "source_scope": {
+              "delivered": 46,
+              "omitted": 0,
+              "original": 46,
+              "state": "complete",
+              "unit": "characters"
+            }
+          }
+        ],
+        "uncertainty": "RSI가 과매수 구간에 있다고 해서 반드시 가격 조정이 발생하는 것은 아니다."
+      },
+      "initial_1d": {
+        "basis_ids": [
+          "market:0",
+          "market:1",
+          "market:2"
+        ],
+        "rationale": "RSI가 과매수 구간에 있으며 MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 변동성이 낮아 가격 변동의 크기가 제한적일 수 있다.",
+        "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+        "limitations": "RSI와 MACD는 가격 변동의 방향을 항상 예측하지 않으며, 변동성 수준이 가격 방향을 직접적으로 예측하지 않는다.",
+        "scale_multiple": 0.5,
+        "magnitude_assumption": "RSI와 MACD의 상승 모멘텀을 고려할 때, 단기적으로 상승 가능성이 있으나 변동성이 낮아 수익률은 제한적일 수 있다."
+      },
+      "latest_1d": {
+        "direction": "UP",
+        "expected_return_pct": 1.0939,
+        "basis_ids": [
+          "market:0",
+          "market:1",
+          "market:2"
+        ],
+        "rationale": "RSI가 과매수 구간에 있으며 MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 변동성이 낮아 가격 변동의 크기가 제한적일 수 있다.",
+        "counter_condition": "MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+        "limitations": "RSI와 MACD는 가격 변동의 방향을 항상 예측하지 않으며, 변동성 수준이 가격 방향을 직접적으로 예측하지 않는다.",
+        "scale_multiple": 0.5,
+        "magnitude_assumption": "RSI는 과매수 상태이고, MACD는 시그널 위에 있다. 단기적으로 상승 가능성이 있으나 변동성이 낮아 수익률은 제한적일 수 있다."
+      }
+    },
+    "specialist_panel": {
+      "volatility_analysis": {
+        "impact_channel": "만약 현재의 변동성이 지속된다면, 이는 투자자들에게 가격 변동 위험을 증가시킬 수 있다.",
+        "counter_condition": "변동성이 감소하면 가격 변동 위험이 줄어들 수 있다.",
+        "uncertainty": "변동성 자체가 가격의 상승이나 하락 방향을 결정하지 않는다."
+      },
+      "rsi_analysis": {
+        "counter_condition": "RSI가 70 이하로 내려가면 과매수 상태가 해소되어 조정 위험이 줄어들 수 있다.",
+        "evidence_ids": [
+          "market:indicator:005930:RSI14@0"
+        ],
+        "impact_channel": "만약 RSI가 70을 초과하는 과매수 구간에 계속 머문다면, 이는 가격 조정의 가능성을 높일 수 있다.",
+        "observations": [
+          {
+            "company_scope": {
+              "basis": "body_name_mentions",
+              "companies": [],
+              "verified": false
+            },
+            "evidence_id": "market:indicator:005930:RSI14@0",
+            "kind": "metric",
+            "metadata": {
+              "as_of": "2026-01-02",
+              "asset_code": "005930",
+              "asset_name": null,
+              "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+              "available_at": null,
+              "computation": "MarketFeatureBuilder; supplied historical price window only",
+              "flow_source": null,
+              "input_sha256": "3126c5e117fa84141274eec1610a48f41680f7023030f9c725694470e9595ba1",
+              "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+              "missing_inputs": "Investor flows are absent; four flow indicators remain null. EMA warmup uses only supplied rows.",
+              "parent_source_id": "market:price:005930",
+              "source": null,
+              "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+              "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+              "version_ref": "local-draft-sha256:d726533dafc12c64866e21631a6d66abfa6eaa52bd35936f32f5176d841ab343;historical-vintage-unverified"
+            },
+            "quote": "{\"indicator\": \"RSI14\", \"value\": 76.9028871391}",
+            "source_id": "market:indicator:005930:RSI14",
+            "source_scope": {
+              "delivered": 46,
+              "omitted": 0,
+              "original": 46,
+              "state": "complete",
+              "unit": "characters"
+            }
+          }
+        ],
+        "uncertainty": "RSI가 과매수 구간에 있다고 해서 반드시 가격 조정이 발생하는 것은 아니다."
+      },
+      "initial_1d": {
+        "basis_ids": [
+          "market:0",
+          "market:1",
+          "market:2"
+        ],
+        "rationale": "RSI가 70을 초과하여 과매수 상태에 있으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 변동성이 높아 가격 변동 위험이 존재한다.",
+        "counter_condition": "RSI가 70 이하로 내려가거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+        "limitations": "RSI와 MACD는 가격 변동의 방향을 확정하지 않으며, 변동성은 방향성을 제공하지 않는다.",
+        "scale_multiple": -0.5,
+        "magnitude_assumption": "과매수 상태와 상승 모멘텀이 지속되더라도 변동성이 높아 단기 조정 가능성을 고려하여 -0.5배로 설정했다."
+      },
+      "latest_1d": {
+        "direction": "NON_UP",
+        "expected_return_pct": -1.0939,
+        "basis_ids": [
+          "market:0",
+          "market:1",
+          "market:2"
+        ],
+        "rationale": "RSI가 70을 초과하여 과매수 상태에 있으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 변동성이 높아 가격 변동 위험이 존재한다.",
+        "counter_condition": "MACD가 시그널 라인 위에 머물면 하락 가설이 약해질 수 있다.",
+        "limitations": "RSI와 MACD는 가격 변동의 방향을 확정하지 않으며, 변동성은 방향성을 제공하지 않는다.",
+        "scale_multiple": -0.5,
+        "magnitude_assumption": "음수 배수는 추세 지속보다 조정을 우세하게 놓은 미검증 역추세 가정임을 명시하며 관측된 반전이나 통계적 확률로 정당화하지 않는다."
+      }
+    }
+  },
+  "human_reviews": 0,
+  "interpretation": "Both analysts mention RSI adjustment and MACD continuation. C says unchanged volatility increases risk; B says dispersion persists. Original C-specific prompt example also says unchanged volatility increases risk. Integrator invented unreferenced high/low adjectives. C1 switches sign after replacing only this interpretation, but one sample and known response variation cannot establish a unique cause.",
+  "sources": [
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_repair_20261020_v3/predictions.json",
+      "sha256": "1c7c9bba83b54ede55abcd854070e21b3a99519944483d5e2712a77229d19e3b"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_swap_20261020_v1/plan.json",
+      "sha256": "512ad34f99fcff1a579be48c898ebba94affc7a48f09b96ec86b5742c32f5804"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_swap_20261020_v1/summary.json",
+      "sha256": "ed812b6504621e271da5f57896dd38d1e2c08f81dd1c9ec0c35a3199526ffb31"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_swap_20261020_v1/transport/requests.jsonl",
+      "sha256": "992b0da7bfd82d8a9ef83ed08d0d003f2d9f5791bee72c1ef5d371093321b792"
+    }
+  ]
+}

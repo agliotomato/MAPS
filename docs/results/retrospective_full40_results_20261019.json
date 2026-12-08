@@ -1,0 +1,378 @@
+{
+  "status": "completed_real_full40_retrospective_evaluation",
+  "date_kst": "2026-10-19",
+  "cases": 40,
+  "date_clusters": 20,
+  "conditions": 3,
+  "workflows": 120,
+  "valid_workflows": 99,
+  "failed_workflows": 21,
+  "horizon_records": 360,
+  "valid_numeric_forecasts": 273,
+  "abstained_horizons": 24,
+  "failed_horizons": 63,
+  "actual_api_calls": 394,
+  "http_200": 394,
+  "http_failures": 0,
+  "retries": 0,
+  "model_response_reuse": 0,
+  "new_api_cost_usd": "7.2712050",
+  "unknown_reserved_usd": "0.00",
+  "closing_accounted_usd": "17.52523523",
+  "cost_basis": "provider usage times frozen rates; not invoice",
+  "conclusion": "Expert panel predictive superiority not established. Primary 7d accuracy C 25% < A 30%; C > B 17.5% with higher coverage, but all valid directions are NON_UP.",
+  "primary_horizon_days": 7,
+  "primary_rows": {
+    "single_llm": {
+      "direction": {
+        "n": 40,
+        "correct_n": 12,
+        "valid_n": 40,
+        "mcc_all": null,
+        "mcc_na_reasons": [
+          "constant_prediction"
+        ],
+        "accuracy_all": 0.3,
+        "accuracy_valid": 0.3,
+        "coverage": 1.0,
+        "abstention_rate": 0.0,
+        "failure_rate": 0.0,
+        "invalid_counts": {
+          "abstained": 0,
+          "generation_failed": 0,
+          "malformed_report": 0,
+          "validation_failed": 0,
+          "missing_response": 0,
+          "generation_or_validation_failed": 0
+        },
+        "invalid_rates": {
+          "abstained": 0.0,
+          "generation_failed": 0.0,
+          "malformed_report": 0.0,
+          "validation_failed": 0.0,
+          "missing_response": 0.0,
+          "generation_or_validation_failed": 0.0
+        },
+        "gold_counts": {
+          "UP": 28,
+          "NON_UP": 12
+        },
+        "prediction_counts": {
+          "UP": 0,
+          "NON_UP": 40,
+          "INVALID": 0
+        },
+        "confusion": {
+          "UP": {
+            "UP": 0,
+            "NON_UP": 28,
+            "INVALID": 0
+          },
+          "NON_UP": {
+            "UP": 0,
+            "NON_UP": 12,
+            "INVALID": 0
+          },
+          "INVALID": {
+            "UP": 0,
+            "NON_UP": 0,
+            "INVALID": 0
+          }
+        }
+      },
+      "magnitude": {
+        "n": 40,
+        "numeric_n": 40,
+        "numeric_coverage": 1.0,
+        "mae_percentage_points": 11.170154003236139,
+        "rmse_percentage_points": 13.498107608357868,
+        "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+      },
+      "cost": {
+        "workflows": 40,
+        "attempted_requests": 40,
+        "blocked_callbacks": 0,
+        "http_status_counts": {
+          "200": 40
+        },
+        "known_usage_cost_usd": "1.5715850",
+        "unknown_reserved_usd": "0",
+        "tokens": {
+          "prompt_tokens": 521042,
+          "completion_tokens": 33890,
+          "total_tokens": 554932,
+          "cached_tokens": 55936
+        },
+        "sum_request_latency_seconds": 345.049855,
+        "workflow_failures": 0
+      }
+    },
+    "generic_panel": {
+      "direction": {
+        "n": 40,
+        "correct_n": 7,
+        "valid_n": 19,
+        "mcc_all": 0.07100963191231674,
+        "mcc_na_reasons": [],
+        "accuracy_all": 0.175,
+        "accuracy_valid": 0.3684210526315789,
+        "coverage": 0.475,
+        "abstention_rate": 0.075,
+        "failure_rate": 0.45,
+        "invalid_counts": {
+          "abstained": 3,
+          "generation_failed": 0,
+          "malformed_report": 0,
+          "validation_failed": 0,
+          "missing_response": 0,
+          "generation_or_validation_failed": 18
+        },
+        "invalid_rates": {
+          "abstained": 0.075,
+          "generation_failed": 0.0,
+          "malformed_report": 0.0,
+          "validation_failed": 0.0,
+          "missing_response": 0.0,
+          "generation_or_validation_failed": 0.45
+        },
+        "gold_counts": {
+          "UP": 28,
+          "NON_UP": 12
+        },
+        "prediction_counts": {
+          "UP": 0,
+          "NON_UP": 19,
+          "INVALID": 21
+        },
+        "confusion": {
+          "UP": {
+            "UP": 0,
+            "NON_UP": 12,
+            "INVALID": 16
+          },
+          "NON_UP": {
+            "UP": 0,
+            "NON_UP": 7,
+            "INVALID": 5
+          },
+          "INVALID": {
+            "UP": 0,
+            "NON_UP": 0,
+            "INVALID": 0
+          }
+        }
+      },
+      "magnitude": {
+        "n": 40,
+        "numeric_n": 19,
+        "numeric_coverage": 0.475,
+        "mae_percentage_points": 10.675676846451784,
+        "rmse_percentage_points": 13.782105663217243,
+        "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+      },
+      "cost": {
+        "workflows": 40,
+        "attempted_requests": 160,
+        "blocked_callbacks": 0,
+        "http_status_counts": {
+          "200": 160
+        },
+        "known_usage_cost_usd": "2.5585750",
+        "unknown_reserved_usd": "0",
+        "tokens": {
+          "prompt_tokens": 755686,
+          "completion_tokens": 66936,
+          "total_tokens": 822622,
+          "cached_tokens": 0
+        },
+        "sum_request_latency_seconds": 757.769014,
+        "workflow_failures": 18
+      }
+    },
+    "specialist_panel": {
+      "direction": {
+        "n": 40,
+        "correct_n": 10,
+        "valid_n": 34,
+        "mcc_all": -0.015278308283803521,
+        "mcc_na_reasons": [],
+        "accuracy_all": 0.25,
+        "accuracy_valid": 0.29411764705882354,
+        "coverage": 0.85,
+        "abstention_rate": 0.075,
+        "failure_rate": 0.075,
+        "invalid_counts": {
+          "abstained": 3,
+          "generation_failed": 0,
+          "malformed_report": 0,
+          "validation_failed": 0,
+          "missing_response": 0,
+          "generation_or_validation_failed": 3
+        },
+        "invalid_rates": {
+          "abstained": 0.075,
+          "generation_failed": 0.0,
+          "malformed_report": 0.0,
+          "validation_failed": 0.0,
+          "missing_response": 0.0,
+          "generation_or_validation_failed": 0.075
+        },
+        "gold_counts": {
+          "UP": 28,
+          "NON_UP": 12
+        },
+        "prediction_counts": {
+          "UP": 0,
+          "NON_UP": 34,
+          "INVALID": 6
+        },
+        "confusion": {
+          "UP": {
+            "UP": 0,
+            "NON_UP": 24,
+            "INVALID": 4
+          },
+          "NON_UP": {
+            "UP": 0,
+            "NON_UP": 10,
+            "INVALID": 2
+          },
+          "INVALID": {
+            "UP": 0,
+            "NON_UP": 0,
+            "INVALID": 0
+          }
+        }
+      },
+      "magnitude": {
+        "n": 40,
+        "numeric_n": 34,
+        "numeric_coverage": 0.85,
+        "mae_percentage_points": 11.204432553871532,
+        "rmse_percentage_points": 13.466725399492663,
+        "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+      },
+      "cost": {
+        "workflows": 40,
+        "attempted_requests": 194,
+        "blocked_callbacks": 0,
+        "http_status_counts": {
+          "200": 194
+        },
+        "known_usage_cost_usd": "3.1410450",
+        "unknown_reserved_usd": "0",
+        "tokens": {
+          "prompt_tokens": 945830,
+          "completion_tokens": 77647,
+          "total_tokens": 1023477,
+          "cached_tokens": 0
+        },
+        "sum_request_latency_seconds": 850.472268,
+        "workflow_failures": 3
+      }
+    }
+  },
+  "always_up_accuracy_by_horizon": {
+    "1": 0.675,
+    "7": 0.7,
+    "30": 0.875
+  },
+  "primary_superiority": {
+    "specialist_panel-single_llm": {
+      "statistical_superiority": false,
+      "better_overall_in_cohort": false,
+      "checks": {
+        "full_sample_mcc_defined": false,
+        "all_adjusted_lower_bounds_positive": false,
+        "mcc_gain_at_least_005": false,
+        "accuracy_all_not_lower": false,
+        "coverage_not_lower": false
+      },
+      "block_lower_bound_positive": {
+        "4": false,
+        "2": false,
+        "6": false
+      },
+      "unmet_requirements": [
+        "full_sample_mcc_defined",
+        "all_adjusted_lower_bounds_positive",
+        "mcc_gain_at_least_005",
+        "accuracy_all_not_lower",
+        "coverage_not_lower"
+      ]
+    },
+    "specialist_panel-generic_panel": {
+      "statistical_superiority": false,
+      "better_overall_in_cohort": false,
+      "checks": {
+        "full_sample_mcc_defined": true,
+        "all_adjusted_lower_bounds_positive": false,
+        "mcc_gain_at_least_005": false,
+        "accuracy_all_not_lower": true,
+        "coverage_not_lower": true
+      },
+      "block_lower_bound_positive": {
+        "4": false,
+        "2": false,
+        "6": false
+      },
+      "unmet_requirements": [
+        "all_adjusted_lower_bounds_positive",
+        "mcc_gain_at_least_005"
+      ]
+    }
+  },
+  "source_and_cost_checks_passed": true,
+  "raw_direction_matches": 297,
+  "positive_schema_calculation_checks": 99,
+  "diagnosis": "Raw final replies contain NON_UP=273, ABSTAIN=24, UP=0. All99 saved final schemas/shared calculations accept synthetic UP. This does not rule out schema-induced generation bias; mechanism unestablished.",
+  "artifacts": [
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v1/plan.json",
+      "sha256": "aa03e99579316bbdcfc4d17c62d1902444e0e0646160aebd1aa9d54d77870e26"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v1/analysis.json",
+      "sha256": "1ee601f4c7c5f0d91e1159baefbd57f46f5a2988a667d65a4b10298630316008"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v1/direction_collapse_audit.json",
+      "sha256": "4fec415c5ddd113cfdd46be87c7f9b3bcde6ae87f84bdba064e02c8b85f76776"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v1/summary.json",
+      "sha256": "89527e89aef93bdc16671f008aa773eebf596dbe918e59cf315b108197b809a9"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v1/scores.json",
+      "sha256": "cc5b7ce175c2ffcbbac83f42746c8a0a901d16d9bcfc4267d72633f1ebd5db28"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v1/generation_complete.json",
+      "sha256": "17e52245652f0eec5db26f5863a1709ce1adc887b1e5232cff5a4b02843716dc"
+    }
+  ],
+  "reporting_code": {
+    "path": "scripts/summarize_retrospective_evaluation.py",
+    "sha256": "03f10341f8875a01a536a237952750e82ea22bb55b4ea4107e661c8cb1c25f5a"
+  },
+  "validation_notes": [
+    "47 preflight regressions reused; model/pipeline unchanged during live run",
+    "New reporting guard tests reject mock and incomplete runs; full actual report audit passed",
+    "Auxiliary company table display first used wrong key companies; changed read-only query to per_company, no source/result edits"
+  ],
+  "next_work": [
+    "Diagnose collapse on separate synthetic controlled development inputs: positive/negative evidence and schema/instruction variants",
+    "Inspect strict conditional/numeric-text validator failures using saved analysis responses; distinguish wording compliance from reasoning correctness",
+    "Freeze any revised protocol before fresh evaluation; keep this run intact and disclose outcome exposure",
+    "Do not claim individual-agent contribution without role-removal comparisons"
+  ],
+  "limitations": [
+    "Previously exposed retrospective cohort; exact price vintages unverified",
+    "Human review zero; AI-reviewed gold is not a regulatory certificate",
+    "20 paired dates with overlapping horizons; horizons are not independent samples",
+    "Shared earnings sources for news/semiconductor and four absent flow metrics",
+    "A/B/C does not identify the contribution of each individual domain expert",
+    "Charges are provider usage multiplied by frozen rates, not a billing invoice"
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "policy": "evidence_roles_v27",
+  "source": {
+    "path": "benchmarks/runs/citation_scope_live_20261021_v1/predictions.json",
+    "sha256": "bc9d42bedde2a4eced153aa94593acf43be2d4c3e12b31e0b4cb5bb6e6c1d75e"
+  },
+  "summary": {
+    "path": "benchmarks/runs/citation_scope_live_20261021_v1/summary.json",
+    "sha256": "3eaf3b61a4189e1531a3d72ffafa3739b8c8c029c8d7dc129314574a1c1427f0"
+  },
+  "delivery_audit": {
+    "scope": "recorded payload and raw output audit; not factual or predictive certification",
+    "final_input_checks": [
+      {
+        "case_id": "MAPS-V2-20251121-000660",
+        "condition": "specialist_panel",
+        "required_compact_market_facts": 11,
+        "preserved_compact_market_facts": 11,
+        "withheld_findings": 5
+      },
+      {
+        "case_id": "MAPS-V2-20251103-000660",
+        "condition": "generic_panel",
+        "required_compact_market_facts": 11,
+        "preserved_compact_market_facts": 11,
+        "withheld_findings": 1
+      },
+      {
+        "case_id": "MAPS-V2-20251103-000660",
+        "condition": "specialist_panel",
+        "required_compact_market_facts": 11,
+        "preserved_compact_market_facts": 11,
+        "withheld_findings": 2
+      },
+      {
+        "case_id": "MAPS-V2-20251112-005930",
+        "condition": "generic_panel",
+        "required_compact_market_facts": 11,
+        "preserved_compact_market_facts": 11,
+        "withheld_findings": 2
+      },
+      {
+        "case_id": "MAPS-V2-20251121-000660",
+        "condition": "generic_panel",
+        "required_compact_market_facts": 11,
+        "preserved_compact_market_facts": 11,
+        "withheld_findings": 2
+      },
+      {
+        "case_id": "MAPS-V2-20251112-005930",
+        "condition": "specialist_panel",
+        "required_compact_market_facts": 11,
+        "preserved_compact_market_facts": 11,
+        "withheld_findings": 3
+      }
+    ],
+    "phase_counts": {
+      "final": 9,
+      "final_semantic_repair": 9,
+      "analysis_news": 6,
+      "analysis_economy": 6,
+      "analysis_market": 6,
+      "analysis_semiconductor": 6
+    },
+    "withheld_issue_counts": {
+      "volatility_level_requires_explicit_reference": 3,
+      "rsi_threshold_alone_is_not_invalidation": 2,
+      "Impact must explicitly state an unverified condition, not restate facts": 5,
+      "investor_psychology_not_observed_in_cited_inputs": 4,
+      "unchanged_volatility_does_not_establish_increased_risk": 1,
+      "investor_psychology_not_observed_in_market_inputs": 3
+    },
+    "raw_directions": {},
+    "raw_direction_sign_inconsistencies": [],
+    "derived_directions": {
+      "NON_UP": 8,
+      "UP": 12
+    },
+    "wire_policy_counts": {
+      "evidence_roles_v27": 9
+    },
+    "unreadable_final_outputs": [],
+    "per_horizon_validation_errors": [
+      {
+        "case_id": "MAPS-V2-20251112-005930",
+        "condition": "single_llm",
+        "horizon": "1",
+        "errors": [
+          "ma_position_not_grounded_in_selected_observations; counter_condition_macd_supports_forecast; rsi_collective_direction_attribution_ambiguous; counter_condition_alternative_supports_forecast"
+        ]
+      },
+      {
+        "case_id": "MAPS-V2-20251112-005930",
+        "condition": "single_llm",
+        "horizon": "7",
+        "errors": [
+          "ma_position_not_grounded_in_selected_observations; counter_condition_macd_supports_forecast; rsi_collective_direction_attribution_ambiguous; counter_condition_alternative_supports_forecast"
+        ]
+      },
+      {
+        "case_id": "MAPS-V2-20251112-005930",
+        "condition": "single_llm",
+        "horizon": "30",
+        "errors": [
+          "ma_position_not_grounded_in_selected_observations; counter_condition_macd_supports_forecast; rsi_collective_direction_attribution_ambiguous; counter_condition_alternative_supports_forecast"
+        ]
+      },
+      {
+        "case_id": "MAPS-V2-20251103-000660",
+        "condition": "single_llm",
+        "horizon": "1",
+        "errors": [
+          "ma_position_not_grounded_in_selected_observations; rsi_threshold_alone_is_not_invalidation; counter_condition_event_effect_unverified"
+        ]
+      },
+      {
+        "case_id": "MAPS-V2-20251103-000660",
+        "condition": "single_llm",
+        "horizon": "7",
+        "errors": [
+          "ma_position_not_grounded_in_selected_observations; rsi_threshold_alone_is_not_invalidation; counter_condition_event_effect_unverified"
+        ]
+      },
+      {
+        "case_id": "MAPS-V2-20251103-000660",
+        "condition": "single_llm",
+        "horizon": "30",
+        "errors": [
+          "ma_position_not_grounded_in_selected_observations; rsi_threshold_alone_is_not_invalidation; counter_condition_event_effect_unverified"
+        ]
+      },
+      {
+        "case_id": "MAPS-V2-20251112-005930",
+        "condition": "generic_panel",
+        "horizon": "7",
+        "errors": [
+          "counter_condition_supports_forecast; ma_position_not_grounded_in_selected_observations; counter_condition_macd_supports_forecast; counter_condition_alternative_supports_forecast"
+        ]
+      }
+    ],
+    "failed_workflows": [
+      {
+        "case_id": "MAPS-V2-20251112-005930",
+        "condition": "single_llm",
+        "detail": "{\"1\":[\"ma_position_not_grounded_in_selected_observations; counter_condition_macd_supports_forecast; rsi_collective_direction_attribution_ambiguous; counter_condition_alternative_supports_forecast\"],\"30\":[\"ma_position_not_grounded_in_selected_observations; counter_condition_macd_supports_forecast; rsi_collective_direction_attribution_ambiguous; counter_condition_alternative_supports_forecast\"],\"7\":[\"ma_position_not_grounded_in_selected_observations; counter_condition_macd_supports_forecast; rsi_collective_direction_attribution_ambiguous; counter_condition_alternative_supports_forecast\"]}",
+        "last_phase": "final_semantic_repair",
+        "scored_invalid_horizons": [
+          "1",
+          "7",
+          "30"
+        ]
+      },
+      {
+        "case_id": "MAPS-V2-20251103-000660",
+        "condition": "single_llm",
+        "detail": "{\"1\":[\"ma_position_not_grounded_in_selected_observations; rsi_threshold_alone_is_not_invalidation; counter_condition_event_effect_unverified\"],\"30\":[\"ma_position_not_grounded_in_selected_observations; rsi_threshold_alone_is_not_invalidation; counter_condition_event_effect_unverified\"],\"7\":[\"ma_position_not_grounded_in_selected_observations; rsi_threshold_alone_is_not_invalidation; counter_condition_event_effect_unverified\"]}",
+        "last_phase": "final_semantic_repair",
+        "scored_invalid_horizons": [
+          "1",
+          "7",
+          "30"
+        ]
+      },
+      {
+        "case_id": "MAPS-V2-20251112-005930",
+        "condition": "generic_panel",
+        "detail": "{\"7\":[\"counter_condition_supports_forecast; ma_position_not_grounded_in_selected_observations; counter_condition_macd_supports_forecast; counter_condition_alternative_supports_forecast\"]}",
+        "last_phase": "final_semantic_repair",
+        "scored_invalid_horizons": [
+          "7"
+        ]
+      }
+    ]
+  },
+  "accepted_periods": 20,
+  "rejected_periods": 7,
+  "abstentions": 0,
+  "actual_api_calls": 42,
+  "known_usage_cost_usd": "1.6070400",
+  "ai_read_periods": 27,
+  "human_reviews": 0,
+  "failures": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d1",
+      "errors": [
+        "ma_position_not_grounded_in_selected_observations"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d7",
+      "errors": [
+        "ma_position_not_grounded_in_selected_observations"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d30",
+      "errors": [
+        "ma_position_not_grounded_in_selected_observations"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizon": "d1",
+      "errors": [
+        "ma_position_not_grounded_in_selected_observations"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizon": "d7",
+      "errors": [
+        "ma_position_not_grounded_in_selected_observations"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "single_llm",
+      "horizon": "d30",
+      "errors": [
+        "ma_position_not_grounded_in_selected_observations"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "d7",
+      "errors": [
+        "ma_position_not_grounded_in_selected_observations"
+      ]
+    }
+  ],
+  "missed_reference": {
+    "case_id": "MAPS-V2-20251121-000660",
+    "condition": "single_llm",
+    "horizons": [
+      "1",
+      "7",
+      "30"
+    ],
+    "observation_id": "market:price:000660@6",
+    "claims": [
+      "현재 주가는 20일 이동평균보다 낮습니다.",
+      "현재 주가는 30일 및 60일 이동평균보다 높습니다."
+    ],
+    "finding": "Single close is not a moving-average comparison. Higher/lower wording was missed."
+  },
+  "other_limits": [
+    "Some opposition reviews repeat future reversal conditions instead of examining selected present opposing observations.",
+    "Some priority/magnitude claims are replaced by explicit code limitations; numerical validity is not complete reasoning.",
+    "Observed return windows must not be described as calendar periods without endpoint review."
+  ],
+  "disposition": "Exploratory diagnostic only; second v27 run canceled before execution. No result overwritten or omitted."
+}

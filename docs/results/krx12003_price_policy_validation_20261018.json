@@ -1,0 +1,135 @@
+{
+  "format": "maps.krx12003-price-policy-validation.v1",
+  "checked_at_kst": "2026-10-18T01:30:15.743181+09:00",
+  "scope": "Local evidence integrity/claim mappings; no model performance test or human approval",
+  "checks": [
+    {
+      "id": "01_preserved_inputs",
+      "passed": true,
+      "details": {
+        "count": 24,
+        "method": "SHA256 and bytes; prior recorded hashes retained"
+      }
+    },
+    {
+      "id": "02_evidence_manifest",
+      "passed": true,
+      "details": {
+        "count": 37,
+        "includes_failed_retrievals": true
+      }
+    },
+    {
+      "id": "03_source_claim_links",
+      "passed": true,
+      "details": "20source records and13claims; every reference resolves"
+    },
+    {
+      "id": "04_close_paragraph_from_original",
+      "passed": true,
+      "details": "Article2(8) extracted from3original texts, identical including kisé; not wholearticle2"
+    },
+    {
+      "id": "05_screen_five_notes",
+      "passed": true,
+      "details": "5visible notes include intraday close, adjustment, OHLCscope, volume totals, fieldscope difference"
+    },
+    {
+      "id": "06_eight_faq_answers",
+      "passed": true,
+      "details": "8saved answers contain the reviewed semantic markers"
+    },
+    {
+      "id": "07_publication_channels_separated",
+      "passed": true,
+      "details": "20minute screen,08:00API,16:00/18:10feed distinct; no historical timestamps generated"
+    },
+    {
+      "id": "08_postcutoff_terms",
+      "passed": true,
+      "details": "Both current terms postdate casecutoff; currentFAQ not historical proof"
+    },
+    {
+      "id": "09_original_and_current_conditions",
+      "passed": true,
+      "details": "Original2CSV adjustedfalse and currentform true separate; venue/baseline not backfilled"
+    },
+    {
+      "id": "10_no_approval",
+      "passed": true,
+      "details": "0/40 and0/13approval gate retained"
+    },
+    {
+      "id": "11_reused_window_targets",
+      "passed": true,
+      "details": "252window and1/7/30plannedtargets reused unchanged, not recalculated"
+    },
+    {
+      "id": "12_correction_limits",
+      "passed": true,
+      "details": "No revision absence, immutable rawprice, or normaltrade inference asserted"
+    },
+    {
+      "id": "13_failed_direct_receipts",
+      "passed": true,
+      "details": "3HTTP403bodies hashverified and excluded as policy evidence; UIcaptures separate"
+    },
+    {
+      "id": "14_review_scope",
+      "passed": true,
+      "details": "FAQ26titles/8answers; API2bodies; Marketplace3titles only"
+    },
+    {
+      "id": "15_execution_exposure",
+      "passed": true,
+      "details": "6current price rows exposure disclosed despite zeroCSVparse; no experiment or human approval"
+    },
+    {
+      "id": "16_body_capture_boundaries",
+      "passed": true,
+      "details": {
+        "body_files_checked": 19,
+        "account_header_or_session_markers": {},
+        "scope": "Public API-key discussion is not a secret"
+      }
+    },
+    {
+      "id": "17_text_encoding",
+      "passed": true,
+      "details": {
+        "utf8_derived_files": 34,
+        "replacement_character_files": [],
+        "raw_http_error_html": "Original byte hashes verified; no assumed UTF8encoding"
+      }
+    },
+    {
+      "id": "18_local_links",
+      "passed": true,
+      "details": {
+        "links_checked": 50,
+        "missing": []
+      }
+    },
+    {
+      "id": "19_git_whitespace",
+      "passed": true,
+      "details": {
+        "exit_code": 0,
+        "output": "warning: in the working copy of 'docs/STATUS.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'reports/README.md', CRLF will be replaced by LF the next time Git touches it\n"
+      }
+    }
+  ],
+  "passed": 19,
+  "total": 19,
+  "all_passed": true,
+  "audit_ref": "docs/results/krx12003_price_policy_audit_20261018.json",
+  "validation_method_correction": "Initial validation script stopped on UnicodeDecodeError when treating raw403HTML asUTF8. Originals left unchanged; now hash-check raw bytes and character-check UTF8derived files separately. No network retry or experiment failure.",
+  "final_document_update_check": {
+    "checked_at_kst": "2026-10-18T01:31:03.096678+09:00",
+    "local_links": 50,
+    "missing": [],
+    "replacement_character_files": [],
+    "diff_check_exit_code": 0,
+    "all_passed": true
+  }
+}

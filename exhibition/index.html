@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>MAPS · 반도체 주가 리포트</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <strong class="brand">MAPS</strong>
+      <span class="mast-label">멀티에이전트 분석실</span>
+      <div class="as-of">
+        <span>자료 기준일</span>
+        <time datetime="2026-09-18T09:00:00+09:00">2026.09.18 <small>09:00 KST</small></time>
+      </div>
+      <button id="reset" class="reset-button" type="button"><span aria-hidden="true">↺</span> 새 질문</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>반도체 주가 리포트</h1>
+      <p>뉴스·경제·수급·기술을 맡은 네 AI 에이전트가 삼성전자와 SK하이닉스를 분석합니다.</p>
+    </div>
+    <div class="workspace">
+      <section class="query-panel" aria-label="분석 요청">
+        <form id="question-form">
+          <fieldset class="companies">
+            <legend>분석할 기업</legend>
+            <div class="company-grid">
+              <label class="company">
+                <input type="radio" name="company" value="005930" checked>
+                <span class="company-name">삼성전자</span><span class="ticker">005930</span>
+              </label>
+              <label class="company">
+                <input type="radio" name="company" value="000660">
+                <span class="company-name">SK하이닉스</span><span class="ticker">000660</span>
+              </label>
+            </div>
+          </fieldset>
+          <div class="query-field">
+            <label class="field-label" for="question">분석할 질문</label>
+            <textarea id="question" name="question" rows="2" maxlength="500" required placeholder="HBM 수요와 외국인 수급은 이 회사의 7일 전망에 어떤 영향을 줄까요?"></textarea>
+          </div>
+          <div class="query-actions">
+            <button class="start-button" id="start" type="submit">실시간 분석 시작 <span aria-hidden="true">→</span></button>
+            <button class="replay-button" id="replay" type="button" title="인터넷 없이 저장된 실제 사례 재생"><i aria-hidden="true"></i>저장 사례 재생</button>
+          </div>
+        </form>
+      </section>
+      <section class="pipeline" aria-labelledby="pipeline-title">
+        <div class="pipeline-head">
+          <div class="pipeline-title">
+            <h2 id="pipeline-title">에이전트 분석 과정</h2>
+            <p id="status" role="status" aria-live="polite">담당자를 누르면 답변과 근거를 펼쳐볼 수 있습니다.</p>
+          </div>
+          <div class="pipeline-tools">
+            <span id="mode" class="mode">실시간 분석</span>
+            <div class="progress-count"><span id="progress">0 / 5</span><small>단계 완료</small></div>
+            <button class="report-button" id="open-report" type="button" disabled>리포트 열기 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <div id="timeline" class="timeline">
+          <details class="stage" name="agent" data-role="news" data-state="waiting">
+            <summary><span class="stage-label"><strong>뉴스·공시</strong><small>기업 발표·공시</small></span><span class="stage-state">대기</span><i class="chevron" aria-hidden="true"></i></summary>
+            <div class="stage-result"><p>분석 결과를 기다리고 있습니다.</p></div>
+          </details>
+          <details class="stage" name="agent" data-role="economy" data-state="waiting">
+            <summary><span class="stage-label"><strong>거시경제</strong><small>금리·통화정책</small></span><span class="stage-state">대기</span><i class="chevron" aria-hidden="true"></i></summary>
+            <div class="stage-result"><p>분석 결과를 기다리고 있습니다.</p></div>
+          </details>
+          <details class="stage" name="agent" data-role="market" data-state="waiting">
+            <summary><span class="stage-label"><strong>시장·수급</strong><small>주가·거래 흐름</small></span><span class="stage-state">대기</span><i class="chevron" aria-hidden="true"></i></summary>
+            <div class="stage-result"><p>분석 결과를 기다리고 있습니다.</p></div>
+          </details>
+          <details class="stage" name="agent" data-role="semiconductor" data-state="waiting">
+            <summary><span class="stage-label"><strong>반도체 기술</strong><small>기술·산업 수요</small></span><span class="stage-state">대기</span><i class="chevron" aria-hidden="true"></i></summary>
+            <div class="stage-result"><p>분석 결과를 기다리고 있습니다.</p></div>
+          </details>
+          <details class="stage" name="agent" data-role="integrator" data-state="waiting">
+            <summary><span class="stage-label"><strong>종합 분석</strong><small>근거·전망 종합</small></span><span class="stage-state">대기</span><i class="chevron" aria-hidden="true"></i></summary>
+            <div class="stage-result"><p>전문가의 분석이 모이면 리포트를 작성합니다.</p></div>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+  <dialog id="report-dialog" aria-labelledby="dialog-title">
+    <header class="dialog-head"><h2 id="dialog-title">분석 리포트</h2><button id="close-report" type="button" aria-label="리포트 닫기">닫기 <span aria-hidden="true">×</span></button></header>
+    <div id="report-content"></div>
+  </dialog>
+</body>
+</html>

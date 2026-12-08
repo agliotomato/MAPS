@@ -97,7 +97,7 @@ class ClaimTests(unittest.TestCase):
         with self.assertRaises(jsonschema.ValidationError):
             jsonschema.validate(wrong, local)
         final = bound.model_validate(dict(answer="범위", price_evidence="unknown", source_reviews={source["id"]: row},
-            judgment="판단 유보", confidence="Low", outlook_7d="판단 유보", outlook_14d="판단 유보",
+            judgment="판단 유보", confidence="Low", outlook_7d="판단 유보", outlook_1d="판단 유보",
             outlook_30d="판단 유보", next_checks=planned_next_checks([source])))
         claim = final.source_reviews[0].claim
         self.assertEqual(source["text"][claim.span_start:claim.span_end], final.source_reviews[0].quote)
@@ -149,7 +149,7 @@ class ClaimTests(unittest.TestCase):
             key = "exchange_rate"
             jsonschema.validate({"claims": {key: selections[key]}}, local)
         final = bound.model_validate(dict(answer="범위", price_evidence="unknown", source_reviews={"mixed": {"claims": selections}},
-            judgment="판단 유보", confidence="Low", outlook_7d="판단 유보", outlook_14d="판단 유보",
+            judgment="판단 유보", confidence="Low", outlook_7d="판단 유보", outlook_1d="판단 유보",
             outlook_30d="판단 유보", next_checks=planned_next_checks([source])))
         self.assertEqual({r.claim.predicate for r in final.source_reviews}, {"growth_outlook", "exchange_rate"})
         self.assertEqual(len(final.source_reviews), 2)

@@ -1,0 +1,524 @@
+{
+  "scope": "N=1 exposed diagnostic, not a causal ablation or new 40-case evaluation",
+  "case_id": "MAPS-V2-20260105-005930",
+  "human_reviews": 0,
+  "summary": {
+    "policy_version": "maps_request_runner_v1",
+    "mode": "live",
+    "attempted_requests": 14,
+    "blocked_requests": 0,
+    "max_requests": 14,
+    "reused_requests": 0,
+    "unknown_cost_requests": 0,
+    "opening_accounted_usd": "37.58038523",
+    "known_usage_cost_usd": "0.3662475",
+    "unknown_reserved_usd": "0.00",
+    "accounted_usd": "37.94663273",
+    "max_cost_usd": "42.48038523",
+    "remaining_usd": "4.53375250",
+    "halted_reason": null,
+    "actual_api_calls": 14,
+    "actual_api_cost_usd": "0.3662475",
+    "cost_basis": "usage_times_frozen_rates_not_provider_invoice",
+    "final_evaluation_eligible": false,
+    "workflows": 3,
+    "failures": 1,
+    "partial_failures": 1,
+    "invalid_horizons": 5,
+    "reused_model_responses": 0
+  },
+  "cost_by_condition": {
+    "single_llm": {
+      "calls": 2,
+      "cost_usd": "0.0890200",
+      "tokens": {
+        "prompt_tokens": 30776,
+        "completion_tokens": 1208,
+        "total_tokens": 31984,
+        "cached_tokens": 0
+      }
+    },
+    "generic_panel": {
+      "calls": 6,
+      "cost_usd": "0.1381075",
+      "tokens": {
+        "prompt_tokens": 46267,
+        "completion_tokens": 2244,
+        "total_tokens": 48511,
+        "cached_tokens": 0
+      }
+    },
+    "specialist_panel": {
+      "calls": 6,
+      "cost_usd": "0.1391200",
+      "tokens": {
+        "prompt_tokens": 46512,
+        "completion_tokens": 2524,
+        "total_tokens": 49036,
+        "cached_tokens": 1920
+      }
+    }
+  },
+  "comparisons": {
+    "single_llm": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "new": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "old_absolute_error_pp": 6.999485214007782,
+        "new_absolute_error_pp": null,
+        "old_correct": true,
+        "new_correct": false
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.625
+        },
+        "new": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "old_absolute_error_pp": 3.3905642023346303,
+        "new_absolute_error_pp": null,
+        "old_correct": true,
+        "new_correct": false
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 14.2942
+        },
+        "new": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "old_absolute_error_pp": 17.301130739299612,
+        "new_absolute_error_pp": null,
+        "old_correct": true,
+        "new_correct": false
+      }
+    },
+    "generic_panel": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "gold": "UP",
+        "old": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "old_absolute_error_pp": null,
+        "new_absolute_error_pp": 6.999485214007782,
+        "old_correct": false,
+        "new_correct": true
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "gold": "UP",
+        "old": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3125
+        },
+        "old_absolute_error_pp": null,
+        "new_absolute_error_pp": 5.70306420233463,
+        "old_correct": false,
+        "new_correct": true
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "gold": "UP",
+        "old": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 9.5294
+        },
+        "old_absolute_error_pp": null,
+        "new_absolute_error_pp": 22.06593073929961,
+        "old_correct": false,
+        "new_correct": true
+      }
+    },
+    "specialist_panel": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "gold": "UP",
+        "old": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.0939
+        },
+        "new": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "old_absolute_error_pp": 9.187285214007781,
+        "new_absolute_error_pp": null,
+        "old_correct": false,
+        "new_correct": false
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "gold": "UP",
+        "old": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -2.3125
+        },
+        "new": {
+          "prediction": "INVALID",
+          "reason": "validation_failed"
+        },
+        "old_absolute_error_pp": 10.32806420233463,
+        "new_absolute_error_pp": null,
+        "old_correct": false,
+        "new_correct": false
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "gold": "UP",
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.7647
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.7647
+        },
+        "old_absolute_error_pp": 26.83063073929961,
+        "new_absolute_error_pp": 26.83063073929961,
+        "old_correct": true,
+        "new_correct": true
+      }
+    }
+  },
+  "failure_summary": {
+    "workflows": 3,
+    "complete_workflows": 1,
+    "fully_failed_workflows": 1,
+    "partially_failed_workflows": 1,
+    "workflows_with_failures": 2,
+    "horizons": {
+      "1": {
+        "n": 3,
+        "valid_n": 1,
+        "abstained_n": 0,
+        "failed_n": 2,
+        "failure_reasons": {
+          "validation_failed": 2
+        }
+      },
+      "7": {
+        "n": 3,
+        "valid_n": 1,
+        "abstained_n": 0,
+        "failed_n": 2,
+        "failure_reasons": {
+          "validation_failed": 2
+        }
+      },
+      "30": {
+        "n": 3,
+        "valid_n": 2,
+        "abstained_n": 0,
+        "failed_n": 1,
+        "failure_reasons": {
+          "validation_failed": 1
+        }
+      }
+    },
+    "failure_details": [
+      {
+        "case_id": "MAPS-V2-20260105-005930",
+        "condition": "single_llm",
+        "scope": "full",
+        "failed_horizons": [
+          "1",
+          "7",
+          "30"
+        ],
+        "errors": {
+          "1": [
+            "rsi_threshold_alone_is_not_invalidation"
+          ],
+          "7": [
+            "volatility_level_does_not_establish_return_direction; volatility_level_requires_explicit_reference; rsi_threshold_alone_is_not_invalidation"
+          ],
+          "30": [
+            "rsi_threshold_alone_is_not_invalidation"
+          ]
+        },
+        "failure": "ValidationError",
+        "detail": "{\"1\":[\"rsi_threshold_alone_is_not_invalidation\"],\"30\":[\"rsi_threshold_alone_is_not_invalidation\"],\"7\":[\"volatility_level_does_not_establish_return_direction; volatility_level_requires_explicit_reference; rsi_threshold_alone_is_not_invalidation\"]}"
+      },
+      {
+        "case_id": "MAPS-V2-20260105-005930",
+        "condition": "specialist_panel",
+        "scope": "partial",
+        "failed_horizons": [
+          "1",
+          "7"
+        ],
+        "errors": {
+          "1": [
+            "counter_condition_weakens_opposite_direction; rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated; volatility_level_requires_explicit_reference"
+          ],
+          "7": [
+            "counter_condition_weakens_opposite_direction; rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated; volatility_level_requires_explicit_reference"
+          ]
+        },
+        "failure": null,
+        "detail": "{\"1\":[\"counter_condition_weakens_opposite_direction; rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated; volatility_level_requires_explicit_reference\"],\"7\":[\"counter_condition_weakens_opposite_direction; rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated; volatility_level_requires_explicit_reference\"]}"
+      }
+    ]
+  },
+  "input_audit": {
+    "original_input_sha256": "bda87f991ee3c074b522e0bd20fac873c957d26d99ca476b92479d5688f4a259",
+    "effective_source_sha256": "098a9c9c89b3e66adebe097e5b00d61d1cbfba207c6e742a6025efa76efcca46",
+    "same_underlying_frozen_sources": true,
+    "allowed_payload_changes": [
+      "news_evidence",
+      "exclusions",
+      "context.volatility_reference"
+    ],
+    "restored_news": {},
+    "prior_news_n": 5,
+    "new_news_n": 5,
+    "old_role_hashes": {
+      "news": "53db996da5047fb1249ca8953b0ff86efb2169a67be861996a50e89ce07df131",
+      "economy": "92c650e5b04d76ca9e4f42909c86cddd0235c2398cd5f825c8b6afb8bd717b55",
+      "market": "9126cbf6fd4da9b06ec614b9843adbf596b226e96bb321a39407ca6b19720f32",
+      "semiconductor": "cbbe181b206e7a4fd1081b3a313349334e6b78629f21b9ed505f2ec50cf0b1b8"
+    },
+    "new_role_hashes": {
+      "news": "e4e7728de6c73ee68b4e3cfb22d0058441b9377f97f41f2b1a31c2d2c1d7f005",
+      "economy": "2d803ed1d75735bb3582630969f15f8fb1e1ccf4cdcdbdb47b145b5d3513ea6a",
+      "market": "53cccfabe75eb8ec1a9acedd62ac8526a150e99b3034e9c69a34879b37265eb4",
+      "semiconductor": "062cff6e04f13bb955e4566543bb6852527d317880b74c55a149231cfbc16a44"
+    },
+    "new_market_state": {
+      "version": "market_reading_v1",
+      "as_of": "2026-01-02",
+      "metrics": {
+        "MA20": {
+          "value": 110375.0,
+          "evidence_id": "market:indicator:005930:MA20@0"
+        },
+        "MA30": {
+          "value": 106880.0,
+          "evidence_id": "market:indicator:005930:MA30@0"
+        },
+        "MA60": {
+          "value": 102895.0,
+          "evidence_id": "market:indicator:005930:MA60@0"
+        },
+        "RSI14": {
+          "value": 76.9028871391,
+          "evidence_id": "market:indicator:005930:RSI14@0"
+        },
+        "MACD": {
+          "value": 5066.0829074653,
+          "evidence_id": "market:indicator:005930:MACD@0"
+        },
+        "MACD_Signal": {
+          "value": 3394.0145993337,
+          "evidence_id": "market:indicator:005930:MACD_Signal@0"
+        },
+        "MACD_Hist": {
+          "value": 1672.0683081316,
+          "evidence_id": "market:indicator:005930:MACD_Hist@0"
+        },
+        "Volume": {
+          "value": 30463279,
+          "evidence_id": "market:indicator:005930:Volume@0"
+        },
+        "Volume_Ratio_20D": {
+          "value": 1.5426933135,
+          "evidence_id": "market:indicator:005930:Volume_Ratio_20D@0"
+        },
+        "Volatility_20D": {
+          "value": 0.0267190391,
+          "evidence_id": "market:indicator:005930:Volatility_20D@0"
+        }
+      },
+      "price_vs_ma": {
+        "MA20": "above",
+        "MA30": "above",
+        "MA60": "above"
+      },
+      "macd_vs_signal": "above",
+      "rsi_zone": "above_70",
+      "limitation": "Snapshot arithmetic, not a forecast; crossover timing and reversal occurrence are not established. RSI 30/70 are descriptive conventions, not calibrated return thresholds."
+    },
+    "volatility_reference": {
+      "status": "available",
+      "current_fraction": 0.026719039105941252,
+      "prior_median_fraction": 0.020612425072384307,
+      "comparison": "above",
+      "window_observations": 20,
+      "prior_windows": 231,
+      "unit": "daily_return_fraction",
+      "ddof": 1,
+      "method": "Median of prior overlapping 20-observation sample standard deviations, excluding current window endpoint",
+      "limitation": "Delivered price observations only; overlap is not independent, calendar continuity and historical vintages unverified. No calibrated risk class or direction.",
+      "as_of": "2026-01-02",
+      "prior_first_endpoint": "2025-01-17",
+      "prior_last_endpoint": "2025-12-30"
+    },
+    "excluded_derived_ids": [],
+    "new_future_market_data": false,
+    "historical_vintages_verified": false
+  },
+  "same_paired_role_inputs": true,
+  "compact_market_facts_preserved_B_C": 11,
+  "frozen_code_unchanged_after_run": 19,
+  "baseline_artifacts_preserved": [
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_20261020_v1/predictions.json",
+      "sha256": "9d1696f3e9d71a05f8ba55314d76724b1065bbf7a181100cf3e9f5e485738cdd"
+    },
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_20261020_v1/scores.json",
+      "sha256": "f6e55df70c600b582718bdd5a871ee8f5387f57200991a774eb56872f7e428b2"
+    },
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_20261020_v1/summary.json",
+      "sha256": "4193fdbd04e06d3b7a5c5933f252bb56f0cf88c39bb9e137b7e1f249fd1b6f5a"
+    },
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_20261020_v1/plan.json",
+      "sha256": "ca003808e4cdcf98a9482377a7c0f2d287cc3bbccebb1ac01c33f181b6ddfdcb"
+    },
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_20261020_v1/input_audit.json",
+      "sha256": "bb19d2082c06878937e018c0f2e1d114b2fef5c2b2bbc24be971b6f37599d81b"
+    },
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_20261020_v1/generation_complete.json",
+      "sha256": "712c7d22d795b520841a9bf5c9096d56423f353b89feaecddced27b1728752b1"
+    },
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_20261020_v1/transport/requests.jsonl",
+      "sha256": "91e7bd63866b68940da2145899f3b701b62775cca79f15d2e92aa3b338cc1169"
+    }
+  ],
+  "semantic_checks": {
+    "single_llm": {
+      "initial": {
+        "1": [
+          "rsi_threshold_alone_is_not_invalidation"
+        ],
+        "7": [
+          "volatility_level_does_not_establish_return_direction; volatility_level_requires_explicit_reference; rsi_threshold_alone_is_not_invalidation"
+        ],
+        "30": [
+          "rsi_threshold_alone_is_not_invalidation"
+        ]
+      },
+      "final": {
+        "1": [
+          "rsi_threshold_alone_is_not_invalidation"
+        ],
+        "7": [
+          "volatility_level_does_not_establish_return_direction; volatility_level_requires_explicit_reference; rsi_threshold_alone_is_not_invalidation"
+        ],
+        "30": [
+          "rsi_threshold_alone_is_not_invalidation"
+        ]
+      }
+    },
+    "generic_panel": {
+      "initial": {
+        "1": [
+          "rsi_threshold_alone_is_not_invalidation"
+        ],
+        "7": [
+          "volatility_level_requires_explicit_reference; rsi_threshold_alone_is_not_invalidation"
+        ]
+      },
+      "final": {}
+    },
+    "specialist_panel": {
+      "initial": {
+        "1": [
+          "counter_condition_weakens_opposite_direction; rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated; volatility_level_requires_explicit_reference"
+        ],
+        "7": [
+          "counter_condition_weakens_opposite_direction; rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated; volatility_level_requires_explicit_reference"
+        ]
+      },
+      "final": {
+        "1": [
+          "counter_condition_weakens_opposite_direction; rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated; volatility_level_requires_explicit_reference"
+        ],
+        "7": [
+          "counter_condition_weakens_opposite_direction; rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated; volatility_level_requires_explicit_reference"
+        ]
+      }
+    }
+  },
+  "semantic_scope": "Bounded code checks only; human/AI meaning review and general forecast quality remain separate.",
+  "sources": [
+    {
+      "path": "benchmarks/runs/samsung_volatility_reference_20261020_v1/plan.json",
+      "sha256": "9a6da25268b5d54054d2aeb6ad2a158dc54bd1da316f87b2fe324df36ed542df"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_reference_20261020_v1/input_audit.json",
+      "sha256": "24f18c779a4c74cf5599924e1a459846937778c8dae80638decd8fb9c1b0d351"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_reference_20261020_v1/predictions.json",
+      "sha256": "0618b5ab2fd98d0a96507d4be7988237bc54e437eaac7ac56e80b6c89466457a"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_reference_20261020_v1/scores.json",
+      "sha256": "e93cc12d566a95a566df4b1f15c0e16040219454fcbb7bb87030509f2a04ef44"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_reference_20261020_v1/summary.json",
+      "sha256": "4027e2732439bd16e02efca26e4c72f900fc0cc5378ab4495e002cf6dc84bbb4"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_reference_20261020_v1/generation_complete.json",
+      "sha256": "8dfd4fd50e7113e011ff98701f8dd4f9d38d64ed97d3b1f54875b4d4b4e1ff75"
+    },
+    {
+      "path": "benchmarks/runs/samsung_volatility_reference_20261020_v1/transport/requests.jsonl",
+      "sha256": "5e88a765202d10b436d16356f9a7a5e504737b93041612610e4e41ee51a06123"
+    },
+    {
+      "path": "docs/results/seven_day_error_audit_20261020.json",
+      "sha256": "d420daa331b6b95a2355cdab01c16c68f556cb9a9accc7d46c20e0e115ae0976"
+    }
+  ]
+}

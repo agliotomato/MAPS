@@ -9,7 +9,7 @@ from pydantic import BaseModel, ConfigDict, Field
 from independent_reasoning import Analysis
 
 PAIRS = (('semiconductor', 'news'), ('news', 'semiconductor'))
-HORIZONS = ('d7', 'd14', 'd30')
+HORIZONS = ('d1', 'd7', 'd30')
 
 
 class Critique(BaseModel):
@@ -25,8 +25,8 @@ class Critique(BaseModel):
 
 class Review(BaseModel):
     model_config = ConfigDict(extra='forbid')
+    d1: Critique
     d7: Critique
-    d14: Critique
     d30: Critique
 
 
@@ -38,8 +38,8 @@ class Decision(BaseModel):
 
 class Decisions(BaseModel):
     model_config = ConfigDict(extra='forbid')
+    d1: Decision
     d7: Decision
-    d14: Decision
     d30: Decision
 
 

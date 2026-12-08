@@ -1,0 +1,187 @@
+{
+  "checked_at": "2026-10-19T02:24:50.462636+09:00",
+  "scope": "Local receipt/usage/contract audit; not a human factual review",
+  "events": {
+    "run_started": 300,
+    "reserved": 3300,
+    "settled": 3300,
+    "run_closed": 300
+  },
+  "http_status": {
+    "200": 3300
+  },
+  "provider_models": {
+    "gpt-4o-mini-2024-07-18": 3300
+  },
+  "variants": {
+    "A": {
+      "normalized": {
+        "abstained": 233,
+        "valid": 66,
+        "malformed_report": 1
+      },
+      "issues": {},
+      "warnings": {
+        "predictive_validity_not_established": 66,
+        "price_only_forward_horizon_not_established": 49
+      },
+      "outer_errors": {
+        "Invalid final evidence/text": 1
+      },
+      "analysis_errors": {},
+      "finish_reasons": {
+        "final:stop": 300
+      },
+      "calls": 300,
+      "raw_directions": {
+        "ABSTAIN": 233,
+        "NON_UP": 67
+      },
+      "note_directions": {},
+      "note_issues": {},
+      "excluded_notes": {}
+    },
+    "B": {
+      "normalized": {
+        "valid": 269,
+        "validation_failed": 19,
+        "abstained": 8,
+        "malformed_report": 4
+      },
+      "issues": {
+        "numeric_price_threshold_not_established": 4,
+        "reference_price_threshold_not_established": 15
+      },
+      "warnings": {
+        "predictive_validity_not_established": 286,
+        "price_only_forward_horizon_not_established": 285
+      },
+      "outer_errors": {
+        "Cannot bind unknown, wrong-horizon or contradictory hypothesis": 4
+      },
+      "analysis_errors": {},
+      "finish_reasons": {
+        "analysis_news:stop": 300,
+        "analysis_economy:stop": 300,
+        "analysis_market:stop": 300,
+        "analysis_semiconductor:stop": 300,
+        "final:stop": 300
+      },
+      "calls": 1500,
+      "raw_directions": {
+        "UP": 111,
+        "NON_UP": 175,
+        "ABSTAIN": 14
+      },
+      "note_directions": {
+        "news:Bullish": 121,
+        "economy:Bullish": 117,
+        "market:Bullish": 116,
+        "semiconductor:Bullish": 118,
+        "news:Bearish": 177,
+        "economy:Bearish": 183,
+        "market:Bearish": 182,
+        "semiconductor:Bearish": 181,
+        "news:Neutral": 2,
+        "market:Neutral": 2,
+        "semiconductor:Neutral": 1
+      },
+      "note_issues": {
+        "counter_condition_supports_forecast": 17,
+        "counter_condition_order_flow_supports_forecast": 2
+      },
+      "excluded_notes": {
+        "market:dtarget": 5,
+        "semiconductor:dtarget": 9,
+        "news:dtarget": 3,
+        "economy:dtarget": 2
+      }
+    },
+    "C": {
+      "normalized": {
+        "valid": 275,
+        "malformed_report": 11,
+        "abstained": 8,
+        "validation_failed": 6
+      },
+      "issues": {
+        "numeric_price_threshold_not_established": 1,
+        "reference_price_threshold_not_established": 5
+      },
+      "warnings": {
+        "predictive_validity_not_established": 281,
+        "price_only_forward_horizon_not_established": 278
+      },
+      "outer_errors": {
+        "Cannot bind unknown, wrong-horizon or contradictory hypothesis": 11
+      },
+      "analysis_errors": {},
+      "finish_reasons": {
+        "analysis_news:stop": 300,
+        "analysis_economy:stop": 300,
+        "analysis_market:stop": 300,
+        "analysis_semiconductor:stop": 300,
+        "final:stop": 300
+      },
+      "calls": 1500,
+      "raw_directions": {
+        "UP": 101,
+        "NON_UP": 180,
+        "ABSTAIN": 19
+      },
+      "note_directions": {
+        "news:Bullish": 109,
+        "economy:Bullish": 106,
+        "market:Bullish": 119,
+        "semiconductor:Bullish": 113,
+        "news:Bearish": 191,
+        "economy:Bearish": 193,
+        "market:Bearish": 178,
+        "semiconductor:Bearish": 185,
+        "market:Neutral": 3,
+        "semiconductor:Neutral": 2,
+        "economy:Neutral": 1
+      },
+      "note_issues": {
+        "macro_company_transmission_not_supported": 300,
+        "macro_forecast_timing_not_supported": 300,
+        "reference_price_threshold_not_established": 11,
+        "numeric_price_threshold_not_established": 5,
+        "counter_condition_supports_forecast": 35,
+        "counter_condition_order_flow_supports_forecast": 2
+      },
+      "excluded_notes": {
+        "economy:dtarget": 300,
+        "market:dtarget": 23,
+        "news:dtarget": 7,
+        "semiconductor:dtarget": 8
+      }
+    }
+  },
+  "prompt_tokens": 25768351,
+  "cached_tokens": 4613376,
+  "completion_tokens": 462807,
+  "receipt_matches": 3300,
+  "retries": 0,
+  "reused": 0,
+  "refusals": 0,
+  "source_bound_observation_matches": 884,
+  "cost_usd": "3.79693365",
+  "no_cache_cost_usd": "4.14293685",
+  "started_at_utc": "2026-10-18T15:29:44.488043+00:00",
+  "finished_at_utc": "2026-10-18T17:22:40.034138+00:00",
+  "opening_accounted_usd": "4.61378475",
+  "closing_accounted_usd": "8.41071840",
+  "allocated_run_limit_usd": "10.87236840",
+  "remaining_allocated_usd": "7.07543475",
+  "prior_unresolved_reserve_usd": "0.0648615",
+  "new_unknown_requests": 0,
+  "new_blocked_requests": 0,
+  "elapsed_seconds": 6775.546095,
+  "artifacts_sha256": {
+    "plan.json": "a1049e5c797921063bf40303d7939f79b967dfd76f82259c66287ef6eac5ad61",
+    "inputs.json": "8f2187ed1530e66921faf6d5f62bb17b4ddd5092f5997e0086f796705f99fa2e",
+    "comparison.json": "84bba849bd88bdd1ce2865d5bd0ca4b2409d0b2f89558adebd719ea8a8d8eaa7",
+    "live/state.json": "eae6aec7bbfb9c8d102887ed4c86c327f16061b96879b37371e6f6c5c4ff486e"
+  }
+}

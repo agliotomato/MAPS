@@ -1,0 +1,28 @@
+{
+  "checked_at_kst": "2026-10-17T17:06:09.321794+09:00",
+  "status": "passed",
+  "scope": "offline_audit_only_not_production_regression_or_historical_approval",
+  "ledger_sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1",
+  "script_sha256": "3c6ac99a63561c6fd751cd0afb0467e032516942a0ad86a4c53dce9bd0657314",
+  "audit_checks_passed": 273,
+  "source_files_recorded": 66,
+  "previous_hashes_matched": 40,
+  "deterministic_rebuild_equal": true,
+  "existing_output_overwrite_rejected": true,
+  "rejected_output_hash_unchanged": true,
+  "syntax_parse_passed": true,
+  "production_equal_cutoff_acceptance_reproduced": true,
+  "audit_equal_cutoff_exclusion_confirmed": true,
+  "production_code_changed": false,
+  "execution_enabled": false,
+  "eligible_packets": 0,
+  "new_model_calls": 0,
+  "network_calls": 0,
+  "new_labels_generated": 0,
+  "new_experiment_cost_usd": 0,
+  "human_reviews": 0,
+  "development_repairs": [
+    "Unwrapped legacy cases container after initial TypeError; no output written.",
+    "Accepted both direct case and packet-wrapped input metadata after initial KeyError; no output written."
+  ]
+}

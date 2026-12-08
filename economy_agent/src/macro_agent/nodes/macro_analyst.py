@@ -16,6 +16,7 @@ Macro Analyst Node — 거시경제 정량 지표 분석 전담
 
 from __future__ import annotations
 
+import retrieval_time as rt
 import json
 import logging
 import re
@@ -270,12 +271,14 @@ def macro_analyst_node(state: AgentState) -> dict[str, Any]:
         fred_result    = fred_data,
         news_context   = news_context,
         report_context = report_context,
-        current_date   = date.today().isoformat(),
+        current_date   = rt.now().date().isoformat(),
     )
 
     # ── Step 3: LLM 호출 ─────────────────────────────────────────────
     logger.info("[Step 3/3] LLM(gpt-4o) 거시 분석 호출 중...")
     macro_raw: dict[str, Any]
+    rt.record('economy.macro.model_input',
+        payload_sha256_actual=rt.digest(chain_input))
     try:
         raw = _invoke_llm(chain_input)
         macro_raw = _safe_parse_json(raw, question)

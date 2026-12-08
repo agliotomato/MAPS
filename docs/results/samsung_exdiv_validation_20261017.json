@@ -1,0 +1,14 @@
+{
+  "audit_date_kst": "2026-10-17",
+  "result": "docs\\results\\samsung_exdiv_audit_20261017.json",
+  "result_sha256": "c5c6a9f97a14b76c0ed18d13e47b678b1248892f8817672408f7f070e0e974bb",
+  "source_receipt_hashes_verified": 6,
+  "reused_input_hashes_unchanged": 6,
+  "ui_transcription_hashes_verified": 1,
+  "local_document_links_checked": 147,
+  "missing_local_links": [],
+  "official_ex_dates_remain_pending": 4,
+  "production_protocol_execution_enabled": false,
+  "production_tests_rerun": false,
+  "scope": "Artifact integrity and record consistency; not primary ex-date confirmation, independent AI review, or human approval."
+}

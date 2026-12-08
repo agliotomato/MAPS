@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "result": {
+        "path": "benchmarks/runs/role_consistency_repeat_live_20261020_v3/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "a175e76d0c0d6395d23d37bcc4ef9a11c704b5d50c103bef86b9d67fd1b21fab"
+      },
+      "scope": "Stored v17 explanation patches locally revalidated under v18; NOT fresh calls",
+      "valid_periods": 3,
+      "remaining_errors": {}
+    },
+    {
+      "result": {
+        "path": "benchmarks/runs/role_consistency_repeat_live_20261020_v3/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "4e06427c43f9e77fd835e3350d8d9c30dac99a5d1c0ce44cf889efa74f5718fb"
+      },
+      "scope": "Stored v17 explanation patches locally revalidated under v18; NOT fresh calls",
+      "valid_periods": 3,
+      "remaining_errors": {}
+    }
+  ],
+  "actual_api_calls": 0,
+  "actual_api_cost_usd": "0",
+  "number_or_reference_edits": 0,
+  "human_reviews": 0
+}

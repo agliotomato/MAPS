@@ -14,9 +14,10 @@ import logging
 import os
 from typing import Any
 
-from app.rag.lexical import search_multi_query_lexical
+from app.rag.lexical import search_multi_query_lexical, usable_body, company_matches
 from app.rag.retriever import search_multi_query
 from app.taxonomy import taxonomy_analysis
+from retrieval_time import now, record
 
 logger = logging.getLogger(__name__)
 
@@ -120,7 +121,7 @@ def _tier(source: str) -> int:
 def _freshness(year: int) -> float:
     if not year:
         return 0.45
-    now_year = datetime.now(timezone.utc).year
+    now_year = now().year
     age = max(0, now_year - int(year))
     if age <= 1:
         return 1.0
@@ -154,8 +155,8 @@ def _recency_boost(published_at: str | None, year: int) -> float:
     dt = _parse_published_at(published_at)
     if dt is None:
         return _freshness(year)
-    now = datetime.now(timezone.utc)
-    age_days = max(0, (now - dt).days)
+    reference = now()
+    age_days = max(0, (reference - dt).days)
     if age_days <= 30:
         return 1.0
     if age_days <= 90:
@@ -175,7 +176,7 @@ def _days_since_published(published_at: str | None) -> int | None:
     dt = _parse_published_at(published_at)
     if dt is None:
         return None
-    return max(0, (datetime.now(timezone.utc) - dt).days)
+    return max(0, (now() - dt).days)
 
 
 def _domain_match(text: str, wanted_domain: str | None) -> tuple[float, str | None]:
@@ -284,19 +285,21 @@ def build_evidence_pack(
     search_mode = os.getenv("RAG_SEARCH_MODE", "hybrid").strip().lower()
     results = []
     if search_mode == "lexical_payload":
-        results = search_multi_query_lexical(queries, top_k=prefetch_k)
+        results = search_multi_query_lexical(queries, top_k=prefetch_k, company=company)
     else:
         try:
-            results = search_multi_query(queries, top_k=prefetch_k)
+            results = search_multi_query(queries, top_k=prefetch_k, filter_company=company)
         except Exception as e:
             logger.warning("hybrid search failed, falling back to lexical | %s", e)
             results = []
         if not results:
-            results = search_multi_query_lexical(queries, top_k=prefetch_k)
+            results = search_multi_query_lexical(queries, top_k=prefetch_k, company=company)
 
     seen_docs: set[str] = set()
     items: list[EvidenceItem] = []
     for raw in results:
+        if not usable_body(raw) or not company_matches(raw, company):
+            continue
         doc_key = str(raw.get("doc_uid") or raw.get("id"))
         if doc_key in seen_docs:
             continue
@@ -356,4 +359,5 @@ def build_evidence_pack(
         "recent_365d_count": sum(1 for i in selected if (_days_since_published(i.published_at) is not None and _days_since_published(i.published_at) <= 365)),
         "recent_90d_count": sum(1 for i in selected if (_days_since_published(i.published_at) is not None and _days_since_published(i.published_at) <= 90)),
     }
+    record('technology.context.selected', [i.payload for i in selected], query=query)
     return EvidencePack(query=query, items=selected, coverage=coverage)

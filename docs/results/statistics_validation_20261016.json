@@ -1,0 +1,115 @@
+{
+  "checked_on": "2026-10-16",
+  "scope": "synthetic_statistics_verification_not_stock_prediction_performance",
+  "full_regression": {
+    "tests": 84,
+    "failures": 0,
+    "new_statistics_tests_included": 9,
+    "existing_basic_metric_tests_included": 9,
+    "log": "outputs/statistics_regression_20261016.log",
+    "command": "python -B -X utf8 -m unittest discover -s tests -v"
+  },
+  "initial_targeted_run": {
+    "tests": 9,
+    "failures": 1,
+    "resolved": "Changed exact float equality to approximate equality for expected linear interpolation endpoints; calculation and thresholds unchanged. Final full regression passed."
+  },
+  "checks": [
+    "Circular wrap, uniform start range, final block truncation and repeated-date multiplicity",
+    "Both stocks and the same condition rows retained for every paired metric and contrast",
+    "Linear 97.5% and 95% percentiles, undefined full sample and any undefined replicate",
+    "Undefined count/rate and unaffected contrast/Accuracy/Coverage intervals retained",
+    "All 4/2/6-date adjusted lower bounds strictly positive; practical .05 and nonnegative point thresholds",
+    "Frozen date/stock cohort and required primary conditions; missing workflow remains INVALID",
+    "Reproducibility under case/result ordering and equivalent KST/UTC timestamps",
+    "Full-default 10000 replicates per block and CLI; output preservation; no input mutation",
+    "One successful comparison cannot produce a combined superiority decision"
+  ],
+  "standalone_cli": {
+    "scope": "synthetic",
+    "cases": 40,
+    "conditions": 7,
+    "expected_workflows": 280,
+    "recorded_workflows": 279,
+    "missing_workflows": 1,
+    "blocks": [
+      4,
+      2,
+      6
+    ],
+    "replicates_per_block": 10000,
+    "total_date_resamples": 30000,
+    "seed": 20261016,
+    "scores": "outputs\\statistics_example_20261016\\scores.json",
+    "execution": "outputs\\statistics_example_20261016\\execution.json",
+    "observed_deltas": {
+      "specialist_panel-single_llm": {
+        "mcc_all": 1.9526373390547613,
+        "accuracy_all": 1.0,
+        "coverage": 0.025000000000000022
+      },
+      "specialist_panel-generic_panel": {
+        "mcc_all": 0.0,
+        "accuracy_all": 0.0,
+        "coverage": 0.0
+      }
+    },
+    "decisions": {
+      "specialist_panel-single_llm": {
+        "statistical_superiority": true,
+        "better_overall_in_cohort": true,
+        "checks": {
+          "full_sample_mcc_defined": true,
+          "all_adjusted_lower_bounds_positive": true,
+          "mcc_gain_at_least_005": true,
+          "accuracy_all_not_lower": true,
+          "coverage_not_lower": true
+        },
+        "block_lower_bound_positive": {
+          "4": true,
+          "2": true,
+          "6": true
+        },
+        "unmet_requirements": []
+      },
+      "specialist_panel-generic_panel": {
+        "statistical_superiority": false,
+        "better_overall_in_cohort": false,
+        "checks": {
+          "full_sample_mcc_defined": true,
+          "all_adjusted_lower_bounds_positive": false,
+          "mcc_gain_at_least_005": false,
+          "accuracy_all_not_lower": true,
+          "coverage_not_lower": true
+        },
+        "block_lower_bound_positive": {
+          "4": false,
+          "2": false,
+          "6": false
+        },
+        "unmet_requirements": [
+          "all_adjusted_lower_bounds_positive",
+          "mcc_gain_at_least_005"
+        ]
+      }
+    },
+    "statistical_superiority_over_both": false,
+    "better_than_both_in_cohort": false
+  },
+  "model_calls": 0,
+  "external_data_calls": 0,
+  "project_cost_usd": 0,
+  "human_performance_reviews": 0,
+  "protocol_change_scope": "Implementation/status wording only; date/stock selection and statistical rules unchanged; execution_enabled remains false.",
+  "limitations": [
+    "No real prices, forecast responses, historical eligibility approval or performance claim.",
+    "Primary 7-day two contrasts only; secondary horizons and company groups retain point metrics.",
+    "Finite-sample bootstrap coverage is approximate; synthetic correctness is not validation of market assumptions."
+  ],
+  "sha256": {
+    "benchmarks/score_forecasts.py": "d7a3a49e9bb4bfa91828578e5730ffbf2d9010093c584bb7ddc717c46298f9ce",
+    "benchmarks/contribution_protocol_v2.json": "90d6f88f7ab14263df1fcef07dc4fa27997e42f12c56ac7e957394eba0668d59",
+    "tests/test_forecast_statistics.py": "9d1f56c160f2d8383b64266f2166e46845b5dfc7a91063924c636cc74be750d6",
+    "tests/test_score_forecasts.py": "70962c0aeb6cad286038a56ebe76ef7055dd93c90c502efc70b215ebfa0fe78e"
+  }
+}

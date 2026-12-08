@@ -1,0 +1,547 @@
+{
+  "format": "maps.krx12003-price-policy-audit.v1",
+  "review_date_kst": "2026-10-18",
+  "recorded_at_kst": "2026-10-18T01:26:29.532255+09:00",
+  "case_id": "MAPS-V2-20251103-005930",
+  "cutoff": "2025-11-03T09:00:00+09:00",
+  "training_window": {
+    "code": "005930",
+    "analysis_date": "2025-11-03",
+    "start": "2024-10-18",
+    "end": "2025-10-31",
+    "expected": 252,
+    "observed": 252,
+    "missing_dates": [],
+    "legacy_valid_rows": 59,
+    "legacy_missing_rows": 193,
+    "raw_date_close_sha256": "c7212931800a94242d7fa80c5aa32b44d7dab557006809693c439d4814be039e",
+    "historical_eligible": false
+  },
+  "reused_target_schedule": [
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-04",
+      "scheduled_target": "2025-11-04",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-10",
+      "scheduled_target": "2025-11-10",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-12-03",
+      "scheduled_target": "2025-12-03",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    }
+  ],
+  "status": "official_definitions_and_current_channel_policies_reviewed_historical_price_release_and_revisions_pending",
+  "is_model_input": false,
+  "execution_enabled": false,
+  "eligible_packets": 0,
+  "total_packets": 40,
+  "representative_eligible": false,
+  "representative_normalized_approved": 0,
+  "representative_normalized_total": 4,
+  "human_approved_documents": 0,
+  "total_documents": 13,
+  "source_records_ref": "outputs/krx12003_policy_audit_20261018_v1/source_records.json",
+  "source_records_count": 20,
+  "claim_crosswalk_ref": "outputs/krx12003_policy_audit_20261018_v1/policy_claim_crosswalk.json",
+  "claim_count": 13,
+  "definition_comparison_ref": "outputs/krx12003_policy_audit_20261018_v1/close_definition_comparison.json",
+  "price_policy": {
+    "close_definition": "KRX KOSPI regular-session final price including kisé/quotation-based price; article2(8) identical across54/55/56",
+    "screen_current_regular_session_note_verified": true,
+    "screen_current_venue_selector_observed": false,
+    "venue_inference_sources": [
+      "S12003",
+      "FAQ_SCOPE",
+      "K54",
+      "K55",
+      "K56"
+    ],
+    "current_screen_delay_minutes": 20,
+    "screen_delay_is_row_publication_timestamp": false,
+    "same_day_close_may_be_intraday": true,
+    "daily_fixed_close_at_1530_assumed": false,
+    "api_current_next_business_day_time_local": "08:00",
+    "api_timezone": "Asia/Seoul",
+    "api_historical_2025_policy_verified": false,
+    "data_feed_current_daytime_transmission_times": [
+      "16:00",
+      "18:10"
+    ],
+    "data_feed_second_transmission_is_revision_deadline": false,
+    "price_row_original_publication_verified": false,
+    "price_revision_history_verified": false,
+    "price_available_at_imputed": false,
+    "csv_adjusted_false_means_error_revision_impossible": false,
+    "historical_screen_policy_same_bytes_verified": false,
+    "current_terms_effective_dates": {
+      "openapi": "2025-12-26",
+      "marketplace": "2026-08-29"
+    },
+    "both_terms_postdate_case_cutoff": true,
+    "halt_status_inferred_from_close_or_volume": false,
+    "halt_route": "Marketplace > 이슈 통계 > 매매거래정지종목 > 매매거래정지 내역(개별종목), plus KIND effective time"
+  },
+  "original_price_receipts": {
+    "ref": "outputs/evaluation_input_audit_20261017_v1/krx_price_receipts.json",
+    "codes": [
+      "005930",
+      "000660"
+    ],
+    "query_start": "2024-09-01",
+    "query_end": "2026-06-19",
+    "rows_each_reused": 434,
+    "adjusted": false,
+    "venue_field_recorded": false,
+    "adjustment_baseline_field_recorded": false,
+    "retrospectively_enriched": false
+  },
+  "current_screen_observation": {
+    "ref": "outputs/krx12003_policy_audit_20261018_v1/screen12003_controls.json",
+    "stock": "005930",
+    "start": "2026-10-08",
+    "end": "2026-10-16",
+    "adjusted": true,
+    "adjustment_baseline": "2026-10-16",
+    "price_rows_exposed": 6,
+    "old_csv_settings_replaced": false
+  },
+  "search_scope": {
+    "faq_pages_title_reviewed": 3,
+    "faq_question_titles_reviewed": 26,
+    "faq_answers_opened": 8,
+    "openapi_notices_listed": 2,
+    "openapi_notice_bodies_read": 2,
+    "marketplace_notices_listed": 3,
+    "marketplace_notice_bodies_read": 0,
+    "marketplace_notice_scope": "titles only",
+    "all_correction_notices_ever_excluded": false
+  },
+  "limitations": [
+    "Official historical rule contents, current help/FAQ, and historical per-row price-file availability are separate evidence levels.",
+    "Screen venue interpretation is corroborated with API FAQ; no original venue-selection receipt is manufactured.",
+    "No CSV error-revision deadline or version history found in the inspected sources; this is not proof of no correction.",
+    "Current20minute/08:00/16:00/18:10information must not populate252historical available_at values.",
+    "No hypothesis/label/forecast/metric changed; unchanged pre-existing approval gate."
+  ],
+  "pending_independent": [
+    "Prepare252day price evidence/request checklist using13claims; separate known definition from missing original releases/revisions.",
+    "Link available2documents,6operating notices,15holidaybases and price semantics into human-review supplement without modifying approval fields.",
+    "Document original venue/baseline receipt gaps; any new query must have a new receipt."
+  ],
+  "pending_external_or_human": [
+    "Contemporary252price release/receipt/revision records and exact pre-cutoff file bytes.",
+    "Historical screen12003 help and publication/revision policy, and relevant implementation of delegated publication rules.",
+    "Historical calendar payload/annual attachment versions; document13humanreviews; halt/corporate action approval.",
+    "Samsung4exdiv; Hynix73share acquisition/settlement, remaining deliveries andFeb6label explanation.",
+    "Team exposure statements and retrospective comparison protocol."
+  ],
+  "new_exposure_event": {
+    "id": "E15",
+    "record_date": "2026-10-18",
+    "exact_first_exposure_time": null,
+    "category": "krx12003_field_publication_revision_policy_review",
+    "case_ids": [
+      "MAPS-V2-20251103-005930"
+    ],
+    "scope": "Current2026KRXscreen/FAQ/terms/notices, historical rules, web snippets including unrelated issuer results. Screen showed6Samsung price rows for2026-10-08..16. No CSV parse or model payload; retrospective status remains.",
+    "current_screen_price_rows_observed": 6,
+    "current_screen_price_range": [
+      "2026-10-08",
+      "2026-10-16"
+    ],
+    "raw_csv_content_parsed": false,
+    "model_payload_loaded": false,
+    "old_ledgers_modified": false
+  },
+  "execution": {
+    "direct_requests": 3,
+    "http403": 3,
+    "usable_direct_policy_bodies": 0,
+    "automatic_retries": 0,
+    "browser_access": "Normal logged-in UI; initial login redirect later resolved in another tab; no credentials copied.",
+    "browser_http_subrequests_measured": false,
+    "web_tool_calls": 4,
+    "web_operations": {
+      "search_queries": 11,
+      "opens": 2
+    },
+    "new_price_downloads": 0,
+    "raw_price_parses": 0,
+    "current_screen_price_rows_observed": 6,
+    "arima_fits": 0,
+    "model_experiment_calls": 0,
+    "new_predictions": 0,
+    "new_labels": 0,
+    "new_scores": 0,
+    "additional_project_experiment_api_cost_usd": 0,
+    "web_service_cost_measured": false,
+    "experiment_failures": 0,
+    "experiment_failure_reason": "not run",
+    "human_reviews": 0,
+    "independent_ai_reviews": 0,
+    "external_messages": 0,
+    "dependency_changes": 0,
+    "reused": "Prior252window completeness, planned1/7/30targets, rules54/55/56andDatafeedHTML; no numerical re-run"
+  },
+  "input_files": [
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "bytes": 24439,
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0"
+    },
+    {
+      "path": "docs/results/evaluation_input_provenance_20261017.json",
+      "bytes": 157027,
+      "sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1"
+    },
+    {
+      "path": "docs/results/packet_source_crosswalk_20261017.json",
+      "bytes": 423089,
+      "sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45"
+    },
+    {
+      "path": "docs/results/document_human_checklist_20261017.json",
+      "bytes": 143042,
+      "sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d"
+    },
+    {
+      "path": "docs/results/representative_case_evidence_20261017.json",
+      "bytes": 19646,
+      "sha256": "a43059fde9600ee57e901f1a1f75cc5d7a7b41f3f987290b59f0e7c92fdf3c7c"
+    },
+    {
+      "path": "docs/results/evaluation_input_audit_20261017.json",
+      "bytes": 64735,
+      "sha256": "7b4e1402c1fb68819509dc9c3fb2239e55c1eb28fe594ddc0555f740e4ba432c"
+    },
+    {
+      "path": "docs/results/historical_version_audit_20261018.json",
+      "bytes": 30118,
+      "sha256": "53d3f130a0c39fcd0c4989808dbb2dc5aa7a97d532f2ad946ba98a9b869f583b"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+      "bytes": 66821,
+      "sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_price_receipts.json",
+      "bytes": 1479,
+      "sha256": "b4159859a6f2a628f10fb4537df7ff019b6735085f19446de0af462bd458e560"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+      "bytes": 2351,
+      "sha256": "dd343d48ba84b7bd6f2491b5aa8f954165097556681813d8ea614d25022a9eef"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+      "bytes": 2496,
+      "sha256": "4bd6612a53cf6aa864e6d9951b67bf8079f2845399d862bd5e8c48e7582de17d"
+    },
+    {
+      "path": "docs/results/representative_price_calendar_audit_20261018.json",
+      "bytes": 24316,
+      "sha256": "5c2028a69704287e30d2d61bace4eae8129ca4f27468e1db6381b0528590ff27"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_event_crosswalk.json",
+      "bytes": 8602,
+      "sha256": "271f194cf0f1054ee993fc580b783d75732dfd260c59f1868b91dd178f0c4f42"
+    },
+    {
+      "path": "docs/REPRESENTATIVE_PRICE_CALENDAR_AUDIT_20261018.md",
+      "bytes": 15166,
+      "sha256": "3828ed1c1b9a0bc44431087e82ca198b822e4e425bdfeaf11b668e4350806c65"
+    },
+    {
+      "path": "docs/results/holiday_rule_carryover_audit_20261018.json",
+      "bytes": 34923,
+      "sha256": "55464cbee21778f9ad188a7a8991d25fb378cda94c44ea17579b24bf738ca6f2"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/source_records.json",
+      "bytes": 5020,
+      "sha256": "226b4c5b8c5977aa927b96952972913486e05d8b1e9c076717d173565fd7edb9"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/krx_data_feed.html",
+      "bytes": 24741,
+      "sha256": "7677a4ce12c5182eeef28ee431c9e29796649ff64366bd5168276c884642e8d1"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+      "bytes": 66966,
+      "sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.html",
+      "bytes": 486468,
+      "sha256": "e8ee57be79b8725a6db410e2be34957dfd11c1f3d0d4b4bea2ab6b555f8143ac"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision54.txt",
+      "bytes": 226667,
+      "sha256": "97a5ae899e8c4966d0ce5c15f624905eba8d7c03a3eabe572ff3dbee6f79f93e"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.html",
+      "bytes": 449852,
+      "sha256": "006349fdeebfac7c098e9eb5d56136ed809e1affe12085e26cadcf5a438b7bf7"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision55.txt",
+      "bytes": 186109,
+      "sha256": "62ebeca63f482d80d31cae0526515af31497c10c08fbf5e3d25bf38ee8fcdb32"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.html",
+      "bytes": 447463,
+      "sha256": "9c2e555f8355f2dc2eeab7608cf32319a227104320cdb76f8d8ab4388030806b"
+    },
+    {
+      "path": "outputs/holiday_rule_carryover_audit_20261018_v1/krx_kospi_revision56.txt",
+      "bytes": 188248,
+      "sha256": "2064795e52e83e81bd603f602a75e163457f2a7c42e14bf69c3db6a4df171a7c"
+    }
+  ],
+  "network_receipts": [
+    {
+      "name": "screen12003_public",
+      "url": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+      "status": 403,
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_public.html",
+      "sha256": "f6c70a41288693f9ab44ca945865bcf46578214b05d43b3aabf1e03ff040279b",
+      "bytes": 2421,
+      "retrieved_at_utc": "2026-10-17T16:12:36.546059+00:00"
+    },
+    {
+      "name": "openapi_main",
+      "url": "https://openapi.krx.co.kr/contents/OPP/MAIN/main/index.cmd",
+      "status": 403,
+      "path": "outputs/krx12003_policy_audit_20261018_v1/openapi_main.html",
+      "sha256": "120f225f7f86042485433a7af2f941736eea2314f56b4417a3c4a219447955c4",
+      "bytes": 1934,
+      "retrieved_at_utc": "2026-10-17T16:12:36.980915+00:00"
+    },
+    {
+      "url": "https://openapi.krx.co.kr/contents/OPP/INFO/OPPINFO002.jsp",
+      "status": 403,
+      "path": "outputs/krx12003_policy_audit_20261018_v1/openapi_terms_20251226.html",
+      "sha256": "120f225f7f86042485433a7af2f941736eea2314f56b4417a3c4a219447955c4",
+      "bytes": 1934,
+      "retrieved_at_utc": "2026-10-17T16:16:14.602864+00:00",
+      "text_path": "outputs/krx12003_policy_audit_20261018_v1/openapi_terms_20251226.txt"
+    }
+  ],
+  "new_evidence_files": [
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/api_notice_list.txt",
+      "bytes": 267,
+      "sha256": "2845bdf43b80a10c08129615db993f3902aa7b754965fb415871c6e962962960"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/api_notice_maintenance.txt",
+      "bytes": 500,
+      "sha256": "914243e73de4836409c0ccfcec4d376623d528a911ae60ed93413110247156c7"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/api_notice_unprovided.txt",
+      "bytes": 809,
+      "sha256": "f36c06f7a1cf76c48fcd759c3f789cb0011e1a5ef69884422eb6f03b31366a0c"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/close_definition_comparison.json",
+      "bytes": 1266,
+      "sha256": "06bfeca7010aa4651a9bb0fba9849cd7b577b75172073428dbd90cccbce024da"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/failed_retrieval_index.json",
+      "bytes": 371,
+      "sha256": "7d2cb64823bfeefa8832ee06daf3d91489cc0293de488019fc21a000cad20f37"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_adjusted_price.txt",
+      "bytes": 1006,
+      "sha256": "abe386ab4c8ee4b7cb0e5919a1a5b1fe469f36ee79175b7a385befc7c1b5914a"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_calendar_corporate_actions.txt",
+      "bytes": 1334,
+      "sha256": "b94f3aa780575d2f94bc7c913426fed51ca62b0455c5950101a74109b8469e13"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_missing_day.txt",
+      "bytes": 1527,
+      "sha256": "f28109320202e4cf3a5d8b5d3251da1ef2938e257802048637b7611842cb528b"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_page3_titles.txt",
+      "bytes": 316,
+      "sha256": "aac08f61971ba774386d7c9df03965e22f1083095b7b4c86179c54a932508409"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_price_scope.txt",
+      "bytes": 1191,
+      "sha256": "4de2d8e6fdddda3bd0af762049264bd33bdc3d178a68f1b217a3dd4d1d2647ae"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_realtime.txt",
+      "bytes": 734,
+      "sha256": "5ede6fc7e450a6a83561ed01751b93607c0007b2111d9f715b51f4f97fb01ebc"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_trading_halt.txt",
+      "bytes": 1201,
+      "sha256": "18c00582c646fe4dc395d8ce4fb57d89b679ac4ebabcccac40ed5ee4d4a06f1e"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_update_time.txt",
+      "bytes": 590,
+      "sha256": "d4c2034005e9a9339d1ac27831158cf5b52731ea9ebe3a63898095cb4860fb39"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/faq_zero_ohlc.txt",
+      "bytes": 2020,
+      "sha256": "95d6f919a497c0673eeed6c46ae3a540561153099fa57296b083d80674f5a704"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/initial_receipts.json",
+      "bytes": 783,
+      "sha256": "afc59352bc696abee713fa114598470abd81037e839adc3b02bcf66b4e0aeeab"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/marketplace_notice_list.txt",
+      "bytes": 615,
+      "sha256": "394fad424235573ae8b98e5b8bea0e856342b0c6a293213cd121903ac53fc2a1"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/marketplace_terms.txt",
+      "bytes": 6553,
+      "sha256": "f3bd006fbb1173b117718bea73ad9e2ef921bfeaa39c5b56ac05e3db0a6bf7c4"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/marketplace_user_guide.txt",
+      "bytes": 1864,
+      "sha256": "78ba1b3e96c4662ccf1e04d6a29e6f86e9820467660b010c4b019060ded641de"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/openapi_main.html",
+      "bytes": 1934,
+      "sha256": "120f225f7f86042485433a7af2f941736eea2314f56b4417a3c4a219447955c4"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/openapi_main.txt",
+      "bytes": 296,
+      "sha256": "3a6a13daea756f89cf52663952fdcff382559c472141a8ab7aca5a0375219c6e"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/openapi_terms_20251226.html",
+      "bytes": 1934,
+      "sha256": "120f225f7f86042485433a7af2f941736eea2314f56b4417a3c4a219447955c4"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/openapi_terms_20251226.txt",
+      "bytes": 296,
+      "sha256": "3a6a13daea756f89cf52663952fdcff382559c472141a8ab7aca5a0375219c6e"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/openapi_terms_visible.txt",
+      "bytes": 10501,
+      "sha256": "37bbca6c6bc97bb838a29f054ca3d4d39658f1d4bbfcc556d99b8f8051233e8b"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/policy_claim_crosswalk.json",
+      "bytes": 7363,
+      "sha256": "d1eb46a90f75db6dd91c6c3093e2a24017fbba8ac9cc65a94354bda1b20a0916"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/reused_revision54_price_articles.json",
+      "bytes": 13633,
+      "sha256": "35fb5cf995fd0dd2c49bb58aaa16962a65241fe62b87c7384dc4f31672301294"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/reused_revision55_price_articles.json",
+      "bytes": 13632,
+      "sha256": "ff67e4feb989e43267cbdafd4af1694ac867d9c2311cffcca170d2d314a176be"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/reused_revision56_price_articles.json",
+      "bytes": 14047,
+      "sha256": "2309fad5c2d904eefb6062e12029023624db85a33556ef28fb09111f527207f3"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/reused_rule_sources.json",
+      "bytes": 939,
+      "sha256": "bdadbb13e136f5aa0ad8d6fec7c9800fe0b319ffb2ec54f4d455ed0f6c7a70e7"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_controls.json",
+      "bytes": 874,
+      "sha256": "8feeefd6c00fa661c3ad9649fc5dcc5cfdec45b16f5c520685ec141a23f48cff"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_form.txt",
+      "bytes": 349,
+      "sha256": "4758c6e6d78e6a8872e97f76edcb0dd032821db0868615aaa377df39067327ab"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_notes.txt",
+      "bytes": 1290,
+      "sha256": "ce52fd6735edd1c30167513ca003546d5137cff920afe7f6c28dfc7c5a9f720b"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_notes_dom.html",
+      "bytes": 1076,
+      "sha256": "428904b60e50590665571ac4e4f3e575101c6c235633176c8e40b8b315e581d4"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_public.html",
+      "bytes": 2421,
+      "sha256": "f6c70a41288693f9ab44ca945865bcf46578214b05d43b3aabf1e03ff040279b"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/screen12003_public.txt",
+      "bytes": 193,
+      "sha256": "feb5970752f0a12321bcf336df4c2bab1879c5d3b658281c585354c7b700fb71"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/source_records.json",
+      "bytes": 16793,
+      "sha256": "39a6cd5fc90e812b9d5c74dd90c6783edd9bab91b2271fad660802ebccefb52d"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/terms_receipts.json",
+      "bytes": 447,
+      "sha256": "bed59741c3b70e822e5d1dd3f75dba29ded778946aa5cf53f357eb0c0df5ad51"
+    },
+    {
+      "path": "outputs/krx12003_policy_audit_20261018_v1/web_research_log.json",
+      "bytes": 98696,
+      "sha256": "36ceec7ad809c508c47be6e3a0927b48723a006524515cce87c69136faba6e84"
+    }
+  ],
+  "validation_ref": "docs/results/krx12003_price_policy_validation_20261018.json"
+}

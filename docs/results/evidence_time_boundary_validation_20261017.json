@@ -1,0 +1,123 @@
+{
+  "checked_at_kst": "2026-10-17T17:15:07.839962+09:00",
+  "status": "passed",
+  "scope": "publication_filter_and_packet_validation_boundaries_not_historical_approval",
+  "changes": {
+    "publication_timestamp": "strict < cutoff; existing reason key retained with inclusive explanation",
+    "packet_date_precision": "[local midnight, next local midnight); exclusive end <= cutoff",
+    "packet_exact_timestamp": "already strict < cutoff; retained",
+    "publication_date_precision": "named-zone local day logic retained, including DST",
+    "observation_date_semantics_changed": false
+  },
+  "call_path_correction": {
+    "maps_filter_callers": "No MAPS production caller found before this change; All_Agent historical preparation scripts use their own preserved copy. MAPS helper fixed for reuse; no artificial wiring added.",
+    "current_evaluation_gate": "request_runner.run_packets -> contribution.validate_packet; run_comparison/run_condition/CLI validate too",
+    "raw_to_v2_packet_builder": "not yet implemented/frozen; remains P05"
+  },
+  "tests": {
+    "before_tests.log": {
+      "path": "outputs/evidence_time_boundary_20261017_v1/before_tests.log",
+      "sha256": "983176bb5ed5c9a73d92c8cd6977c340d75c4d1d1a6322b0a037f9e9bc9e7f4a",
+      "tests_run": 10,
+      "seconds": 0.09,
+      "passed": false
+    },
+    "after_tests.log": {
+      "path": "outputs/evidence_time_boundary_20261017_v1/after_tests.log",
+      "sha256": "4e8046575cb586649888e668bb0bc4bd51530c453d1db17204bf64ba9733e500",
+      "tests_run": 10,
+      "seconds": 0.073,
+      "passed": true
+    },
+    "regression.log": {
+      "path": "outputs/evidence_time_boundary_20261017_v1/regression.log",
+      "sha256": "e04d313da373462fe68d3edc4a90d2e16071e36781fe570cf96222b42a88f984",
+      "tests_run": 144,
+      "seconds": 29.089,
+      "passed": true
+    }
+  },
+  "before_failure_records": 8,
+  "before_error_records": 2,
+  "current_regression_tests": 144,
+  "new_test_methods": 10,
+  "regression_previous_count": 134,
+  "batch_rejection_checks": [
+    {
+      "available_at": "2026-04-01T09:00:00+09:00",
+      "batch_size": 2,
+      "valid_prefix_cases": 1,
+      "rejected_before_runner_access": true,
+      "runner_calls": 0
+    },
+    {
+      "available_at": "2026-04-01T00:00:00Z",
+      "batch_size": 2,
+      "valid_prefix_cases": 1,
+      "rejected_before_runner_access": true,
+      "runner_calls": 0
+    },
+    {
+      "available_at": "2026-03-31T20:00:00-04:00",
+      "batch_size": 2,
+      "valid_prefix_cases": 1,
+      "rejected_before_runner_access": true,
+      "runner_calls": 0
+    }
+  ],
+  "preserved_metadata": {
+    "cases": 40,
+    "documents": 13,
+    "publication_checks": 360,
+    "selected_document_links": 85,
+    "changed_case_gates": [],
+    "historical_approval_granted": false
+  },
+  "before_sha256": {
+    "evidence_time.py": "6b339a3ce628d44a9f54effc9fe89a45aa2337011beced1ffb5540c82232c431",
+    "benchmarks/contribution.py": "15d3a8af9d0d311e6394e68055ac6bc0e30b7d2531efb6ca392981503e595fea",
+    "benchmarks/contribution_protocol_v2.json": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+    "docs/results/evaluation_input_provenance_20261017.json": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1",
+    "docs/results/evaluation_input_provenance_validation_20261017.json": "d04e54ae9c31fd81642a859db2ab6e1e249b2284af48547ff0acc2f897e50908",
+    "scripts/audit_input_provenance_20261017.py": "3c6ac99a63561c6fd751cd0afb0467e032516942a0ad86a4c53dce9bd0657314"
+  },
+  "after_sha256": {
+    "evidence_time.py": "d4f3238fcca1b03cbebf98d56652799fcfe075672a27ae0a0abcd50898e11c29",
+    "benchmarks/contribution.py": "b1e63e7e77b4758a36928ca8468b797a383e40d4af98fcfdb5174d156f1e03a3",
+    "benchmarks/contribution_protocol_v2.json": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+    "docs/results/evaluation_input_provenance_20261017.json": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1",
+    "docs/results/evaluation_input_provenance_validation_20261017.json": "d04e54ae9c31fd81642a859db2ab6e1e249b2284af48547ff0acc2f897e50908",
+    "scripts/audit_input_provenance_20261017.py": "3c6ac99a63561c6fd751cd0afb0467e032516942a0ad86a4c53dce9bd0657314"
+  },
+  "new_test_file": {
+    "path": "tests/test_evidence_time.py",
+    "sha256": "759cc8977914fbc6ba2835a86f2df540147be89e5806c87f8cd505806b0af292"
+  },
+  "prior_artifacts_unchanged": [
+    "benchmarks/contribution_protocol_v2.json",
+    "docs/results/evaluation_input_provenance_20261017.json",
+    "docs/results/evaluation_input_provenance_validation_20261017.json",
+    "scripts/audit_input_provenance_20261017.py"
+  ],
+  "pending_resolution": {
+    "previous_ledger_issue": "P06",
+    "code_boundary_status": "completed_and_tested",
+    "packet_construction_and_freeze": "still_pending_P05"
+  },
+  "execution_enabled": false,
+  "eligible_packets": 0,
+  "model_api_calls": 0,
+  "new_experiment_api_cost_usd": 0,
+  "network_collection_calls": 0,
+  "model_response_reuse": 0,
+  "new_real_gold_labels_generated": 0,
+  "real_stock_forecasts": 0,
+  "human_reviews": 0,
+  "independent_ai_reviews": 0,
+  "limits": [
+    "Only recorded time metadata checked; no original publication/vintage certification.",
+    "Packet date precision supplies a fixed UTC offset, not an IANA zone. A future builder must preserve original zone and DST evidence; never infer a named zone from an offset. Current Korean day-only documents and FOMC exact times are unaffected.",
+    "Full regression includes synthetic numerical/model/HTTP fixtures, not live evaluation. No real ARIMA fit or stock scoring performed.",
+    "Legacy ledger/script/results remain historical snapshots; their old P06 text and old source hash must not be read as current state."
+  ]
+}

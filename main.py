@@ -82,8 +82,9 @@ def _load_api_key() -> str:
 API_KEY = _load_api_key()
 
 model_client = OpenAIChatCompletionClient(
-    model="gpt-4o-mini",
+    model="gpt-4o",
     api_key=API_KEY,
+    temperature=0,
 )
 
 
@@ -96,8 +97,8 @@ team = build_team(model_client, {
     "analyze_macro_economy": analyze_macro_economy,
     "analyze_market_technicals": analyze_market_technicals,
     "analyze_semiconductor_tech": analyze_semiconductor_tech,
-}, final_output_type=ProductionReport, extra_instructions=PRODUCTION_REPORT_RULES,
-   independent_reasoning=True, peer_review='--peer-review' in sys.argv)
+}, final_output_type=ProductionReport,
+   independent_reasoning=True, domain_reasoning=True, peer_review='--peer-review' in sys.argv)
 
 
 # ═══════════════════════════════════════════════════════════════
@@ -135,12 +136,23 @@ async def main(task: str):
     reports_dir = os.path.join(BASE_DIR, "reports")
     os.makedirs(reports_dir, exist_ok=True)
 
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
     report_path = os.path.join(reports_dir, f"report_{timestamp}.md")
 
-    with open(report_path, "w", encoding="utf-8") as f:
+    with open(report_path, "x", encoding="utf-8") as f:
         f.write(report_markdown(task, result.messages, datetime.now().astimezone().isoformat(),
                                 validate_final=True))
+
+    from evidence_contract import check_report
+    validation, final = check_report(result.messages)
+    trace = getattr(final, 'evidence_trace', None)
+    if trace is not None:
+        import json
+        trace_path = os.path.join(reports_dir, f"report_{timestamp}_evidence_trace.json")
+        with open(trace_path, 'x', encoding='utf-8') as f:
+            json.dump(dict(validation_status=validation['status'], evidence_trace=trace),
+                      f, ensure_ascii=False, indent=2)
+            f.write('\n')
 
     print()
     print(f"[보고서 저장 완료] {report_path}")

@@ -1,0 +1,120 @@
+{
+  "format": "maps.price-252-review-checklist-validation.v1",
+  "checked_at_kst": "2026-10-18T02:02:33.947651+09:00",
+  "scope": "New checklist/date-locator integrity and preserved inputs only; not price-value verification, model performance or human approval",
+  "checks": [
+    {
+      "id": "01_input_preservation",
+      "passed": true,
+      "details": {
+        "files": 34,
+        "method": "SHA256/bytes, previous recorded hashes preserved"
+      }
+    },
+    {
+      "id": "02_date_index_file",
+      "passed": true,
+      "details": {
+        "derivatives": 1,
+        "original_csv_hash_linked": true
+      }
+    },
+    {
+      "id": "03_date_scope",
+      "passed": true,
+      "details": "252unique ascending training dates; no target dates"
+    },
+    {
+      "id": "04_original_row_locators",
+      "passed": true,
+      "details": "252date-to-original-physical-line mappings; numeric prices not inspected"
+    },
+    {
+      "id": "05_month_totals",
+      "passed": true,
+      "details": {
+        "months": 13,
+        "rows": 252
+      }
+    },
+    {
+      "id": "06_question_request_links",
+      "passed": true,
+      "details": "12questions/6requests/12evidence items; all252rows link core requests"
+    },
+    {
+      "id": "07_evidence_and_context_pointers",
+      "passed": true,
+      "details": "All12catalog paths/pointers and9date-context rows resolve"
+    },
+    {
+      "id": "08_unverified_values_not_filled",
+      "passed": true,
+      "details": "756core date-review cells pending; times/versions/revision counts remain null, not zero"
+    },
+    {
+      "id": "09_no_human_approval",
+      "passed": true,
+      "details": "252date reviews +12question reviews pending; no new evidence received or batch signoff"
+    },
+    {
+      "id": "10_semantic_separation",
+      "passed": true,
+      "details": "Current434file, selected252window, first-publication, proven existence and error-revision concepts kept distinct"
+    },
+    {
+      "id": "11_original_gate_reused",
+      "passed": true,
+      "details": "Existing252numerical result/targets reused; no normalized price created,0/40gate unchanged"
+    },
+    {
+      "id": "12_date_semantic_edges",
+      "passed": true,
+      "details": "Record dates not exdates; postcutoff Nov5disclosure stays retrospective; Nov13outoftraining"
+    },
+    {
+      "id": "13_counts_and_execution",
+      "passed": true,
+      "details": "Preparation counts1/5/6; no new source retrieval, model experiment or approval;E16date metadata only"
+    },
+    {
+      "id": "14_daily_md_matches_json",
+      "passed": true,
+      "details": "Human-facing252date rows match JSON and display all4statuses pending"
+    },
+    {
+      "id": "15_main_md_months",
+      "passed": true,
+      "details": "13month summaries match252date index"
+    },
+    {
+      "id": "16_local_links_and_text",
+      "passed": true,
+      "details": {
+        "links": 72,
+        "missing": [],
+        "text_or_trailing_space_issues": []
+      }
+    },
+    {
+      "id": "17_git_diff",
+      "passed": true,
+      "details": {
+        "exit_code": 0,
+        "output": "warning: in the working copy of 'docs/STATUS.md', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'reports/README.md', CRLF will be replaced by LF the next time Git touches it\n"
+      }
+    }
+  ],
+  "passed": 17,
+  "total": 17,
+  "all_passed": true,
+  "audit_ref": "docs/results/price_252_review_checklist_20261018.json",
+  "final_document_update_check": {
+    "checked_at_kst": "2026-10-18T02:03:19.620471+09:00",
+    "links": 72,
+    "missing": [],
+    "text_issues": [],
+    "diff_check_exit_code": 0,
+    "all_passed": true
+  }
+}

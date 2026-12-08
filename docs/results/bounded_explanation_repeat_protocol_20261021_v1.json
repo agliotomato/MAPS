@@ -1,0 +1,45 @@
+{
+  "policy": "evidence_roles_v24",
+  "repetitions": 2,
+  "case_ids": [
+    "MAPS-V2-20251103-000660",
+    "MAPS-V2-20251112-005930",
+    "MAPS-V2-20251121-000660"
+  ],
+  "first_plan": {
+    "path": "benchmarks/runs/bounded_explanation_plan_20261021_v1/plan.json",
+    "sha256": "7f073e7c77e0e49e94de3a95166cee4c9cadbd79b3fca1c57a65f681f8681188"
+  },
+  "previous_ledger": {
+    "path": "benchmarks/runs/attribution_review_live_20261021_v2/summary.json",
+    "sha256": "94ce5e0e53a70f0b4307717ea6ec700b5c07a3ede730de8f825097ff3beed18a"
+  },
+  "local_replay": {
+    "path": "docs/results/bounded_explanation_replay_20261021_v1.json",
+    "sha256": "377a1bf8bb822647d1dc92933f4300a4b56fe7e0e2c451dd903d30094a708549"
+  },
+  "tests": [
+    {
+      "path": "tmp/bounded_explanation_tests_20261021_v1.txt",
+      "sha256": "5ceca83217c07467dfbf396d7411b23660d6381bdee22904c519b908b2d9fcf3"
+    },
+    {
+      "path": "tmp/bounded_explanation_audit_test_20261021_v1.txt",
+      "sha256": "c593ff9061e6a3c6980d39f87f0251196b1448119f282644faa1be40b23dd841"
+    }
+  ],
+  "unique_tests": 138,
+  "no_code_edits_between_repetitions": true,
+  "preserve_all_attempts": true,
+  "gate": [
+    "Both runs 27/27 numerical; abstentions separately reported",
+    "Validated fields and clean sentences in corrected fields retained",
+    "Code corrections explicitly disclosed and recomputed, not new model reasoning",
+    "Bad and unknown claims not silently passed",
+    "Numbers/references/effects unchanged",
+    "AI prose review separately from automatic gate"
+  ],
+  "human_reviews": 0,
+  "no_full40": true,
+  "limit": "Repeatedly exposed cases; model vs code-assisted acceptance must be separated"
+}

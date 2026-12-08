@@ -1,0 +1,96 @@
+{
+  "scope": "AI review of RSI/MACD attribution, counter events and selected effect roles; read all accepted texts and failed patches; not human/source-fact certification",
+  "source": {
+    "path": "benchmarks/runs/semantic_scope_live_20261020_v1/predictions.json",
+    "sha256": "8e3d20025450e1715cfe99becb02bfd4f8d0c2b2bc5713e83d3ad6ce4fcc0a7c"
+  },
+  "reviewed_accepted_periods": 20,
+  "numeric": 19,
+  "abstained": 1,
+  "reviewed_failed_periods": 7,
+  "known_target_contradictions_found_in_accepted": 0,
+  "findings": [],
+  "failed_periods": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d7",
+      "initial_errors": [
+        "counter_condition_supports_forecast; counter_condition_macd_supports_forecast; neutral_rsi_cannot_support_or_oppose_direction; counter_condition_alternative_supports_forecast"
+      ],
+      "patch_errors": [
+        "neutral_rsi_cannot_support_or_oppose_direction"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "specialist_panel",
+      "horizon": "d30",
+      "initial_errors": [
+        "volatility_change_not_observed; rsi_threshold_alone_is_not_invalidation; counter_condition_rsi_boundary_is_not_independent_invalidation; counter_condition_event_effect_unverified"
+      ],
+      "patch_errors": [
+        "volatility_change_not_observed"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "d1",
+      "initial_errors": [
+        "volatility_level_requires_explicit_reference"
+      ],
+      "patch_errors": [
+        "volatility_level_requires_explicit_reference"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "d7",
+      "initial_errors": [
+        "counter_condition_weakens_opposite_direction; counter_condition_macd_supports_forecast; volatility_level_requires_explicit_reference; counter_condition_alternative_supports_forecast"
+      ],
+      "patch_errors": [
+        "volatility_level_requires_explicit_reference"
+      ]
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d1",
+      "initial_errors": [
+        "Numerical forecast requires supporting evidence"
+      ],
+      "patch_errors": null
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d7",
+      "initial_errors": [
+        "Numerical forecast requires supporting evidence"
+      ],
+      "patch_errors": null
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "d30",
+      "initial_errors": [
+        "Numerical forecast requires supporting evidence"
+      ],
+      "patch_errors": null
+    }
+  ],
+  "remaining_failure_analysis": [
+    "Samsung A d7: model repeats neutral RSI as upward support after repair; correctly rejected",
+    "SK Nov3 C d30 and Samsung B d1/d7: counter repairs succeed but volatility prose remains invalid",
+    "SK Nov21 B all three: negative forecasts select four up business effects only; MACD cited in prose but omitted from selected roles; supporting evidence required, so structural rejection before repair"
+  ],
+  "abstention_analysis": "Samsung C d1 voluntarily emits null because business upside and MACD downside conflict; same delivered data, not a new data-fetch failure",
+  "human_reviews": 0,
+  "additional_API_calls": 0,
+  "scoring_modified": false,
+  "limit": "No detected target contradiction in accepted text is a bounded AI observation, not proof of general semantics or forecast skill"
+}

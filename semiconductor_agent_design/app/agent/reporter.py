@@ -39,6 +39,7 @@ _HORIZON_KR = {
     "long": "장기(2년+)",
 }
 _SIGNAL_KR = {
+    "observation_only": "가격 관측 확인. 발표의 반영 여부·매매 방향은 판단 유보",
     "unavailable": "판단 유보: 시장 자료 부재 또는 조회 실패",
     "buy_signal": "차트/수급상 매수 시그널",
     "caution": "이미 상당 부분 반영되어 추격 주의",

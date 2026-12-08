@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "new_raw_hashes_verified": 592,
+  "reused_raw_hashes_verified": 87,
+  "reused_input_hashes_verified": 11,
+  "collection_metadata_hashes_verified": 9,
+  "disposal_table_totals_and_date_ranges_checked": 13,
+  "execution_enabled": false,
+  "limits": "Integrity/arithmetic checks only; semantic facts are primary-agent review, not independent or human approval."
+}

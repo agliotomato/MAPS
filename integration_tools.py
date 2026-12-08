@@ -1,4 +1,5 @@
 """Integration payloads and report storage; no API calls at import time."""
+import retrieval_time as rt
 import json
 import os
 import sys
@@ -21,6 +22,7 @@ def evidence_json(payload, **kwargs):
             None if value is None else json.dumps(value, ensure_ascii=False, default=str),
             kind="metric", metadata={k: v for k, v in row.items() if k != "values"}))
     sources.extend(payload.pop("_price_sources", []))
+    sources.extend(payload.pop("_indicator_sources", []))
     if prefix == "technology":
         market = payload.get("market") or {}
         moves = market.get("company_moves", [])
@@ -53,7 +55,7 @@ EVIDENCE_RULES = (
     "- limitations, risk_flags, _agent_meta.warnings와 analysis_status를 반영하세요. "
     "자료 없음(no_data), 조회·분석 오류(error), 담당 영역 밖(out_of_domain)은 구분하고 "
     "어느 것도 저위험·중립의 근거로 사용하지 마세요. partial이면 누락 범위를 밝혀야 합니다.\n"
-    "- 근거가 부족한 종합 판단과 7일·14일·30일 전망은 판단 유보로 표시하세요. "
+    "- 근거가 부족한 종합 판단과 1일·7일·30일 전망은 판단 유보로 표시하세요. "
     "Timing Readiness와 자체 신뢰도는 실측 정확도나 상승 확률이 아닙니다.\n"
     "- 검색 미발견·공시 미확인은 사건이나 계약이 존재하지 않는다는 증거가 아닙니다. "
     "그 상태만으로 Bearish/Bullish 또는 높은 판단 신뢰도를 부여하지 마세요. "
@@ -87,13 +89,14 @@ FINAL_REPORT_RULES = """
    없다면 종합 판단은 반드시 '판단 유보', 방향 판단의 신뢰도는 'Low'입니다.
    검색 0건, 자료 부족, 과거 Avoid, 주장 충돌만으로 Bearish/Neutral/Bullish를 고르지 마세요.
    공식 출처라는 이유나 동일 출처를 여러 전문가가 반복했다는 이유만으로 신뢰도를 높이지 마세요.
-   전망 근거가 없으면 7일·14일·30일 모두 판단 유보로 쓰세요.
+   전망 근거가 없으면 1일·7일·30일 모두 판단 유보로 쓰세요.
 4. 추가 확인: 질문 해결에 필요한 직접 자료와 관측 기준 시각을 구체적으로 제시하세요.
 주장과 결론이 위 한계를 일관되게 유지하는지 확인한 뒤 답변 끝에 TERMINATE를 붙이세요.
 """
 
 
-def search_news_and_disclosures(query: str, news_count: int = 10) -> str:
+@rt.tool
+def search_news_and_disclosures(query: str, news_count: int = 10, as_of: str = "") -> str:
     """뉴스, 공시, SNS 데이터를 수집하고 신뢰도를 평가합니다.
 
     Args:
@@ -101,6 +104,10 @@ def search_news_and_disclosures(query: str, news_count: int = 10) -> str:
         news_count: 수집할 뉴스 수 (기본 10)
     """
     try:
+        from retrieval_time import cutoff
+        if cutoff() is not None:
+            from search_agent.db_retrieval import search_from_db
+            return evidence_json(search_from_db(query, news_count), ensure_ascii=False, indent=2)
         # search_agent 내부 모듈(naver_news_api 등)이 같은 폴더 import 필요
         _sa_dir = os.path.join(str(Path(__file__).resolve().parent), "search_agent")
         if _sa_dir not in sys.path:
@@ -136,7 +143,8 @@ def search_news_and_disclosures(query: str, news_count: int = 10) -> str:
                            "error_type": type(e).__name__}, ensure_ascii=False)
 
 
-def analyze_semiconductor_tech(query: str) -> str:
+@rt.tool
+def analyze_semiconductor_tech(query: str, as_of: str = "") -> str:
     """반도체 기술 이벤트를 분석하고 주가 영향(기댓값, 시장 반영)을 평가합니다.
 
     Args:
@@ -183,12 +191,16 @@ def analyze_semiconductor_tech(query: str) -> str:
             ensure_ascii=False,
             indent=2,
         )
+    except LookupError:
+        return evidence_json({"agent": "Semiconductor Agent", "analysis_status": "no_data",
+            "limitations": ["대상 기업의 본문 있는 기술 근거를 찾지 못했습니다. 타사 자료나 제목만으로 평가하지 않습니다."]}, ensure_ascii=False)
     except Exception as e:
         return evidence_json({"agent": "Semiconductor Agent", "analysis_status": "error",
                            "error_type": type(e).__name__}, ensure_ascii=False)
 
 
-def analyze_macro_economy(question: str) -> str:
+@rt.tool
+def analyze_macro_economy(question: str, as_of: str = "") -> str:
     """거시경제 및 지정학 리스크를 분석합니다. (금리, 환율, PMI, 수출통제 등)
 
     Args:
@@ -249,11 +261,35 @@ def analyze_macro_economy(question: str) -> str:
                            "overall_risk_level": None, "error": str(e)}, ensure_ascii=False)
 
 
-def analyze_market_technicals(collect_data: bool = False) -> str:
+def market_indicator_sources(features, *, computation_scope="full cached history", provenance=None):
+    """One observation handoff for live and historical feature calculations; no I/O."""
+    sources = []
+    if features is None or features.empty:
+        return sources
+    for _, row in features.sort_values("Date").groupby("AssetCode").tail(1).iterrows():
+        values = json.loads(row.to_json(date_format="iso"))
+        for name in ("MA20", "MA30", "MA60", "RSI14", "MACD", "MACD_Signal", "MACD_Hist",
+                     "Volume", "Volume_Ratio_20D", "Volatility_20D", "Foreign_5D",
+                     "Institution_5D", "Foreign_20D", "Institution_20D"):
+            sources.append(text_source(f"market:indicator:{row['AssetCode']}:{name}",
+                json.dumps({"indicator": name, "value": values.get(name)}, ensure_ascii=False), kind="metric",
+                metadata={"as_of": str(row["Date"])[:10], "asset_code": row["AssetCode"],
+                          "asset_name": values.get("AssetName"), "source": values.get("Source"),
+                          "flow_source": values.get("FlowSource"),
+                          "computation": "MarketFeatureBuilder; " + computation_scope,
+                          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+                          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts",
+                          **(provenance or {})}))
+    return sources
+
+
+@rt.tool
+def analyze_market_technicals(collect_data: bool = False, asset_code: str = "", as_of: str = "") -> str:
     """시장 기술적 분석 (추세, 모멘텀, 수급, 상대강도, 리스크, Timing Readiness)을 수행합니다.
 
     Args:
         collect_data: True이면 최신 데이터 수집 후 분석, False이면 기존 캐시 데이터 사용
+        asset_code: 대상 종목 코드. 삼성전자는 005930. 빈 값이면 전체 종목.
     """
     try:
         from market_agent.market_agent import MarketAgent as MA
@@ -262,6 +298,8 @@ def analyze_market_technicals(collect_data: bool = False) -> str:
         result = agent.run(collect_data=collect_data, max_pages=50)
         reports = []
         for r in result["report"]["json"].get("reports", []):
+            if asset_code and r["target"]["asset_code"] != asset_code:
+                continue
             reports.append(
                 {
                     "asset": r["target"]["asset_name"],
@@ -286,21 +324,27 @@ def analyze_market_technicals(collect_data: bool = False) -> str:
                     "rationale": r["rationale"],
                 }
             )
+        features = result.get("feature_df")
+        if features is not None and asset_code:
+            features = features[features["AssetCode"] == asset_code]
+        indicator_sources = market_indicator_sources(features)
         price_sources = []
         prices = result.get("price_df")
         if prices is not None:
+            if asset_code:
+                prices = prices[prices["AssetCode"] == asset_code]
             for code, rows in prices.groupby("AssetCode", sort=True):
                 rows = rows.sort_values("Date")
                 columns = [c for c in ("Date", "AssetCode", "AssetName", "Close", "Source") if c in rows]
-                # The engine uses up to 240 return intervals (and full-history EMA).
-                # Preserve its cached observations at the LLM/report boundary too.
-                delivered = rows[columns]
+                # Indicators retain full-history inputs; bound the cited observations
+                # to a 253-row window and expose the omitted history explicitly.
+                delivered = rows[columns].tail(253)
                 price_sources.append({"id": f"market:price:{code}", "kind": "price",
                     "text": delivered.to_json(orient="records", date_format="iso", force_ascii=False),
                     "source_scope": source_scope(len(rows), len(delivered), "rows"),
-                    "metadata": {"selection": "all cached price observations in date order; not future returns",
+                    "metadata": {"selection": "latest at most 253 cached rows per requested asset; indicators use full cached history",
                                  "citation_policy": "observed_return_endpoints_v1",
-                                 "valid_price_rows": int(rows["Close"].notna().sum()) if "Close" in rows else 0}})
+                                 "valid_price_rows": int(delivered["Close"].notna().sum()) if "Close" in delivered else 0}})
             if prices.empty:
                 price_sources.append({"id": "market:prices", "kind": "price", "text": "",
                     "source_scope": source_scope(0, 0, "rows"), "metadata": {}})
@@ -310,8 +354,10 @@ def analyze_market_technicals(collect_data: bool = False) -> str:
              "data_mode": "refresh_requested" if collect_data else "cached",
              "generated_at": result["report"]["json"].get("generated_at"),
              "limitations": ["생성 시각과 데이터 기준일은 다릅니다. 각 종목의 기준일·출처·누락 상태를 확인하세요.",
+                             "가격 지표는 전체 캐시로 계산하며 원가격 전달은 대상 종목별 최근 최대253행입니다. 생략량은 source_scope를 확인하세요.",
                              "Timing Readiness와 신뢰도는 실측 정확도나 상승 확률이 아닙니다."],
-             "assets_analyzed": len(reports), "reports": reports, "_price_sources": price_sources},
+             "assets_analyzed": len(reports), "reports": reports, "_price_sources": price_sources,
+             "_indicator_sources": indicator_sources},
             ensure_ascii=False,
             indent=2,
         )

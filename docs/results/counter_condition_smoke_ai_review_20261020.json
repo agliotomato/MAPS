@@ -1,0 +1,43 @@
+{
+  "source": {
+    "path": "benchmarks/runs/counter_condition_smoke_live_20261020_v2/predictions.json",
+    "sha256": "7b8860d9e71a1169bccfa3e17dfbb69ca939452eaa63db532b33243ca535d556"
+  },
+  "review_type": "AI reading of all 27 final counter sentences and their signed returns; no human review",
+  "automated_gate_passed": true,
+  "reviewed_counter_n": 27,
+  "clear_additional_contradictions": [
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "7",
+      "expected_return_pct": -3.8647,
+      "counter": "HBM4 출하가 지연되거나 시장 수요가 예상보다 낮다면 매출 성장에 제한적일 수 있다.",
+      "issue": "Negative final forecast cites demand/shipment weakness as a counter; this reinforces rather than weakens its downside scenario.",
+      "automated_state": "valid"
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizon": "30",
+      "expected_return_pct": -9.5258,
+      "counter": "HBM4 출하가 지연되거나 시장 수요가 예상보다 낮다면 매출 성장에 제한적일 수 있다.",
+      "issue": "Negative final forecast cites demand/shipment weakness as a counter; this reinforces rather than weakens its downside scenario.",
+      "automated_state": "valid"
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizon": "1",
+      "expected_return_pct": 1.6057,
+      "counter": "RSI가 70 이하로 내려가면 과매수 상태가 해소되어 조정 가능성이 줄어들 수 있다.",
+      "issue": "Positive final forecast cites RSI normalization reducing correction risk as a counter; it does not weaken the upside scenario.",
+      "automated_state": "valid"
+    }
+  ],
+  "human_reviews": 0,
+  "automatic_scores_changed": false,
+  "policy_changed": false,
+  "conclusion": "The two requested Nov21 one-day counter conflicts are resolved. Automated 27/27 is not a certificate of all narrative semantics. Three other counter-direction conflicts remain.",
+  "next_scope": "Separate business-condition causal direction and RSI risk-reduction wording from numeric prediction scoring; add label-free cases before any later policy revision."
+}

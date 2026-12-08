@@ -17,6 +17,7 @@ DB 조회가 완전히 분리되어 두 분석 노드의 LLM 병렬 실행이 �
 
 from __future__ import annotations
 
+import retrieval_time as rt
 import logging
 from typing import Any
 
@@ -38,7 +39,8 @@ _DEFAULT_NEWS_DAYS = 90
 def _news_cutoff_date(days: int) -> str:
     """오늘로부터 days일 전 날짜를 "YYYY-MM-DD" 형식으로 반환합니다."""
     from datetime import date, timedelta
-    return (date.today() - timedelta(days=days)).isoformat()
+    from retrieval_time import now
+    return (now().date() - timedelta(days=days)).isoformat()
 
 
 # ── Step 1: Vector DB RAG 조회 ────────────────────────────────────────
@@ -159,6 +161,9 @@ def data_retrieval_node(state: AgentState) -> dict[str, Any]:
         rag_context, ts_context,
     )
 
+    from retrieval_time import record
+    record('economy.agent_input', rag_docs, metric_names=list(ts_features),
+           metrics_sha256=rt.digest(ts_features))
     return {
         "rag_docs":    rag_docs,
         "ts_features": ts_features,

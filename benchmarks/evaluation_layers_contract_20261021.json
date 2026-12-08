@@ -1,0 +1,74 @@
+{
+  "version": "maps_evaluation_layers_v1",
+  "date_kst": "2026-10-21",
+  "scope": "exposed_retrospective_reconstruction_only",
+  "authorization": "User requested a separated evaluation contract and baseline comparison on the existing 40 cases, without paid experiments.",
+  "model_api_calls_allowed": 0,
+  "model_cost_budget_usd": 0,
+  "strict_point_in_time_eligible": false,
+  "untouched_holdout": false,
+  "production_acceptance_policy_changed": false,
+  "input_manifest": "outputs/retrospective_evaluation_inputs_20261019_v3/manifest.json",
+  "gold": "outputs/retrospective_gold_20261019_v1/labels.json",
+  "saved_llm_run": "benchmarks/runs/counter_condition_full40_live_20261020_v1",
+  "saved_llm_policy": "evidence_roles_v15",
+  "saved_llm_selection": "Latest completed full40 run available before this comparison; v32 covers only three cases and is excluded.",
+  "cases": 40,
+  "date_clusters": 20,
+  "horizons_calendar_days": [1, 7, 30],
+  "primary_horizon": 7,
+  "conditions": ["hold_price", "always_up", "momentum_20", "arima", "single_llm", "generic_panel", "specialist_panel"],
+  "baselines": {
+    "hold_price": "Prior close unchanged: 0% and NON_UP. Zero is a prediction, never an automatic correct answer.",
+    "always_up": "UP direction only; return magnitude is not applicable, never invented.",
+    "momentum_20": "Latest allowed close > close 20 observations earlier gives UP, otherwise NON_UP. Same fixed direction across horizons; magnitude not applicable.",
+    "arima": "Existing maps_arima_v1: 252 closes, d=1, p/q=0..2, no drift, one fit per candidate, training AICc selection, one selected fit reused across three targets."
+  },
+  "retrospective_arima_input": {
+    "version": "maps_retrospective_arima_input_v1",
+    "calendar_version": "maps_calendar_draft_v1",
+    "price_availability": "Unknown timestamps remain null; no fabricated release times.",
+    "required_checks": ["original packet/calendar hashes", "packet development validation", "252 finite positive pre-cutoff closes", "exact equality with last 252 prior calendar sessions", "sorted unique draft sessions inside coverage", "same base and target dates as labels checked after generation"],
+    "strict_prepare": "Existing strict arima.prepare is unchanged and still rejects these uncertified inputs.",
+    "scope": "Only input preparation differs; reuse arima.fit, arima.target and arima.forecast_row unchanged. Not an eligible point-in-time ARIMA benchmark."
+  },
+  "layers": {
+    "prediction": {
+      "llm_source": "First saved final call only; signed scalar times supplied historical scale rounded to four decimal percentage points.",
+      "baseline_source": "New local computation on the same frozen prices and reconstructed calendars.",
+      "metrics": ["MCC_all", "Accuracy_all", "direction_coverage", "numeric_coverage", "MAE_pct_points", "RMSE_pct_points"],
+      "denominator": "40 per condition per horizon, including all missing, malformed, failed and abstained rows.",
+      "magnitude": "Finite numerical rows only, always display numeric_n/40. Direction-only baselines have not_applicable magnitude, not zero error.",
+      "limit": "Numerical diagnostic only; does not certify citations, prose, data vintages, or user-facing acceptance."
+    },
+    "explanation": {
+      "unit": "One company-date x LLM condition x horizon: 360 periods, with original and final/attempted-repair fields linked.",
+      "dimensions": ["source_claim_alignment", "numeric_and_indicator_state", "fact_vs_assumption", "temporal_scope", "counter_condition", "priority_and_magnitude_rationale"],
+      "labels": ["correct", "incorrect", "unverifiable", "not_applicable", "unreviewed"],
+      "reviewer_types": ["automatic_check", "ai_review", "human_review"],
+      "review_rules": "Keep original and final judgments separate. Hide realized returns, gold labels and correctness from the review queue. Preserve reviewer/evidence/reason. Do not infer semantic truth from acceptance.",
+      "quality_denominators": "For each reviewer type, stage and dimension: report all five counts; judged accuracy=correct/(correct+incorrect), review coverage=(correct+incorrect+unverifiable)/(total-not_applicable), both NA when undefined. Do not aggregate different reviewer types.",
+      "validator_evaluation": "False positive rate requires externally reviewed correct statements; false negative rate requires externally reviewed incorrect statements. Unreviewed/ambiguous rows cannot serve as truth.",
+      "baseline_explanations": "Not applicable for all four price/rule baselines; never award perfect prose quality.",
+      "this_run": "Create an unreviewed outcome-hidden queue and mechanical intervention counts; no new semantic quality or human review claim."
+    },
+    "acceptance": {
+      "llm_source": "Preserved v15 predictions after original validation/repair; no revalidation under v32.",
+      "baseline_source": "Local numeric/date/shape checks, no language requirements.",
+      "metrics": ["MCC_all", "Accuracy_all", "Coverage", "abstention_count", "failure_count", "repair_count", "historical_or_new_cost", "local_elapsed_time"],
+      "limit": "Baseline validity and LLM prose acceptance are different gates. Compare prediction layer as well; preserve original end-to-end score as a system measure."
+    }
+  },
+  "common_rules": {
+    "base": "Last stored trading close strictly before analysis date at 09:00 Asia/Seoul.",
+    "target": "First declared trading session on/after analysis date + horizon calendar days. Existing frozen labels and cash-dividend exclusion unchanged.",
+    "invalid": "INVALID in MCC, zero correct contribution in Accuracy_all, absent from coverage numerator, still in full denominator. Explicit abstention and failures reported separately.",
+    "mcc_undefined": "NA with reason; never replace with zero.",
+    "paired_magnitude": "Report common numerical support for each comparison; do not infer improvement from MAEs with different valid subsets.",
+    "inference": "Descriptive exposed-cohort comparison only. No new superiority claim or p-value selection. Preserve prior statistics. A future untouched evaluation needs a separately frozen protocol.",
+    "comparisons": "C-A includes extra compute and architecture; C-B shares partition/stage and differs in role prompts. Price baselines use less information. No trading profitability claim.",
+    "execution": "One local pass over 40 cases x four baselines. 360 ARIMA candidate attempts maximum, no refits/fallbacks/retries. Reuse saved A/B/C 120 workflows; no model responses newly generated.",
+    "stop": "Abort on changed hashes, unsupported policy/runtime, cohort mismatch, or scoring target mismatch. Per-case fit/forecast failures remain in denominator. Existing output is never overwritten or automatically resumed.",
+    "generation_before_scoring": "Freeze contract, inputs, code and baseline plan; save baseline outputs and completion hash before reading target labels for scoring. Existing cohort exposure is disclosed despite this separation."
+  }
+}

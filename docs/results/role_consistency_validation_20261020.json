@@ -1,0 +1,28 @@
+{
+  "policy": "evidence_roles_v18",
+  "unit_tests": 113,
+  "unit_test_log": {
+    "path": "tmp/role_consistency_tests_20261020_v5.txt",
+    "sha256": "1ad2bd10ce34bc616834e462bdb50143f84ff0208f3de95245d5b5c8ce853d8b"
+  },
+  "pinned_source_files": 26,
+  "pinned_source_hashes_match": true,
+  "report_links_verified": 17,
+  "all_actual_attempts_preserved": 5,
+  "latest_same_version_repetitions": 2,
+  "stable_output_gate": false,
+  "actual_api_calls_for_validation": 0,
+  "human_reviews": 0,
+  "report": {
+    "path": "reports/graduation/DAILY_UPDATE_20261020.md",
+    "sha256": "b01e886b2d2a39863d564fae60994c7c2d589893c63b1055795384d7219ebacf"
+  },
+  "repeat_audit": {
+    "path": "docs/results/role_consistency_repeat_20261020_v2.json",
+    "sha256": "24763cffea73c25b40de0c8d59daa79c079239980cc023fa5cd115dfd7689c20"
+  },
+  "ai_review": {
+    "path": "docs/results/role_consistency_ai_review_20261020_v2.json",
+    "sha256": "4548ec6f6291eaa202f447adbb42a12223541c9ab653e1f28afcdff2ca18f929"
+  }
+}

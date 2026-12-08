@@ -1,0 +1,49 @@
+{
+  "scope": "Targeted AI review that stopped planned v24 repetition; not full semantic certification",
+  "human_reviews": 0,
+  "false_positive": [
+    {
+      "source": {
+        "path": "benchmarks/runs/bounded_explanation_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+        "sha256": "02f4593f570fc66393f333bdb29175a31612ed0309c9165938d4062d0ff8b6d3"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "field": "priority_reason",
+      "original": "MACD와 이동평균선의 하락 모멘텀이 RSI의 중립 상태보다 더 강한 영향을 미칠 것으로 가정했다.",
+      "finding": "MACD/MA is the directional subject. Removing this normal comparison was an overbroad RSI check."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/bounded_explanation_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "11bc6077bb72574a96af0f7c18c770dd22bccb8b19747b6d3fb3945699cbda76"
+      },
+      "horizons": [
+        "d1"
+      ],
+      "finding": "Explicit absence of overbought/oversold signals was incorrectly read as an extreme RSI claim."
+    }
+  ],
+  "damaged_reference": [
+    {
+      "source": {
+        "path": "benchmarks/runs/bounded_explanation_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "bf5a0c017acf6fca0ac67523732942e3117ab60cf2d4cc55fdd3ce61a54de9d5"
+      },
+      "horizons": [
+        "d7",
+        "d30"
+      ],
+      "field": "rationale",
+      "finding": "Removal left these indicators without its preceding subjects. v25 restores the first observational sentence and removes the ambiguous summary instead."
+    }
+  ],
+  "outcome": "v24 second execution cancelled before API call; v25 fixes and fresh same-version pair required",
+  "accounting": {
+    "path": "benchmarks/runs/bounded_explanation_live_20261021_v1/summary.json",
+    "sha256": "5ef0bcd685d49422d574b1da59975b5f35b595d647879b68d595282208e671bc"
+  }
+}

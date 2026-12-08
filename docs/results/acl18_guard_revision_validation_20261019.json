@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-10-19T00:10:31.870060+09:00",
+  "kind": "implementation and offline SDK validation; no new live model generation",
+  "tests": {
+    "passed": 52,
+    "acl18_tests": 12,
+    "failed": 0,
+    "initial_test_issue": "One fixture treated NON_UP as necessarily Bearish; corrected to an explicitly UP same-direction counterexample without changing shared guard semantics.",
+    "initial_runner_issue": "Four existing tests use top-level sibling imports. Adding tests/ to sys.path resolved invocation errors; test code and production behavior were not changed for these errors."
+  },
+  "mock_development": {
+    "scope": "20 real development inputs, deterministic fake responses; no prediction quality measured",
+    "policy_version": "acl18_forecast_contract_v2",
+    "counts": {
+      "mock_requests": 220,
+      "finals": 60,
+      "cases": 20
+    },
+    "test300_id_overlap": 0,
+    "labels_read": 0,
+    "actual_api_calls": 0,
+    "actual_api_cost_usd": "0",
+    "development_input_sha256": "38a3a1d666e8130f3363cfa2a8df098b965d458243a52a3be34dd7b1c7feee2b",
+    "code_sha256": {
+      "benchmarks/acl18_compare.py": "fd6b39532df221d184cdb0fef31a9f34fb5d248b840cc4e658dbbc020809d82e",
+      "benchmarks/request_runner.py": "853108bef4ff2e8a67a51ef134bce7270923edaa0aed9d311fd00ed659bce86d",
+      "benchmarks/contribution.py": "29526b7f1ab66aea6347e59d02e3a58def38d27c65c086f2fb8390b9b8f2aa9b",
+      "benchmarks/score_forecasts.py": "0890dba13f999a1cf8a350e24f999ff137f05c8f4c6757ae3780d9e6c8bcfe4c",
+      "independent_reasoning.py": "a23f39f4698a144967baaaec2c8e19956eaea84b1ca3c753747671f3c1ad1661",
+      "role_prompts.py": "bef46d3903a4fa76acc9295683bdb0360d4f8fa95b0cbf0c3d4329ae61bbd2dd",
+      "evidence_contract.py": "e46fba8cc8ef49b1692149ce82c402431e60f2bd68baa7bd9bb3d4193590ac9f",
+      "evidence_claims.py": "f393dd136d74a9f0c60a00d28dfe7e43d315b1e8869c3ec3957cb93ce4616cee",
+      "financial_claims.py": "5e37a43e0574f5fd675c4a40faf0c51d703419acb1cc93be746c6d2bf6449053",
+      "evidence_time.py": "c54c47e1a1922f89d3f032a6a5b6dc38234a76cf5aa500178f538045c4a044ff",
+      "scripts/validate_acl18_guard_revision.py": "f9bcdb03755103b78cf49f217df2959de93308b30693ed9a34caf4db411d45c0"
+    }
+  },
+  "original_run_artifact_hash_checks": 4,
+  "original_case_receipt_hash_checks": 900,
+  "original_artifacts_unchanged": true,
+  "actual_api_calls": 0,
+  "actual_api_cost_usd": "0",
+  "labels_read": 0,
+  "human_review": false,
+  "independent_ai_review": false,
+  "budget_opening_usd": "4.61378475",
+  "new_live_run_authorized": false,
+  "limits": [
+    "Rule-only counterfactual is not a corrected-model prediction or factual approval.",
+    "Source-bound observation does not validate free-text inference or tweet claims.",
+    "New prompt behavior and reduced truncation remain untested on live models.",
+    "Original test300 remains exposed; domestic production guard is unchanged."
+  ],
+  "changed_code_sha256": {
+    "benchmarks/acl18_compare.py": "fd6b39532df221d184cdb0fef31a9f34fb5d248b840cc4e658dbbc020809d82e",
+    "tests/test_acl18_compare.py": "392c5aef58c457bd60cf2eea5d6421c76e7e4f16419a5f46667766dc84dffe38",
+    "scripts/validate_acl18_guard_revision.py": "f9bcdb03755103b78cf49f217df2959de93308b30693ed9a34caf4db411d45c0"
+  }
+}

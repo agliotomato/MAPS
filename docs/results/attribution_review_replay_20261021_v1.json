@@ -1,0 +1,3726 @@
+{
+  "policy": "evidence_roles_v23",
+  "scope": "18 stored v22 flows including rejected Samsung A patches; six AI-authored text-only fixture corrections, not new model success",
+  "counts": {
+    "numeric_after": 54,
+    "numeric_originally_accepted": 51,
+    "stored_periods": 54,
+    "unchanged_text_accepted": 48,
+    "AI_fixture_corrected_periods": 6,
+    "local_fake_repair_callbacks": 3
+  },
+  "flows": [
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "d6c03b1888814aa52da70ceef8d051ee4166601977dd332c8262a5aa91d3140a"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.6057,
+          "basis_ids": [
+            "news:0",
+            "market:1",
+            "market:0"
+          ],
+          "rationale": "SK하이닉스의 최근 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 유지되고 있다. 그러나 RSI가 과매수 상태에 있어 조정 가능성이 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "RSI와 MACD 지표는 과거 데이터를 기반으로 하며, 미래 가격 변동을 확정적으로 예측하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "단기적으로는 실적 발표와 기술적 지표의 상승 모멘텀이 긍정적 영향을 미칠 것으로 가정하나, 과매수 상태로 인한 조정 위험을 반영하여 보수적으로 0.5배를 적용한다.",
+          "supporting_basis_ids": [
+            "news:0",
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "실적 발표의 긍정적 결과와 MACD의 상승 모멘텀을 우선 고려하였으나, RSI의 과매수 상태로 인한 조정 위험을 반영하여 상승 폭을 제한적으로 가정했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태가 지속되면 조정 가능성이 높아질 수 있으며, 이는 상승 전망에 반대되는 요인이다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 유지되고 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 상태에 있어 조정 가능성이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 3.8329,
+          "basis_ids": [
+            "news:0",
+            "market:1",
+            "market:0"
+          ],
+          "rationale": "중기적으로 SK하이닉스의 실적 발표와 MACD의 상승 모멘텀이 긍정적 영향을 미칠 수 있으나, RSI의 과매수 상태로 인해 조정 위험이 상존한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래 가격 변동을 확정적으로 예측하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "중기적으로 실적 발표의 긍정적 영향이 지속될 것으로 보이나, 과매수 상태로 인한 조정 위험을 반영하여 보수적으로 0.5배를 적용한다.",
+          "supporting_basis_ids": [
+            "news:0",
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "실적 발표의 긍정적 결과와 MACD의 상승 모멘텀을 우선 고려하였으나, RSI의 과매수 상태로 인한 조정 위험을 반영하여 상승 폭을 제한적으로 가정했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태가 지속되면 조정 가능성이 높아질 수 있으며, 이는 상승 전망에 반대되는 요인이다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 유지되고 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 상태에 있어 조정 가능성이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 9.4284,
+          "basis_ids": [
+            "news:0",
+            "market:1",
+            "market:0"
+          ],
+          "rationale": "장기적으로 SK하이닉스의 실적 발표와 MACD의 상승 모멘텀이 긍정적 영향을 미칠 수 있으나, RSI의 과매수 상태로 인해 조정 위험이 상존한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래 가격 변동을 확정적으로 예측하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "장기적으로 실적 발표의 긍정적 영향이 지속될 것으로 보이나, 과매수 상태로 인한 조정 위험을 반영하여 보수적으로 0.5배를 적용한다.",
+          "supporting_basis_ids": [
+            "news:0",
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "실적 발표의 긍정적 결과와 MACD의 상승 모멘텀을 우선 고려하였으나, RSI의 과매수 상태로 인한 조정 위험을 반영하여 상승 폭을 제한적으로 가정했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태가 지속되면 조정 가능성이 높아질 수 있으며, 이는 상승 전망에 반대되는 요인이다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 유지되고 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 상태에 있어 조정 가능성이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+        "sha256": "2feb4c088c60fa822b5b160d51cb9512939f5b0c61350e9e534aeaac0b5631d7"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "NON_UP",
+          "expected_return_pct": -1.6057,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 최근 주가는 568,000원에서 559,000원으로 하락했으며, RSI가 과매수 구간에 있어 조정 위험이 존재한다. 그러나 MACD가 시그널보다 높아 상승 모멘텀이 지속될 가능성도 있다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 위에 머물면 상방 압력이 지속되어 하락 가설이 약해질 수 있다.",
+          "limitations": "RSI와 MACD는 과거 데이터를 기반으로 한 기술적 지표로, 미래 주가를 확정적으로 예측하지 않는다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "RSI가 과매수 상태에 있어 조정 위험이 존재하지만, MACD의 상승 모멘텀을 고려하여 조정 폭을 제한적으로 가정한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "RSI의 과매수 상태가 조정 위험을 시사하나, MACD의 상승 모멘텀이 이를 상쇄할 수 있어 조정 폭을 제한적으로 가정한다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD의 상승 모멘텀이 지속될 경우, 예상보다 조정 폭이 작을 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "supporting",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 83.33으로 과매수 구간에 있어 조정 위험이 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널보다 높아 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 3.8329,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 주가는 최근 상승세를 보였으며, MACD가 시그널보다 높아 상승 모멘텀이 지속될 가능성이 있다. 그러나 RSI가 과매수 구간에 있어 조정 위험도 존재한다.",
+          "counter_condition": "주가가 20일 이동평균선 아래로 하락하거나 MACD가 시그널 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래 주가를 확정적으로 예측하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "MACD의 상승 모멘텀이 지속될 가능성을 고려하여 상승을 가정하나, RSI의 과매수 상태로 인해 상승 폭을 제한적으로 가정한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "MACD의 상승 모멘텀이 지속될 가능성이 높아 상승을 가정하나, RSI의 과매수 상태로 인해 상승 폭을 제한적으로 가정한다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태로 인해 예상보다 상승 폭이 작을 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널보다 높아 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 83.33으로 과매수 구간에 있어 조정 위험이 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 18.8567,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 주가는 최근 상승세를 보였으며, MACD가 시그널보다 높아 상승 모멘텀이 지속될 가능성이 있다. 그러나 RSI가 과매수 구간에 있어 조정 위험도 존재한다.",
+          "counter_condition": "주가가 20일 이동평균선 아래로 하락하거나 MACD가 시그널 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래 주가를 확정적으로 예측하지 않는다.",
+          "scale_multiple": 1.0,
+          "magnitude_assumption": "MACD의 상승 모멘텀이 지속될 가능성을 고려하여 상승을 가정하나, RSI의 과매수 상태로 인해 상승 폭을 제한적으로 가정한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "MACD의 상승 모멘텀이 지속될 가능성이 높아 상승을 가정하나, RSI의 과매수 상태로 인해 상승 폭을 제한적으로 가정한다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태로 인해 예상보다 상승 폭이 작을 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널보다 높아 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 83.33으로 과매수 구간에 있어 조정 위험이 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "7c3d3d7d00c416a4979e5456b56f5427aa54d0f23aa7c661dcc9beb5e7580e34"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.6057,
+          "basis_ids": [
+            "news:0",
+            "market:1",
+            "market:0"
+          ],
+          "rationale": "SK하이닉스의 최근 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 RSI가 과매수 상태에 있어 단기 조정 위험이 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "RSI와 MACD 지표는 단기적인 가격 변동성을 설명할 수 있지만, 장기적인 추세를 확정하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "단기적으로는 MACD의 상승 모멘텀이 RSI의 과매수 상태보다 우세할 것으로 가정하여, 표준편차의 절반 수준인 0.5배를 적용했다.",
+          "supporting_basis_ids": [
+            "news:0",
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 높다고 판단했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI가 과매수 상태에 있어 조정 위험이 존재하지만, MACD의 상승 모멘텀이 이를 상쇄할 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 상태에 있어 단기 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 7.6657,
+          "basis_ids": [
+            "news:1",
+            "market:1",
+            "market:0"
+          ],
+          "rationale": "HBM4 출하가 계획대로 진행될 경우, SK하이닉스의 매출 성장에 긍정적인 영향을 미칠 수 있다. MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 RSI가 과매수 상태에 있어 조정 위험이 존재한다.",
+          "counter_condition": "HBM4 출하가 지연되거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+          "limitations": "HBM4 출하와 관련된 구체적인 고객 수요 및 계약 정보가 부족하다.",
+          "scale_multiple": 1.0,
+          "magnitude_assumption": "HBM4 출하가 계획대로 진행될 경우 매출 성장에 기여할 것으로 예상하여, 표준편차 수준인 1배를 적용했다.",
+          "supporting_basis_ids": [
+            "news:1",
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "HBM4 출하가 계획대로 진행될 경우 매출 성장에 기여할 가능성이 높다고 판단했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI가 과매수 상태에 있어 조정 위험이 존재하지만, HBM4 출하가 계획대로 진행될 경우 매출 성장에 기여할 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:sk_q3:news@2"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 출하가 계획대로 4분기에 시작될 예정이다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 상태에 있어 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 28.2851,
+          "basis_ids": [
+            "semiconductor:0",
+            "market:1",
+            "market:0"
+          ],
+          "rationale": "AI 서버용 제품 수요 증가와 메모리 가격 상승이 지속될 경우, SK하이닉스의 매출과 이익에 긍정적인 영향을 미칠 수 있다. MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 RSI가 과매수 상태에 있어 조정 위험이 존재한다.",
+          "counter_condition": "AI 서버용 제품 수요가 감소하거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있다.",
+          "limitations": "AI 서버용 제품 수요와 메모리 가격의 변동성이 실적에 미치는 영향은 불확실하다.",
+          "scale_multiple": 1.5,
+          "magnitude_assumption": "AI 서버용 제품 수요 증가와 메모리 가격 상승이 지속될 경우 매출과 이익에 긍정적인 영향을 미칠 것으로 예상하여, 표준편차의 1.5배를 적용했다.",
+          "supporting_basis_ids": [
+            "semiconductor:0",
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "AI 서버용 제품 수요 증가와 메모리 가격 상승이 지속될 가능성이 높다고 판단했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI가 과매수 상태에 있어 조정 위험이 존재하지만, AI 서버용 제품 수요 증가와 메모리 가격 상승이 이를 상쇄할 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "semiconductor:0",
+              "observation_ids": [
+                "technology:sk_q3:semiconductor@0",
+                "technology:sk_q3:semiconductor@1"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "AI 서버용 HBM, DDR5, eSSD 판매 증가와 메모리 가격 상승이 지속될 경우 긍정적인 영향을 미칠 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 상태에 있어 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "2d8d4da0a30087e44da7172b7bef046b89099350731cce7e445b3dc7d20fe853"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.0595,
+          "basis_ids": [
+            "news:0",
+            "market:1"
+          ],
+          "rationale": "삼성전자의 DS 부문에서 HBM3E 판매 확대와 서버 SSD 수요 증가가 긍정적인 영향을 미칠 수 있으며, 이는 단기적으로 주가 상승을 지지할 수 있다. 그러나 MACD가 시그널 라인보다 낮은 상태가 지속되고 있어 하락 모멘텀의 지속 가능성도 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "MACD와 시그널 라인의 교차 여부는 불확실하며, HBM3E 판매와 서버 SSD 수요의 지속 여부도 불확실하다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "단기적으로 DS 부문의 긍정적인 사업 전망이 주가에 반영될 가능성을 고려하여, 표준편차의 절반 수준인 0.5배를 가정하였다.",
+          "supporting_basis_ids": [
+            "news:0"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "DS 부문의 긍정적인 사업 전망이 단기 주가에 미치는 영향을 우선 고려하였다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD가 시그널 라인보다 낮은 상태가 지속되고 있어 하락 모멘텀의 지속 가능성도 검토하였다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:samsung_q3:news@2"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출과 이익에 긍정적인 영향을 미칠 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD@0",
+                "market:indicator:005930:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인보다 낮은 상태가 지속되고 있어 하락 모멘텀의 지속을 시사할 수 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 2.3892,
+          "basis_ids": [
+            "news:1",
+            "market:1"
+          ],
+          "rationale": "HBM4 샘플 공급이 주요 고객의 대량 주문으로 이어질 가능성이 있으며, 이는 중기적으로 삼성전자의 매출 증가에 기여할 수 있다. 그러나 MACD와 시그널 라인의 교차 여부가 불확실하여 하락 모멘텀의 지속 가능성도 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "HBM4 샘플 공급의 대량 주문 여부와 MACD와 시그널 라인의 교차 여부는 불확실하다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "중기적으로 HBM4 샘플 공급의 긍정적인 영향을 고려하여, 표준편차의 절반 수준인 0.5배를 가정하였다.",
+          "supporting_basis_ids": [
+            "news:1"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "HBM4 샘플 공급의 긍정적인 영향을 중기 주가에 반영할 가능성을 우선 고려하였다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD와 시그널 라인의 교차 여부가 불확실하여 하락 모멘텀의 지속 가능성도 검토하였다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:samsung_q3:news@3",
+                "search:samsung_q3:news@4"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 샘플 공급이 주요 고객의 대량 주문으로 이어질 경우 매출 증가에 기여할 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD@0",
+                "market:indicator:005930:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인보다 낮은 상태가 지속되고 있어 하락 모멘텀의 지속을 시사할 수 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 4.8946,
+          "basis_ids": [
+            "semiconductor:1",
+            "market:1"
+          ],
+          "rationale": "HBM4 양산 계획과 HBM 판매 기반 확대가 장기적으로 삼성전자의 매출 증가에 기여할 수 있다. 그러나 MACD와 시그널 라인의 교차 여부가 불확실하여 하락 모멘텀의 지속 가능성도 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "HBM4 양산 계획의 실현 여부와 MACD와 시그널 라인의 교차 여부는 불확실하다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "장기적으로 HBM4 양산 계획의 긍정적인 영향을 고려하여, 표준편차의 절반 수준인 0.5배를 가정하였다.",
+          "supporting_basis_ids": [
+            "semiconductor:1"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "HBM4 양산 계획의 긍정적인 영향을 장기 주가에 반영할 가능성을 우선 고려하였다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD와 시그널 라인의 교차 여부가 불확실하여 하락 모멘텀의 지속 가능성도 검토하였다.",
+          "evidence_roles": [
+            {
+              "basis_id": "semiconductor:1",
+              "observation_ids": [
+                "technology:samsung_q3:semiconductor@3",
+                "technology:samsung_q3:semiconductor@4"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 양산 계획과 HBM 판매 기반 확대가 매출 증가에 기여할 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD@0",
+                "market:indicator:005930:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인보다 낮은 상태가 지속되고 있어 하락 모멘텀의 지속을 시사할 수 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "0adf0c99c178a5ee226bdd8fa5d97db3ddbba3fa750b43e7334bc9117acf8895"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "NON_UP",
+          "expected_return_pct": -1.0595,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "삼성전자의 최근 주가는 20일, 30일, 60일 이동평균선 위에 있으며, 이는 상승 추세의 지속을 시사한다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀을 나타내고 있다. RSI는 중립 구간에 있어 방향성을 제공하지 않는다. 이러한 지표들은 단기적으로 혼재된 신호를 보이고 있다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 위에 머물면 상방 압력이 지속되어 하락 가설이 약해질 수 있다.",
+          "limitations": "RSI가 중립 구간에 있어 방향성을 제공하지 않으며, MACD의 하락 모멘텀과 이동평균선 위의 주가가 상충된다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "단기적으로 혼재된 신호로 인해 보수적인 하락 예측을 가정하며, 변동성 기준의 절반 배수를 사용한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "MACD의 하락 모멘텀이 이동평균선 위의 주가보다 단기적으로 더 강한 영향을 미칠 것으로 가정했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "이동평균선 위의 주가가 상승 추세를 지지하지만, MACD의 하락 모멘텀이 더 우세하다고 판단했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:price:005930@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀을 나타낸다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:RSI14@0"
+              ],
+              "role": "context_only",
+              "interpretation": "reversal_risk",
+              "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+              "effect_direction": "non_directional",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "NON_UP",
+          "expected_return_pct": -2.3892,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "7일 기간 동안 삼성전자의 주가는 이동평균선 위에 있어 상승 추세를 시사하지만, MACD의 하락 모멘텀이 지속되고 있다. RSI는 중립 구간에 있어 방향성을 제공하지 않는다. 이러한 지표들은 단기적으로 혼재된 신호를 보이고 있다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 위에 머물면 상방 압력이 지속되어 하락 가설이 약해질 수 있다.",
+          "limitations": "RSI가 중립 구간에 있어 방향성을 제공하지 않으며, MACD의 하락 모멘텀과 이동평균선 위의 주가가 상충된다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "단기적으로 혼재된 신호로 인해 보수적인 하락 예측을 가정하며, 변동성 기준의 절반 배수를 사용한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "MACD의 하락 모멘텀이 이동평균선 위의 주가보다 단기적으로 더 강한 영향을 미칠 것으로 가정했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "이동평균선 위의 주가가 상승 추세를 지지하지만, MACD의 하락 모멘텀이 더 우세하다고 판단했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:price:005930@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀을 나타낸다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:RSI14@0"
+              ],
+              "role": "context_only",
+              "interpretation": "reversal_risk",
+              "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+              "effect_direction": "non_directional",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "NON_UP",
+          "expected_return_pct": -4.8946,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "30일 기간 동안 삼성전자의 주가는 이동평균선 위에 있어 상승 추세를 시사하지만, MACD의 하락 모멘텀이 지속되고 있다. RSI는 중립 구간에 있어 방향성을 제공하지 않는다. 이러한 지표들은 중기적으로 혼재된 신호를 보이고 있다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 위에 머물면 상방 압력이 지속되어 하락 가설이 약해질 수 있다.",
+          "limitations": "RSI가 중립 구간에 있어 방향성을 제공하지 않으며, MACD의 하락 모멘텀과 이동평균선 위의 주가가 상충된다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "중기적으로 혼재된 신호로 인해 보수적인 하락 예측을 가정하며, 변동성 기준의 절반 배수를 사용한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "MACD의 하락 모멘텀이 이동평균선 위의 주가보다 중기적으로 더 강한 영향을 미칠 것으로 가정했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "이동평균선 위의 주가가 상승 추세를 지지하지만, MACD의 하락 모멘텀이 더 우세하다고 판단했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:price:005930@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀을 나타낸다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:RSI14@0"
+              ],
+              "role": "context_only",
+              "interpretation": "reversal_risk",
+              "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+              "effect_direction": "non_directional",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "c68050a2ce88d0b88fe7c4d9a17e246b5011e3db3b325c6c4da3828b80e1c812"
+      },
+      "before_errors": {
+        "1": [
+          "opposition_review_only_supports_forecast"
+        ]
+      },
+      "AI_fixture_text_changes": {
+        "d1": {
+          "opposition_review": {
+            "before": "MACD가 시그널 라인을 상향 돌파하면 상승 모멘텀이 강화될 수 있습니다.",
+            "after": "MACD가 시그널 아래인 현재 관측은 하방 모멘텀이므로 상승 전망의 반대 근거다. 사업 관측의 상방 영향 가정을 우선했지만 이 하방 모멘텀을 검토했다."
+          }
+        }
+      },
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.0595,
+          "basis_ids": [
+            "news:0",
+            "news:1",
+            "market:1"
+          ],
+          "rationale": "삼성전자의 3분기 실적 발표가 시장 기대치를 초과할 경우 주가에 긍정적인 영향을 미칠 수 있다는 점과, HBM3E 판매 확대 및 서버 SSD 수요 증가가 DS 부문 매출에 긍정적인 영향을 줄 수 있다는 점을 고려했습니다. 그러나 MACD가 시그널 라인 아래에 머물러 있어 하락 압력이 지속될 수 있다는 점도 반영했습니다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "시장 기대치와의 비교가 명확하지 않아 실적 발표의 실제 영향은 불확실합니다. 또한, MACD와 시그널 라인의 교차 시점은 불확실합니다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "단기적으로 실적 발표와 기술적 지표의 혼합된 영향을 고려하여, 표준편차의 절반 수준인 0.5배를 적용했습니다. 이는 실적 발표의 긍정적 영향과 기술적 지표의 부정적 영향을 모두 반영한 것입니다.",
+          "supporting_basis_ids": [
+            "news:0",
+            "news:1"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "실적 발표의 긍정적 영향이 MACD의 부정적 신호보다 우선한다고 가정했습니다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD가 시그널 아래인 현재 관측은 하방 모멘텀이므로 상승 전망의 반대 근거다. 사업 관측의 상방 영향 가정을 우선했지만 이 하방 모멘텀을 검토했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:samsung_q3:news@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "삼성전자의 3분기 실적이 시장 기대치를 초과할 경우 주가에 긍정적인 영향을 미칠 수 있습니다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:samsung_q3:news@2"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출 증가에 기여할 수 있습니다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD@0",
+                "market:indicator:005930:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 아래에 머물러 있어 하락 압력이 지속될 수 있습니다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 2.3892,
+          "basis_ids": [
+            "news:2",
+            "market:1"
+          ],
+          "rationale": "HBM4 샘플 공급이 성공적으로 양산으로 이어질 경우, 삼성전자의 첨단 제품 공급 확대에 긍정적인 영향을 줄 수 있습니다. 그러나 MACD가 시그널 라인 아래에 머물러 있어 하락 압력이 지속될 수 있다는 점도 고려했습니다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "HBM4 양산의 성공 여부와 시점에 대한 정보가 부족합니다. 또한, MACD와 시그널 라인의 교차 시점은 불확실합니다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "중기적으로 HBM4 양산 성공 가능성과 기술적 지표의 혼합된 영향을 고려하여, 표준편차의 절반 수준인 0.5배를 적용했습니다.",
+          "supporting_basis_ids": [
+            "news:2"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "HBM4 양산 성공 가능성이 MACD의 부정적 신호보다 우선한다고 가정했습니다.",
+          "no_opposing_reason": null,
+          "opposition_review": "HBM4 양산이 지연되거나 실패하면 첨단 제품 공급 확대에 부정적인 영향을 미칠 수 있습니다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:2",
+              "observation_ids": [
+                "search:samsung_q3:news@3",
+                "search:samsung_q3:news@4"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 샘플 공급이 성공적으로 양산으로 이어질 경우, 첨단 제품 공급 확대에 긍정적인 영향을 줄 수 있습니다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD@0",
+                "market:indicator:005930:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 아래에 머물러 있어 하락 압력이 지속될 수 있습니다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 4.8946,
+          "basis_ids": [
+            "economy:0",
+            "news:2",
+            "market:1"
+          ],
+          "rationale": "연준의 금리 인하가 삼성전자의 자금 조달 비용을 낮추고, HBM4 양산이 성공적으로 진행될 경우, 장기적으로 긍정적인 영향을 미칠 수 있습니다. 그러나 MACD가 시그널 라인 아래에 머물러 있어 하락 압력이 지속될 수 있다는 점도 고려했습니다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "금리 인하가 실제로 삼성전자의 자금 조달 비용에 얼마나 영향을 미칠지는 불확실합니다. 또한, HBM4 양산의 성공 여부와 시점에 대한 정보가 부족합니다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "장기적으로 금리 인하와 HBM4 양산 성공 가능성을 고려하여, 표준편차의 절반 수준인 0.5배를 적용했습니다.",
+          "supporting_basis_ids": [
+            "economy:0",
+            "news:2"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "금리 인하와 HBM4 양산 성공 가능성이 MACD의 부정적 신호보다 우선한다고 가정했습니다.",
+          "no_opposing_reason": null,
+          "opposition_review": "금리 인하에도 불구하고 글로벌 경제 불확실성이 지속되면 자금 조달 비용 감소 효과가 제한될 수 있습니다.",
+          "evidence_roles": [
+            {
+              "basis_id": "economy:0",
+              "observation_ids": [
+                "economy:fed_oct_statement:economy@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "연준의 금리 인하가 삼성전자의 자금 조달 비용을 낮출 수 있습니다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "news:2",
+              "observation_ids": [
+                "search:samsung_q3:news@3",
+                "search:samsung_q3:news@4"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 샘플 공급이 성공적으로 양산으로 이어질 경우, 첨단 제품 공급 확대에 긍정적인 영향을 줄 수 있습니다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD@0",
+                "market:indicator:005930:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 아래에 머물러 있어 하락 압력이 지속될 수 있습니다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": {
+        "policy": "one_attribution_review_preserved_counter_patch_v1",
+        "initial_errors": {
+          "1": [
+            "opposition_review_only_supports_forecast"
+          ]
+        },
+        "initial_forecasts": {
+          "d1": {
+            "rationale": "삼성전자의 3분기 실적 발표가 시장 기대치를 초과할 경우 주가에 긍정적인 영향을 미칠 수 있다는 점과, HBM3E 판매 확대 및 서버 SSD 수요 증가가 DS 부문 매출에 긍정적인 영향을 줄 수 있다는 점을 고려했습니다. 그러나 MACD가 시그널 라인 아래에 머물러 있어 하락 압력이 지속될 수 있다는 점도 반영했습니다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "시장 기대치와의 비교가 명확하지 않아 실적 발표의 실제 영향은 불확실합니다. 또한, MACD와 시그널 라인의 교차 시점은 불확실합니다.",
+            "scale_multiple": 0.5,
+            "magnitude_assumption": "단기적으로 실적 발표와 기술적 지표의 혼합된 영향을 고려하여, 표준편차의 절반 수준인 0.5배를 적용했습니다. 이는 실적 발표의 긍정적 영향과 기술적 지표의 부정적 영향을 모두 반영한 것입니다.",
+            "priority_reason": "실적 발표의 긍정적 영향이 MACD의 부정적 신호보다 우선한다고 가정했습니다.",
+            "opposition_review": "MACD가 시그널 라인을 상향 돌파하면 상승 모멘텀이 강화될 수 있습니다.",
+            "evidence_roles": [
+              {
+                "basis_id": "news:0",
+                "observation_ids": [
+                  "search:samsung_q3:news@0"
+                ],
+                "interpretation": "business_scenario",
+                "effect_direction": "up",
+                "reason": "삼성전자의 3분기 실적이 시장 기대치를 초과할 경우 주가에 긍정적인 영향을 미칠 수 있습니다."
+              },
+              {
+                "basis_id": "news:1",
+                "observation_ids": [
+                  "search:samsung_q3:news@2"
+                ],
+                "interpretation": "business_scenario",
+                "effect_direction": "up",
+                "reason": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출 증가에 기여할 수 있습니다."
+              },
+              {
+                "basis_id": "market:1",
+                "observation_ids": [
+                  "market:indicator:005930:MACD@0",
+                  "market:indicator:005930:MACD_Signal@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "down",
+                "reason": "MACD가 시그널 라인 아래에 머물러 있어 하락 압력이 지속될 수 있습니다."
+              }
+            ]
+          }
+        },
+        "requested_horizons": [
+          "d1"
+        ],
+        "accepted_horizons": [
+          "d1"
+        ],
+        "attempts": 1,
+        "constrained_counter_options": {},
+        "field_errors": {
+          "d1": {
+            "opposition_review": [
+              "opposition_review_only_supports_forecast"
+            ]
+          }
+        },
+        "preserved_counter_conditions": {
+          "d1": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다."
+        },
+        "patches": {
+          "d1": {
+            "rationale": "삼성전자의 3분기 실적 발표가 시장 기대치를 초과할 경우 주가에 긍정적인 영향을 미칠 수 있다는 점과, HBM3E 판매 확대 및 서버 SSD 수요 증가가 DS 부문 매출에 긍정적인 영향을 줄 수 있다는 점을 고려했습니다. 그러나 MACD가 시그널 라인 아래에 머물러 있어 하락 압력이 지속될 수 있다는 점도 반영했습니다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "시장 기대치와의 비교가 명확하지 않아 실적 발표의 실제 영향은 불확실합니다. 또한, MACD와 시그널 라인의 교차 시점은 불확실합니다.",
+            "magnitude_assumption": "단기적으로 실적 발표와 기술적 지표의 혼합된 영향을 고려하여, 표준편차의 절반 수준인 0.5배를 적용했습니다. 이는 실적 발표의 긍정적 영향과 기술적 지표의 부정적 영향을 모두 반영한 것입니다.",
+            "priority_reason": "실적 발표의 긍정적 영향이 MACD의 부정적 신호보다 우선한다고 가정했습니다.",
+            "opposition_review": "MACD가 시그널 아래인 현재 관측은 하방 모멘텀이므로 상승 전망의 반대 근거다. 사업 관측의 상방 영향 가정을 우선했지만 이 하방 모멘텀을 검토했다.",
+            "evidence_roles": [
+              {
+                "basis_id": "news:0",
+                "observation_ids": [
+                  "search:samsung_q3:news@0"
+                ],
+                "interpretation": "business_scenario",
+                "effect_direction": "up",
+                "reason": "삼성전자의 3분기 실적이 시장 기대치를 초과할 경우 주가에 긍정적인 영향을 미칠 수 있습니다."
+              },
+              {
+                "basis_id": "news:1",
+                "observation_ids": [
+                  "search:samsung_q3:news@2"
+                ],
+                "interpretation": "business_scenario",
+                "effect_direction": "up",
+                "reason": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출 증가에 기여할 수 있습니다."
+              },
+              {
+                "basis_id": "market:1",
+                "observation_ids": [
+                  "market:indicator:005930:MACD@0",
+                  "market:indicator:005930:MACD_Signal@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "down",
+                "reason": "MACD가 시그널 라인 아래에 머물러 있어 하락 압력이 지속될 수 있습니다."
+              }
+            ]
+          }
+        },
+        "remaining_errors": {}
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "06e3fa29aea755ffaf47a58e4a6e426cae1742043d56bfc2c91669d8373ff650"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.6815,
+          "basis_ids": [
+            "news:0",
+            "market:1"
+          ],
+          "rationale": "SK하이닉스의 최근 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났으며, 이는 단기적으로 주가에 긍정적인 영향을 미칠 수 있다. 그러나 MACD가 시그널보다 낮은 상태가 지속되고 있어 하락 모멘텀의 가능성도 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "MACD와 시그널의 관계 변화 시점은 불확실하며, 시장의 즉각적인 반응을 예측하기 어렵다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "단기적으로 실적 발표의 긍정적 영향이 주가에 반영될 가능성을 고려하여, 표준편차의 절반 수준인 0.5배를 적용하였다.",
+          "supporting_basis_ids": [
+            "news:0"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "실적 발표의 긍정적 영향이 단기적으로 주가에 반영될 가능성을 우선 고려하였다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD가 시그널보다 낮은 상태가 지속되고 있어 하락 모멘텀의 가능성도 존재한다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널보다 낮은 상태가 지속되고 있어 하락 모멘텀의 가능성을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 7.7293,
+          "basis_ids": [
+            "news:1",
+            "semiconductor:0",
+            "market:1"
+          ],
+          "rationale": "HBM4 출하 계획과 AI 서버용 제품의 수요 증가가 SK하이닉스의 중기 매출 성장에 긍정적인 영향을 미칠 수 있다. 그러나 MACD가 시그널보다 낮은 상태가 지속되고 있어 하락 모멘텀의 가능성도 존재한다.",
+          "counter_condition": "HBM4 출하가 지연되거나 AI 서버용 제품의 수요가 감소하면, 매출 성장 기대가 약화될 수 있다.",
+          "limitations": "HBM4 출하와 AI 서버용 제품 수요의 정확한 수준은 아직 확인되지 않았다.",
+          "scale_multiple": 1.0,
+          "magnitude_assumption": "HBM4 출하와 AI 서버용 제품 수요 증가의 긍정적 영향을 고려하여, 표준편차 수준인 1배를 적용하였다.",
+          "supporting_basis_ids": [
+            "news:1",
+            "semiconductor:0"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "HBM4 출하와 AI 서버용 제품 수요 증가의 긍정적 영향을 중기적으로 우선 고려하였다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD가 시그널보다 낮은 상태가 지속되고 있어 하락 모멘텀의 가능성도 존재한다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:sk_q3:news@2"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 출하가 계획대로 진행되고 시장 수요가 증가할 경우, 매출 성장에 기여할 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "semiconductor:0",
+              "observation_ids": [
+                "technology:sk_q3:semiconductor@0",
+                "technology:sk_q3:semiconductor@1"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "AI 서버용 HBM, DDR5, eSSD의 판매 증가와 메모리 가격 상승이 지속될 경우, 매출과 이익에 긍정적 영향을 미칠 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널보다 낮은 상태가 지속되고 있어 하락 모멘텀의 가능성을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 28.5773,
+          "basis_ids": [
+            "news:1",
+            "semiconductor:0",
+            "market:1"
+          ],
+          "rationale": "HBM4 출하와 AI 서버용 제품 수요 증가가 장기적으로 SK하이닉스의 매출 성장에 긍정적인 영향을 미칠 수 있다. 그러나 MACD가 시그널보다 낮은 상태가 지속되고 있어 하락 모멘텀의 가능성도 존재한다.",
+          "counter_condition": "HBM4 출하가 지연되거나 AI 서버용 제품의 수요가 감소하면, 매출 성장 기대가 약화될 수 있다.",
+          "limitations": "HBM4 출하와 AI 서버용 제품 수요의 정확한 수준은 아직 확인되지 않았다.",
+          "scale_multiple": 1.5,
+          "magnitude_assumption": "HBM4 출하와 AI 서버용 제품 수요 증가의 긍정적 영향을 장기적으로 고려하여, 표준편차의 1.5배를 적용하였다.",
+          "supporting_basis_ids": [
+            "news:1",
+            "semiconductor:0"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "HBM4 출하와 AI 서버용 제품 수요 증가의 긍정적 영향을 장기적으로 우선 고려하였다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD가 시그널보다 낮은 상태가 지속되고 있어 하락 모멘텀의 가능성도 존재한다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:sk_q3:news@2"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 출하가 계획대로 진행되고 시장 수요가 증가할 경우, 매출 성장에 기여할 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "semiconductor:0",
+              "observation_ids": [
+                "technology:sk_q3:semiconductor@0",
+                "technology:sk_q3:semiconductor@1"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "AI 서버용 HBM, DDR5, eSSD의 판매 증가와 메모리 가격 상승이 지속될 경우, 매출과 이익에 긍정적 영향을 미칠 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널보다 낮은 상태가 지속되고 있어 하락 모멘텀의 가능성을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+        "sha256": "92dfcf5c794c441f8c5fb2641ddbcfd630b95608aa7e75052e67583f1e0d3a11"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "NON_UP",
+          "expected_return_pct": -1.6815,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 최근 주가는 20일 이동평균선 아래에 위치하고 있으며, MACD가 시그널선보다 낮아 하락 모멘텀이 지속될 가능성이 있다. 이는 단기적으로 주가 하락을 예상하게 한다.",
+          "counter_condition": "주가가 20일 이동평균선을 상향 돌파하거나 MACD가 시그널선을 상향 돌파할 경우, 하락 전망이 약화될 수 있다.",
+          "limitations": "단기 예측은 시장 변동성에 크게 영향을 받을 수 있으며, 외부 경제 요인이나 기업의 새로운 발표에 따라 변동될 수 있다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "단기적으로 하락 모멘텀이 지속될 가능성이 높다고 판단하여, 표준편차의 절반 크기로 하락을 예상한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [],
+          "priority_reason": "MACD와 20일 이동평균선의 하락 신호가 단기적으로 우세하다고 판단하였다.",
+          "no_opposing_reason": "RSI가 중립 구간에 있어 방향성을 명확히 제시하지 않으나, 이는 하락 전망을 반박할 강력한 근거가 되지 않는다.",
+          "opposition_review": "RSI가 중립 구간에 있어 방향성을 명확히 제시하지 않으나, 이는 하락 전망을 반박할 강력한 근거가 되지 않는다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD 히스토그램이 음수로 하락 모멘텀을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MA20@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 20일 이동평균선 아래에 위치하여 하락 추세를 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "NON_UP",
+          "expected_return_pct": -3.8647,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 주가는 최근 20일 이동평균선 아래에 위치하고 있으며, MACD가 시그널선보다 낮아 하락 모멘텀이 지속될 가능성이 있다. 이는 주가가 단기적으로 하락할 가능성을 시사한다.",
+          "counter_condition": "주가가 20일 이동평균선을 상향 돌파하거나 MACD가 시그널선을 상향 돌파할 경우, 하락 전망이 약화될 수 있다.",
+          "limitations": "중기 예측은 시장 변동성에 크게 영향을 받을 수 있으며, 외부 경제 요인이나 기업의 새로운 발표에 따라 변동될 수 있다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "중기적으로 하락 모멘텀이 지속될 가능성이 높다고 판단하여, 표준편차의 절반 크기로 하락을 예상한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [],
+          "priority_reason": "MACD와 20일 이동평균선의 하락 신호가 중기적으로 우세하다고 판단하였다.",
+          "no_opposing_reason": "RSI가 중립 구간에 있어 방향성을 명확히 제시하지 않으나, 이는 하락 전망을 반박할 강력한 근거가 되지 않는다.",
+          "opposition_review": "RSI가 중립 구간에 있어 방향성을 명확히 제시하지 않으나, 이는 하락 전망을 반박할 강력한 근거가 되지 않는다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD 히스토그램이 음수로 하락 모멘텀을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MA20@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 20일 이동평균선 아래에 위치하여 하락 추세를 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "NON_UP",
+          "expected_return_pct": -9.5258,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 주가는 최근 20일 이동평균선 아래에 위치하고 있으며, MACD가 시그널선보다 낮아 하락 모멘텀이 지속될 가능성이 있다. 이는 주가가 중기적으로 하락할 가능성을 시사한다.",
+          "counter_condition": "주가가 20일 이동평균선을 상향 돌파하거나 MACD가 시그널선을 상향 돌파할 경우, 하락 전망이 약화될 수 있다.",
+          "limitations": "장기 예측은 시장 변동성에 크게 영향을 받을 수 있으며, 외부 경제 요인이나 기업의 새로운 발표에 따라 변동될 수 있다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "장기적으로 하락 모멘텀이 지속될 가능성이 높다고 판단하여, 표준편차의 절반 크기로 하락을 예상한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [],
+          "priority_reason": "MACD와 20일 이동평균선의 하락 신호가 장기적으로 우세하다고 판단하였다.",
+          "no_opposing_reason": "RSI가 중립 구간에 있어 방향성을 명확히 제시하지 않으나, 이는 하락 전망을 반박할 강력한 근거가 되지 않는다.",
+          "opposition_review": "RSI가 중립 구간에 있어 방향성을 명확히 제시하지 않으나, 이는 하락 전망을 반박할 강력한 근거가 되지 않는다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD 히스토그램이 음수로 하락 모멘텀을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MA20@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 20일 이동평균선 아래에 위치하여 하락 추세를 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "1bdd8da769070d678337192cdd6cc979b87d1596d61418764a7857652483fceb"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "NON_UP",
+          "expected_return_pct": -1.6815,
+          "basis_ids": [
+            "market:observations",
+            "news:0"
+          ],
+          "rationale": "SK하이닉스의 최근 실적 발표에서 매출과 이익이 모두 높은 수준을 기록했으며, 이는 긍정적인 사업 시나리오로 해석될 수 있다. 그러나 MACD가 시그널보다 낮고, MACD 히스토그램이 음수인 점은 하락 추세의 지속을 시사한다. 이러한 기술적 지표는 단기적으로 주가에 부정적인 영향을 미칠 수 있다.",
+          "counter_condition": "MACD가 시그널을 상향 돌파하거나, MACD 히스토그램이 양수로 전환될 경우 하락 추세가 약화될 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래의 주가 변동을 확정적으로 예측하지 않는다. 또한, 시장의 다른 변수들이 주가에 영향을 미칠 수 있다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "단기적으로 MACD와 MACD 히스토그램의 하락 추세가 지속될 것으로 가정하여, 1일 표준편차의 -0.5배를 예상 수익률로 설정했다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "news:0"
+          ],
+          "priority_reason": "기술적 지표의 하락 추세가 단기적으로 주가에 부정적인 영향을 미칠 가능성이 높다고 판단했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "SK하이닉스의 실적 발표가 긍정적이지만, 기술적 지표의 하락 신호가 더 우세하다고 판단했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 높은 수준을 기록했다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD 히스토그램이 음수로, 하락 추세의 지속을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "NON_UP",
+          "expected_return_pct": -3.8647,
+          "basis_ids": [
+            "market:observations",
+            "news:1"
+          ],
+          "rationale": "SK하이닉스의 HBM4 출하 계획이 시장 수요를 충족시킬 경우 매출 증가에 긍정적인 영향을 미칠 수 있다. 그러나 MACD가 시그널보다 낮고, MACD 히스토그램이 음수인 점은 하락 추세의 지속을 시사한다. 이러한 기술적 지표는 중기적으로 주가에 부정적인 영향을 미칠 수 있다.",
+          "counter_condition": "HBM4 출하가 계획대로 진행되고, MACD가 시그널을 상향 돌파할 경우 하락 추세가 약화될 수 있다.",
+          "limitations": "HBM4 출하와 관련된 시장 수요와 공급망 상황이 불확실하며, 기술적 지표는 과거 데이터를 기반으로 한다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "중기적으로 MACD와 MACD 히스토그램의 하락 추세가 지속될 것으로 가정하여, 7일 표준편차의 -0.5배를 예상 수익률로 설정했다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "news:1"
+          ],
+          "priority_reason": "HBM4 출하 계획의 긍정적 영향에도 불구하고, 기술적 지표의 하락 신호가 중기적으로 더 우세하다고 판단했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "HBM4 출하 계획이 긍정적이지만, 기술적 지표의 하락 신호가 더 우세하다고 판단했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:sk_q3:news@2"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 출하가 계획대로 진행될 경우 매출 증가에 기여할 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD 히스토그램이 음수로, 하락 추세의 지속을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "NON_UP",
+          "expected_return_pct": -9.5258,
+          "basis_ids": [
+            "market:observations",
+            "semiconductor:0"
+          ],
+          "rationale": "SK하이닉스의 AI 서버용 제품 판매 증가와 메모리 가격 상승이 지속될 경우 장기적으로 매출과 이익에 긍정적인 영향을 미칠 수 있다. 그러나 MACD가 시그널보다 낮고, MACD 히스토그램이 음수인 점은 하락 추세의 지속을 시사한다. 이러한 기술적 지표는 장기적으로 주가에 부정적인 영향을 미칠 수 있다.",
+          "counter_condition": "AI 서버용 제품 수요가 지속되고, MACD가 시그널을 상향 돌파할 경우 하락 추세가 약화될 수 있다.",
+          "limitations": "AI 서버용 제품의 수요 지속성과 메모리 가격 변동은 불확실하며, 기술적 지표는 과거 데이터를 기반으로 한다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "장기적으로 MACD와 MACD 히스토그램의 하락 추세가 지속될 것으로 가정하여, 30일 표준편차의 -0.5배를 예상 수익률로 설정했다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "semiconductor:0"
+          ],
+          "priority_reason": "AI 서버용 제품 판매 증가의 긍정적 영향에도 불구하고, 기술적 지표의 하락 신호가 장기적으로 더 우세하다고 판단했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "AI 서버용 제품 판매 증가가 긍정적이지만, 기술적 지표의 하락 신호가 더 우세하다고 판단했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "semiconductor:0",
+              "observation_ids": [
+                "technology:sk_q3:semiconductor@0",
+                "technology:sk_q3:semiconductor@1"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "AI 서버용 HBM, DDR5, eSSD 판매 증가와 메모리 가격 상승이 지속될 경우 긍정적 영향을 미칠 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD 히스토그램이 음수로, 하락 추세의 지속을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "7a7b54fb6e77e6e4c58ff3bfadbeb4b31d331930576d3b0b9d0314719a7d6cb8"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.6057,
+          "basis_ids": [
+            "news:0",
+            "market:1",
+            "market:0"
+          ],
+          "rationale": "SK하이닉스의 최근 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 RSI가 과매수 상태에 있어 조정 위험이 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "RSI와 MACD 지표는 과거 데이터를 기반으로 하며, 미래 가격 변동을 확정적으로 예측하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "최근 실적 발표와 기술적 지표의 상승 모멘텀을 고려하여, 단기적으로 상승 가능성을 가정하였으나, 과매수 상태로 인한 조정 위험을 반영하여 보수적인 배수를 선택했다.",
+          "supporting_basis_ids": [
+            "news:0",
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "MACD의 상승 모멘텀과 최근 실적 발표의 긍정적 결과를 우선 고려하였으나, RSI의 과매수 상태로 인한 조정 위험을 반대 요인으로 검토했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태가 지속되면 조정 위험이 존재하므로, 상승 모멘텀의 지속 여부에 대한 불확실성을 반영했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 상태에 있어 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 3.8329,
+          "basis_ids": [
+            "news:0",
+            "market:1",
+            "market:0"
+          ],
+          "rationale": "SK하이닉스의 실적 발표와 기술적 지표는 단기적으로 긍정적이나, 과매수 상태의 지속은 조정 위험을 내포한다. MACD의 상승 모멘텀은 긍정적이나, RSI의 과매수 상태가 지속되면 조정 가능성이 있다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래 가격 변동을 확정적으로 예측하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "실적 발표의 긍정적 영향과 MACD의 상승 모멘텀을 고려하여 상승 가능성을 가정하였으나, 과매수 상태로 인한 조정 위험을 반영하여 보수적인 배수를 선택했다.",
+          "supporting_basis_ids": [
+            "news:0",
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "MACD의 상승 모멘텀과 최근 실적 발표의 긍정적 결과를 우선 고려하였으나, RSI의 과매수 상태로 인한 조정 위험을 반대 요인으로 검토했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태가 지속되면 조정 위험이 존재하므로, 상승 모멘텀의 지속 여부에 대한 불확실성을 반영했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 상태에 있어 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 9.4284,
+          "basis_ids": [
+            "news:0",
+            "market:1",
+            "market:0"
+          ],
+          "rationale": "SK하이닉스의 실적 발표와 기술적 지표는 중기적으로 긍정적이나, 과매수 상태의 지속은 조정 위험을 내포한다. MACD의 상승 모멘텀은 긍정적이나, RSI의 과매수 상태가 지속되면 조정 가능성이 있다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래 가격 변동을 확정적으로 예측하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "실적 발표의 긍정적 영향과 MACD의 상승 모멘텀을 고려하여 상승 가능성을 가정하였으나, 과매수 상태로 인한 조정 위험을 반영하여 보수적인 배수를 선택했다.",
+          "supporting_basis_ids": [
+            "news:0",
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "MACD의 상승 모멘텀과 최근 실적 발표의 긍정적 결과를 우선 고려하였으나, RSI의 과매수 상태로 인한 조정 위험을 반대 요인으로 검토했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태가 지속되면 조정 위험이 존재하므로, 상승 모멘텀의 지속 여부에 대한 불확실성을 반영했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 상태에 있어 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+        "sha256": "f84f3daa3efc8a64d19b0649ca04d91fde4da290eff5d844a46c618dc4c03415"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.6057,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 최근 주가는 10월 31일 기준으로 559,000원이며, 이는 20일, 30일, 60일 이동평균선보다 높은 수준이다. MACD 지표는 시그널 라인보다 위에 있어 상승 모멘텀을 나타내고 있다. 그러나 RSI가 83.33으로 과매수 구간에 있어 조정 위험이 존재한다. 이러한 기술적 지표들은 단기적으로 상승 추세가 지속될 가능성을 시사하지만, 과매수 상태로 인한 조정 위험도 함께 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래의 가격 변동을 확정적으로 예측하지 않는다. 시장의 다른 변수나 외부 충격에 의해 예측이 달라질 수 있다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "단기적으로 상승 모멘텀이 지속될 가능성이 있으나, 과매수 상태로 인한 조정 위험을 고려하여 보수적으로 0.5배를 적용한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "기술적 지표들이 상승 추세를 지지하고 있으나, 과매수 상태로 인한 조정 위험을 함께 고려하여 상승 가능성을 우선시했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태는 조정 위험을 나타내며, 이는 상승 전망에 대한 반대 요인으로 작용할 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:price:000660@6"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "현재 주가가 이동평균선 위에 있어 상승 추세를 나타낸다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 구간에 있어 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인보다 위에 있어 상승 모멘텀을 나타낸다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 7.6657,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 주가는 최근 상승세를 보이고 있으며, 이는 20일, 30일, 60일 이동평균선 위에 위치하고 있다. MACD 지표도 시그널 라인보다 위에 있어 상승 모멘텀이 지속될 가능성을 시사한다. 그러나 RSI가 83.33으로 과매수 구간에 있어 조정 위험이 존재한다. 이러한 기술적 지표들은 중기적으로 상승 추세가 지속될 가능성을 시사하지만, 과매수 상태로 인한 조정 위험도 함께 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래의 가격 변동을 확정적으로 예측하지 않는다. 시장의 다른 변수나 외부 충격에 의해 예측이 달라질 수 있다.",
+          "scale_multiple": 1.0,
+          "magnitude_assumption": "중기적으로 상승 모멘텀이 지속될 가능성이 있으나, 과매수 상태로 인한 조정 위험을 고려하여 1.0배를 적용한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "기술적 지표들이 상승 추세를 지지하고 있으나, 과매수 상태로 인한 조정 위험을 함께 고려하여 상승 가능성을 우선시했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태는 조정 위험을 나타내며, 이는 상승 전망에 대한 반대 요인으로 작용할 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:price:000660@6"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "현재 주가가 이동평균선 위에 있어 상승 추세를 나타낸다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 구간에 있어 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인보다 위에 있어 상승 모멘텀을 나타낸다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 28.2851,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 주가는 최근 상승세를 보이고 있으며, 이는 20일, 30일, 60일 이동평균선 위에 위치하고 있다. MACD 지표도 시그널 라인보다 위에 있어 상승 모멘텀이 지속될 가능성을 시사한다. 그러나 RSI가 83.33으로 과매수 구간에 있어 조정 위험이 존재한다. 이러한 기술적 지표들은 장기적으로 상승 추세가 지속될 가능성을 시사하지만, 과매수 상태로 인한 조정 위험도 함께 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "기술적 지표는 과거 데이터를 기반으로 하며, 미래의 가격 변동을 확정적으로 예측하지 않는다. 시장의 다른 변수나 외부 충격에 의해 예측이 달라질 수 있다.",
+          "scale_multiple": 1.5,
+          "magnitude_assumption": "장기적으로 상승 모멘텀이 지속될 가능성이 있으나, 과매수 상태로 인한 조정 위험을 고려하여 1.5배를 적용한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "기술적 지표들이 상승 추세를 지지하고 있으나, 과매수 상태로 인한 조정 위험을 함께 고려하여 상승 가능성을 우선시했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태는 조정 위험을 나타내며, 이는 상승 전망에 대한 반대 요인으로 작용할 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:price:000660@6"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "현재 주가가 이동평균선 위에 있어 상승 추세를 나타낸다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 과매수 구간에 있어 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인보다 위에 있어 상승 모멘텀을 나타낸다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "620451eb7688fd05f63369b8711453abdc0e2ac21892db6d6e7d0adc9b198ade"
+      },
+      "before_errors": {
+        "7": [
+          "same_direction_risks_are_not_conflicting"
+        ],
+        "30": [
+          "same_direction_risks_are_not_conflicting"
+        ]
+      },
+      "AI_fixture_text_changes": {
+        "d7": {
+          "opposition_review": {
+            "before": "HBM4 출하 지연과 RSI의 과매수 상태가 상충되며, 조정 위험이 존재한다.",
+            "after": "RSI의 과매수 상태에서 하방 조정 위험을 검토했다. 출하 계획의 지연 가능성은 확인된 지연 사실이 아닌 미검증 실행 위험이다. 두 하방 위험은 같은 방향이며 상승 전망을 약화시킬 수 있다."
+          }
+        },
+        "d30": {
+          "opposition_review": {
+            "before": "HBM4 출하 지연과 RSI의 과매수 상태가 상충되며, 조정 위험이 존재한다.",
+            "after": "RSI의 과매수 상태에서 하방 조정 위험을 검토했다. 출하 계획의 지연 가능성은 확인된 지연 사실이 아닌 미검증 실행 위험이다. 두 하방 위험은 같은 방향이며 상승 전망을 약화시킬 수 있다."
+          }
+        }
+      },
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.6057,
+          "basis_ids": [
+            "news:0",
+            "market:2",
+            "market:0"
+          ],
+          "rationale": "SK하이닉스의 최근 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다. 그러나 RSI가 과매수 상태에 있어 단기 조정 위험이 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "RSI의 과매수 상태가 지속될 경우 조정이 발생할지 여부는 불확실하다. MACD와 시그널 라인의 관계 변화는 예측하기 어렵다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "단기적으로 상승 모멘텀이 지속될 가능성이 있으나, 과매수 상태로 인한 조정 위험을 고려하여 보수적으로 0.5배를 적용한다.",
+          "supporting_basis_ids": [
+            "news:0",
+            "market:2"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "MACD의 상승 모멘텀 지속 가능성을 우선하였으나, RSI의 과매수 상태로 인한 조정 위험을 반영하여 보수적으로 접근하였다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태와 MACD의 상승 모멘텀이 상충되며, 조정 위험이 존재한다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 70을 초과하는 과매수 상태에 있어 단기 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:2",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 7.6657,
+          "basis_ids": [
+            "news:1",
+            "market:2",
+            "market:0"
+          ],
+          "rationale": "SK하이닉스의 실적 발표와 MACD의 상승 모멘텀이 긍정적이나, RSI의 과매수 상태로 인해 조정 위험이 존재한다. HBM4 출하 계획이 매출 성장에 기여할 수 있다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "HBM4 출하와 판매 확대가 계획대로 진행될지 여부는 아직 확인되지 않았다. RSI의 과매수 상태가 지속될 경우 조정이 발생할지 여부는 불확실하다.",
+          "scale_multiple": 1.0,
+          "magnitude_assumption": "HBM4 출하 계획과 MACD의 상승 모멘텀을 고려하여 1.0배를 적용하였으나, 과매수 상태로 인한 조정 위험을 감안하였다.",
+          "supporting_basis_ids": [
+            "news:1",
+            "market:2"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "HBM4 출하 계획과 MACD의 상승 모멘텀을 우선하였으나, RSI의 과매수 상태로 인한 조정 위험을 반영하였다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태에서 하방 조정 위험을 검토했다. 출하 계획의 지연 가능성은 확인된 지연 사실이 아닌 미검증 실행 위험이다. 두 하방 위험은 같은 방향이며 상승 전망을 약화시킬 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:sk_q3:news@2"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 출하가 계획대로 4분기에 시작되고 다음 해에 판매가 확대될 경우 매출 성장에 기여할 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 70을 초과하는 과매수 상태에 있어 단기 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:2",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 28.2851,
+          "basis_ids": [
+            "news:1",
+            "market:2",
+            "market:0"
+          ],
+          "rationale": "SK하이닉스의 실적 발표와 HBM4 출하 계획이 긍정적이며, MACD의 상승 모멘텀이 지속될 가능성이 있다. 그러나 RSI의 과매수 상태로 인해 조정 위험이 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "HBM4 출하와 판매 확대가 계획대로 진행될지 여부는 아직 확인되지 않았다. RSI의 과매수 상태가 지속될 경우 조정이 발생할지 여부는 불확실하다.",
+          "scale_multiple": 1.5,
+          "magnitude_assumption": "HBM4 출하 계획과 MACD의 상승 모멘텀을 고려하여 1.5배를 적용하였으나, 과매수 상태로 인한 조정 위험을 감안하였다.",
+          "supporting_basis_ids": [
+            "news:1",
+            "market:2"
+          ],
+          "opposing_basis_ids": [
+            "market:0"
+          ],
+          "priority_reason": "HBM4 출하 계획과 MACD의 상승 모멘텀을 우선하였으나, RSI의 과매수 상태로 인한 조정 위험을 반영하였다.",
+          "no_opposing_reason": null,
+          "opposition_review": "RSI의 과매수 상태에서 하방 조정 위험을 검토했다. 출하 계획의 지연 가능성은 확인된 지연 사실이 아닌 미검증 실행 위험이다. 두 하방 위험은 같은 방향이며 상승 전망을 약화시킬 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:sk_q3:news@2"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 출하가 계획대로 4분기에 시작되고 다음 해에 판매가 확대될 경우 매출 성장에 기여할 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:0",
+              "observation_ids": [
+                "market:indicator:000660:RSI14@0"
+              ],
+              "role": "opposing",
+              "interpretation": "reversal_risk",
+              "reason": "RSI가 70을 초과하는 과매수 상태에 있어 단기 조정 위험이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:2",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": {
+        "policy": "one_attribution_review_preserved_counter_patch_v1",
+        "initial_errors": {
+          "7": [
+            "same_direction_risks_are_not_conflicting"
+          ],
+          "30": [
+            "same_direction_risks_are_not_conflicting"
+          ]
+        },
+        "initial_forecasts": {
+          "d7": {
+            "rationale": "SK하이닉스의 실적 발표와 MACD의 상승 모멘텀이 긍정적이나, RSI의 과매수 상태로 인해 조정 위험이 존재한다. HBM4 출하 계획이 매출 성장에 기여할 수 있다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "HBM4 출하와 판매 확대가 계획대로 진행될지 여부는 아직 확인되지 않았다. RSI의 과매수 상태가 지속될 경우 조정이 발생할지 여부는 불확실하다.",
+            "scale_multiple": 1.0,
+            "magnitude_assumption": "HBM4 출하 계획과 MACD의 상승 모멘텀을 고려하여 1.0배를 적용하였으나, 과매수 상태로 인한 조정 위험을 감안하였다.",
+            "priority_reason": "HBM4 출하 계획과 MACD의 상승 모멘텀을 우선하였으나, RSI의 과매수 상태로 인한 조정 위험을 반영하였다.",
+            "opposition_review": "HBM4 출하 지연과 RSI의 과매수 상태가 상충되며, 조정 위험이 존재한다.",
+            "evidence_roles": [
+              {
+                "basis_id": "news:1",
+                "observation_ids": [
+                  "search:sk_q3:news@2"
+                ],
+                "interpretation": "business_scenario",
+                "effect_direction": "up",
+                "reason": "HBM4 출하가 계획대로 4분기에 시작되고 다음 해에 판매가 확대될 경우 매출 성장에 기여할 수 있다."
+              },
+              {
+                "basis_id": "market:0",
+                "observation_ids": [
+                  "market:indicator:000660:RSI14@0"
+                ],
+                "interpretation": "reversal_risk",
+                "effect_direction": "down",
+                "reason": "RSI가 70을 초과하는 과매수 상태에 있어 단기 조정 위험이 존재한다."
+              },
+              {
+                "basis_id": "market:2",
+                "observation_ids": [
+                  "market:indicator:000660:MACD@0",
+                  "market:indicator:000660:MACD_Signal@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "up",
+                "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다."
+              }
+            ]
+          },
+          "d30": {
+            "rationale": "SK하이닉스의 실적 발표와 HBM4 출하 계획이 긍정적이며, MACD의 상승 모멘텀이 지속될 가능성이 있다. 그러나 RSI의 과매수 상태로 인해 조정 위험이 존재한다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "HBM4 출하와 판매 확대가 계획대로 진행될지 여부는 아직 확인되지 않았다. RSI의 과매수 상태가 지속될 경우 조정이 발생할지 여부는 불확실하다.",
+            "scale_multiple": 1.5,
+            "magnitude_assumption": "HBM4 출하 계획과 MACD의 상승 모멘텀을 고려하여 1.5배를 적용하였으나, 과매수 상태로 인한 조정 위험을 감안하였다.",
+            "priority_reason": "HBM4 출하 계획과 MACD의 상승 모멘텀을 우선하였으나, RSI의 과매수 상태로 인한 조정 위험을 반영하였다.",
+            "opposition_review": "HBM4 출하 지연과 RSI의 과매수 상태가 상충되며, 조정 위험이 존재한다.",
+            "evidence_roles": [
+              {
+                "basis_id": "news:1",
+                "observation_ids": [
+                  "search:sk_q3:news@2"
+                ],
+                "interpretation": "business_scenario",
+                "effect_direction": "up",
+                "reason": "HBM4 출하가 계획대로 4분기에 시작되고 다음 해에 판매가 확대될 경우 매출 성장에 기여할 수 있다."
+              },
+              {
+                "basis_id": "market:0",
+                "observation_ids": [
+                  "market:indicator:000660:RSI14@0"
+                ],
+                "interpretation": "reversal_risk",
+                "effect_direction": "down",
+                "reason": "RSI가 70을 초과하는 과매수 상태에 있어 단기 조정 위험이 존재한다."
+              },
+              {
+                "basis_id": "market:2",
+                "observation_ids": [
+                  "market:indicator:000660:MACD@0",
+                  "market:indicator:000660:MACD_Signal@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "up",
+                "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다."
+              }
+            ]
+          }
+        },
+        "requested_horizons": [
+          "d7",
+          "d30"
+        ],
+        "accepted_horizons": [
+          "d7",
+          "d30"
+        ],
+        "attempts": 1,
+        "constrained_counter_options": {},
+        "field_errors": {
+          "d7": {
+            "opposition_review": [
+              "same_direction_risks_are_not_conflicting"
+            ]
+          },
+          "d30": {
+            "opposition_review": [
+              "same_direction_risks_are_not_conflicting"
+            ]
+          }
+        },
+        "preserved_counter_conditions": {
+          "d7": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "d30": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다."
+        },
+        "patches": {
+          "d7": {
+            "rationale": "SK하이닉스의 실적 발표와 MACD의 상승 모멘텀이 긍정적이나, RSI의 과매수 상태로 인해 조정 위험이 존재한다. HBM4 출하 계획이 매출 성장에 기여할 수 있다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "HBM4 출하와 판매 확대가 계획대로 진행될지 여부는 아직 확인되지 않았다. RSI의 과매수 상태가 지속될 경우 조정이 발생할지 여부는 불확실하다.",
+            "magnitude_assumption": "HBM4 출하 계획과 MACD의 상승 모멘텀을 고려하여 1.0배를 적용하였으나, 과매수 상태로 인한 조정 위험을 감안하였다.",
+            "priority_reason": "HBM4 출하 계획과 MACD의 상승 모멘텀을 우선하였으나, RSI의 과매수 상태로 인한 조정 위험을 반영하였다.",
+            "opposition_review": "RSI의 과매수 상태에서 하방 조정 위험을 검토했다. 출하 계획의 지연 가능성은 확인된 지연 사실이 아닌 미검증 실행 위험이다. 두 하방 위험은 같은 방향이며 상승 전망을 약화시킬 수 있다.",
+            "evidence_roles": [
+              {
+                "basis_id": "news:1",
+                "observation_ids": [
+                  "search:sk_q3:news@2"
+                ],
+                "interpretation": "business_scenario",
+                "effect_direction": "up",
+                "reason": "HBM4 출하가 계획대로 4분기에 시작되고 다음 해에 판매가 확대될 경우 매출 성장에 기여할 수 있다."
+              },
+              {
+                "basis_id": "market:0",
+                "observation_ids": [
+                  "market:indicator:000660:RSI14@0"
+                ],
+                "interpretation": "reversal_risk",
+                "effect_direction": "down",
+                "reason": "RSI가 70을 초과하는 과매수 상태에 있어 단기 조정 위험이 존재한다."
+              },
+              {
+                "basis_id": "market:2",
+                "observation_ids": [
+                  "market:indicator:000660:MACD@0",
+                  "market:indicator:000660:MACD_Signal@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "up",
+                "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다."
+              }
+            ]
+          },
+          "d30": {
+            "rationale": "SK하이닉스의 실적 발표와 HBM4 출하 계획이 긍정적이며, MACD의 상승 모멘텀이 지속될 가능성이 있다. 그러나 RSI의 과매수 상태로 인해 조정 위험이 존재한다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "HBM4 출하와 판매 확대가 계획대로 진행될지 여부는 아직 확인되지 않았다. RSI의 과매수 상태가 지속될 경우 조정이 발생할지 여부는 불확실하다.",
+            "magnitude_assumption": "HBM4 출하 계획과 MACD의 상승 모멘텀을 고려하여 1.5배를 적용하였으나, 과매수 상태로 인한 조정 위험을 감안하였다.",
+            "priority_reason": "HBM4 출하 계획과 MACD의 상승 모멘텀을 우선하였으나, RSI의 과매수 상태로 인한 조정 위험을 반영하였다.",
+            "opposition_review": "RSI의 과매수 상태에서 하방 조정 위험을 검토했다. 출하 계획의 지연 가능성은 확인된 지연 사실이 아닌 미검증 실행 위험이다. 두 하방 위험은 같은 방향이며 상승 전망을 약화시킬 수 있다.",
+            "evidence_roles": [
+              {
+                "basis_id": "news:1",
+                "observation_ids": [
+                  "search:sk_q3:news@2"
+                ],
+                "interpretation": "business_scenario",
+                "effect_direction": "up",
+                "reason": "HBM4 출하가 계획대로 4분기에 시작되고 다음 해에 판매가 확대될 경우 매출 성장에 기여할 수 있다."
+              },
+              {
+                "basis_id": "market:0",
+                "observation_ids": [
+                  "market:indicator:000660:RSI14@0"
+                ],
+                "interpretation": "reversal_risk",
+                "effect_direction": "down",
+                "reason": "RSI가 70을 초과하는 과매수 상태에 있어 단기 조정 위험이 존재한다."
+              },
+              {
+                "basis_id": "market:2",
+                "observation_ids": [
+                  "market:indicator:000660:MACD@0",
+                  "market:indicator:000660:MACD_Signal@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "up",
+                "reason": "MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있다."
+              }
+            ]
+          }
+        },
+        "remaining_errors": {}
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "7a427deb914cc3ad0699293b006f4209592ebdf82e42951f54b8c53fbe3338c9"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.0595,
+          "basis_ids": [
+            "market:3",
+            "market:1"
+          ],
+          "rationale": "삼성전자의 주가는 현재 모든 이동평균선 위에 있으며, 이는 상승 추세의 지속 가능성을 시사한다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀이 지속될 가능성도 있다. 이러한 상충된 신호로 인해 단기적으로 주가의 방향성을 명확히 예측하기 어렵다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "MACD와 이동평균선의 상충된 신호로 인해 단기 예측의 확신이 낮다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "단기적으로 주가가 상승할 가능성이 있지만, MACD의 하락 모멘텀으로 인해 상승폭은 제한적일 수 있다.",
+          "supporting_basis_ids": [
+            "market:3"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "이동평균선 위의 주가 위치가 상승 추세를 지지하지만, MACD의 하락 모멘텀이 이를 상쇄할 수 있다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD의 하락 모멘텀이 주가 상승을 제한할 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:3",
+              "observation_ids": [
+                "market:indicator:005930:MA20@0",
+                "market:indicator:005930:MA30@0",
+                "market:indicator:005930:MA60@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 모든 이동평균선 위에 있어 상승 추세가 지속될 가능성을 시사한다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD@0",
+                "market:indicator:005930:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 지속될 가능성을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 2.3892,
+          "basis_ids": [
+            "market:3",
+            "market:1"
+          ],
+          "rationale": "중기적으로 삼성전자의 주가는 이동평균선 위에 머물러 있어 상승 추세가 지속될 가능성이 있다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀이 지속될 가능성도 있다. 이러한 상충된 신호로 인해 주가의 방향성을 명확히 예측하기 어렵다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "MACD와 이동평균선의 상충된 신호로 인해 중기 예측의 확신이 낮다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "중기적으로 주가가 상승할 가능성이 있지만, MACD의 하락 모멘텀으로 인해 상승폭은 제한적일 수 있다.",
+          "supporting_basis_ids": [
+            "market:3"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "이동평균선 위의 주가 위치가 상승 추세를 지지하지만, MACD의 하락 모멘텀이 이를 상쇄할 수 있다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD의 하락 모멘텀이 주가 상승을 제한할 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:3",
+              "observation_ids": [
+                "market:indicator:005930:MA20@0",
+                "market:indicator:005930:MA30@0",
+                "market:indicator:005930:MA60@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 모든 이동평균선 위에 있어 상승 추세가 지속될 가능성을 시사한다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD@0",
+                "market:indicator:005930:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 지속될 가능성을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 4.8946,
+          "basis_ids": [
+            "market:3",
+            "market:1"
+          ],
+          "rationale": "장기적으로 삼성전자의 주가는 이동평균선 위에 머물러 있어 상승 추세가 지속될 가능성이 있다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀이 지속될 가능성도 있다. 이러한 상충된 신호로 인해 주가의 방향성을 명확히 예측하기 어렵다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "MACD와 이동평균선의 상충된 신호로 인해 장기 예측의 확신이 낮다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "장기적으로 주가가 상승할 가능성이 있지만, MACD의 하락 모멘텀으로 인해 상승폭은 제한적일 수 있다.",
+          "supporting_basis_ids": [
+            "market:3"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "이동평균선 위의 주가 위치가 상승 추세를 지지하지만, MACD의 하락 모멘텀이 이를 상쇄할 수 있다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD의 하락 모멘텀이 주가 상승을 제한할 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:3",
+              "observation_ids": [
+                "market:indicator:005930:MA20@0",
+                "market:indicator:005930:MA30@0",
+                "market:indicator:005930:MA60@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 모든 이동평균선 위에 있어 상승 추세가 지속될 가능성을 시사한다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD@0",
+                "market:indicator:005930:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 지속될 가능성을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "8ce738c69829d287244094bfb1857c7ae4a4368da3c911e962edbedf024f983e"
+      },
+      "before_errors": {
+        "1": [
+          "rsi_collective_direction_attribution_ambiguous"
+        ],
+        "7": [
+          "neutral_rsi_cannot_support_or_oppose_direction"
+        ],
+        "30": [
+          "neutral_rsi_cannot_support_or_oppose_direction"
+        ]
+      },
+      "AI_fixture_text_changes": {
+        "d1": {
+          "rationale": {
+            "before": "삼성전자의 최근 주가는 20일, 30일, 60일 이동평균선 위에 있으며, 이는 상승 추세의 지속을 시사한다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀이 존재한다. RSI는 중립 구간에 있어 방향성을 제공하지 않는다. 이러한 지표들은 단기적으로 상승 추세가 지속될 가능성을 시사하지만, MACD의 하락 모멘텀은 주의가 필요하다.",
+            "after": "주가가 20일, 30일, 60일 이동평균선 위에 있는 관측에서 추세 지속을 가정한다. MACD의 하락 모멘텀은 상승 전망에 반대하는 영향이다. 현재 가격과 이동평균의 관계를 우선한 미검증 상승 가정이다. RSI는 중립 구간으로 방향성을 제공하지 않는다."
+          }
+        },
+        "d7": {
+          "rationale": {
+            "before": "7일 기간 동안 삼성전자의 주가는 이동평균선 위에 있어 상승 추세가 지속될 가능성이 있다. 그러나 MACD의 하락 모멘텀과 중립 RSI는 상승 추세의 강도를 약화시킬 수 있다. 따라서 상승 추세가 지속될 가능성이 있지만, MACD의 하락 모멘텀을 고려하여 보수적으로 접근한다.",
+            "after": "주가가 20일, 30일, 60일 이동평균선 위에 있는 관측에서 추세 지속을 가정한다. MACD의 하락 모멘텀은 상승 전망에 반대하는 영향이다. 현재 가격과 이동평균의 관계를 우선한 미검증 상승 가정이다. RSI는 중립 구간으로 방향성을 제공하지 않는다."
+          }
+        },
+        "d30": {
+          "rationale": {
+            "before": "30일 기간 동안 삼성전자의 주가는 이동평균선 위에 있어 상승 추세가 지속될 가능성이 있다. 그러나 MACD의 하락 모멘텀과 중립 RSI는 상승 추세의 강도를 약화시킬 수 있다. 따라서 상승 추세가 지속될 가능성이 있지만, MACD의 하락 모멘텀을 고려하여 보수적으로 접근한다.",
+            "after": "주가가 20일, 30일, 60일 이동평균선 위에 있는 관측에서 추세 지속을 가정한다. MACD의 하락 모멘텀은 상승 전망에 반대하는 영향이다. 현재 가격과 이동평균의 관계를 우선한 미검증 상승 가정이다. RSI는 중립 구간으로 방향성을 제공하지 않는다."
+          }
+        }
+      },
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.0595,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "주가가 20일, 30일, 60일 이동평균선 위에 있는 관측에서 추세 지속을 가정한다. MACD의 하락 모멘텀은 상승 전망에 반대하는 영향이다. 현재 가격과 이동평균의 관계를 우선한 미검증 상승 가정이다. RSI는 중립 구간으로 방향성을 제공하지 않는다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않으며, MACD의 하락 모멘텀이 상승 추세를 방해할 수 있다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "단기적으로 상승 추세가 지속될 가능성을 반영하여, 1일 표준편차의 0.5배를 예상 수익률로 가정한다. 이는 MACD의 하락 모멘텀을 고려한 보수적 접근이다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "이동평균선 위의 가격 위치가 상승 추세를 지지하며, MACD의 하락 모멘텀은 반대 요인으로 작용한다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으나, 현재 가격이 이동평균선 위에 있어 상승 추세가 우세하다고 판단한다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:price:005930@6"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "가격이 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:MACD_Hist@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:RSI14@0"
+              ],
+              "role": "context_only",
+              "interpretation": "reversal_risk",
+              "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+              "effect_direction": "non_directional",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 2.3892,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "주가가 20일, 30일, 60일 이동평균선 위에 있는 관측에서 추세 지속을 가정한다. MACD의 하락 모멘텀은 상승 전망에 반대하는 영향이다. 현재 가격과 이동평균의 관계를 우선한 미검증 상승 가정이다. RSI는 중립 구간으로 방향성을 제공하지 않는다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으며, RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "7일 표준편차의 0.5배를 예상 수익률로 가정하여, 상승 추세의 지속 가능성을 반영하되 MACD의 하락 모멘텀을 고려한 보수적 접근을 취한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "이동평균선 위의 가격 위치가 상승 추세를 지지하며, MACD의 하락 모멘텀은 반대 요인으로 작용한다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으나, 현재 가격이 이동평균선 위에 있어 상승 추세가 우세하다고 판단한다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:price:005930@6"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "가격이 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:MACD_Hist@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:RSI14@0"
+              ],
+              "role": "context_only",
+              "interpretation": "reversal_risk",
+              "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+              "effect_direction": "non_directional",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 4.8946,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "주가가 20일, 30일, 60일 이동평균선 위에 있는 관측에서 추세 지속을 가정한다. MACD의 하락 모멘텀은 상승 전망에 반대하는 영향이다. 현재 가격과 이동평균의 관계를 우선한 미검증 상승 가정이다. RSI는 중립 구간으로 방향성을 제공하지 않는다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으며, RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않는다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "30일 표준편차의 0.5배를 예상 수익률로 가정하여, 상승 추세의 지속 가능성을 반영하되 MACD의 하락 모멘텀을 고려한 보수적 접근을 취한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "이동평균선 위의 가격 위치가 상승 추세를 지지하며, MACD의 하락 모멘텀은 반대 요인으로 작용한다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으나, 현재 가격이 이동평균선 위에 있어 상승 추세가 우세하다고 판단한다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:price:005930@6"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "가격이 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:MACD_Hist@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:005930:RSI14@0"
+              ],
+              "role": "context_only",
+              "interpretation": "reversal_risk",
+              "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다.",
+              "effect_direction": "non_directional",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": {
+        "policy": "one_attribution_review_preserved_counter_patch_v1",
+        "initial_errors": {
+          "1": [
+            "rsi_collective_direction_attribution_ambiguous"
+          ],
+          "7": [
+            "neutral_rsi_cannot_support_or_oppose_direction"
+          ],
+          "30": [
+            "neutral_rsi_cannot_support_or_oppose_direction"
+          ]
+        },
+        "initial_forecasts": {
+          "d1": {
+            "rationale": "삼성전자의 최근 주가는 20일, 30일, 60일 이동평균선 위에 있으며, 이는 상승 추세의 지속을 시사한다. 그러나 MACD가 시그널선 아래에 있어 하락 모멘텀이 존재한다. RSI는 중립 구간에 있어 방향성을 제공하지 않는다. 이러한 지표들은 단기적으로 상승 추세가 지속될 가능성을 시사하지만, MACD의 하락 모멘텀은 주의가 필요하다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않으며, MACD의 하락 모멘텀이 상승 추세를 방해할 수 있다.",
+            "scale_multiple": 0.5,
+            "magnitude_assumption": "단기적으로 상승 추세가 지속될 가능성을 반영하여, 1일 표준편차의 0.5배를 예상 수익률로 가정한다. 이는 MACD의 하락 모멘텀을 고려한 보수적 접근이다.",
+            "priority_reason": "이동평균선 위의 가격 위치가 상승 추세를 지지하며, MACD의 하락 모멘텀은 반대 요인으로 작용한다.",
+            "opposition_review": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으나, 현재 가격이 이동평균선 위에 있어 상승 추세가 우세하다고 판단한다.",
+            "evidence_roles": [
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:price:005930@6"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "up",
+                "reason": "가격이 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:MACD_Hist@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "down",
+                "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:RSI14@0"
+                ],
+                "interpretation": "reversal_risk",
+                "effect_direction": "non_directional",
+                "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+              }
+            ]
+          },
+          "d7": {
+            "rationale": "7일 기간 동안 삼성전자의 주가는 이동평균선 위에 있어 상승 추세가 지속될 가능성이 있다. 그러나 MACD의 하락 모멘텀과 중립 RSI는 상승 추세의 강도를 약화시킬 수 있다. 따라서 상승 추세가 지속될 가능성이 있지만, MACD의 하락 모멘텀을 고려하여 보수적으로 접근한다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으며, RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않는다.",
+            "scale_multiple": 0.5,
+            "magnitude_assumption": "7일 표준편차의 0.5배를 예상 수익률로 가정하여, 상승 추세의 지속 가능성을 반영하되 MACD의 하락 모멘텀을 고려한 보수적 접근을 취한다.",
+            "priority_reason": "이동평균선 위의 가격 위치가 상승 추세를 지지하며, MACD의 하락 모멘텀은 반대 요인으로 작용한다.",
+            "opposition_review": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으나, 현재 가격이 이동평균선 위에 있어 상승 추세가 우세하다고 판단한다.",
+            "evidence_roles": [
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:price:005930@6"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "up",
+                "reason": "가격이 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:MACD_Hist@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "down",
+                "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:RSI14@0"
+                ],
+                "interpretation": "reversal_risk",
+                "effect_direction": "non_directional",
+                "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+              }
+            ]
+          },
+          "d30": {
+            "rationale": "30일 기간 동안 삼성전자의 주가는 이동평균선 위에 있어 상승 추세가 지속될 가능성이 있다. 그러나 MACD의 하락 모멘텀과 중립 RSI는 상승 추세의 강도를 약화시킬 수 있다. 따라서 상승 추세가 지속될 가능성이 있지만, MACD의 하락 모멘텀을 고려하여 보수적으로 접근한다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으며, RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않는다.",
+            "scale_multiple": 0.5,
+            "magnitude_assumption": "30일 표준편차의 0.5배를 예상 수익률로 가정하여, 상승 추세의 지속 가능성을 반영하되 MACD의 하락 모멘텀을 고려한 보수적 접근을 취한다.",
+            "priority_reason": "이동평균선 위의 가격 위치가 상승 추세를 지지하며, MACD의 하락 모멘텀은 반대 요인으로 작용한다.",
+            "opposition_review": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으나, 현재 가격이 이동평균선 위에 있어 상승 추세가 우세하다고 판단한다.",
+            "evidence_roles": [
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:price:005930@6"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "up",
+                "reason": "가격이 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:MACD_Hist@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "down",
+                "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:RSI14@0"
+                ],
+                "interpretation": "reversal_risk",
+                "effect_direction": "non_directional",
+                "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+              }
+            ]
+          }
+        },
+        "requested_horizons": [
+          "d1",
+          "d7",
+          "d30"
+        ],
+        "accepted_horizons": [
+          "d1",
+          "d7",
+          "d30"
+        ],
+        "attempts": 1,
+        "constrained_counter_options": {},
+        "field_errors": {
+          "d1": {
+            "rationale": [
+              "rsi_collective_direction_attribution_ambiguous"
+            ]
+          },
+          "d7": {
+            "rationale": [
+              "neutral_rsi_cannot_support_or_oppose_direction"
+            ]
+          },
+          "d30": {
+            "rationale": [
+              "neutral_rsi_cannot_support_or_oppose_direction"
+            ]
+          }
+        },
+        "preserved_counter_conditions": {
+          "d1": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "d7": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "d30": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다."
+        },
+        "patches": {
+          "d1": {
+            "rationale": "주가가 20일, 30일, 60일 이동평균선 위에 있는 관측에서 추세 지속을 가정한다. MACD의 하락 모멘텀은 상승 전망에 반대하는 영향이다. 현재 가격과 이동평균의 관계를 우선한 미검증 상승 가정이다. RSI는 중립 구간으로 방향성을 제공하지 않는다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않으며, MACD의 하락 모멘텀이 상승 추세를 방해할 수 있다.",
+            "magnitude_assumption": "단기적으로 상승 추세가 지속될 가능성을 반영하여, 1일 표준편차의 0.5배를 예상 수익률로 가정한다. 이는 MACD의 하락 모멘텀을 고려한 보수적 접근이다.",
+            "priority_reason": "이동평균선 위의 가격 위치가 상승 추세를 지지하며, MACD의 하락 모멘텀은 반대 요인으로 작용한다.",
+            "opposition_review": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으나, 현재 가격이 이동평균선 위에 있어 상승 추세가 우세하다고 판단한다.",
+            "evidence_roles": [
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:price:005930@6"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "up",
+                "reason": "가격이 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:MACD_Hist@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "down",
+                "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:RSI14@0"
+                ],
+                "interpretation": "reversal_risk",
+                "effect_direction": "non_directional",
+                "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+              }
+            ]
+          },
+          "d7": {
+            "rationale": "주가가 20일, 30일, 60일 이동평균선 위에 있는 관측에서 추세 지속을 가정한다. MACD의 하락 모멘텀은 상승 전망에 반대하는 영향이다. 현재 가격과 이동평균의 관계를 우선한 미검증 상승 가정이다. RSI는 중립 구간으로 방향성을 제공하지 않는다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으며, RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않는다.",
+            "magnitude_assumption": "7일 표준편차의 0.5배를 예상 수익률로 가정하여, 상승 추세의 지속 가능성을 반영하되 MACD의 하락 모멘텀을 고려한 보수적 접근을 취한다.",
+            "priority_reason": "이동평균선 위의 가격 위치가 상승 추세를 지지하며, MACD의 하락 모멘텀은 반대 요인으로 작용한다.",
+            "opposition_review": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으나, 현재 가격이 이동평균선 위에 있어 상승 추세가 우세하다고 판단한다.",
+            "evidence_roles": [
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:price:005930@6"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "up",
+                "reason": "가격이 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:MACD_Hist@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "down",
+                "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:RSI14@0"
+                ],
+                "interpretation": "reversal_risk",
+                "effect_direction": "non_directional",
+                "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+              }
+            ]
+          },
+          "d30": {
+            "rationale": "주가가 20일, 30일, 60일 이동평균선 위에 있는 관측에서 추세 지속을 가정한다. MACD의 하락 모멘텀은 상승 전망에 반대하는 영향이다. 현재 가격과 이동평균의 관계를 우선한 미검증 상승 가정이다. RSI는 중립 구간으로 방향성을 제공하지 않는다.",
+            "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+            "limitations": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으며, RSI가 중립 구간에 있어 명확한 방향성을 제공하지 않는다.",
+            "magnitude_assumption": "30일 표준편차의 0.5배를 예상 수익률로 가정하여, 상승 추세의 지속 가능성을 반영하되 MACD의 하락 모멘텀을 고려한 보수적 접근을 취한다.",
+            "priority_reason": "이동평균선 위의 가격 위치가 상승 추세를 지지하며, MACD의 하락 모멘텀은 반대 요인으로 작용한다.",
+            "opposition_review": "MACD의 하락 모멘텀이 상승 추세를 방해할 수 있으나, 현재 가격이 이동평균선 위에 있어 상승 추세가 우세하다고 판단한다.",
+            "evidence_roles": [
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:price:005930@6"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "up",
+                "reason": "가격이 20일, 30일, 60일 이동평균선 위에 있어 상승 추세를 시사한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:MACD_Hist@0"
+                ],
+                "interpretation": "trend_continuation",
+                "effect_direction": "down",
+                "reason": "MACD가 시그널선 아래에 있어 하락 모멘텀이 존재한다."
+              },
+              {
+                "basis_id": "market:observations",
+                "observation_ids": [
+                  "market:indicator:005930:RSI14@0"
+                ],
+                "interpretation": "reversal_risk",
+                "effect_direction": "non_directional",
+                "reason": "코드 제공 해석: 중립 구간 RSI는 방향을 지지하거나 반대하는 근거가 아닙니다."
+              }
+            ]
+          }
+        },
+        "remaining_errors": {}
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "bb0cb2c96ee2b67ab00d4d4fe6e86ff16f44605edc3cce73254fd10753aac388"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "NON_UP",
+          "expected_return_pct": -1.0595,
+          "basis_ids": [
+            "market:1",
+            "news:0",
+            "news:1"
+          ],
+          "rationale": "삼성전자의 3분기 실적 발표가 시장 기대치를 초과할 경우 주가에 긍정적인 영향을 미칠 수 있다는 점과, HBM3E 판매 확대 및 서버 SSD 수요 증가가 DS 부문 매출에 기여할 수 있다는 점을 고려했습니다. 또한, MACD가 시그널 라인 아래에 머물러 있어 하락 모멘텀이 지속될 가능성이 있습니다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 위에 머물면 상방 압력이 지속되어 하락 가설이 약해질 수 있다.",
+          "limitations": "시장 기대치와의 비교가 명확하지 않아 실적 발표의 영향이 불확실하며, MACD와 시그널 라인의 교차 여부도 불확실합니다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "단기적으로 MACD가 시그널 라인 아래에 머물러 있어 하락 모멘텀이 지속될 가능성이 크다고 가정했습니다. 그러나 실적 발표의 긍정적 영향 가능성을 반영하여 하락 폭을 제한적으로 설정했습니다.",
+          "supporting_basis_ids": [
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "news:0",
+            "news:1"
+          ],
+          "priority_reason": "MACD의 하락 모멘텀 지속 가능성을 우선시했습니다.",
+          "no_opposing_reason": null,
+          "opposition_review": "삼성전자의 실적 발표가 시장 기대치를 초과할 경우 주가에 긍정적인 영향을 미칠 수 있습니다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:samsung_q3:news@0"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "삼성전자의 3분기 연결 매출과 영업이익이 시장 기대치를 초과할 경우 주가에 긍정적인 영향을 미칠 수 있습니다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:samsung_q3:news@2"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출 증가에 기여할 수 있습니다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 아래에 머물러 있어 하락 모멘텀이 지속될 가능성이 있습니다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "NON_UP",
+          "expected_return_pct": -2.3892,
+          "basis_ids": [
+            "market:1",
+            "news:1",
+            "news:2"
+          ],
+          "rationale": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출에 긍정적인 영향을 미칠 수 있으며, HBM4 샘플 공급이 성공적으로 이루어질 경우 첨단 제품 공급 확대에 기여할 수 있습니다. 그러나 MACD가 시그널 라인 아래에 머물러 있어 하락 모멘텀이 지속될 가능성이 있습니다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 위에 머물면 상방 압력이 지속되어 하락 가설이 약해질 수 있다.",
+          "limitations": "HBM4 양산 계획의 실현 여부가 불확실하며, MACD와 시그널 라인의 교차 여부도 불확실합니다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "중기적으로 MACD가 시그널 라인 아래에 머물러 있어 하락 모멘텀이 지속될 가능성이 크다고 가정했습니다. 그러나 HBM3E와 HBM4 관련 긍정적 요인을 반영하여 하락 폭을 제한적으로 설정했습니다.",
+          "supporting_basis_ids": [
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "news:1",
+            "news:2"
+          ],
+          "priority_reason": "MACD의 하락 모멘텀 지속 가능성을 우선시했습니다.",
+          "no_opposing_reason": null,
+          "opposition_review": "HBM4 샘플 공급이 성공적으로 이루어질 경우 첨단 제품 공급 확대에 기여할 수 있습니다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:samsung_q3:news@2"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출 증가에 기여할 수 있습니다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "news:2",
+              "observation_ids": [
+                "search:samsung_q3:news@3",
+                "search:samsung_q3:news@4"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 샘플 공급이 성공적으로 이루어질 경우 첨단 제품 공급 확대에 기여할 수 있습니다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 아래에 머물러 있어 하락 모멘텀이 지속될 가능성이 있습니다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "NON_UP",
+          "expected_return_pct": -4.8946,
+          "basis_ids": [
+            "market:1",
+            "news:1",
+            "news:2"
+          ],
+          "rationale": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출에 긍정적인 영향을 미칠 수 있으며, HBM4 샘플 공급이 성공적으로 이루어질 경우 첨단 제품 공급 확대에 기여할 수 있습니다. 그러나 MACD가 시그널 라인 아래에 머물러 있어 하락 모멘텀이 지속될 가능성이 있습니다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD 히스토그램이 0 위에 머물면 상방 압력이 지속되어 하락 가설이 약해질 수 있다.",
+          "limitations": "HBM4 양산 계획의 실현 여부가 불확실하며, MACD와 시그널 라인의 교차 여부도 불확실합니다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "장기적으로 MACD가 시그널 라인 아래에 머물러 있어 하락 모멘텀이 지속될 가능성이 크다고 가정했습니다. 그러나 HBM3E와 HBM4 관련 긍정적 요인을 반영하여 하락 폭을 제한적으로 설정했습니다.",
+          "supporting_basis_ids": [
+            "market:1"
+          ],
+          "opposing_basis_ids": [
+            "news:1",
+            "news:2"
+          ],
+          "priority_reason": "MACD의 하락 모멘텀 지속 가능성을 우선시했습니다.",
+          "no_opposing_reason": null,
+          "opposition_review": "HBM4 샘플 공급이 성공적으로 이루어질 경우 첨단 제품 공급 확대에 기여할 수 있습니다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:samsung_q3:news@2"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출 증가에 기여할 수 있습니다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "news:2",
+              "observation_ids": [
+                "search:samsung_q3:news@3",
+                "search:samsung_q3:news@4"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 샘플 공급이 성공적으로 이루어질 경우 첨단 제품 공급 확대에 기여할 수 있습니다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:005930:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널 라인 아래에 머물러 있어 하락 모멘텀이 지속될 가능성이 있습니다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "e7445656bd464082247021872bb184ff51e7df2cb562a09ab730fa80b800d92a"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "UP",
+          "expected_return_pct": 1.6815,
+          "basis_ids": [
+            "news:0",
+            "market:1"
+          ],
+          "rationale": "SK하이닉스의 최근 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났으며, AI 서버용 제품의 수요 증가와 메모리 가격 상승이 실적에 기여했다는 점이 주목된다. 이는 단기적으로 주가에 긍정적인 영향을 미칠 수 있다. 그러나 MACD가 시그널선보다 낮은 상태가 지속되고 있어 하락 모멘텀이 유지될 가능성도 있다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "MACD와 시그널선의 관계 변화 시점은 불확실하다. 또한, 시장의 변동성과 거래량 비율이 평균 수준에 머물러 있어 단기적인 주가 변동성을 예측하기 어렵다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "단기적으로는 실적 발표의 긍정적인 영향이 주가에 반영될 가능성이 있으나, MACD의 하락 모멘텀이 지속될 수 있어 보수적으로 0.5배를 적용한다.",
+          "supporting_basis_ids": [
+            "news:0"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "실적 발표의 긍정적인 영향이 단기적으로 주가에 반영될 가능성을 우선 고려했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD가 시그널선보다 낮은 상태가 지속되고 있어 하락 모멘텀이 유지될 가능성을 반대 요인으로 검토했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선보다 낮은 상태가 지속되고 있어 하락 모멘텀이 유지될 가능성이 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 7.7293,
+          "basis_ids": [
+            "news:1",
+            "market:1"
+          ],
+          "rationale": "중기적으로 SK하이닉스의 HBM4 출하 계획과 AI 서버용 제품의 수요 증가가 주가에 긍정적인 영향을 미칠 수 있다. 그러나 MACD가 시그널선보다 낮은 상태가 지속되고 있어 하락 모멘텀이 유지될 가능성도 있다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "HBM4 출하와 판매 확대가 계획대로 진행될지 여부는 아직 확인되지 않았다. MACD와 시그널선의 관계 변화 시점도 불확실하다.",
+          "scale_multiple": 1.0,
+          "magnitude_assumption": "HBM4 출하와 AI 서버용 제품 수요 증가가 중기적으로 긍정적인 영향을 미칠 수 있으나, MACD의 하락 모멘텀이 지속될 수 있어 1배를 적용한다.",
+          "supporting_basis_ids": [
+            "news:1"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "HBM4 출하와 AI 서버용 제품 수요 증가의 긍정적인 영향을 중기적으로 우선 고려했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD가 시그널선보다 낮은 상태가 지속되고 있어 하락 모멘텀이 유지될 가능성을 반대 요인으로 검토했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:sk_q3:news@2"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 출하가 계획대로 4분기에 시작되고 다음 해에 판매가 확대될 예정이다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선보다 낮은 상태가 지속되고 있어 하락 모멘텀이 유지될 가능성이 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 28.5773,
+          "basis_ids": [
+            "semiconductor:0",
+            "market:1"
+          ],
+          "rationale": "장기적으로 SK하이닉스의 AI 서버용 제품 수요 증가와 메모리 가격 상승이 지속된다면, 이는 주가에 긍정적인 영향을 미칠 수 있다. 그러나 MACD가 시그널선보다 낮은 상태가 지속되고 있어 하락 모멘텀이 유지될 가능성도 있다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "AI 서버용 제품의 수요와 메모리 가격의 변동성이 실적에 미치는 영향은 불확실하다. MACD와 시그널선의 관계 변화 시점도 불확실하다.",
+          "scale_multiple": 1.5,
+          "magnitude_assumption": "AI 서버용 제품 수요 증가와 메모리 가격 상승이 장기적으로 긍정적인 영향을 미칠 수 있으나, MACD의 하락 모멘텀이 지속될 수 있어 1.5배를 적용한다.",
+          "supporting_basis_ids": [
+            "semiconductor:0"
+          ],
+          "opposing_basis_ids": [
+            "market:1"
+          ],
+          "priority_reason": "AI 서버용 제품 수요 증가와 메모리 가격 상승의 긍정적인 영향을 장기적으로 우선 고려했다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD가 시그널선보다 낮은 상태가 지속되고 있어 하락 모멘텀이 유지될 가능성을 반대 요인으로 검토했다.",
+          "evidence_roles": [
+            {
+              "basis_id": "semiconductor:0",
+              "observation_ids": [
+                "technology:sk_q3:semiconductor@0",
+                "technology:sk_q3:semiconductor@1"
+              ],
+              "role": "supporting",
+              "interpretation": "business_scenario",
+              "reason": "AI 서버용 HBM, DDR5, eSSD의 판매 증가와 메모리 가격 상승이 지속된다면 긍정적인 영향을 미칠 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:1",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선보다 낮은 상태가 지속되고 있어 하락 모멘텀이 유지될 가능성이 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v2/results/MAPS-V2-20251121-000660__single_llm.json",
+        "sha256": "8cd7069bbda2e47de785b0164439388257b56c4bd3028d0b1e78addecea9afc5"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "NON_UP",
+          "expected_return_pct": -1.6815,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 최근 주가는 20일 이동평균선 아래에 위치하고 있으며, MACD가 시그널선보다 낮아 하락 모멘텀이 지속될 가능성이 있다. 이는 단기적으로 주가 하락을 예상하게 한다.",
+          "counter_condition": "주가가 20일 이동평균선을 상향 돌파하거나 MACD가 시그널선을 상향 돌파할 경우, 하락 전망이 약화될 수 있다.",
+          "limitations": "단기 예측은 시장 변동성에 크게 영향을 받을 수 있으며, 외부 경제 요인이나 기업의 새로운 발표에 따라 변동될 수 있다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "단기적으로 하락 모멘텀이 지속될 가능성이 높다고 판단하여, 표준편차의 절반 크기로 하락을 예상한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [],
+          "priority_reason": "MACD와 20일 이동평균선의 하락 신호를 우선적으로 고려하였다.",
+          "no_opposing_reason": "RSI가 중립 구간에 있어 방향성을 명확히 제시하지 않으나, 이는 하락 전망을 반박할 강력한 근거로 보지 않았다.",
+          "opposition_review": "RSI가 중립 구간에 있어 방향성을 명확히 제시하지 않으나, 이는 하락 전망을 반박할 강력한 근거로 보지 않았다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD 히스토그램이 음수로 하락 모멘텀을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MA20@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 20일 이동평균선 아래에 위치하여 하락 추세를 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "UP",
+          "expected_return_pct": 3.8647,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 주가는 최근 30일 및 60일 이동평균선 위에 위치하고 있어 중기적으로 상승 추세가 지속될 가능성이 있다. 그러나 MACD가 시그널선보다 낮아 하락 모멘텀의 위험도 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "중기 예측은 단기 시장 변동성에 영향을 받을 수 있으며, 외부 경제 요인이나 기업의 새로운 발표에 따라 변동될 수 있다.",
+          "scale_multiple": 0.5,
+          "magnitude_assumption": "중기적으로 상승 추세가 지속될 가능성이 높다고 판단하여, 표준편차의 절반 크기로 상승을 예상한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "30일 및 60일 이동평균선 위의 주가 위치를 상승 추세의 지표로 우선 고려하였다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD가 시그널선보다 낮아 하락 모멘텀의 위험이 존재하지만, 이는 상승 전망을 반박할 강력한 근거로 보지 않았다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MA30@0",
+                "market:indicator:000660:MA60@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 30일 및 60일 이동평균선 위에 위치하여 상승 추세를 시사한다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선보다 낮아 하락 모멘텀을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "UP",
+          "expected_return_pct": 19.0515,
+          "basis_ids": [
+            "market:observations"
+          ],
+          "rationale": "SK하이닉스의 주가는 30일 및 60일 이동평균선 위에 위치하고 있어 장기적으로 상승 추세가 지속될 가능성이 있다. 그러나 MACD가 시그널선보다 낮아 하락 모멘텀의 위험도 존재한다.",
+          "counter_condition": "코드 제공 조건(미검증): 향후 MACD가 시그널 아래에 머물면 하방 압력이 지속되어 상승 가설이 약해질 수 있다.",
+          "limitations": "장기 예측은 외부 경제 요인이나 기업의 새로운 발표에 따라 변동될 수 있으며, 시장 변동성에 영향을 받을 수 있다.",
+          "scale_multiple": 1.0,
+          "magnitude_assumption": "장기적으로 상승 추세가 지속될 가능성이 높다고 판단하여, 표준편차 크기로 상승을 예상한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "market:observations"
+          ],
+          "priority_reason": "30일 및 60일 이동평균선 위의 주가 위치를 상승 추세의 지표로 우선 고려하였다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD가 시그널선보다 낮아 하락 모멘텀의 위험이 존재하지만, 이는 상승 전망을 반박할 강력한 근거로 보지 않았다.",
+          "evidence_roles": [
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MA30@0",
+                "market:indicator:000660:MA60@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "주가가 30일 및 60일 이동평균선 위에 위치하여 상승 추세를 시사한다.",
+              "effect_direction": "up",
+              "effect_source": "cited_arithmetic"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "opposing",
+              "interpretation": "trend_continuation",
+              "reason": "MACD가 시그널선보다 낮아 하락 모멘텀을 시사한다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/observed_conflict_live_20261021_v2/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "55167cbfdebc6dd548d13136e29c2c052d61ca0ca73fec1e720a5d3f4f2e6934"
+      },
+      "before_errors": {},
+      "AI_fixture_text_changes": {},
+      "remaining_errors": {},
+      "forecasts": {
+        "d1": {
+          "direction": "NON_UP",
+          "expected_return_pct": -1.6815,
+          "basis_ids": [
+            "market:observations",
+            "news:0"
+          ],
+          "rationale": "SK하이닉스의 최근 실적 발표에서 매출과 이익이 모두 높은 수준을 기록했으며, 이는 긍정적인 사업 시나리오로 해석될 수 있다. 그러나 MACD 히스토그램이 음수로 나타나고 있어 단기적으로 하락 모멘텀이 지속될 가능성이 있다.",
+          "counter_condition": "MACD 히스토그램이 양수로 전환되거나, 가격이 20일 이동평균선을 상향 돌파하면 하락 전망이 약화될 수 있다.",
+          "limitations": "단기 예측은 시장의 변동성과 기술적 지표의 변화에 민감하며, 실적 발표 이후의 시장 반응이 충분히 반영되지 않았을 수 있다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "단기적으로 MACD 히스토그램의 음수 상태가 지속될 가능성을 고려하여, 1일 표준편차의 절반 크기로 하락을 예상한다.",
+          "supporting_basis_ids": [
+            "market:observations"
+          ],
+          "opposing_basis_ids": [
+            "news:0"
+          ],
+          "priority_reason": "MACD 히스토그램의 음수 상태가 단기 하락 모멘텀을 지지하고 있으며, 실적 발표의 긍정적 영향이 이미 가격에 반영되었을 가능성이 있다.",
+          "no_opposing_reason": null,
+          "opposition_review": "MACD 히스토그램이 양수로 전환되거나, 가격이 20일 이동평균선을 상향 돌파하면 하락 전망이 약화될 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:0",
+              "observation_ids": [
+                "search:sk_q3:news@0"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 높은 수준을 기록했다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:observations",
+              "observation_ids": [
+                "market:indicator:000660:MACD_Hist@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD 히스토그램이 음수로 나타나고 있어 단기적으로 하락 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d7": {
+          "direction": "NON_UP",
+          "expected_return_pct": -3.8647,
+          "basis_ids": [
+            "market:rejected:2",
+            "news:1"
+          ],
+          "rationale": "SK하이닉스의 HBM4 출하 계획이 4분기에 시작될 예정이며, 이는 중기적으로 매출 성장에 긍정적인 영향을 미칠 수 있다. 그러나 MACD와 시그널 간의 차이가 음수로 나타나고 있어 하락 모멘텀이 지속될 가능성이 있다.",
+          "counter_condition": "HBM4 출하가 계획대로 진행되고, MACD가 시그널을 상향 돌파하면 하락 전망이 약화될 수 있다.",
+          "limitations": "HBM4 출하 계획의 구체적인 일정과 시장 반응이 아직 명확하지 않으며, 기술적 지표의 변화에 따라 예측이 달라질 수 있다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "MACD와 시그널 간의 차이가 음수로 나타나고 있어, 7일 표준편차의 절반 크기로 하락을 예상한다.",
+          "supporting_basis_ids": [
+            "market:rejected:2"
+          ],
+          "opposing_basis_ids": [
+            "news:1"
+          ],
+          "priority_reason": "HBM4 출하 계획이 긍정적 영향을 미칠 수 있으나, MACD와 시그널 간의 차이가 음수로 나타나고 있어 하락 모멘텀이 지속될 가능성이 있다.",
+          "no_opposing_reason": null,
+          "opposition_review": "HBM4 출하가 계획대로 진행되고, MACD가 시그널을 상향 돌파하면 하락 전망이 약화될 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "news:1",
+              "observation_ids": [
+                "search:sk_q3:news@2"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "HBM4 출하가 4분기에 시작될 예정이며, 이는 매출 성장에 긍정적인 영향을 미칠 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:rejected:2",
+              "observation_ids": [
+                "market:indicator:000660:MACD@0",
+                "market:indicator:000660:MACD_Signal@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "MACD와 시그널 간의 차이가 음수로 나타나고 있어 하락 모멘텀이 지속될 가능성이 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        },
+        "d30": {
+          "direction": "NON_UP",
+          "expected_return_pct": -9.5258,
+          "basis_ids": [
+            "market:rejected:3",
+            "semiconductor:0"
+          ],
+          "rationale": "AI 서버용 제품의 수요 증가와 메모리 가격 상승이 SK하이닉스의 매출과 이익에 긍정적인 영향을 미칠 수 있다. 그러나 20일 이동평균선 아래에 위치한 가격이 하락 추세를 지속할 가능성이 있다.",
+          "counter_condition": "AI 서버용 제품 수요가 예상보다 증가하거나, 가격이 20일 이동평균선을 상향 돌파하면 하락 전망이 약화될 수 있다.",
+          "limitations": "장기 예측은 시장의 변동성과 기술적 지표의 변화에 민감하며, AI 서버용 제품 수요와 메모리 가격의 변동성이 실적에 미치는 영향이 불확실하다.",
+          "scale_multiple": -0.5,
+          "magnitude_assumption": "20일 이동평균선 아래에 위치한 가격이 하락 추세를 지속할 가능성을 고려하여, 30일 표준편차의 절반 크기로 하락을 예상한다.",
+          "supporting_basis_ids": [
+            "market:rejected:3"
+          ],
+          "opposing_basis_ids": [
+            "semiconductor:0"
+          ],
+          "priority_reason": "AI 서버용 제품의 수요 증가와 메모리 가격 상승이 긍정적 영향을 미칠 수 있으나, 가격이 20일 이동평균선 아래에 위치하여 하락 추세가 지속될 가능성이 있다.",
+          "no_opposing_reason": null,
+          "opposition_review": "AI 서버용 제품 수요가 예상보다 증가하거나, 가격이 20일 이동평균선을 상향 돌파하면 하락 전망이 약화될 수 있다.",
+          "evidence_roles": [
+            {
+              "basis_id": "semiconductor:0",
+              "observation_ids": [
+                "technology:sk_q3:semiconductor@0",
+                "technology:sk_q3:semiconductor@1"
+              ],
+              "role": "opposing",
+              "interpretation": "business_scenario",
+              "reason": "AI 서버용 제품의 수요 증가와 메모리 가격 상승이 SK하이닉스의 매출과 이익에 긍정적인 영향을 미칠 수 있다.",
+              "effect_direction": "up",
+              "effect_source": "model_assumption"
+            },
+            {
+              "basis_id": "market:rejected:3",
+              "observation_ids": [
+                "market:indicator:000660:MA20@0"
+              ],
+              "role": "supporting",
+              "interpretation": "trend_continuation",
+              "reason": "가격이 20일 이동평균선 아래에 위치하여 하락 추세가 지속될 가능성이 있다.",
+              "effect_direction": "down",
+              "effect_source": "cited_arithmetic"
+            }
+          ]
+        }
+      },
+      "repair_audit": null
+    }
+  ],
+  "actual_api_calls": 0,
+  "actual_api_cost_usd": "0",
+  "human_reviews": 0,
+  "price_labels_used": false,
+  "distinction": "Samsung A d1 collective reference ambiguous; d7/d30 explicitly wrong; prior accepted 3 opposition-review failures now blocked",
+  "unchanged_numbers_references_roles_and_counter_conditions": true
+}

@@ -1,0 +1,583 @@
+{
+  "status": "passed",
+  "scope": "real_metadata_crosswalk_and_simulated_missing_or_mismatched_file_checks_not_forecast",
+  "counts": {
+    "cases": 40,
+    "planned_assets": {
+      "document": 13,
+      "price": 40,
+      "calendar": 40
+    },
+    "planned_payload_paths": 93,
+    "existing_planned_payload_files": 0,
+    "document_case_links": 85,
+    "role_bindings": {
+      "market": 40,
+      "news": 45,
+      "semiconductor": 45,
+      "economy": 40
+    },
+    "approval_targets": 94,
+    "required_check_slots": 361,
+    "approved_targets": 0,
+    "source_file_statuses": {
+      "current_snapshot_only": 6,
+      "matched_prior_record": 47
+    }
+  },
+  "new_checks": {
+    "passed": 9,
+    "failed": 0,
+    "checks": [
+      "deterministic_rebuild_equal",
+      "opaque_source_hash_mismatch_retained_pending_40_cases",
+      "missing_source_retained_pending_40_cases",
+      "changed_frozen_cutoff_rejected",
+      "existing_output_refused_and_unchanged",
+      "prior_builder_111_hash_entries_unchanged",
+      "no_normalized_payload_or_approval_hash_fabricated",
+      "document_role_aliases_share_same_approval_target",
+      "crosswalk_rejected_by_builder_without_payload_reads"
+    ]
+  },
+  "candidate_evidence_references_checked": 138,
+  "source_byte_hashes_checked": 53,
+  "source_content_parsed": false,
+  "prior_hash_entries_preserved": 111,
+  "production_code_changed": false,
+  "full_183_regression_repeated": false,
+  "python_syntax_and_whitespace_files": 2,
+  "local_markdown_links": {
+    "documents": 7,
+    "links": 359,
+    "missing": 0
+  },
+  "git_diff_check_exit_code": 0,
+  "code": [
+    {
+      "path": "scripts/map_packet_sources_20261017.py",
+      "sha256": "0bb31ce441d056ace222eba85926b4bb2891d3cfc140ec057b9d63089b033a00"
+    },
+    {
+      "path": "outputs/packet_source_crosswalk_20261017_v1/verify_crosswalk.py",
+      "sha256": "372d3677b42b778024a7aa038f7aa69c5b64ddf19e7780d51ce0503950626162"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "docs/results/packet_source_crosswalk_20261017.json",
+      "sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45"
+    },
+    {
+      "path": "docs/COMMON_PACKET_SOURCE_MAP_20261017.md",
+      "sha256": "49ee995156879265cbd59628fe709fc1196b594bea466fe2db424f9caa7b6259"
+    },
+    {
+      "path": "outputs/packet_source_crosswalk_20261017_v1/checks.json",
+      "sha256": "a1ddfea007e16cee18ed9f155252afe905d1d234e653f7ec0382f81c37588e5a"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/common_packet_preparation_intervals_20261017.json",
+      "recorded_sha256": null,
+      "observed_sha256": "a3fa6cfa5926b4dda8a08fdcb01aa3f639a86524e6d02e3da1d2ecb9581e5dfd",
+      "status": "current_snapshot_only",
+      "purposes": [
+        "saved_metadata_or_prior_audit"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/evaluation_input_provenance_20261017.json",
+      "recorded_sha256": null,
+      "observed_sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1",
+      "status": "current_snapshot_only",
+      "purposes": [
+        "saved_metadata_or_prior_audit"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/evaluation_input_audit_20261017.json",
+      "recorded_sha256": "7b4e1402c1fb68819509dc9c3fb2239e55c1eb28fe594ddc0555f740e4ba432c",
+      "observed_sha256": "7b4e1402c1fb68819509dc9c3fb2239e55c1eb28fe594ddc0555f740e4ba432c",
+      "status": "matched_prior_record",
+      "purposes": [
+        "saved_metadata_or_prior_audit",
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/benchmarks/contribution_protocol_v2.json",
+      "recorded_sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "observed_sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "status": "matched_prior_record",
+      "purposes": [
+        "saved_metadata_or_prior_audit"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/corporate_action_effective_audit_20261017.json",
+      "recorded_sha256": "59cc1214c39e553110f0de868e9abe3363dfb71f7010f159d3b9ca220c393aad",
+      "observed_sha256": "59cc1214c39e553110f0de868e9abe3363dfb71f7010f159d3b9ca220c393aad",
+      "status": "matched_prior_record",
+      "purposes": [
+        "saved_metadata_or_prior_audit",
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/market_notice_audit_20261017.json",
+      "recorded_sha256": null,
+      "observed_sha256": "ab901da9a271673ada76aa36bfd3fafdb8088fa059b3ef905694791bfe5cc8f3",
+      "status": "current_snapshot_only",
+      "purposes": [
+        "saved_metadata_or_prior_audit"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/samsung_exdiv_audit_20261017.json",
+      "recorded_sha256": null,
+      "observed_sha256": "c5c6a9f97a14b76c0ed18d13e47b678b1248892f8817672408f7f070e0e974bb",
+      "status": "current_snapshot_only",
+      "purposes": [
+        "saved_metadata_or_prior_audit"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/hynix_bond_cleanup_audit_20261017.json",
+      "recorded_sha256": null,
+      "observed_sha256": "36927d993cdb8a809162f6d20ff69a5e62599252391c09c4eb61bc4a9543e7d8",
+      "status": "current_snapshot_only",
+      "purposes": [
+        "saved_metadata_or_prior_audit"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/hynix_share_delivery_audit_20261017.json",
+      "recorded_sha256": null,
+      "observed_sha256": "49612ed7e44a77d89e7a50efb8c1023f7f022ac14f35176a2b3042e012242782",
+      "status": "current_snapshot_only",
+      "purposes": [
+        "saved_metadata_or_prior_audit"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/hynix_february_dates_audit_20261017.json",
+      "recorded_sha256": "586a63313595910a937432671e63f1748a222715723c146278fe4a42f1b72696",
+      "observed_sha256": "586a63313595910a937432671e63f1748a222715723c146278fe4a42f1b72696",
+      "status": "matched_prior_record",
+      "purposes": [
+        "saved_metadata_or_prior_audit",
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/samsung_q3.web.json",
+      "recorded_sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+      "observed_sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "recorded_sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007",
+      "observed_sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/sk_q3.html",
+      "recorded_sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132",
+      "observed_sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+      "recorded_sha256": "79afa3d2513665c0ef2904d52c9fe303d53c34f1402383f09a7aee08a0bb9923",
+      "observed_sha256": "79afa3d2513665c0ef2904d52c9fe303d53c34f1402383f09a7aee08a0bb9923",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/fed_oct_statement.html",
+      "recorded_sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+      "observed_sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "recorded_sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0",
+      "observed_sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+      "recorded_sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+      "observed_sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+      "recorded_sha256": "1a2d4d41893d3963670a2cb9f6066ae0f7b9ce777681914b8ad64809e0fb8e9c",
+      "observed_sha256": "1a2d4d41893d3963670a2cb9f6066ae0f7b9ce777681914b8ad64809e0fb8e9c",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/samsung_q1_26.raw",
+      "recorded_sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad",
+      "observed_sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+      "recorded_sha256": "f5a5de4e48a6518e0b3407ef5b133eef67a21e3e37efeac4e0cc7cce20bce93f",
+      "observed_sha256": "f5a5de4e48a6518e0b3407ef5b133eef67a21e3e37efeac4e0cc7cce20bce93f",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_q4_guidance.web.json",
+      "recorded_sha256": "83c666b8e6198364d82c604d32dec06de8759d9c406858e3a5a9240b18c9b0d1",
+      "observed_sha256": "83c666b8e6198364d82c604d32dec06de8759d9c406858e3a5a9240b18c9b0d1",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+      "recorded_sha256": "3a370ef3ae86608a3542e5c77eb0d63eee7d1a3e06d5149ad1dbb7d3607581cc",
+      "observed_sha256": "3a370ef3ae86608a3542e5c77eb0d63eee7d1a3e06d5149ad1dbb7d3607581cc",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+      "recorded_sha256": "916765d540ebe0830f931c64632aa3a0b2c9f3a957f172d7cfca7521b07b5d7a",
+      "observed_sha256": "916765d540ebe0830f931c64632aa3a0b2c9f3a957f172d7cfca7521b07b5d7a",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_fy25.raw",
+      "recorded_sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864",
+      "observed_sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+      "recorded_sha256": "1e741a9cf66715de36429291d24f8b3e5fd7da097c3f35a7c6a9f842dac864d1",
+      "observed_sha256": "1e741a9cf66715de36429291d24f8b3e5fd7da097c3f35a7c6a9f842dac864d1",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_q1_26.raw",
+      "recorded_sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399",
+      "observed_sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+      "recorded_sha256": "199a640bab694da6e3d6d35c56d7c472e232e585efdb107fc5a9deae463ffd9c",
+      "observed_sha256": "199a640bab694da6e3d6d35c56d7c472e232e585efdb107fc5a9deae463ffd9c",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/discovery/sk_release_index.raw",
+      "recorded_sha256": "a6f5332b58f97c36fe5f5487c378d3b6baec8c32607445f5cc6c793943f3afd1",
+      "observed_sha256": "a6f5332b58f97c36fe5f5487c378d3b6baec8c32607445f5cc6c793943f3afd1",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_dec25.raw",
+      "recorded_sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918",
+      "observed_sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+      "recorded_sha256": "e65ec987cc0ea8d9f63ab0dd647b99905c1cf664cf218f1188fa8307da04a2d8",
+      "observed_sha256": "e65ec987cc0ea8d9f63ab0dd647b99905c1cf664cf218f1188fa8307da04a2d8",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_jan26.raw",
+      "recorded_sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f",
+      "observed_sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+      "recorded_sha256": "6feb0a5315a4d0a2f2a56e74d3a428f7ffa57581237aef90223b6e45d565942e",
+      "observed_sha256": "6feb0a5315a4d0a2f2a56e74d3a428f7ffa57581237aef90223b6e45d565942e",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_mar26.raw",
+      "recorded_sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953",
+      "observed_sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+      "recorded_sha256": "1edc5c89556bbc9d23598eaea5cab848d38b760aba3dd9725305c2de1f03710d",
+      "observed_sha256": "1edc5c89556bbc9d23598eaea5cab848d38b760aba3dd9725305c2de1f03710d",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_apr26.raw",
+      "recorded_sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05",
+      "observed_sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+      "recorded_sha256": "775f7fa2f115790811b18b9fa5eb76e7e74ce1b9e901fdaec9304d03ff17c9a4",
+      "observed_sha256": "775f7fa2f115790811b18b9fa5eb76e7e74ce1b9e901fdaec9304d03ff17c9a4",
+      "status": "matched_prior_record",
+      "purposes": [
+        "document_verification_extract"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+      "recorded_sha256": "dd343d48ba84b7bd6f2491b5aa8f954165097556681813d8ea614d25022a9eef",
+      "observed_sha256": "dd343d48ba84b7bd6f2491b5aa8f954165097556681813d8ea614d25022a9eef",
+      "status": "matched_prior_record",
+      "purposes": [
+        "calendar_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+      "recorded_sha256": "4bd6612a53cf6aa864e6d9951b67bf8079f2845399d862bd5e8c48e7582de17d",
+      "observed_sha256": "4bd6612a53cf6aa864e6d9951b67bf8079f2845399d862bd5e8c48e7582de17d",
+      "status": "matched_prior_record",
+      "purposes": [
+        "calendar_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_readiness_20261007_v1/krx_holidays_2026.json",
+      "recorded_sha256": "e60dc5a3d4f8a02afc842f34544f2edf162836bc124209b75dc7456030858dfe",
+      "observed_sha256": "e60dc5a3d4f8a02afc842f34544f2edf162836bc124209b75dc7456030858dfe",
+      "status": "matched_prior_record",
+      "purposes": [
+        "calendar_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+      "recorded_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+      "observed_sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e",
+      "status": "matched_prior_record",
+      "purposes": [
+        "price_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/outputs/evaluation_input_audit_20261017_v1/krx_000660_20240901_20260619_unadjusted.csv",
+      "recorded_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+      "observed_sha256": "fae57902466327d8be4290d2ecba66a16f53ddfd1fbc607bd59d0c8f1c96fe6c",
+      "status": "matched_prior_record",
+      "purposes": [
+        "price_preserved_source"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/manifest.json",
+      "recorded_sha256": "2958517005517c1bb9357dc800db25b7a6881395127c17ba2abc0c5cb8292955",
+      "observed_sha256": "2958517005517c1bb9357dc800db25b7a6881395127c17ba2abc0c5cb8292955",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/selection_audit.json",
+      "recorded_sha256": "dc31af4332dfb73bcde640547a139291bdc5beb875db37a78a91916cfda0dce4",
+      "observed_sha256": "dc31af4332dfb73bcde640547a139291bdc5beb875db37a78a91916cfda0dce4",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/inputs.document_draft.json",
+      "recorded_sha256": "92d2be06d7abd99bbd1e1c8f09a63476d948eae795494167e1a8638d29ae113a",
+      "observed_sha256": "92d2be06d7abd99bbd1e1c8f09a63476d948eae795494167e1a8638d29ae113a",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_execution_prep_20261008_v2/manifest.json",
+      "recorded_sha256": "beaa157e450b69aec403b1cd327f1dc0301dcd12e21ac6ff173d21dd4b725239",
+      "observed_sha256": "beaa157e450b69aec403b1cd327f1dc0301dcd12e21ac6ff173d21dd4b725239",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_execution_prep_20261008_v2/summary.json",
+      "recorded_sha256": "bf27eaee4783090269ebab98fc242483729e3ac575448c366821934a5aa43b83",
+      "observed_sha256": "bf27eaee4783090269ebab98fc242483729e3ac575448c366821934a5aa43b83",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_execution_prep_20261008_v2/inputs.mock.json",
+      "recorded_sha256": "d0b1882bc954cd407e8f7d2e60ea479db31fc1f4f0f096a32c50752ee225bea1",
+      "observed_sha256": "d0b1882bc954cd407e8f7d2e60ea479db31fc1f4f0f096a32c50752ee225bea1",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scoring_prep_20261010_v1/manifest.json",
+      "recorded_sha256": "911044d06be65827ba87b8a111c7266a09c78a2b7d60d2057bf0917609e3e43b",
+      "observed_sha256": "911044d06be65827ba87b8a111c7266a09c78a2b7d60d2057bf0917609e3e43b",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scoring_prep_20261010_v1/summary.json",
+      "recorded_sha256": "2cd30c16c83ac8efeed555af40abcde5f1995c7116c34ef636fcf5b86b991f0d",
+      "observed_sha256": "2cd30c16c83ac8efeed555af40abcde5f1995c7116c34ef636fcf5b86b991f0d",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_prices_20261008_v1/audit_summary.json",
+      "recorded_sha256": "3aa14c9982749eaaa28d96ebf393a6de6f3c5ab999982fd46bfe3115ba70faed",
+      "observed_sha256": "3aa14c9982749eaaa28d96ebf393a6de6f3c5ab999982fd46bfe3115ba70faed",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_prices_20261008_v1/methodology.json",
+      "recorded_sha256": "138468e8845cba6df99f99e294880d683d3b52ddeea3de50fe6250e0fc780436",
+      "observed_sha256": "138468e8845cba6df99f99e294880d683d3b52ddeea3de50fe6250e0fc780436",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/docs/results/evaluation_data_audit_20261016.json",
+      "recorded_sha256": "a0562276bce5becbc3470700d29e3007c3088aabee6672817f7d5ed4be5fd685",
+      "observed_sha256": "a0562276bce5becbc3470700d29e3007c3088aabee6672817f7d5ed4be5fd685",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    },
+    {
+      "path": "C:/Users/skht0/MAPS/scripts/audit_input_provenance_20261017.py",
+      "recorded_sha256": "3c6ac99a63561c6fd751cd0afb0467e032516942a0ad86a4c53dce9bd0657314",
+      "observed_sha256": "3c6ac99a63561c6fd751cd0afb0467e032516942a0ad86a4c53dce9bd0657314",
+      "status": "matched_prior_record",
+      "purposes": [
+        "prior_exposure_record"
+      ]
+    }
+  ],
+  "execution": {
+    "network_calls": 0,
+    "model_api_calls": 0,
+    "project_api_cost_usd": 0,
+    "model_payload_loads": 0,
+    "price_rows_parsed": 0,
+    "calendar_sessions_parsed": 0,
+    "arima_fits": 0,
+    "labels_generated": 0,
+    "human_reviews": 0,
+    "approval_records_created": 0,
+    "model_responses_reused": 0
+  },
+  "limits": [
+    "93 are planned normalization paths, none exists; 94 approval targets/361 checks are pending.",
+    "47 hashes matched prior records; six hashes are current snapshots without a prior comparison.",
+    "13 summary hashes and 40 date-close window hashes were reused as metadata, not recomputed.",
+    "Candidate evidence references do not authenticate a historical version or a reviewer.",
+    "Calendar case-level plans may share files only after matching version and metadata review."
+  ],
+  "next_action": "Prepare a 13-document human review checklist with source/summary locations and unresolved evidence; keep approvals pending."
+}

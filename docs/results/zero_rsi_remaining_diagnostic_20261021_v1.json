@@ -1,0 +1,225 @@
+{
+  "policy": "evidence_roles_v26",
+  "source_edits_after_freeze": 0,
+  "actual_api_calls": 0,
+  "cost_usd": "0",
+  "human_reviews": 0,
+  "rejected_periods": [
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "ce28301b202133f55f9937947c4a1bb973da888a10e29f8ae7e5da0bbfd51f03"
+      },
+      "horizon": "d1",
+      "expected_return_pct": -1.6057,
+      "last_repair_errors": [
+        "rsi_and_macd_joint_directional_attribution"
+      ],
+      "field_issues": {
+        "magnitude_assumption": [
+          "rsi_and_macd_joint_directional_attribution"
+        ]
+      },
+      "same_checks_under_v25": {
+        "magnitude_assumption": [
+          "rsi_and_macd_joint_directional_attribution"
+        ]
+      },
+      "failing_text": {
+        "magnitude_assumption": "단기적으로 RSI의 과매수 상태와 MACD의 상승 모멘텀을 고려하여 조정 가능성을 반영한 -0.5배를 적용했다. 이는 과거 변동성 기준으로 조정 위험을 반영한 수치다."
+      },
+      "offered_code_correction_fields": [],
+      "consensus_extractions": {
+        "magnitude_assumption": []
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "ce28301b202133f55f9937947c4a1bb973da888a10e29f8ae7e5da0bbfd51f03"
+      },
+      "horizon": "d7",
+      "expected_return_pct": -3.8329,
+      "last_repair_errors": [
+        "rsi_and_macd_joint_directional_attribution"
+      ],
+      "field_issues": {
+        "magnitude_assumption": [
+          "rsi_and_macd_joint_directional_attribution"
+        ]
+      },
+      "same_checks_under_v25": {
+        "magnitude_assumption": [
+          "rsi_and_macd_joint_directional_attribution"
+        ]
+      },
+      "failing_text": {
+        "magnitude_assumption": "7일 동안 RSI의 과매수 상태와 MACD의 상승 모멘텀을 고려하여 조정 가능성을 반영한 -0.5배를 적용했다. 이는 과거 변동성 기준으로 조정 위험을 반영한 수치다."
+      },
+      "offered_code_correction_fields": [],
+      "consensus_extractions": {
+        "magnitude_assumption": []
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+        "sha256": "ce28301b202133f55f9937947c4a1bb973da888a10e29f8ae7e5da0bbfd51f03"
+      },
+      "horizon": "d30",
+      "expected_return_pct": -9.4284,
+      "last_repair_errors": [
+        "rsi_and_macd_joint_directional_attribution"
+      ],
+      "field_issues": {
+        "magnitude_assumption": [
+          "rsi_and_macd_joint_directional_attribution"
+        ]
+      },
+      "same_checks_under_v25": {
+        "magnitude_assumption": [
+          "rsi_and_macd_joint_directional_attribution"
+        ]
+      },
+      "failing_text": {
+        "magnitude_assumption": "30일 동안 RSI의 과매수 상태와 MACD의 상승 모멘텀을 고려하여 조정 가능성을 반영한 -0.5배를 적용했다. 이는 과거 변동성 기준으로 조정 위험을 반영한 수치다."
+      },
+      "offered_code_correction_fields": [],
+      "consensus_extractions": {
+        "magnitude_assumption": []
+      }
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+        "sha256": "c71b2c116621693e25357b0f01d1035d71bdf488262bc489134924ff0025556e"
+      },
+      "horizon": "d1",
+      "expected_return_pct": -1.0595,
+      "last_repair_errors": [
+        "consensus_comparison_not_observed"
+      ],
+      "field_issues": {
+        "limitations": [
+          "consensus_comparison_not_observed"
+        ]
+      },
+      "same_checks_under_v25": {
+        "limitations": [
+          "consensus_comparison_not_observed"
+        ]
+      },
+      "failing_text": {
+        "limitations": "삼성전자의 실적 발표가 시장 기대를 초과했는지에 대한 정보가 부족하다. MACD와 시그널 라인의 교차 여부는 불확실하다."
+      },
+      "offered_code_correction_fields": [],
+      "consensus_extractions": {
+        "limitations": [
+          "삼성전자의실적발표가시장기대를초과"
+        ]
+      }
+    }
+  ],
+  "reference_issue": {
+    "source": {
+      "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+      "sha256": "54062b54d2bed640b974049546c239e39c94a88aae00c849d0e260d4fd65f0de"
+    },
+    "horizons": [
+      "d1",
+      "d7",
+      "d30"
+    ],
+    "observation": {
+      "company_scope": {
+        "basis": "body_name_mentions",
+        "companies": [
+          "삼성전자"
+        ],
+        "verified": false
+      },
+      "evidence_id": "market:price:005930@0",
+      "kind": "price",
+      "metadata": {
+        "availability_basis": "Trade date observed; actual first availability unknown, development reconstruction only",
+        "citation_policy": "observed_return_endpoints_v1",
+        "original_id": "price:005930",
+        "precision": "unknown",
+        "published_at": null,
+        "source_ref": "https://data.krx.co.kr/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020103",
+        "version_ref": "local-draft-sha256:36c5e4f66325d38da2c2119ca132294a9f69069a5f2c539db61a4e467f77671a;historical-vintage-unverified"
+      },
+      "quote": "{\"AssetCode\":\"005930\",\"Close\":50600,\"Date\":\"2024-11-13\",\"Volume\":52527995}",
+      "source_id": "market:price:005930",
+      "source_scope": {
+        "delivered": 18898,
+        "omitted": 0,
+        "original": 18898,
+        "state": "complete",
+        "unit": "characters"
+      }
+    },
+    "claim": "가격이 20일, 30일, 60일 이동평균선 위에 있어 상승 추세가 지속될 가능성을 시사한다.",
+    "finding": "AI review: a single 2024 close does not establish current 20/30/60-day MA position. Current MA data exist elsewhere in the payload; the selected citation is mismatched."
+  },
+  "volatility_misses": [
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "3bb3488e280c9d6d5d78e55f0e9fc9baa02e59d832e54a94042a0955853298b3"
+      },
+      "horizon": "d1",
+      "magnitude_assumption": "단기적으로 MACD와 변동성 지표가 하락 모멘텀을 시사하고 있어, 1일 후 수익률은 과거 변동성 기준의 -0.5배로 가정한다. 이는 미검증 가정이다.",
+      "priority_reason": "MACD와 변동성 지표가 하락 모멘텀을 시사하고 있어 단기적으로 하락 가능성이 더 크다고 판단했다.",
+      "detected_fields": {
+        "counter_condition": [
+          "counter_condition_event_effect_unverified"
+        ],
+        "opposition_review": [
+          "opposition_review_omits_selected_opposition"
+        ]
+      },
+      "finding": "AI-confirmed missed joint direction attribution: MACD and volatility both said to indicate downside momentum; existing bounded guard expects volatility-first wording."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "3bb3488e280c9d6d5d78e55f0e9fc9baa02e59d832e54a94042a0955853298b3"
+      },
+      "horizon": "d7",
+      "magnitude_assumption": "7일 후 수익률은 MACD와 변동성 지표가 하락 모멘텀을 시사하고 있어 과거 변동성 기준의 -0.5배로 가정한다. 이는 미검증 가정이다.",
+      "priority_reason": "MACD와 변동성 지표가 하락 모멘텀을 시사하고 있어 단기적으로 하락 가능성이 더 크다고 판단했다.",
+      "detected_fields": {
+        "counter_condition": [
+          "counter_condition_event_effect_unverified"
+        ],
+        "opposition_review": [
+          "opposition_review_omits_selected_opposition"
+        ]
+      },
+      "finding": "AI-confirmed missed joint direction attribution: MACD and volatility both said to indicate downside momentum; existing bounded guard expects volatility-first wording."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/zero_rsi_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "3bb3488e280c9d6d5d78e55f0e9fc9baa02e59d832e54a94042a0955853298b3"
+      },
+      "horizon": "d30",
+      "magnitude_assumption": "30일 후 수익률은 MACD와 변동성 지표가 하락 모멘텀을 시사하고 있어 과거 변동성 기준의 -0.5배로 가정한다. 이는 미검증 가정이다.",
+      "priority_reason": "MACD와 변동성 지표가 하락 모멘텀을 시사하고 있어 중기적으로 하락 가능성이 더 크다고 판단했다.",
+      "detected_fields": {
+        "counter_condition": [
+          "counter_condition_event_effect_unverified"
+        ],
+        "opposition_review": [
+          "opposition_review_omits_selected_opposition"
+        ]
+      },
+      "finding": "AI-confirmed missed joint direction attribution: MACD and volatility both said to indicate downside momentum; existing bounded guard expects volatility-first wording."
+    }
+  ],
+  "ai_classification": [
+    "SK C three-period magnitude prose weighs opposing observed RSI/MACD states and separately prioritizes RSI. The broad joint-attribution rule rejects this normal comparison; it also fires under v25. Orphan-protection declines the code candidate after removing its first sentence.",
+    "Samsung C d1 limitations explicitly say the consensus comparison information is lacking. The phrase 초과했는지에 대한 정보가 부족하다 is misread as an asserted beat, also under v25."
+  ]
+}

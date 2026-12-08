@@ -1,0 +1,6 @@
+openai==2.41.0
+pydantic==2.13.4
+httpx==0.28.1
+python-dotenv==1.2.2
+# Imported by the shared forecast module even when using bundled case data.
+psycopg2-binary>=2.9,<3

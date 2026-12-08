@@ -1,0 +1,647 @@
+{
+  "status": "passed",
+  "scope": "human_review_preparation_locations_hashes_and_pending_states_not_human_approval",
+  "counts": {
+    "documents": 13,
+    "cases": 40,
+    "document_case_links": 85,
+    "questions": 104,
+    "approval_categories": 39,
+    "raw_source_files": 12,
+    "supporting_files": 14,
+    "source_files_hashed": 30,
+    "prior_hash_matches": 29
+  },
+  "checks": {
+    "status": "passed",
+    "passed": 9,
+    "failed": 0,
+    "checks": [
+      "deterministic_json_and_markdown_match",
+      "exact_13_documents_40_cases_85_links",
+      "13_registry_locations_and_85_case_copy_pointers_verified",
+      "71_anchor_locations_in_14_supporting_files",
+      "13_time_mappings_preserved_104_questions_39_decisions_pending",
+      "worksheet_rejected_as_builder_manifest_without_payload_reads",
+      "existing_worksheet_outputs_refused_and_unchanged",
+      "30_source_files_unchanged_29_prior_hashes_matched",
+      "prior_crosswalk_5_code_and_artifact_hashes_preserved"
+    ],
+    "summaries": 13,
+    "copies": 85,
+    "anchor_entries": 71,
+    "inputs_hashed": 30,
+    "prior_input_hash_matches": 29,
+    "previous_crosswalk_hash_entries_preserved": 5,
+    "builder_guard": {
+      "version": "maps_packet_build_v1",
+      "status": "blocked",
+      "execution_enabled": false,
+      "eligible_packets": 0,
+      "provenance_authenticated": false,
+      "validated_packets": 0,
+      "payload_files_read": 0,
+      "protocol_sha256": "fac912cc56464850bf7360dcae865d6ad6961a565e672e31e37d38ba066dc96c",
+      "scope": null,
+      "cases": [
+        {
+          "id": "MAPS-V2-20251103-005930",
+          "company_code": "005930",
+          "as_of": "2025-11-03T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20251103-000660",
+          "company_code": "000660",
+          "as_of": "2025-11-03T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20251112-005930",
+          "company_code": "005930",
+          "as_of": "2025-11-12T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20251112-000660",
+          "company_code": "000660",
+          "as_of": "2025-11-12T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20251121-005930",
+          "company_code": "005930",
+          "as_of": "2025-11-21T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20251121-000660",
+          "company_code": "000660",
+          "as_of": "2025-11-21T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20251202-005930",
+          "company_code": "005930",
+          "as_of": "2025-12-02T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20251202-000660",
+          "company_code": "000660",
+          "as_of": "2025-12-02T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20251211-005930",
+          "company_code": "005930",
+          "as_of": "2025-12-11T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20251211-000660",
+          "company_code": "000660",
+          "as_of": "2025-12-11T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20251222-005930",
+          "company_code": "005930",
+          "as_of": "2025-12-22T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20251222-000660",
+          "company_code": "000660",
+          "as_of": "2025-12-22T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260105-005930",
+          "company_code": "005930",
+          "as_of": "2026-01-05T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260105-000660",
+          "company_code": "000660",
+          "as_of": "2026-01-05T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260114-005930",
+          "company_code": "005930",
+          "as_of": "2026-01-14T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260114-000660",
+          "company_code": "000660",
+          "as_of": "2026-01-14T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260123-005930",
+          "company_code": "005930",
+          "as_of": "2026-01-23T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260123-000660",
+          "company_code": "000660",
+          "as_of": "2026-01-23T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260203-005930",
+          "company_code": "005930",
+          "as_of": "2026-02-03T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260203-000660",
+          "company_code": "000660",
+          "as_of": "2026-02-03T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260212-005930",
+          "company_code": "005930",
+          "as_of": "2026-02-12T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260212-000660",
+          "company_code": "000660",
+          "as_of": "2026-02-12T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260226-005930",
+          "company_code": "005930",
+          "as_of": "2026-02-26T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260226-000660",
+          "company_code": "000660",
+          "as_of": "2026-02-26T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260310-005930",
+          "company_code": "005930",
+          "as_of": "2026-03-10T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260310-000660",
+          "company_code": "000660",
+          "as_of": "2026-03-10T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260319-005930",
+          "company_code": "005930",
+          "as_of": "2026-03-19T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260319-000660",
+          "company_code": "000660",
+          "as_of": "2026-03-19T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260330-005930",
+          "company_code": "005930",
+          "as_of": "2026-03-30T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260330-000660",
+          "company_code": "000660",
+          "as_of": "2026-03-30T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260408-005930",
+          "company_code": "005930",
+          "as_of": "2026-04-08T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260408-000660",
+          "company_code": "000660",
+          "as_of": "2026-04-08T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260417-005930",
+          "company_code": "005930",
+          "as_of": "2026-04-17T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260417-000660",
+          "company_code": "000660",
+          "as_of": "2026-04-17T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260428-005930",
+          "company_code": "005930",
+          "as_of": "2026-04-28T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260428-000660",
+          "company_code": "000660",
+          "as_of": "2026-04-28T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260511-005930",
+          "company_code": "005930",
+          "as_of": "2026-05-11T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260511-000660",
+          "company_code": "000660",
+          "as_of": "2026-05-11T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260520-005930",
+          "company_code": "005930",
+          "as_of": "2026-05-20T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        },
+        {
+          "id": "MAPS-V2-20260520-000660",
+          "company_code": "000660",
+          "as_of": "2026-05-20T09:00:00+09:00",
+          "status": "blocked",
+          "issues": [],
+          "input_sha256": null
+        }
+      ],
+      "files": [],
+      "global_issues": [
+        "manifest_or_cohort_approval_invalid"
+      ]
+    },
+    "execution": {
+      "network_calls": 0,
+      "model_api_calls": 0,
+      "project_api_cost_usd": 0,
+      "model_payload_loads": 0,
+      "human_reviews": 0,
+      "independent_ai_reviews": 0,
+      "arima_fits": 0,
+      "labels_generated": 0,
+      "forecasts_generated": 0,
+      "production_code_changes": 0
+    }
+  },
+  "python_syntax_and_whitespace_files": 2,
+  "local_links": {
+    "documents": 5,
+    "file_or_directory_links": 394,
+    "line_links": 27,
+    "worksheet_section_links": 13,
+    "missing": 0
+  },
+  "git_diff_check_exit_code": 0,
+  "production_changes": false,
+  "full_regression_183_repeated": false,
+  "source_hashes": [
+    {
+      "file": "C:/Users/skht0/MAPS/docs/results/evaluation_input_provenance_20261017.json",
+      "sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1",
+      "prior_sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/MAPS/docs/results/packet_source_crosswalk_20261017.json",
+      "sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45",
+      "prior_sha256": null,
+      "prior_hash_matched": null
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v3/sources.json",
+      "sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e",
+      "prior_sha256": "8c1f5b30d1e2fdf5c4aec15e055cdd0c54ade67395a72542e1c51b74731bc63e",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_scope_20261008_v1/inputs.document_draft.json",
+      "sha256": "92d2be06d7abd99bbd1e1c8f09a63476d948eae795494167e1a8638d29ae113a",
+      "prior_sha256": "92d2be06d7abd99bbd1e1c8f09a63476d948eae795494167e1a8638d29ae113a",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/samsung_q3.web.json",
+      "sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+      "prior_sha256": "2845a0cc9062f5970f6c56e8545e26bce2b71f83c424e1da02c5e9c71d8f0374",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/samsung_q3.txt",
+      "sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007",
+      "prior_sha256": "f6a3a47d71a1c235035ab14d2fee1bd6828e9fba477b18bc6eb63a5e73f04007",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/sk_q3.html",
+      "sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132",
+      "prior_sha256": "d31da6bca6a299c3180dd354f0246163a48b4cffb011d7c6249aed04823b9132",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/sk_q3.txt",
+      "sha256": "79afa3d2513665c0ef2904d52c9fe303d53c34f1402383f09a7aee08a0bb9923",
+      "prior_sha256": "79afa3d2513665c0ef2904d52c9fe303d53c34f1402383f09a7aee08a0bb9923",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/raw/fed_oct_statement.html",
+      "sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+      "prior_sha256": "042319c0a71fc02f4ce0362685b4a482033b47c16852427551181102a8bd915d",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_documents_20261008_v1/text/fed_oct_statement.txt",
+      "sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0",
+      "prior_sha256": "2cb6f4941dd1b6f94754c87690169054cf064f00b26c10bbcd97a9986d2d42f0",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_releases.web.json",
+      "sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+      "prior_sha256": "e2f2611624229e4e1dd20555db3f0d790f5b3236ec427be97692cab2dd5a28ef",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_fy25.txt",
+      "sha256": "1a2d4d41893d3963670a2cb9f6066ae0f7b9ce777681914b8ad64809e0fb8e9c",
+      "prior_sha256": "1a2d4d41893d3963670a2cb9f6066ae0f7b9ce777681914b8ad64809e0fb8e9c",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/samsung_q1_26.raw",
+      "sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad",
+      "prior_sha256": "5d81152855c4b31cea1ed282df9984ec8c44214f111361abef3d34c6b35a48ad",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_26.txt",
+      "sha256": "f5a5de4e48a6518e0b3407ef5b133eef67a21e3e37efeac4e0cc7cce20bce93f",
+      "prior_sha256": "f5a5de4e48a6518e0b3407ef5b133eef67a21e3e37efeac4e0cc7cce20bce93f",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/samsung_q4_guidance.web.json",
+      "sha256": "83c666b8e6198364d82c604d32dec06de8759d9c406858e3a5a9240b18c9b0d1",
+      "prior_sha256": "83c666b8e6198364d82c604d32dec06de8759d9c406858e3a5a9240b18c9b0d1",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q4_guidance.txt",
+      "sha256": "3a370ef3ae86608a3542e5c77eb0d63eee7d1a3e06d5149ad1dbb7d3607581cc",
+      "prior_sha256": "3a370ef3ae86608a3542e5c77eb0d63eee7d1a3e06d5149ad1dbb7d3607581cc",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/samsung_q1_guidance.txt",
+      "sha256": "916765d540ebe0830f931c64632aa3a0b2c9f3a957f172d7cfca7521b07b5d7a",
+      "prior_sha256": "916765d540ebe0830f931c64632aa3a0b2c9f3a957f172d7cfca7521b07b5d7a",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_fy25.raw",
+      "sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864",
+      "prior_sha256": "581a8e28f3db3a5daaf58d71ec5a29718113bd890af8222b1f3b535a4912e864",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_fy25.txt",
+      "sha256": "1e741a9cf66715de36429291d24f8b3e5fd7da097c3f35a7c6a9f842dac864d1",
+      "prior_sha256": "1e741a9cf66715de36429291d24f8b3e5fd7da097c3f35a7c6a9f842dac864d1",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/sk_q1_26.raw",
+      "sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399",
+      "prior_sha256": "c2fe1454c8e2362e960d114a295737cf2eb384b49017043ebbc9401098637399",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/sk_q1_26.txt",
+      "sha256": "199a640bab694da6e3d6d35c56d7c472e232e585efdb107fc5a9deae463ffd9c",
+      "prior_sha256": "199a640bab694da6e3d6d35c56d7c472e232e585efdb107fc5a9deae463ffd9c",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/discovery/sk_release_index.raw",
+      "sha256": "a6f5332b58f97c36fe5f5487c378d3b6baec8c32607445f5cc6c793943f3afd1",
+      "prior_sha256": "a6f5332b58f97c36fe5f5487c378d3b6baec8c32607445f5cc6c793943f3afd1",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_dec25.raw",
+      "sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918",
+      "prior_sha256": "26af436af636baacb022eb1c45e2a116319c6f5f17e2cf4aa777ad9ed8294918",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_dec25.txt",
+      "sha256": "e65ec987cc0ea8d9f63ab0dd647b99905c1cf664cf218f1188fa8307da04a2d8",
+      "prior_sha256": "e65ec987cc0ea8d9f63ab0dd647b99905c1cf664cf218f1188fa8307da04a2d8",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_jan26.raw",
+      "sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f",
+      "prior_sha256": "8e50a21bf2ed3431b64734806dda19c8612a6c6647ce2628c3fe1100fa8d0a3f",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_jan26.txt",
+      "sha256": "6feb0a5315a4d0a2f2a56e74d3a428f7ffa57581237aef90223b6e45d565942e",
+      "prior_sha256": "6feb0a5315a4d0a2f2a56e74d3a428f7ffa57581237aef90223b6e45d565942e",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_mar26.raw",
+      "sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953",
+      "prior_sha256": "01bf5dce06084880b8792167647c3d1117202f778b812db71c0c51a21749a953",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_mar26.txt",
+      "sha256": "1edc5c89556bbc9d23598eaea5cab848d38b760aba3dd9725305c2de1f03710d",
+      "prior_sha256": "1edc5c89556bbc9d23598eaea5cab848d38b760aba3dd9725305c2de1f03710d",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/releases/fed_apr26.raw",
+      "sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05",
+      "prior_sha256": "15313383afa93018568340066fa5a57f43c4a37a7a5350318c07435e92fa1f05",
+      "prior_hash_matched": true
+    },
+    {
+      "file": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_evaluation_followup_20261008_v2/text/fed_apr26.txt",
+      "sha256": "775f7fa2f115790811b18b9fa5eb76e7e74ce1b9e901fdaec9304d03ff17c9a4",
+      "prior_sha256": "775f7fa2f115790811b18b9fa5eb76e7e74ce1b9e901fdaec9304d03ff17c9a4",
+      "prior_hash_matched": true
+    }
+  ],
+  "prior_crosswalk_hashes": [
+    {
+      "path": "scripts/map_packet_sources_20261017.py",
+      "sha256": "0bb31ce441d056ace222eba85926b4bb2891d3cfc140ec057b9d63089b033a00"
+    },
+    {
+      "path": "outputs/packet_source_crosswalk_20261017_v1/verify_crosswalk.py",
+      "sha256": "372d3677b42b778024a7aa038f7aa69c5b64ddf19e7780d51ce0503950626162"
+    },
+    {
+      "path": "docs/results/packet_source_crosswalk_20261017.json",
+      "sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45"
+    },
+    {
+      "path": "docs/COMMON_PACKET_SOURCE_MAP_20261017.md",
+      "sha256": "49ee995156879265cbd59628fe709fc1196b594bea466fe2db424f9caa7b6259"
+    },
+    {
+      "path": "outputs/packet_source_crosswalk_20261017_v1/checks.json",
+      "sha256": "a1ddfea007e16cee18ed9f155252afe905d1d234e653f7ec0382f81c37588e5a"
+    }
+  ],
+  "code": [
+    {
+      "path": "scripts/prepare_document_checklist_20261017.py",
+      "sha256": "2289044c2f6c5088bae8938a57d672149734f65b9f559c55f9764a89a09a3257"
+    },
+    {
+      "path": "outputs/document_human_checklist_20261017_v1/verify_checklist.py",
+      "sha256": "e0ad107b16b4b82093a118ad04ccad314507d32b55623a4b41b25bd61d3a05c1"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "docs/results/document_human_checklist_20261017.json",
+      "sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d"
+    },
+    {
+      "path": "docs/DOCUMENT_HUMAN_CHECKLIST_20261017.md",
+      "sha256": "855607e0b1af250ccebf260fed058d983704723267e679a96704a51193b2e1d4"
+    },
+    {
+      "path": "outputs/document_human_checklist_20261017_v1/checks.json",
+      "sha256": "a043760df5b6b556cab85856a1eed8973dd5f5d930483320d70cedd57e8aa183"
+    }
+  ],
+  "execution": {
+    "network_calls": 0,
+    "model_api_calls": 0,
+    "project_api_cost_usd": 0,
+    "model_payload_loads": 0,
+    "human_reviews": 0,
+    "independent_ai_reviews": 0,
+    "arima_fits": 0,
+    "labels_generated": 0,
+    "forecasts_generated": 0,
+    "production_code_changes": 0
+  },
+  "limits": [
+    "All 104 question results and 39 category decisions remain pending; no human approval recorded.",
+    "Summary hash matches and locator matches do not certify source accuracy or historical availability.",
+    "Registry has 31 sources and old draft has 60 cases; preparatory exposure scope is recorded in E09.",
+    "The worksheet is not a packet, normalized payload or builder approval manifest."
+  ],
+  "next_actions": [
+    "Human reviewer starts samsung_q3 C1-C4 and records evidence/notes.",
+    "Independent preparation can map price/calendar availability, version and adjustment/session review questions."
+  ]
+}

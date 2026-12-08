@@ -1,0 +1,343 @@
+{
+  "checked_at": "2026-10-19T16:19:50.313119+09:00",
+  "status": "original-plan contract implemented; actual four-tool collection and resumed integration complete; semantic review not passed; predictive evaluation not run",
+  "contract_version": "domain_impact_v1",
+  "runtime_changes": {
+    "experts": "source-linked conditional domain findings without price direction fields",
+    "final": "joint 1/7/30-calendar-day direction and numerical return estimates with explicit abstention",
+    "production_and_evaluation": "shared domain_reasoning.run_pipeline",
+    "compression": "bounded findings with exact selected quotes; full source packet not passed to panel final",
+    "legacy": "old ProductionReport, ACL18 and frozen v2 adapter preserved"
+  },
+  "runs": [
+    {
+      "path": "benchmarks\\runs\\domain_alignment_20261019_v1",
+      "completed": false,
+      "error_type": "RuntimeError",
+      "tool_invocations": {
+        "search_news_and_disclosures": {
+          "args": [],
+          "kwargs": {
+            "query": "삼성전자",
+            "news_count": 3
+          }
+        },
+        "analyze_macro_economy": {
+          "args": [],
+          "kwargs": {
+            "question": "삼성전자(005930)의 반도체 사업과 관련된 금리, 환율, 무역정책, 지정학적 리스크, PMI, 수출 동향에 대한 분석을 요청합니다."
+          }
+        },
+        "analyze_market_technicals": {
+          "args": [],
+          "kwargs": {
+            "collect_data": false,
+            "asset_code": "005930"
+          }
+        },
+        "analyze_semiconductor_tech": {
+          "args": [],
+          "kwargs": {
+            "query": "Samsung HBM 삼성전자"
+          }
+        }
+      },
+      "actual_api_calls": 17,
+      "cost_usd": 0.06584324,
+      "unresolved_reserved_usd": 0,
+      "original_files_unchanged": true,
+      "diagnosis": "final used evidence IDs instead of finding IDs; rejected",
+      "reused_model_analyses": 0
+    },
+    {
+      "path": "benchmarks\\runs\\domain_alignment_20261019_v2",
+      "completed": false,
+      "error_type": "ValueError",
+      "actual_api_calls": 4,
+      "cost_usd": 0.011342249999999998,
+      "unresolved_reserved_usd": 0,
+      "prior_case_accounted_usd": 0.06584324,
+      "reused_real_tools": 4,
+      "original_files_unchanged": true,
+      "diagnosis": "technical analysis restated a quantity and narrowed HBM to HBM4; rejected",
+      "reused_model_analyses": 0
+    },
+    {
+      "path": "benchmarks\\runs\\domain_alignment_20261019_v3",
+      "completed": false,
+      "error_type": "ValidationError",
+      "validation_errors": [
+        {
+          "loc": [
+            "d1"
+          ],
+          "type": "value_error"
+        },
+        {
+          "loc": [
+            "d7"
+          ],
+          "type": "value_error"
+        },
+        {
+          "loc": [
+            "d30"
+          ],
+          "type": "value_error"
+        }
+      ],
+      "actual_api_calls": 5,
+      "cost_usd": 0.215995,
+      "unresolved_reserved_usd": 0,
+      "prior_case_accounted_usd": 0.06584324,
+      "reused_real_tools": 4,
+      "original_files_unchanged": true,
+      "diagnosis": "directional final omitted numeric returns; rejected",
+      "reused_model_analyses": 0
+    },
+    {
+      "path": "benchmarks\\runs\\domain_alignment_20261019_v4",
+      "completed": true,
+      "check_status": "contract_passed",
+      "issues": [],
+      "actual_api_calls": 5,
+      "cost_usd": 0.223175,
+      "unresolved_reserved_usd": 0,
+      "prior_case_accounted_usd": 0.06584324,
+      "reused_real_tools": 4,
+      "original_files_unchanged": true,
+      "diagnosis": null,
+      "reused_model_analyses": 0
+    }
+  ],
+  "latest_run": "benchmarks\\runs\\domain_alignment_20261019_v4",
+  "base": {
+    "target": "삼성전자",
+    "as_of": "2026-10-19",
+    "horizon_unit": "calendar_days",
+    "method": "domain_impact_v1",
+    "source_sha256": "b44b8b22ea45b0806d07417e4a9f1e9edcf9350f59350b6e48e7539de135520e",
+    "base_date": "2026-10-16",
+    "base_close": 217000.0,
+    "return_unit": "percent",
+    "return_formula": "100 * (target_close / base_close - 1)",
+    "target_rule": "first trading close on or after as_of + N calendar days",
+    "nominal_target_dates": {
+      "1": "2026-10-20",
+      "7": "2026-10-26",
+      "30": "2026-11-18"
+    },
+    "time_check": "recorded dates only; intraday availability and publication vintages require separate validation"
+  },
+  "findings_per_role": {
+    "news": 0,
+    "economy": 4,
+    "market": 2,
+    "semiconductor": 4
+  },
+  "forecast_outputs": {
+    "1": {
+      "direction": "NON_UP",
+      "expected_return_pct": -1.0
+    },
+    "7": {
+      "direction": "NON_UP",
+      "expected_return_pct": -2.0
+    },
+    "30": {
+      "direction": "ABSTAIN",
+      "expected_return_pct": null
+    }
+  },
+  "output_interpretation": "Development model outputs, not investment recommendations or measured predictive performance",
+  "integration": {
+    "final_basis_count": 10,
+    "final_user_payload_characters": 29312,
+    "final_receives_full_source_packet": false,
+    "code_check": "contract_passed"
+  },
+  "model": {
+    "previous_development": "gpt-4o-mini-2024-07-18",
+    "current_requested": "gpt-4o",
+    "current_resolved": "gpt-4o-2024-08-06",
+    "change_reason": "Repeated role/fact conflation in mini outputs; not a predictive-performance comparison",
+    "same_model_required_for_abc": true
+  },
+  "semantic_review": {
+    "kind": "AI source/output inspection, not human review",
+    "status": "needs_review",
+    "issues": [
+      "Economy finding 3 assumes lower USD/KRW improves export competitiveness without explaining price currency/import-cost/hedging conditions.",
+      "Technology finding 0 uses the February HBM4E sampling plan but does not reconcile the later May sample-shipment source.",
+      "Final -1% and -2% estimates lack an explicit quantitative magnitude derivation; they are uncalibrated model estimates.",
+      "Some market prose speculates about investor psychology/price-move causes; these are not observed flow or sentiment data."
+    ],
+    "improvements_observed": [
+      "Expert outputs no longer contain per-horizon directional vote fields.",
+      "Weak news generated no admitted findings and did not supply a forecast basis.",
+      "Final direction/return sign, non-null requirements and citation IDs are constrained and checked."
+    ]
+  },
+  "limitations": [
+    "News retrieved 3 items but admitted material-business findings 0.",
+    "Fundamental statements and complete product/order/yield/DRAM-price coverage remain missing.",
+    "Current market handoff primarily contains close-price observations; full technical/flow indicator handoff remains to be aligned.",
+    "Current live case is not a certified 09:00 historical replay. Historical 40-case eligibility remains pending.",
+    "No role ablation, compression-effect or regime-performance experiment was run.",
+    "Legacy optional peer-review mode has not been migrated to domain findings."
+  ],
+  "verification": {
+    "unique_tests": 41,
+    "suites": {
+      "test_domain_reasoning.py": 8,
+      "test_production_report.py": 7,
+      "test_independent_reasoning.py": 6,
+      "test_contribution.py": 11,
+      "test_score_forecasts.py": 9
+    },
+    "tests": "synthetic/local checks; not prediction accuracy",
+    "old_run_artifact_hashes_checked": 191,
+    "old_run_artifact_mismatches": []
+  },
+  "execution": {
+    "api_attempts": 31,
+    "http_success": 31,
+    "http_failures": 0,
+    "workflow_failures": 3,
+    "completed_workflows": 1,
+    "embedding_calls": 2,
+    "fresh_real_tool_collections": 4,
+    "reuse": "v2/v3/v4 each reused the same four v1 receipts; all analyses/finals regenerated",
+    "usage_priced_usd": "0.51635549",
+    "new_unresolved_reserved_usd": "0",
+    "opening_accounted_usd": "9.16218224",
+    "closing_accounted_usd": "9.67853773",
+    "case_budget_usd": "1.0",
+    "shared_cap_usd": "15.48615315",
+    "cost_basis": "stored usage and preserved rates, not invoice; previous unresolved reservations carried forward"
+  },
+  "main_evaluation_executed": false,
+  "new_gold_labels_read": false,
+  "schedules_created": 0,
+  "code_hashes": {
+    "domain_reasoning.py": "dcb949c9feb618b2b89d9edae1a7f2419616280a0786bcbc29e0e6ea565e3355",
+    "main.py": "4890f29535bc1cacc92eb0d7f546bb1b97e2342c5be80d6022fa09974dfabafc",
+    "agent_team.py": "7a759c03ddac2d81fdcc548371febf076b5cb4226741875b7209d3b5d9344776",
+    "evidence_contract.py": "28abfffb90bc0474378ae229fd70cc5b4f824883ba6d3bad4ff35841c12c8ae5",
+    "scripts/check_production_connection.py": "fb4dcf4d7c748c360ef47e639e3f5c6b21e738eba08f314768a86e528d340093",
+    "benchmarks/contribution.py": "2a6cacd621e4f1f43a51cfcb27a86c09d72ac67c3cfc2f264ef997100bba7b6c",
+    "benchmarks/score_forecasts.py": "ece212733e57d92be1740a39fb3376699b3a7574b94361535ad19b74602dcb72",
+    "benchmarks/contribution_protocol_v3.json": "99ffffa54ff1dc812c2fed16773703506605f97eed60c78ad0432cac63e64eeb",
+    "tests/test_domain_reasoning.py": "b587f39002ab4445d1deba7a85e74816d6bde167a9356cc5dbe69e56311e05b7",
+    "tests/test_production_report.py": "99758351a587e804c01f262b587d3dd59f4fb641a2eefec53fb3530923ed0824"
+  },
+  "artifact_hashes": {
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\analyze_macro_economy.json": "58c4e5a27c98686d30f18b14b022c99d071c64791ac3ce36d0f0ab29a0f7c094",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\analyze_market_technicals.json": "cf641fa6cfee68268c8bbafb65d82b7fc9d5ed37965e9e337f798623897fa188",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\analyze_semiconductor_tech.json": "1c765ca89a36d3d1ec5b7db266a7045423f541750e0a01b85a00d3fedc119588",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_01_request.json": "5ae7cfd7dc5c5a07276a433e48880232cfa4cc835e7626ce3cdebc37252b08fe",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_01_response.json": "efbd8d204fa3674052a3480f21662b5f611cd6ce0511f8c47169d0ce03d8b2c9",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_02_request.json": "4be5e409e4690715eb58da594910950d9c4f7fd80eb2cfcbc113b8b71ca44a02",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_02_response.json": "d42ff25888ce30168a8b6c53ce83d99b9a90b588b2543a516f254495e7b0b74d",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_03_request.json": "d57926c093ac8f7f9e0e6c80a75bcfec3a4abf0f024201acd497edf52af409c7",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_03_response.json": "c68b2f2f9663a4630a743bac3ec07309dee98c883102e797cb28fe8a5fa2751f",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_04_request.json": "d57926c093ac8f7f9e0e6c80a75bcfec3a4abf0f024201acd497edf52af409c7",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_04_response.json": "c68b2f2f9663a4630a743bac3ec07309dee98c883102e797cb28fe8a5fa2751f",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_05_request.json": "b8f407449daa6b8d756e63c5cd944fce4c2eaaeaad7ef5b859c7004bf99767f8",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_05_response.json": "a73aeab379f0ea6c57f646b4190637876d47ef8fc2733beabbc0e58d6ada5441",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_06_request.json": "8f7bd370d6d1846538e4add7bb44f7145b50ef5d0c5d54b3f1edb484127d6a55",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_06_response.json": "e70a57237002fa2a599cb0221cd7a3b260bbd89821ccb4aa876c4507ff0871e4",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_07_request.json": "9e127be4076bf647403ece1fd01110bb01cbef7aa98a9eecdc36c97825e90bd0",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_07_response.json": "1834501d62fb5e992a21cfdb996c40ab910a9eb3016f82d9ac3626e97a2a8ad7",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_08_request.json": "04079e4acbfb79677ac1c0e45b55aa8781685e0ab077e5d1f335e655b2184680",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_08_response.json": "e61b51b67271c13915ffe771d669c4e994ecf63a1f61f17ce7ad8b1eb621b56f",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_09_request.json": "2acc96b593844d5ee2fb5bb4a6f4b03b9270f86f36f6dcd90a007419580f13ce",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_09_response.json": "970b3a7cd0201a3dfc347a0d99e336ceaf7cb9436df45db514c8717595cb5caa",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_10_request.json": "95a934a64394fec679b17611fd2919eae5952defaa621a9eab9047029abf0cc6",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_10_response.json": "4ae9e213f723929486a2eb78c4ba73b17ab6ddf35cc1b6768f257fd958499f78",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_11_request.json": "35426dd088af55b71557f21749dec51a63308defd140cb83a28442bcf0ed1993",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_11_response.json": "72e95d965f45817dc6509c9f81ce29b53c463ead570f59d83ca7f342f6194632",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_12_request.json": "5ad242d663ee22404ea10b08b8ae2aea192c8aa0d67e8d2a79c6c25198b5c43b",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_12_response.json": "be4eb069233cc77d2790d73cfd27f0e466d9f37616a44c3ad105bb46e1861bb3",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_13_request.json": "bc9abe61286b9c184c323c10c77e4a7011d25fd9e7d7954729f1c71dcf3d91de",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_13_response.json": "8ac5a6b5f481c4df28d45e57c03f410e2664515b16df1ac6e9f04bccfa7d6674",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_14_request.json": "4ff8c98139a24497b37df277ee2a7b164779da561b0eefa044ec855ae642ae26",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_14_response.json": "13460880e42b753ff23a165ab7c7694c5ba215f0ba9be617bf6cdd1875d95a38",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_15_request.json": "f6bcdbf0e8e198cf673c5d6a5428d2dc224bdcc9441183b4698f72d484ebb245",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_15_response.json": "2ab248a874fe099a9d9a9888a4e1dd240f17d1fd5a55ab9cfd2f0921382138ef",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_16_request.json": "71270736832cecb8123d2ab58953ab999521dd1fc22435cba14563d3b8332bc7",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_16_response.json": "e34a966c07b3830d0aedbdc446f0e5e48404d1162a9071d6e0d0efeaea38725e",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_17_request.json": "a63c0a1a51083b1d306d6963e822be0ddda2bdcfee8ae05017b0b0c7f237bddd",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_17_response.json": "90fc8f2de44381ebad19a0760fe90b7772adee7de6f4f8cf336a2a95bd785d43",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\api_journal.json": "9ac8cfa6873ac4331bd735ab2bfa975cb7a2e8049673de74a1cd1a2f775b77ea",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\failure.json": "c0936de309f144ed8159e690a4bd6c7e05d85925d086218fb8eae601d195a87d",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\inventory.json": "590e4a3bff28a60e50078a5a6c389a53c751e0d06048980310283f92a54eaf1b",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\manifest.json": "95c7a27c51b3ab7ec52e2c8c591e2c7f993965220d90d99a6f19493af52758a6",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\messages.json": "e72a126e5f4b10e48aa3922d34006958949695d60c279f18929cf34ef3b8ac7a",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\search_news_and_disclosures.json": "02c5a60136324d1bd8401ce69b9ce669899c753341ad333c7244e3da1ec66b41",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\summary.json": "5d096ffefe7afbf502cabaaca0c8e245ac14769730a020ddde1c25a1609f530b",
+    "benchmarks\\runs\\domain_alignment_20261019_v1\\market\\market_agent_report.json": "7f651b1a0f20bc8550af1b736e7892c97955fae3b4c5a7ce7afebf25949dc2e6",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\api_01_request.json": "c15180d59c8cc9d3a26be5c1aee029360f2e7eadcb322974e56c3f3bcae71e23",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\api_01_response.json": "d2d2c29c704bfbfca913be2aa555a262a9fbc1aaea53a3cc2e35c39fe3b434c2",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\api_02_request.json": "2fb1e74a8b799a66b97a45af19165793c5180139dc7325e21d28c58895ed61d3",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\api_02_response.json": "38d2666b052d7b3e2150bf283b549317b09b956acbd799ed205660369806ad97",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\api_03_request.json": "2e972cd8346dedd61a6c3792e25d84f950e54298e95efc2fc8c597b2d3dcd50e",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\api_03_response.json": "67556552455c5fb4db3a30c63dcbc05a9da14e4e4de77c5340a5efc8cd0b5e10",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\api_04_request.json": "14a36903f0a75d5760445f572b552b6b7b985ef7c7f19c77f173fcf13109ec75",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\api_04_response.json": "491209d5d815d187e1d6ede6661f45f2d8b9e150811fca9049f9cea7ebcd23f0",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\api_journal.json": "7fb8544b6b7e0937b75e448f0d3d53803249db1ae3f7d189bf9918cf60e14a7e",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\failure.json": "3efc3bffd16f583f16c887d486c79f7e310a822e1a4fb7f714b265aa4edfe3ba",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\inventory.json": "590e4a3bff28a60e50078a5a6c389a53c751e0d06048980310283f92a54eaf1b",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\manifest.json": "2109029797ca9724f3fa7dd44e026b34a74c7b5b77015dd9419652384140880e",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\messages.json": "702f63f043808742029b74b52e98d35085e386e68405881f6479014ad330e24c",
+    "benchmarks\\runs\\domain_alignment_20261019_v2\\summary.json": "d5b9252f96508b7e079ac5ea7cf17946b0c75be7ef99e4467bc204e714ed9f01",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\api_01_request.json": "b3eb29110e683ed593ce9f0bd7951dbdf93b0f46e8c5642a1a955990978e398a",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\api_01_response.json": "efd4e48fc579097bd8dcac31041a5bf9ebdc970f5712a273b8a302a868401aeb",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\api_02_request.json": "eae8e0158e71561a010fb92f2d46537f9d63f19a0025b13eaf131b320168a4e1",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\api_02_response.json": "7188921ad850e05911da040444d24c434a0de388a62bb465ce0a74059dca0609",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\api_03_request.json": "4cab3f11a7d688a000fe79e1d05293275e4dd273c16d28a7206e923f2561f9d2",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\api_03_response.json": "e61a15997eec64aab4fb14f2ab890cc49f9e7550315ca7241e6ca90608eec4aa",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\api_04_request.json": "f6573d471644924122f1ae85344e4333c8de325a8cd87a0fdcc17990d989fecc",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\api_04_response.json": "c3abca275836ff6d10a7ba78760ebf5db1e0951bbbd4e277abc73a8426094437",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\api_05_request.json": "3b392149604275e593e13b179a9ede4d7ccba300e828f29c22e4a7d6898db55f",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\api_05_response.json": "88ad41ab078b502bd085ed79d139eb22db7416fef32299f211c91e000982a63a",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\api_journal.json": "0b0d4ce4ccf182b53053215d31f0500357c1268d268027c65fa2e727a806eddc",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\failure.json": "2b4ace36782470aacff0396f08d4c4e81af4e72226e517aa2fb6b85bf6916127",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\inventory.json": "590e4a3bff28a60e50078a5a6c389a53c751e0d06048980310283f92a54eaf1b",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\manifest.json": "75d982435f8389fdc42bd4fa978ca39014218fc104d99a27daf7e5c077e90d25",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\messages.json": "f98807b54b85cd5aaf915f2f81290ea56a8fdd0839750f9138a61069b58e0e98",
+    "benchmarks\\runs\\domain_alignment_20261019_v3\\summary.json": "f638115dd325eead42807121f533e806f28858214429b0e0c9a694f309a8b1fc",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\api_01_request.json": "a40cfc68ab03c3742a6e8323c8fa8dfb0b2ee07295ff3d39730863977c832d5b",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\api_01_response.json": "f88db1da8674e4db685f4a24d22fddb1ada2af01a3103f57b1b8ed2a3dfb2b09",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\api_02_request.json": "f4e7f10d8abe1a2d571666acc6822819275be58e7ae90def99685289e5d45162",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\api_02_response.json": "43a60dde564920107db9001ab6c0e3d50b91ead55ed2d70c0fc1695386f802be",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\api_03_request.json": "0d1e974afeb1f0ef478fddfaa8e09299795ea7fdff7b3a2449169a7fe8f8b184",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\api_03_response.json": "c267ef9a49ea701fa3cd1e6e2230e8f4e85375074dec1d2c820d82772943c03b",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\api_04_request.json": "e33420c3ea88e97a0871700a8b73e02e227f33b7de17a7c02f8ccd3b9309ec22",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\api_04_response.json": "1a8868ac2a258958e7e02b6f518a55fc68941cfccbe9bcf30857769d1956d152",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\api_05_request.json": "871b5870acb2a2c2e7676fc14ef7d17d7c9c51283264cd991ceb8342a8b715ad",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\api_05_response.json": "90fd4b1b2ac669fbbbc1cdb91058f7052f6bf1f6dbab9adae86241b5c79a8a56",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\api_journal.json": "5a86a18b9b2b0063118340f05e849cb5c0b19fe6c68120fb05e8315e63b03d14",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\check.json": "684d4bcb5968ae9a72f3a9710ea074853906538969cc0739226be27e3b404d79",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\final.json": "3b08fc2725bc323c1f45b265c224904aeeb899e38c0a8ac49f56d016caf80e76",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\independent_analyses.json": "b81d73f7975f58f8407a5565e343075e31d55f631db728bc9e1163d74a59261d",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\inventory.json": "590e4a3bff28a60e50078a5a6c389a53c751e0d06048980310283f92a54eaf1b",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\manifest.json": "9a1c9a53e30cfb9e0ab607be88d1737a63e7549fb95ee24b706a21b41d4e110f",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\messages.json": "cfd6a866522dc3cd3e077c6f199adcb00473d8b36930a71e980ff7a758ae75dc",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\report.md": "da93e503194d5e025a08c4c115b13c3f6edacedae56c6c985ba7ee6bbe20c511",
+    "benchmarks\\runs\\domain_alignment_20261019_v4\\summary.json": "bc94c2ac2ae18456e2756d3706f89505fc3418d1454fe8931a8bc29b48bafa52"
+  },
+  "artifact_validation": {
+    "verified_at": "2026-10-19T16:23:10.668195+09:00",
+    "hashes_checked": {
+      "artifact_hashes": 94,
+      "code_hashes": 10
+    },
+    "json_parsed": 94,
+    "local_links_checked": 160,
+    "missing_local_links": [],
+    "replacement_characters": 0,
+    "secret_value_matches": 0,
+    "new_model_api_calls": 0
+  }
+}

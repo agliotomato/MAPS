@@ -1,0 +1,18 @@
+{
+  "original_protocol": {
+    "path": "docs/results/bounded_explanation_repeat_protocol_20261021_v1.json",
+    "sha256": "d76262933b6391d36c4c94c9cbd2614f4c24d322a5bd194165047d98a5e75bbd"
+  },
+  "completed_runs": 1,
+  "second_v24_cancelled_before_any_call": true,
+  "reason": "AI reading found overbroad RSI attribution deletes a coherent priority sentence, plus orphaned demonstratives after code removal. Final same-version pair will use corrected v25.",
+  "first_run": {
+    "path": "benchmarks/runs/bounded_explanation_live_20261021_v1/summary.json",
+    "sha256": "5ef0bcd685d49422d574b1da59975b5f35b595d647879b68d595282208e671bc"
+  },
+  "first_run_calls": 41,
+  "first_run_cost_usd": "1.2534975",
+  "opening_next": "94.90335773",
+  "required_final_repetitions": 2,
+  "preserve_original": true
+}

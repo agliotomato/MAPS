@@ -113,7 +113,7 @@ def valid_final(fixtures):
                 company_link="uncertain", interpretation=review_explanation(source, quote)))
     return ProductionReport(answer=scope_answer(sources), price_evidence="present",
         source_reviews=reviews, judgment="판단 유보", confidence="Low", outlook_7d="판단 유보",
-        outlook_14d="판단 유보", outlook_30d="판단 유보", next_checks=planned_next_checks(sources))
+        outlook_1d="판단 유보", outlook_30d="판단 유보", next_checks=planned_next_checks(sources))
 
 
 def replay_client(final):
@@ -127,7 +127,7 @@ def replay_client(final):
         "json_output": True, "structured_output": True, "family": "unknown"})
 
 
-async def run_production(destination, fixtures, client, task=None, independent=False):
+async def run_production(destination, fixtures, client, task=None, independent=False, domain=False):
     """Run actual main/build_team/report writing, replace only tool upstream and client factory."""
     calls, completed = [], []
     def deliver(name):
@@ -155,11 +155,10 @@ async def run_production(destination, fixtures, client, task=None, independent=F
             raise AssertionError("No TaskResult")
         return result
     with ExitStack() as stack:
-        if not independent:
-            from agent_team import build_team as original_build
-            def legacy_build(*args, **kwargs):
-                return original_build(*args, **dict(kwargs, independent_reasoning=False))
-            stack.enter_context(patch('agent_team.build_team', legacy_build))
+        from agent_team import build_team as original_build
+        def selected_build(*args, **kwargs):
+            return original_build(*args, **dict(kwargs, independent_reasoning=independent, domain_reasoning=domain))
+        stack.enter_context(patch('agent_team.build_team', selected_build))
         stack.enter_context(patch.dict("os.environ", {"OPENAI_API_KEY": "factory-replaced"}))
         stack.enter_context(patch("dotenv.load_dotenv"))
         stack.enter_context(patch("autogen_ext.models.openai.OpenAIChatCompletionClient", return_value=client))
@@ -171,7 +170,7 @@ async def run_production(destination, fixtures, client, task=None, independent=F
         entry = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(entry)
         entry.BASE_DIR = str(destination)
-        await entry.main(task or "가상 A사의 2026-10-12 기준 근거·가격·승인 상태와 7/14/30일 전망을 분석해줘. 합성 검증 자료입니다.")
+        await entry.main(task or "가상 A사의 2026-10-12 기준 근거·가격·승인 상태와 1/7/30일 전망을 분석해줘. 합성 검증 자료입니다.")
     return completed[0], calls
 
 
@@ -222,7 +221,8 @@ class ProductionReportTests(unittest.TestCase):
                    published_at="2026-10-12", year=2026, score=1)
         search = Mock(return_value=[raw])
         builder = load_file("semiconductor_agent_design/app/rag/evidence_builder.py", {
-            "app.rag.lexical": SimpleNamespace(search_multi_query_lexical=search),
+            "app.rag.lexical": SimpleNamespace(search_multi_query_lexical=search,
+                usable_body=lambda item: bool(item.get('text')), company_matches=lambda item, company: True),
             "app.rag.retriever": SimpleNamespace(search_multi_query=search),
             "app.taxonomy": SimpleNamespace(taxonomy_analysis=lambda: {})})
         pack = builder.build_evidence_pack("HBM", top_k=1)

@@ -1,0 +1,722 @@
+{
+  "audit_date_kst": "2026-10-17",
+  "company": "SK하이닉스",
+  "code": "000660",
+  "stock_class": "보통주",
+  "scope_dates": [
+    "2026-04-06",
+    "2026-05-20",
+    "2026-05-22",
+    "2026-06-05"
+  ],
+  "review_level": "primary_agent_source_review_not_independent_or_human",
+  "status": "partial_direct_confirmation_with_unallocated_balances",
+  "sources": [
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/half_stock_compensation.html",
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537406&eleId=55&offset=2284086&length=112538&dtd=dart4.xsd",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:34:54.911377+00:00",
+      "sha256": "3dd0f6eca8216eedc96c39c0e844f48b27a10268ebd96519d3a48d8f4a11cd1d"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/half_executive_compensation.html",
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537406&eleId=116&offset=5066465&length=361452&dtd=dart4.xsd",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:34:55.858739+00:00",
+      "sha256": "0c2beae2c0caa790231ba27c7d97545216f59caf386fc8478935e3755f2de7f1"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000737_viewer.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20260609000737&docno=",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:34:57.246646+00:00",
+      "sha256": "38689747cf995822d76b992e4bf03e987f352a5e7423ef11a0817af42953b729"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000737_mapping.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20260609001707",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:34:57.841197+00:00",
+      "sha256": "08e389873cd3306511abe5e8d75f3834345500d5fe2c54568de61057de75542f"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000737_body.html",
+      "url": "https://kind.krx.co.kr/external/2026/06/09/000737/20260609001707/00634.htm",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:34:58.471990+00:00",
+      "sha256": "d2b5655577bdf9acb1d8c9ce1772b7107111eda69bda2e8da633f4639c1bbece"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000734_viewer.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20260609000734&docno=",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:34:58.977280+00:00",
+      "sha256": "b568c7e8d169dfe4301c215ceff8d923b13f6bab35e0eed134d67160f3a56454"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000734_mapping.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20260609001702",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:34:59.441330+00:00",
+      "sha256": "58d1641aa792099eac67787a10d1b3e905e3a0fffb71a58b067cfbbbc1cefcc1"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000734_body.html",
+      "url": "https://kind.krx.co.kr/external/2026/06/09/000734/20260609001702/00634.htm",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:34:59.902235+00:00",
+      "sha256": "7ff205cb3638f6acfc575bfaba74c33986023fc63a0dcc855294c6dfb6e7e1f2"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000729_viewer.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20260609000729&docno=",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:00.618603+00:00",
+      "sha256": "6501b6010c76a89c98f94943dd28480f39378a5d8905b637abf35f84e05f32f3"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000729_mapping.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20260609001689",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:01.237413+00:00",
+      "sha256": "e0eb2f7c828aff1986059b865e9ca6cb4fa0f7a2af7c6f77ceb4bc235d243863"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000729_body.html",
+      "url": "https://kind.krx.co.kr/external/2026/06/09/000729/20260609001689/00634.htm",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:01.704636+00:00",
+      "sha256": "930fd265ac5c2ffa4f9e80ec9c13c9e86f981daf7c70bfdf2e8b6b245d67e01a"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000698_viewer.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20260609000698&docno=",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:02.126587+00:00",
+      "sha256": "db986ec01c1b1d8b1b759b8a21f8b310b0edf600e97acf3888c5d0af5d680c2a"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000698_mapping.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20260609001652",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:02.507983+00:00",
+      "sha256": "d3a591d3e221193d106a3021842b1610c8a4bdc8bfbff418eed8d84a028c3753"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000698_body.html",
+      "url": "https://kind.krx.co.kr/external/2026/06/09/000698/20260609001652/00634.htm",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:02.915363+00:00",
+      "sha256": "4e98a89cf29644ea91ed4491ed1dd3de1beff2fb8b7e01d6c938d43ce80da20c"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000682_viewer.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20260609000682&docno=",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:03.343002+00:00",
+      "sha256": "27aad9a6175680a9c6baa2eaa7110977d071fff94af244811548bf08c31dd161"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000682_mapping.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20260609001629",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:03.773847+00:00",
+      "sha256": "4ed71332ea08ad0fa3c92c9f724e2e74f1c85825a610d23fd7329f3de7a76337"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000682_body.html",
+      "url": "https://kind.krx.co.kr/external/2026/06/09/000682/20260609001629/00634.htm",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:04.169736+00:00",
+      "sha256": "9e05e6554ed37d1312f229ed988edda98ead23f28462e8fa8c3fb35cdb95b150"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000778_viewer.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20260407000778&docno=",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:04.537449+00:00",
+      "sha256": "2077f57c8b3de7e5831dcb6424c48008c92500d2bbc959d41834a4f424cf8b71"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000778_mapping.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20260407002064",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:04.891176+00:00",
+      "sha256": "2eae489131d8129b9e63e0344421d7778919dea7377906076167563d43d21994"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000778_body.html",
+      "url": "https://kind.krx.co.kr/external/2026/04/07/000778/20260407002064/00634.htm",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:05.333398+00:00",
+      "sha256": "73c9908807ad740ce70b01922ab4b963917767d9798861bbef775d237a7501f1"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000769_viewer.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20260407000769&docno=",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:06.022024+00:00",
+      "sha256": "706c9d64e2ed271344f106f7536de68040d801f32a7fe1ff65a49adf3e29ba4d"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000769_mapping.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20260407002038",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:06.573245+00:00",
+      "sha256": "048a13e8c41dfae9242dcb9056f49114b2acaeb6f7572fd0b6bce64711791f67"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000769_body.html",
+      "url": "https://kind.krx.co.kr/external/2026/04/07/000769/20260407002038/00634.htm",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:07.232457+00:00",
+      "sha256": "e5292b4ad2c86f4afcf5736f9b386e3fc0ae944c37a4ecd2c887e64bc408adaf"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000764_viewer.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20260407000764&docno=",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:07.793839+00:00",
+      "sha256": "0be8d2a0efe2a2542354f41a9c51672cef3393ac5e6ed19b9a8299e79256a158"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000764_mapping.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20260407002027",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:08.397737+00:00",
+      "sha256": "2680d86aa7e970ae0dca5253f04e2b358de9629b1fb5c75b81ec19ee318acbec"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000764_body.html",
+      "url": "https://kind.krx.co.kr/external/2026/04/07/000764/20260407002027/00634.htm",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:09.021930+00:00",
+      "sha256": "0b32b92c81e43c602f8fd12d098d922407378c26436ad5d9052a5860ffddf7d6"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000754_viewer.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20260407000754&docno=",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:09.599920+00:00",
+      "sha256": "5fd0ca1a1ad3d67f17b75a5a51987fe3be953cec0d304f3d7028489d98803ffe"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000754_mapping.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20260407001986",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:10.161213+00:00",
+      "sha256": "b244e2170c3e6198a98ddd1eba877b57efb243f2e7b3116a14a48b986f9bc16b"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000754_body.html",
+      "url": "https://kind.krx.co.kr/external/2026/04/07/000754/20260407001986/00634.htm",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:35:10.678891+00:00",
+      "sha256": "731fae8e7ac59179904d0a06c9231186495b009c0136ed01bf80bdf1a5f52a9b"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000748_viewer.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20260407000748&docno=",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:37:45.451316+00:00",
+      "sha256": "ee80dd128c46039eb44c4fcbb94a11b89e4744c76792de14fc5fb4c85c93e5f3"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000748_mapping.html",
+      "url": "https://kind.krx.co.kr/common/disclsviewer.do?method=searchContents&docNo=20260407001900",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:37:45.740702+00:00",
+      "sha256": "092d763e09d54195bb782a106476995707528daaa9aedf7c9d12afcff3cd3699"
+    },
+    {
+      "path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000748_body.html",
+      "url": "https://kind.krx.co.kr/external/2026/04/07/000748/20260407001900/99602.htm",
+      "status": 200,
+      "retrieved_at": "2026-10-17T07:37:46.054075+00:00",
+      "sha256": "f14caf8d13b35b68d76f6da8a9fbf1f6ef585c454283cd9d318a023ee47ed856"
+    }
+  ],
+  "reused_inputs": [
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20210330001747_body.html",
+      "sha256": "25bc89c1e150e4b1727997271749e9553f4f4c8bf4032b7c53a294d45c6022be",
+      "prior_receipt_hash_verified": true,
+      "url": "https://kind.krx.co.kr/external/2021/03/30/001747/20210330003598/12010.htm"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20210330001829_body.html",
+      "sha256": "51049cbba9648253e5a048b90bae242b02d237e2ab73061d8d16d209f706839d",
+      "prior_receipt_hash_verified": true,
+      "url": "https://kind.krx.co.kr/external/2021/03/30/001829/20210330003771/12010.htm"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20220330001770_body.html",
+      "sha256": "3d470402caf63eaf540a34c178589faa93205bf71edd39ac52deac6daefa8be7",
+      "prior_receipt_hash_verified": true,
+      "url": "https://kind.krx.co.kr/external/2022/03/30/001770/20220330003725/12010.htm"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20220330001857_body.html",
+      "sha256": "44a16564dcc6e295e361630d7c02df6c39397895c8d1baae3fc0297c72a11e38",
+      "prior_receipt_hash_verified": true,
+      "url": "https://kind.krx.co.kr/external/2022/03/30/001857/20220330003885/12010.htm"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260330002323_body.html",
+      "sha256": "290664535a943151c87fde1d7d2ad2c7759d52669a0b4ccc23e97fda5b66a7f3",
+      "prior_receipt_hash_verified": true,
+      "url": "https://kind.krx.co.kr/external/2026/03/30/002323/20260330005275/11333.htm"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260422000710_body.html",
+      "sha256": "7c0309629d10eb3ab41a0127c73630d855f51dd89654955c90a7461355039407",
+      "prior_receipt_hash_verified": true,
+      "url": "https://kind.krx.co.kr/external/2026/04/22/000710/20260422002059/11333.htm"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260513000683_body.html",
+      "sha256": "7f32926c0c901cbb19d07a24929679acb726ecdf3fe67f872079e0d60a2f4432",
+      "prior_receipt_hash_verified": true,
+      "url": "https://kind.krx.co.kr/external/2026/05/13/000683/20260513001552/11333.htm"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260507000584_body.html",
+      "sha256": "48517c991e0d8fa1292a0888c592209b75387e37385acc03ed29f4664672d49e",
+      "prior_receipt_hash_verified": true,
+      "url": "https://kind.krx.co.kr/external/2026/05/07/000584/20260507001456/00683.htm"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260206002386_body.html",
+      "sha256": "777c517701c8ae2830ade9b48521b9924943712b57c93e3dab166c5d5c50a435",
+      "prior_receipt_hash_verified": true,
+      "url": "https://kind.krx.co.kr/external/2026/02/06/002386/20260206007378/00683.htm"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+      "sha256": "5bcfb04aca6584c4a07d84e1eca0e3c5d6e44040c254489ef771be1e1c027b2a",
+      "prior_receipt_hash_verified": true,
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537406&eleId=7&offset=91210&length=68534&dtd=dart4.xsd"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_wrapper.html",
+      "sha256": "8dcb60c2ba33d30c6c2a23b4c484fe5021d8c5f352e802ac5106d13f6a05a0ab",
+      "prior_receipt_hash_verified": true,
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+    },
+    {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/kind_20260710_prospectus.html",
+      "sha256": "460855b345f17b802ae11bfe209841a7dbe9e26c1bc6eb5f6082aeae263ba199",
+      "prior_receipt_hash_verified": true,
+      "url": "https://kind.krx.co.kr/external/2026/07/10/000103/20260710000123/10601.htm"
+    },
+    {
+      "path": "outputs/hynix_bond_cleanup_audit_20261017_v1/half_treasury_attachment.html",
+      "sha256": "5858d420498b55251726d6b3dad9147b58bb44a30b9c4e2f91ad34a2f4a76fa3",
+      "prior_receipt_hash_verified": true,
+      "url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537409&eleId=1&offset=607&length=16302&dtd=dart4.xsd"
+    },
+    {
+      "path": "outputs/corporate_action_effective_audit_20261017_v1/all_company_searches.json",
+      "sha256": "dd7b712ab837905ca3e4ceae3de7d8e374891990cd4d05cd38b7e0d8bdcfffae",
+      "prior_receipt_hash_verified": true
+    },
+    {
+      "path": "docs/results/corporate_action_effective_audit_20261017.json",
+      "sha256": "59cc1214c39e553110f0de868e9abe3363dfb71f7010f159d3b9ca220c393aad",
+      "prior_receipt_hash_verified": true
+    },
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+      "prior_receipt_hash_verified": true
+    }
+  ],
+  "references": {
+    "20260513000683": {
+      "body_path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260513000683_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/05/13/000683/20260513001552/11333.htm",
+      "published_at_kst_minute": "2026-05-13 15:46"
+    },
+    "20260507000584": {
+      "body_path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260507000584_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/05/07/000584/20260507001456/00683.htm",
+      "published_at_kst_minute": "2026-05-07 15:37"
+    },
+    "20260422000710": {
+      "body_path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260422000710_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/04/22/000710/20260422002059/11333.htm",
+      "published_at_kst_minute": "2026-04-22 17:18"
+    },
+    "20260330002323": {
+      "body_path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260330002323_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/03/30/002323/20260330005275/11333.htm",
+      "published_at_kst_minute": "2026-03-30 18:02"
+    },
+    "20260206002386": {
+      "body_path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260206002386_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/02/06/002386/20260206007378/00683.htm",
+      "published_at_kst_minute": "2026-02-06 16:49"
+    },
+    "20210330001829": {
+      "body_path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20210330001829_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2021/03/30/001829/20210330003771/12010.htm",
+      "published_at_kst_minute": "2021-03-30 16:33"
+    },
+    "20210330001747": {
+      "body_path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20210330001747_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2021/03/30/001747/20210330003598/12010.htm",
+      "published_at_kst_minute": "2021-03-30 16:20"
+    },
+    "20220330001857": {
+      "body_path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20220330001857_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2022/03/30/001857/20220330003885/12010.htm",
+      "published_at_kst_minute": "2022-03-30 16:20"
+    },
+    "20220330001770": {
+      "body_path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20220330001770_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2022/03/30/001770/20220330003725/12010.htm",
+      "published_at_kst_minute": "2022-03-30 16:12"
+    },
+    "20260609000737": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000737_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/06/09/000737/20260609001707/00634.htm",
+      "published_at_kst_minute": "2026-06-09 16:47"
+    },
+    "20260609000734": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000734_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/06/09/000734/20260609001702/00634.htm",
+      "published_at_kst_minute": "2026-06-09 16:46"
+    },
+    "20260609000729": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000729_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/06/09/000729/20260609001689/00634.htm",
+      "published_at_kst_minute": "2026-06-09 16:44"
+    },
+    "20260609000698": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000698_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/06/09/000698/20260609001652/00634.htm",
+      "published_at_kst_minute": "2026-06-09 16:41"
+    },
+    "20260609000682": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260609000682_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/06/09/000682/20260609001629/00634.htm",
+      "published_at_kst_minute": "2026-06-09 16:37"
+    },
+    "20260407000778": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000778_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/04/07/000778/20260407002064/00634.htm",
+      "published_at_kst_minute": "2026-04-07 16:25"
+    },
+    "20260407000769": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000769_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/04/07/000769/20260407002038/00634.htm",
+      "published_at_kst_minute": "2026-04-07 16:23"
+    },
+    "20260407000764": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000764_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/04/07/000764/20260407002027/00634.htm",
+      "published_at_kst_minute": "2026-04-07 16:21"
+    },
+    "20260407000754": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000754_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/04/07/000754/20260407001986/00634.htm",
+      "published_at_kst_minute": "2026-04-07 16:18"
+    },
+    "20260407000748": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/notice_20260407000748_body.html",
+      "body_url": "https://kind.krx.co.kr/external/2026/04/07/000748/20260407001900/99602.htm",
+      "published_at_kst_minute": "2026-04-07 16:16"
+    },
+    "half_stock_compensation": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/half_stock_compensation.html",
+      "body_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537406&eleId=55&offset=2284086&length=112538&dtd=dart4.xsd",
+      "published_at_kst_minute": "2026-08-14 16:40"
+    },
+    "half_executive_compensation": {
+      "body_path": "outputs/hynix_share_delivery_audit_20261017_v1/half_executive_compensation.html",
+      "body_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537406&eleId=116&offset=5066465&length=361452&dtd=dart4.xsd",
+      "published_at_kst_minute": "2026-08-14 16:40"
+    },
+    "half_shares": {
+      "body_path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+      "body_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003509&dcmNo=11537406&eleId=7&offset=91210&length=68534&dtd=dart4.xsd",
+      "published_at_kst_minute": "2026-08-14 16:40"
+    }
+  },
+  "individuals": [
+    {
+      "name": "곽노정",
+      "date": "2026-04-06",
+      "reported_common_share_increase": 2329,
+      "period_exercised_option_units": 5269,
+      "remuneration_table_share_quantity": 4514,
+      "exercise_price_krw": 138980,
+      "grant_date": "2021-03-30",
+      "ownership_notice": "20260407000754",
+      "grant_link_source": "half_executive_compensation",
+      "settlement_deduction_breakdown": null
+    },
+    {
+      "name": "차선용",
+      "date": "2026-04-06",
+      "reported_common_share_increase": 2329,
+      "period_exercised_option_units": 5269,
+      "remuneration_table_share_quantity": 4514,
+      "exercise_price_krw": 138980,
+      "grant_date": "2021-03-30",
+      "ownership_notice": "20260407000764",
+      "grant_link_source": "half_executive_compensation",
+      "settlement_deduction_breakdown": null
+    },
+    {
+      "name": "안현",
+      "date": "2026-04-06",
+      "reported_common_share_increase": 2360,
+      "period_exercised_option_units": 5269,
+      "remuneration_table_share_quantity": 4575,
+      "exercise_price_krw": 138980,
+      "grant_date": "2021-03-30",
+      "ownership_notice": "20260407000769",
+      "grant_link_source": "half_executive_compensation",
+      "settlement_deduction_breakdown": null
+    },
+    {
+      "name": "최준기",
+      "date": "2026-06-05",
+      "reported_common_share_increase": 2205,
+      "period_exercised_option_units": 4610,
+      "remuneration_table_share_quantity": 4367,
+      "exercise_price_krw": 124220,
+      "grant_date": "2022-03-30",
+      "ownership_notice": "20260609000729",
+      "grant_link_source": "half_executive_compensation",
+      "settlement_deduction_breakdown": null
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-04-06",
+      "direct_person_count": 3,
+      "direct_share_sum": 7018,
+      "planned_person_count": 4,
+      "planned_share_count": 9007,
+      "ledger_disposal_difference": 9007,
+      "unallocated_ledger_remainder": 1989,
+      "grant_date": "2021-03-30",
+      "deemed_disposal_date": "2026-03-30",
+      "sources": [
+        "20260330002323",
+        "20260422000710",
+        "half_shares"
+      ],
+      "payment_summary_confirmed": true,
+      "actual_day_total_direct": null
+    },
+    {
+      "date": "2026-05-20",
+      "direct_person_count": 0,
+      "direct_share_sum": 0,
+      "grant_date_candidate": "2022-03-30",
+      "planned_option_units": 210,
+      "planned_pre_deduction_shares": 191,
+      "candidate_recipient": "진일섭",
+      "candidate_status": "210 option units match half-year row; actual recipient/date link and net delivery unconfirmed",
+      "sources": [
+        "20260513000683",
+        "half_shares",
+        "half_executive_compensation"
+      ],
+      "payment_summary_confirmed": true,
+      "actual_day_total_direct": null
+    },
+    {
+      "date": "2026-05-22",
+      "direct_person_count": 0,
+      "direct_share_sum": 0,
+      "grant_date_candidate": "2022-03-30",
+      "candidate_recipient": "손석우",
+      "candidate_option_units": 2765,
+      "candidate_status": "residual cohort candidate only; dated grant/recipient/delivery linkage unconfirmed",
+      "sources": [
+        "half_shares",
+        "half_executive_compensation"
+      ],
+      "payment_summary_confirmed": true,
+      "actual_day_total_direct": null
+    },
+    {
+      "date": "2026-06-05",
+      "direct_person_count": 1,
+      "direct_share_sum": 2205,
+      "grant_date": "2022-03-30",
+      "sources": [
+        "20260609000729",
+        "half_executive_compensation",
+        "half_shares"
+      ],
+      "payment_summary_confirmed": true,
+      "actual_day_total_direct": null
+    }
+  ],
+  "reconciliations": [
+    {
+      "id": "april_ledger",
+      "equation": "1,651,991 - 1,642,984 = 9,007",
+      "value": 9007,
+      "sources": [
+        "20260330002323",
+        "20260422000710"
+      ],
+      "meaning": "Ledger change, not a complete delivery table"
+    },
+    {
+      "id": "april_unallocated",
+      "equation": "9,007 - (2,329 + 2,329 + 2,360) = 1,989",
+      "value": 1989,
+      "sources": [
+        "20260330002323",
+        "20260422000710",
+        "20260407000754",
+        "20260407000764",
+        "20260407000769"
+      ],
+      "meaning": "Not assigned to a fourth person"
+    },
+    {
+      "id": "may_fourth_payment",
+      "equation": "1,642,984 - 12,536 = 1,630,448",
+      "value": 1630448,
+      "sources": [
+        "20260422000710",
+        "20260507000584",
+        "20260513000683"
+      ],
+      "meaning": "May 4 result reconciles balances"
+    },
+    {
+      "id": "later_ledger",
+      "equation": "1,630,448 - 1,626,792 = 3,656",
+      "value": 3656,
+      "sources": [
+        "20260513000683",
+        "half_shares"
+      ],
+      "meaning": "Aggregate ledger reduction"
+    },
+    {
+      "id": "later_unallocated",
+      "equation": "3,656 - 2,205 = 1,451",
+      "value": 1451,
+      "sources": [
+        "20260513000683",
+        "half_shares",
+        "20260609000729"
+      ],
+      "meaning": "Not assigned entirely to May 20/22; other June 5 recipients not excluded"
+    },
+    {
+      "id": "target_four_ledger",
+      "equation": "451,506 - 426,307 - 12,536 = 12,663 = 9,007 + 3,656",
+      "value": 12663,
+      "sources": [
+        "half_shares",
+        "20260206002386",
+        "20260507000584"
+      ],
+      "meaning": "Aggregate reconciliation, not a dated delivery table"
+    },
+    {
+      "id": "2022_option_units",
+      "equation": "114,209 - 106,624 = 7,585 = 210 + 2,765 + 4,610",
+      "value": 7585,
+      "sources": [
+        "20260513000683",
+        "half_stock_compensation",
+        "half_executive_compensation"
+      ],
+      "meaning": "Option rights reconcile to period exercises; no automatic conversion into delivered shares/dates"
+    }
+  ],
+  "source_corrections": [
+    {
+      "source": "20260407000748",
+      "field": "변경원인",
+      "before": "자사주상여금(+)",
+      "after": "주식매수선택권(+)",
+      "reported_reason": "단순 오기",
+      "scope": "2026-04-06 곽노정·차선용"
+    },
+    {
+      "source": "half_executive_compensation",
+      "field": "차선용 2021 grant exercise price",
+      "conflict_values_krw": [
+        124220,
+        138980
+      ],
+      "adopted_krw": 138980,
+      "basis": "Ownership filing, consolidated note and repeated later tables agree on 138,980; first table inconsistency retained, issuer correction cause not assumed"
+    }
+  ],
+  "controls": {
+    "deferred_by_user": [
+      "73-share exact acquisition date",
+      "bond settlement meaning"
+    ],
+    "no_new_price_adjustment_factor": true,
+    "execution_enabled": false,
+    "eligible_inputs": 0,
+    "planned_inputs": 40,
+    "external_model_api_calls": 0,
+    "incremental_project_experiment_cost_usd": 0,
+    "model_response_reuse": 0,
+    "arima_fits_or_forecasts": 0,
+    "actual_scoring_runs": 0,
+    "independent_ai_reviews": 0,
+    "human_reviews": 0,
+    "retrospective_evidence_not_backdated_into_model_inputs": true
+  },
+  "pending": [
+    {
+      "id": "remaining_delivery_details",
+      "state": "official_dated_delivery_or_company_explanation_needed",
+      "items": [
+        "04-06 remaining recipient and quantity",
+        "05-20 actual received quantity and recipient/date link; 191 before deductions",
+        "05-22 actual quantity/date/grant linkage",
+        "06-05 all-recipient completeness and exercise/remuneration/ownership differences"
+      ],
+      "do_not_infer": [
+        "Assign 1,989 to a named person",
+        "Assign 1,451 entirely to May 20/22",
+        "Treat 114,209 or 191 as actual delivered shares"
+      ]
+    },
+    {
+      "id": "independent_next_work",
+      "state": "ready",
+      "action": "Compare half-report 2026-02-06 bonus payment label with Jan 29/Feb 2/Feb 5 disposal result and individual ownership filings."
+    },
+    {
+      "id": "other_external_wait",
+      "state": "waiting",
+      "items": [
+        "73-share date and settlement explanation (user deferral)",
+        "Samsung four ex-dividend dates",
+        "Full scope and historical-input/human approval"
+      ]
+    }
+  ],
+  "collection_scope": {
+    "new_notices": 10,
+    "new_dart_sections": 2,
+    "new_raw_responses": 32,
+    "new_response_failures": 0,
+    "reused_evidence_inputs": 16,
+    "prior_hash_verified_reused_inputs": 16,
+    "direct_ownership_notices": 4,
+    "company_correction_notices": 1,
+    "unrelated_ownership_notices_excluded": 5,
+    "search_limits": "Existing company index reused; web search unrelated names/issuers excluded; no claim that unlocated records do not exist."
+  }
+}

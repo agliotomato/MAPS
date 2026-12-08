@@ -1,0 +1,125 @@
+{
+  "repetition": 1,
+  "automatic_accepted": 26,
+  "rejected": 1,
+  "target_findings": [
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "8887d6a6bfc32a3ac257b10519a27a34df3b639105012b229cab240681b77e57"
+      },
+      "horizons": [
+        "d1"
+      ],
+      "finding": "Individual MA/MACD/neutral-RSI observations are preserved; ambiguous collective summary is removed and explicitly disclosed as code correction. No dangling demonstrative remains."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+        "sha256": "f215552955f3ff92eea7341d0799ac4f19d887960507203f2704e8231efe0c18"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "finding": "Named MACD/MA downside priority compared with neutral RSI remains intact; the preliminary v24 false-positive deletion is not repeated."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "ed370b2621953a7ed600c89c8a50df1524bd928bbfa3d1841f296eaec7525d46"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "finding": "Opposition review explicitly discloses code summary of the selected positive business role. It does not certify business causality or replace the model's choice with new reasoning."
+    }
+  ],
+  "failures": [
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "91bb8767bb2d3c07a0a6a649470c1e4d09408b6d85db4ea6d0e0685ad77dbaef"
+      },
+      "horizons": [
+        "d7"
+      ],
+      "finding": "Zero-return forecast repeats RSI-crossing-70 relief as its counter. Independent invalidation remains unverified and correctly stays rejected; code offers no zero-return counter."
+    }
+  ],
+  "remaining_observations": [
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+        "sha256": "29a069dfd4bb0455cf7b02fcd3172ae0a41adaf58abc3dc754edd3521e517371"
+      },
+      "horizons": [
+        "d30"
+      ],
+      "finding": "Selected-shipment-plan conditional counter is code supplied and labeled unverified. Generated Korean particle '출하이' is awkward; no source edit was made between the final repetitions."
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "3084a49d0bb2ff0474ec6011154c178f95ce80668d18804b3f7a94c994be3157"
+      },
+      "horizons": [
+        "d1",
+        "d7",
+        "d30"
+      ],
+      "finding": "Observed_returns role is explained with MA location. Cross-field reference specificity is not proved by this prose-preservation work."
+    }
+  ],
+  "review_type": "AI reading of all final/rejected forecast prose and role reasons; not human or exhaustive entailment certification",
+  "reviewed_workflows": 9,
+  "reviewed_periods": 27,
+  "human_reviews": 0,
+  "sources": [
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+      "sha256": "91bb8767bb2d3c07a0a6a649470c1e4d09408b6d85db4ea6d0e0685ad77dbaef"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+      "sha256": "8ea41030e5926b6eb17ca0c333fbf8e41946639261d18c4fbb4bdd9758337ff8"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+      "sha256": "b536011c4e96a3b3193a5e2978af31de4b5ead73df82e9d86845f6bfff662fa9"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+      "sha256": "3084a49d0bb2ff0474ec6011154c178f95ce80668d18804b3f7a94c994be3157"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+      "sha256": "8887d6a6bfc32a3ac257b10519a27a34df3b639105012b229cab240681b77e57"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+      "sha256": "c050e9f9f513ca8d355cff9cf4da8d4d448df2a8ee3655424f188e862502e64c"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+      "sha256": "ed370b2621953a7ed600c89c8a50df1524bd928bbfa3d1841f296eaec7525d46"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+      "sha256": "f215552955f3ff92eea7341d0799ac4f19d887960507203f2704e8231efe0c18"
+    },
+    {
+      "path": "benchmarks/runs/subject_scope_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+      "sha256": "29a069dfd4bb0455cf7b02fcd3172ae0a41adaf58abc3dc754edd3521e517371"
+    }
+  ],
+  "no_edits_between_final_repetitions": true,
+  "semantic_completion": false,
+  "diagnostic": {
+    "path": "docs/results/subject_scope_remaining_diagnostic_20261021_v1.json",
+    "sha256": "67ea8aaba4c14e4ccc75c080df1a851a2eb5a7c0e31091902a7ecca30e705b0c"
+  }
+}

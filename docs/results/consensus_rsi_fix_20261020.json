@@ -1,0 +1,445 @@
+{
+  "scope": "One exposed Samsung 2026-01-05 diagnostic; retrospective, no new 40-case benchmark or specialization superiority evidence.",
+  "case_id": "MAPS-V2-20260105-005930",
+  "semantic_policy": "consensus_and_rsi_grounding_v3",
+  "human_reviews": 0,
+  "offline_tests_passed": 74,
+  "stages": [
+    {
+      "run": {
+        "path": "benchmarks/runs/samsung_consensus_rsi_controls_20261020_v1/summary.json",
+        "sha256": "fb96bee1fdaed6ddcd76bd9ceeb8daca395c69f52ca5dfffec97b5190888dcc7"
+      },
+      "actual_calls": 4,
+      "cost_usd": "0.1390950",
+      "tokens": {
+        "prompt_tokens": 45846,
+        "completion_tokens": 2688,
+        "total_tokens": 48534,
+        "cached_tokens": 1920
+      },
+      "reused_responses": 0
+    },
+    {
+      "run": {
+        "path": "benchmarks/runs/samsung_consensus_rsi_20261020_v1/summary.json",
+        "sha256": "4193fdbd04e06d3b7a5c5933f252bb56f0cf88c39bb9e137b7e1f249fd1b6f5a"
+      },
+      "actual_calls": 14,
+      "cost_usd": "0.3546500",
+      "tokens": {
+        "prompt_tokens": 117180,
+        "completion_tokens": 6650,
+        "total_tokens": 123830,
+        "cached_tokens": 3840
+      },
+      "reused_responses": 0
+    },
+    {
+      "run": {
+        "path": "benchmarks/runs/samsung_consensus_rsi_repair_20261020_v3/summary.json",
+        "sha256": "35cda05b9672e2332c0bbbf4e3104b7b15733c49a005aaa3c16684ed578c389f"
+      },
+      "actual_calls": 3,
+      "cost_usd": "0.1156100",
+      "tokens": {
+        "prompt_tokens": 39292,
+        "completion_tokens": 1738,
+        "total_tokens": 41030,
+        "cached_tokens": 0
+      },
+      "reused_responses": 11
+    }
+  ],
+  "actual_api_calls": 21,
+  "total_cost_usd": "0.6093550",
+  "opening_accounted_usd": "36.86669523",
+  "closing_accounted_usd": "37.47605023",
+  "tokens": {
+    "prompt_tokens": 202318,
+    "completion_tokens": 11076,
+    "total_tokens": 213394,
+    "cached_tokens": 5760
+  },
+  "cost_by_condition": {
+    "single_llm": {
+      "full_and_repair_calls": 3,
+      "cost_usd": "0.1353250",
+      "local_reused_initial_responses": 1
+    },
+    "generic_panel": {
+      "full_and_repair_calls": 7,
+      "cost_usd": "0.1697450",
+      "local_reused_initial_responses": 5
+    },
+    "specialist_panel": {
+      "full_and_repair_calls": 7,
+      "cost_usd": "0.1651900",
+      "local_reused_initial_responses": 5
+    }
+  },
+  "baseline_revalidated_with_current_policy": {
+    "single_llm": {
+      "d1": [
+        "rsi_threshold_alone_is_not_invalidation",
+        "rsi_and_macd_direction_conflated"
+      ],
+      "d7": [
+        "rsi_threshold_alone_is_not_invalidation"
+      ],
+      "d30": [
+        "rsi_threshold_alone_is_not_invalidation"
+      ]
+    },
+    "generic_panel": {
+      "d1": [
+        "rsi_threshold_alone_is_not_invalidation",
+        "rsi_and_macd_direction_conflated"
+      ],
+      "d7": [
+        "consensus_comparison_not_observed",
+        "rsi_threshold_alone_is_not_invalidation",
+        "rsi_and_macd_direction_conflated"
+      ],
+      "d30": [
+        "consensus_comparison_not_observed",
+        "rsi_and_macd_direction_conflated",
+        "rsi_threshold_alone_is_not_invalidation"
+      ]
+    },
+    "specialist_panel": {
+      "d1": [
+        "rsi_threshold_alone_is_not_invalidation"
+      ],
+      "d7": [
+        "rsi_threshold_alone_is_not_invalidation"
+      ],
+      "d30": [
+        "rsi_threshold_alone_is_not_invalidation"
+      ]
+    }
+  },
+  "comparisons": {
+    "single_llm": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_absolute_error_pp": 6.999485214007782,
+        "new_absolute_error_pp": 6.999485214007782
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3125
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.625
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_absolute_error_pp": 5.70306420233463,
+        "new_absolute_error_pp": 3.3905642023346303
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.7647
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 14.2942
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_absolute_error_pp": 26.83063073929961,
+        "new_absolute_error_pp": 17.301130739299612
+      }
+    },
+    "generic_panel": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 1.0939
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_absolute_error_pp": 6.999485214007782,
+        "new_absolute_error_pp": 6.999485214007782
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.625
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.625
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_absolute_error_pp": 3.3905642023346303,
+        "new_absolute_error_pp": 3.3905642023346303
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 14.2942
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 14.2942
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_absolute_error_pp": 17.301130739299612,
+        "new_absolute_error_pp": 17.301130739299612
+      }
+    },
+    "specialist_panel": {
+      "1": {
+        "actual_return_pct": 8.093385214007782,
+        "old": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.0939
+        },
+        "new": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.0939
+        },
+        "old_correct": false,
+        "new_correct": false,
+        "old_absolute_error_pp": 9.187285214007781,
+        "new_absolute_error_pp": 9.187285214007781
+      },
+      "7": {
+        "actual_return_pct": 8.01556420233463,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 2.3125
+        },
+        "new": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -2.3125
+        },
+        "old_correct": true,
+        "new_correct": false,
+        "old_absolute_error_pp": 5.70306420233463,
+        "new_absolute_error_pp": 10.32806420233463
+      },
+      "30": {
+        "actual_return_pct": 31.595330739299612,
+        "old": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 9.5294
+        },
+        "new": {
+          "prediction": "UP",
+          "reason": "valid",
+          "expected_return_pct": 4.7647
+        },
+        "old_correct": true,
+        "new_correct": true,
+        "old_absolute_error_pp": 22.06593073929961,
+        "new_absolute_error_pp": 26.83063073929961
+      }
+    }
+  },
+  "final_failure_summary": {
+    "workflows": 3,
+    "complete_workflows": 3,
+    "fully_failed_workflows": 0,
+    "partially_failed_workflows": 0,
+    "workflows_with_failures": 0,
+    "horizons": {
+      "1": {
+        "n": 3,
+        "valid_n": 3,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      },
+      "7": {
+        "n": 3,
+        "valid_n": 3,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      },
+      "30": {
+        "n": 3,
+        "valid_n": 3,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      }
+    },
+    "failure_details": []
+  },
+  "full_initial_multipliers_preserved": {
+    "single_llm": {
+      "d1": 0.5,
+      "d7": 1.0,
+      "d30": 1.5
+    },
+    "generic_panel": {
+      "d1": 0.5,
+      "d7": 1.0,
+      "d30": 1.5
+    },
+    "specialist_panel": {
+      "d1": -0.5,
+      "d7": -0.5,
+      "d30": 0.5
+    }
+  },
+  "control_old_request_exact_match": true,
+  "control_rows": [
+    {
+      "id": "consensus0_rsi0",
+      "return_1d_pct": 1.0939,
+      "return_7d_pct": 2.3125,
+      "return_30d_pct": 9.5294,
+      "semantic_errors": {
+        "1": [
+          "rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated"
+        ],
+        "7": [
+          "rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated"
+        ]
+      }
+    },
+    {
+      "id": "consensus1_rsi0",
+      "return_1d_pct": 1.0939,
+      "return_7d_pct": 2.3125,
+      "return_30d_pct": 4.7647,
+      "semantic_errors": {
+        "1": [
+          "rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated"
+        ],
+        "7": [
+          "rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated"
+        ],
+        "30": [
+          "rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated"
+        ]
+      }
+    },
+    {
+      "id": "consensus0_rsi1",
+      "return_1d_pct": -1.0939,
+      "return_7d_pct": 2.3125,
+      "return_30d_pct": 9.5294,
+      "semantic_errors": {
+        "1": [
+          "counter_condition_weakens_opposite_direction; rsi_threshold_alone_is_not_invalidation"
+        ],
+        "7": [
+          "rsi_threshold_alone_is_not_invalidation"
+        ],
+        "30": [
+          "rsi_threshold_alone_is_not_invalidation"
+        ]
+      }
+    },
+    {
+      "id": "consensus1_rsi1",
+      "return_1d_pct": 1.0939,
+      "return_7d_pct": 4.625,
+      "return_30d_pct": 14.2942,
+      "semantic_errors": {
+        "1": [
+          "rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated"
+        ],
+        "7": [
+          "rsi_threshold_alone_is_not_invalidation; rsi_and_macd_direction_conflated"
+        ],
+        "30": [
+          "rsi_and_macd_direction_conflated; rsi_threshold_alone_is_not_invalidation"
+        ]
+      }
+    }
+  ],
+  "final_consensus_word_mentions": [],
+  "final_numerical_or_basis_changes_by_explanation_repair": 0,
+  "ai_review": {
+    "targeted_claims": "No unobserved consensus beat assertion in 9 final periods; RSI state and MACD separated; no RSI-only counter; C negative multiplier explicitly an unvalidated contrarian assumption.",
+    "c1_link": "Old and new C1 cite market:0/1/2 only, not news consensus. Overbought/volatility adjustment was selected over positive MACD/MA state. Same old final request now changes sign without new rules; prompt effects and stochastic variation cannot be separated with one sample per cell.",
+    "remaining": [
+      "B1 describes volatility as low, C1 as high with the same 0.0267190391 and no comparative baseline; relative level is unverified.",
+      "Short-period timing and -0.5 multiplier remain uncalibrated; C1 and C7 are wrong despite valid explanatory format.",
+      "Exact Korean consensus wording guard is bounded and may reject paraphrases; this is not a general factual certification.",
+      "All horizons belong to one exposed company-date; historical price vintages and human review remain unverified."
+    ]
+  },
+  "rsi_reference": {
+    "url": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/RSI",
+    "use": "Indicator interpretation only; no future market evidence added to historical prediction requests."
+  },
+  "artifacts": [
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_controls_20261020_v1/audit.json",
+      "sha256": "3f542d274920ba3daefd047f14a21faa164c138f207e97af19bed5859dd807d3"
+    },
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_20261020_v1/predictions.json",
+      "sha256": "9d1696f3e9d71a05f8ba55314d76724b1065bbf7a181100cf3e9f5e485738cdd"
+    },
+    {
+      "path": "docs/results/samsung_consensus_rsi_first_audit_20261020.json",
+      "sha256": "9a5bb8b843a7344ed0cd30b2b09c8f6790ff2454861401963d16ecd70a783ddd"
+    },
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_repair_20261020_v3/predictions.json",
+      "sha256": "1c7c9bba83b54ede55abcd854070e21b3a99519944483d5e2712a77229d19e3b"
+    },
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_repair_20261020_v3/scores.json",
+      "sha256": "f92ed77d8318902d8ee750852ab9bc23f05a2dfa450911b283f740ecf422d6b2"
+    },
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_repair_20261020_v3/audit.json",
+      "sha256": "264973f2f4c5f414685a99187e634c1bd4de9fe0b8440770edcce51eb28ee9ee"
+    },
+    {
+      "path": "benchmarks/runs/samsung_consensus_rsi_repair_20261020_v3/summary.json",
+      "sha256": "35cda05b9672e2332c0bbbf4e3104b7b15733c49a005aaa3c16684ed578c389f"
+    }
+  ]
+}

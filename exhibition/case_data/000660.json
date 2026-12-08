@@ -1,0 +1,1013 @@
+{
+  "provenance": {
+    "case_id": "2026-09-18_000660",
+    "condition": "M1",
+    "input_sha256": "65ac2bec971390c1288933aba0f6823896c0ba96c78ef596798eb710c617e32b",
+    "result_sha256": "fcfe6a655fa7c98b5e9b173cf0ec7dd0e97006430401d0ad29fb00438c912514"
+  },
+  "packet": {
+    "case_id": "2026-09-18_000660",
+    "company_code": "000660",
+    "as_of": "2026-09-18T09:00:00+09:00",
+    "task": "000660 기준일: 2026-09-18, 1/7/30달력일",
+    "S1": [
+      {
+        "id": "market:price:000660",
+        "kind": "price",
+        "text": "[{\"Date\":\"2025-09-04T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":265500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-05T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":273500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-08T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":277000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-09T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":288000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-10T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":304000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-11T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":307000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-12T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":328500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-15T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":331000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-16T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":348000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-17T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":333500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-18T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":353000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-19T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":353000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-22T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":351000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-23T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":361000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-24T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":357500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-25T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":356500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-26T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":336500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-29T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":349000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-30T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":347500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-01T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":360000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-02T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":395500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-10T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":428000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-13T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":415000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-14T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":411500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-15T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":422500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-16T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":452500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-17T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":465500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-20T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":485500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-21T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":479000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-22T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":481500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-23T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":478500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-24T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":510000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-27T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":535000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-28T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":521000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-29T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":558000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-30T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":568000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-31T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":559000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-03T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":620000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-04T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":586000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-05T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":579000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-06T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":593000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-07T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":580000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-10T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":606000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-11T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":619000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-12T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":617000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-13T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":612000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-14T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":560000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-17T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":606000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-18T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":570000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-19T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":562000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-20T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":571000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-21T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":521000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-24T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":520000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-25T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":519000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-26T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":524000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-27T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":544000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-28T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":530000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-01T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":538000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-02T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":558000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-03T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":552000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-04T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":542000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-05T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":544000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-08T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":577000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-09T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":566000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-10T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":587000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-11T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":565000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-12T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":571000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-15T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":554000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-16T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":530000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-17T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":551000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-18T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":552000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-19T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":547000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-22T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":580000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-23T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":584000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-24T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":588000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-26T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":599000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-29T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":640000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-30T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":651000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-02T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":677000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-05T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":696000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-06T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":726000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-07T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":742000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-08T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":756000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-09T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":744000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-12T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":749000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-13T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":738000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-14T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":742000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-15T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":749000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-16T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":756000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-19T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":764000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-20T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":743000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-21T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":740000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-22T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":755000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-23T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":767000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-26T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":736000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-27T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":800000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-28T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":841000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-29T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":861000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-30T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":909000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-02T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":830000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-03T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":907000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-04T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":900000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-05T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":842000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-06T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":839000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-09T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":887000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-10T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":876000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-11T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":860000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-12T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":888000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-13T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":880000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-19T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":894000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-20T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":949000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-23T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":951000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-24T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1005000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-25T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1018000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-26T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1099000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-27T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1061000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-03T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":939000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-04T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":849000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-05T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":941000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-06T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":924000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-09T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":836000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-10T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":938000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-11T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":955000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-12T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":930000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-13T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":910000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-16T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":974000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-17T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":970000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-18T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1056000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-19T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1013000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-20T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1007000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-23T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":933000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-24T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":986000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-25T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":995000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-26T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":933000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-27T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":922000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-30T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":873000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-31T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":807000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-01T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":893000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-02T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":830000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-03T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":876000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-06T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":886000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-07T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":916000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-08T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1033000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-09T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":998000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-10T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1027000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-13T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1040000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-14T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1103000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-15T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1136000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-16T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1155000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-17T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1128000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-20T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1166000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-21T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1224000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-22T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1223000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-23T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1225000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-24T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1222000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-27T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1292000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-28T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1300000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-29T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1293000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-30T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1286000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-04T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1447000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-06T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1601000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-07T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1654000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-08T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1686000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-11T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1880000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-12T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1835000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-13T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1976000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-14T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1970000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-15T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1819000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-18T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1840000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-19T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1745000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-20T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1745000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-21T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1940000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-22T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1941000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-26T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2052000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-27T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2243000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-28T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2289000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-29T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2333000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-01T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2363000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-02T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2360000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-04T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2298000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-05T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2070000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-08T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1911000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-09T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2215000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-10T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2048000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-11T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2101000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-12T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2150000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-15T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2288000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-16T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2382000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-17T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2521000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-18T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2685000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-19T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2764000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-22T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2919000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-23T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2555000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-24T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2580000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-25T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2917000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-26T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2673000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-29T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2628000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-30T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2650000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-01T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2560000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-02T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2187000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-03T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2425000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-06T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2343000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-07T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2201000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-08T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2076000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-09T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2186000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-10T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2180000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-13T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1845000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-14T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1913000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-15T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":2082000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-16T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1842000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-20T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1764000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-21T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1836000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-22T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1830000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-23T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1919000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-24T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1759000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-27T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1816000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-28T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1550000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-29T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1401000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-30T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1322000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-31T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1718000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-03T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1567000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-04T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1577000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-05T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1668000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-06T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1495000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-07T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1422000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-10T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1420000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-11T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1425000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-12T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1504000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-13T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1593000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-14T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1645000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-18T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1662000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-19T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1500000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-20T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1691000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-21T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1730000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-24T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1671000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-25T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1678000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-26T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1688000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-27T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1730000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-28T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1653000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-31T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1674000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-01T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1693000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-02T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1613000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-03T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1596000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-04T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1647000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-07T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1783000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-08T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1793000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-09T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1856000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-10T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1853000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-11T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1812000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-14T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1697000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-15T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1690000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-16T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1759000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-17T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1745000,\"Source\":\"KRX_12003_regular_raw\"}]",
+        "source_scope": {
+          "state": "partial",
+          "unit": "rows",
+          "original": 417,
+          "delivered": 253,
+          "omitted": 164
+        },
+        "metadata": {
+          "selection": "latest at most 253 cached rows per requested asset; indicators use full cached history",
+          "citation_policy": "observed_return_endpoints_v1",
+          "valid_price_rows": 253
+        }
+      },
+      {
+        "id": "market:indicator:000660:MA20",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MA20\", \"value\": 1718050.0}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 41,
+          "delivered": 41,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:MA30",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MA30\", \"value\": 1657266.6666666667}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 50,
+          "delivered": 50,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:MA60",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MA60\", \"value\": 1845550.0}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 41,
+          "delivered": 41,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:RSI14",
+        "kind": "metric",
+        "text": "{\"indicator\": \"RSI14\", \"value\": 57.1207430341}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 46,
+          "delivered": 46,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:MACD",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MACD\", \"value\": 13937.7407225359}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 48,
+          "delivered": 48,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:MACD_Signal",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MACD_Signal\", \"value\": 5325.9826796699}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 54,
+          "delivered": 54,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:MACD_Hist",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MACD_Hist\", \"value\": 8611.758042866}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 51,
+          "delivered": 51,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:Volume",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Volume\", \"value\": 2701553}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 41,
+          "delivered": 41,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:Volume_Ratio_20D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Volume_Ratio_20D\", \"value\": 0.8079151946}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 56,
+          "delivered": 56,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:Volatility_20D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Volatility_20D\", \"value\": 0.0342321139}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 54,
+          "delivered": 54,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:Foreign_5D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Foreign_5D\", \"value\": null}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 42,
+          "delivered": 42,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:Institution_5D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Institution_5D\", \"value\": null}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 46,
+          "delivered": 46,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:Foreign_20D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Foreign_20D\", \"value\": null}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 43,
+          "delivered": 43,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:000660:Institution_20D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Institution_20D\", \"value\": null}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 47,
+          "delivered": 47,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "000660",
+          "asset_name": "SK Hynix",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "search:supp:hynix_q2",
+        "kind": "document",
+        "text": "▪ Reports revenues of 79.3187 trillion won, operating profit of 60.5426 trillion won, net profit of 93.9226 trillion won\n▪ Record-Breaking Quarterly Performance Driven by High-Value Product Sales Amid Strong AI Demand; Cumulative First-Half Revenue Surpasses 100 Trillion won for the First Time\n▪ Long-Term Agreements with around 10 Key Customers; Multi-Year Contracts and Technological Innovation Address Structural Demand Growth\n▪ HBM4 achieves customer-required operating speeds, industry-leading power efficiency, and cost competitiveness, demonstrating differentiated technological edge\n▪ Company to reinforce Production Capacity and Financial Health simultaneously by Preparing for Mid-to-Long-Term Growth Opportunities while Adhering to CapEx Discipline\nSeoul, July 29, 2026 –\nSK hynix Inc. (or “the company”, www.skhynix.com) announced today that it has recorded 79.3187 trillion won in revenues, 60.5426 trillion won in operating profit (with an operating margin of 76%), and 93.9226 trillion won in net profit (with a net margin of 118%), marking an all-time high quarterly performance.\nDriven by sustained demand growth from expanding AI infrastructure investments, high-performance products for AI servers led price increases, enabling the company to surpass its previous record set in the prior quarter. Consequently, cumulative revenue for the first half of the year crossed the 100 trillion won mark for the first time in company history. Revenue and operating profit increased by 257% and 557% year-over-year, respectively.\n*\nQ2 2025: Revenue of 22.232 trillion won, Operating Profit of 9.2129 trillion won\n*\nQ1 2026: Revenue of 52.5763 trillion won, Operating Profit of 37.6103 trillion won\nBoth DRAM and NAND flash memory prices experienced significant quarter-over-quarter increases. SK hynix achieved top-tier profitability by expanding sales centered on high-value-added products, including HBM, DRAM for AI servers, and eSSD.",
+        "source_scope": {
+          "state": "partial",
+          "unit": "characters",
+          "original": 6325,
+          "delivered": 1947,
+          "omitted": 4378
+        },
+        "metadata": {
+          "title": "SK hynix Announces 2Q26 Financial Results – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/q2-2026-business-results/",
+          "published_at": "2026-07-29T00:00:00+09:00",
+          "available_until": "2026-07-30T00:00:00+09:00",
+          "observed_modified_at": "2026-08-04T08:48:36+00:00",
+          "company_codes": [
+            "000660"
+          ],
+          "doc_id": "hynix_q2",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      },
+      {
+        "id": "search:supp:hynix_q2:metric:0",
+        "kind": "document",
+        "text": "SK hynix 2026Q2 earnings report: revenues = 79.3187 trillion KRW = 79318700000000.0000 KRW = 793187.0000 억원 (historical reported observation).",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 142,
+          "delivered": 142,
+          "omitted": 0
+        },
+        "metadata": {
+          "title": "SK hynix Announces 2Q26 Financial Results – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/q2-2026-business-results/",
+          "published_at": "2026-07-29T00:00:00+09:00",
+          "available_until": "2026-07-30T00:00:00+09:00",
+          "observed_modified_at": "2026-08-04T08:48:36+00:00",
+          "company_codes": [
+            "000660"
+          ],
+          "doc_id": "hynix_q2",
+          "historical_vintage_verified": false,
+          "normalization": "explicit_earnings_unit_conversion"
+        }
+      },
+      {
+        "id": "search:supp:hynix_q2:metric:1",
+        "kind": "document",
+        "text": "SK hynix 2026Q2 earnings report: operating profit = 60.5426 trillion KRW = 60542600000000.0000 KRW = 605426.0000 억원 (historical reported observation).",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 150,
+          "delivered": 150,
+          "omitted": 0
+        },
+        "metadata": {
+          "title": "SK hynix Announces 2Q26 Financial Results – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/q2-2026-business-results/",
+          "published_at": "2026-07-29T00:00:00+09:00",
+          "available_until": "2026-07-30T00:00:00+09:00",
+          "observed_modified_at": "2026-08-04T08:48:36+00:00",
+          "company_codes": [
+            "000660"
+          ],
+          "doc_id": "hynix_q2",
+          "historical_vintage_verified": false,
+          "normalization": "explicit_earnings_unit_conversion"
+        }
+      },
+      {
+        "id": "search:supp:hynix_q2:metric:2",
+        "kind": "document",
+        "text": "SK hynix 2026Q2 earnings report: net profit = 93.9226 trillion KRW = 93922600000000.0000 KRW = 939226.0000 억원 (historical reported observation).",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 144,
+          "delivered": 144,
+          "omitted": 0
+        },
+        "metadata": {
+          "title": "SK hynix Announces 2Q26 Financial Results – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/q2-2026-business-results/",
+          "published_at": "2026-07-29T00:00:00+09:00",
+          "available_until": "2026-07-30T00:00:00+09:00",
+          "observed_modified_at": "2026-08-04T08:48:36+00:00",
+          "company_codes": [
+            "000660"
+          ],
+          "doc_id": "hynix_q2",
+          "historical_vintage_verified": false,
+          "normalization": "explicit_earnings_unit_conversion"
+        }
+      },
+      {
+        "id": "search:supp:hynix_indiana",
+        "kind": "document",
+        "text": "▪ Investing over $4 billion in Indiana fab and first ‘Made in USA’ next-generation HBM mass production in U.S. to begin in H2 2029\n▪ Help stabilize the U.S. semiconductor supply chain and contribute to strengthening U.S. national security and economy\n▪ Establishing a semiconductor ecosystem with more than 100 partners and creating 7,000 direct/indirect local jobs\n▪ MOU with Purdue University for R&D collaboration on next-generation advanced packaging technology\n▪ Recruitment of USFK(US Forces Korea) veterans, contributing to a stronger US-Korea alliance\n▪ CEO Kwak Noh-Jung “We will become the most trusted partner in the U.S., where top-tier customers, R&D capabilities, and partners align”\nSeoul, August 28, 2026\n–\nSK hynix Inc. (or “the company”,\nwww.skhynix.com\n) is opening a new future for AI cooperation between the United States and South Korea by establishing a first next-generation High Bandwidth Memory(HBM) production hub in the US.\n▲ Groundbreaking ceremony for SK hynix’s AI memory advanced packaging production base is taking place in West Lafayette, Indiana, U.S. on the 27th (local time)\nSK hynix announced today that it held a groundbreaking ceremony for an advanced packaging\n*\nproduction facility for AI memory on the 27th(local time) at the Holloway Gymnasium, Purdue University, located in West Lafayette, Indiana.\n*\nAdvanced Packaging: An advanced semiconductor back-end technology that combines multiple chips into a single package or stacks them vertically to enhance performance, overcoming the physical limits of micro-fabrication processes that shrink chip sizes.\nThe groundbreaking ceremony was attended by prominent US government and political figures, including Indiana Governor Mike Braun, US Senator Todd Young, Purdue University President Mitch Daniels, and Chairman of the Korea-US Alliance Foundation Robert Abrams. Kang Kyung-wha, Ambassador of South Korea to the United States, was also present at the event. From the SK Group, Vice Chairman Yu Jeong-Joon, Vice Chairman Lee Hyung-hee, CEO of SK hynix Kwak Noh-Jung attended.\n▲ Main attendees taking a photo at the groundbreaking ceremony for the AI memory advanced packaging production base held in West Lafayette, Indiana, U.S. (Seventh from the left Purdue University President Mitch Daniels, SK hynix CEO Kwak Noh-Jung and Indiana Governor Mike Braun)",
+        "source_scope": {
+          "state": "partial",
+          "unit": "characters",
+          "original": 7781,
+          "delivered": 2350,
+          "omitted": 5431
+        },
+        "metadata": {
+          "title": "SK hynix Holds Groundbreaking Ceremony for HBM Production Base in Indiana, “Beginning a New Future for US-Korea AI” – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/groundbreaking-ceremony-in-indiana/",
+          "published_at": "2026-08-28T00:00:00+09:00",
+          "available_until": "2026-08-29T00:00:00+09:00",
+          "observed_modified_at": "2026-08-28T01:58:00+00:00",
+          "company_codes": [
+            "000660"
+          ],
+          "doc_id": "hynix_indiana",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      },
+      {
+        "id": "search:supp:hynix_share_buyback_and_retirement",
+        "kind": "document",
+        "text": "▪ Board approves resolution on August 19 to repurchase and fully cancel 40 trillion won of treasury shares\n▪ Decision reflects the view that intrinsic value—driven by business competitiveness and cash generation capability—is underrepresented in current share price\n▪ Largest treasury share cancellation in the history of the South Korean listed companies; to be executed ahead of schedule within program period\n▪ Company to expand shareholder return target from the previous “within 50% of cumulative FCF” to “over 50%”\n▪ Parallel execution of share repurchases/cancellations alongside dividends; Fixed dividends and special dividends also under consideration to expand payouts\nSeoul, August 19, 2026 –\nSK hynix Inc. (or “the company”,\nwww.skhynix.com)\nannounced today that its Board of Directors has approved a resolution to repurchase and fully cancel 40 trillion won worth of its own shares. The Company also revealed plans to return “over 50% of cumulative Free Cash Flow(FCF)” generated during the program period(2025-2027), adopting a framework centered on the parallel execution of share repurchases and cancellations alongside cash dividends.\nFollowing the Board meeting held earlier today, the Company formally disclosed the share repurchase and cancellation resolution along with the shareholder return plan via a regulatory filing.\nThe decision stems from the assessment that the Company’s intrinsic value—underpinned by its business competitiveness, robust cash generation capability, and mid-to-long-term growth potential—is not fully reflected in its current stock price.\nSK hynix continues to record record-breaking financial performance, maintaining its leadership in the AI memory market. As of the end of the second quarter of this year, the Company’s net cash stood at approximately 69 trillion won, demonstrating significantly improved cash generation capability.\nThe total planned amount for the share repurchase is 40 trillion won. Based on the closing stock price of 1,662,000 won on the day prior to the Board resolution, this represents approximately 24.07 million shares, or about 3.3% of total issued shares(730,492,365 shares). The repurchase period is scheduled to run for approximately three months starting August 20, with all repurchased shares set to be cancelled upon completion of the acquisition.",
+        "source_scope": {
+          "state": "partial",
+          "unit": "characters",
+          "original": 3958,
+          "delivered": 2333,
+          "omitted": 1625
+        },
+        "metadata": {
+          "title": "SK hynix Accelerates 40 Trillion won Share Repurchase and Cancellation Program, Pursues Shareholder Return Expansion to ‘Over 50% of FCF’ – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/share-buyback-and-retirement/",
+          "published_at": "2026-08-19T00:00:00+09:00",
+          "available_until": "2026-08-20T00:00:00+09:00",
+          "observed_modified_at": "2026-08-19T10:28:29+00:00",
+          "company_codes": [
+            "000660"
+          ],
+          "doc_id": "hynix_share_buyback_and_retirement",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      },
+      {
+        "id": "technology:supp:hynix_ai_infra_summit_2026",
+        "kind": "document",
+        "text": "SK hynix took part in ‘AI Infra Summit 2026,’ held over three days on September 15th-17th (local time) in Santa Clara, California, US. The event served as a venue to examine the latest technology trends and discuss future directions across five areas: Data & Models, Compute, Data Movement, AI Data Center, and Physical AI. With global big tech companies eager to share their innovative technologies, the exhibition floor buzzed with energy.\nWithout continued technological innovation in infrastructure fields such as servers and data centers, AI technology would struggle to sustain its current rapid growth. Underscoring the importance of AI infrastructure, this year’s event drew roughly 6,000 attendees — double the figure from the previous year. SK hynix likewise doubled the size of its booth compared to last year and shared an extensive next-generation memory portfolio, reaffirming its leading technological competitiveness in AI infrastructure.\nSK hynix Leads in Next-Generation Memory, Too: Presenting ‘New Spectrum’ for AI Infrastructure\n▲ The SK hynix exhibition booth\nUnder the slogan ‘New Spectrum,’ the SK hynix booth focused on showcasing the company’s next-generation AI memory solutions and its elevated brand presence. At the rear of the booth, SK hynix’s technology vision was presented in graphic form. To its left, a dedicated space introduced technologies such as PIM and SALT-KV, while an HBF structural model was placed in front, creating a layout in which every session could be taken in at a glance upon entering the booth.\n▲ Visitors examining the HBF structural model\nThe HBF session consisted of an introduction video and an HBF structural model. As the AI paradigm shifts from training to inference, there is a growing need for a new memory tier between HBM\n*\n, which offers high bandwidth, and SSDs, which can store large volumes of data. HBF (High Bandwidth Flash) is a next-generation NAND solution that applies TSV\n*",
+        "source_scope": {
+          "state": "partial",
+          "unit": "characters",
+          "original": 7836,
+          "delivered": 1952,
+          "omitted": 5884
+        },
+        "metadata": {
+          "title": "SK hynix Presents ‘New Spectrum’ for AI Infrastructure at ‘AI Infra Summit 2026’ – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/ai-infra-summit-2026/",
+          "published_at": "2026-09-17T00:00:00+09:00",
+          "available_until": "2026-09-18T00:00:00+09:00",
+          "observed_modified_at": "2026-09-17T06:03:03+00:00",
+          "company_codes": [
+            "000660"
+          ],
+          "doc_id": "hynix_ai_infra_summit_2026",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      },
+      {
+        "id": "technology:supp:hynix_future_forum_2026",
+        "kind": "document",
+        "text": "▲ A panoramic view of the 2026 SK hynix Future Forum venue\nOn September 8, SK hynix held the 2026 SK hynix Future Forum (Future Forum) at the SUPEX Center on its Icheon Campus under the theme, “The Golden Time of the AI Era: The Moment AI Memory Solution Creators Change the World,” sharing new trends and insights on AI Transformation (AX).\nThe Future Forum is designed to define the path SK hynix should take in the rapidly changing AI era and to help enhance the insight of its employees. Following the 2024 forum on the proactive exploration of AI technologies and the 2025 forum on innovation prospects across the AI value chain, this year’s forum took a broad view of the AI era in which work and environments are being transformed and the boundaries between business and technology are dissolving. In particular, it focused on examining ‘what we should do’ and on defining ‘the direction in which memory should advance.’\nThe event was made up of three keynote presentations and a panel discussion. Industry figures from Korea and abroad, along with professors from leading universities, took part in the presentations and discussion, adding to their weight. Key SK hynix executives also shared their memory insights, including Vice President Kyunghoon Kim, head of the Design Research Lab; Vice President Hyungsoo Kim, head of the DRAM Design department; Vice President Hoyoung Son, head of the Advanced Package Development department; Vice President Euicheol Lim, head of the Solution AT department; and Vice President Jaewuk Ju, head of the Smart Manufacturing Technology/AX Advance department.\n▲ SK hynix CEO Kwak Noh-Jung delivering the welcoming remarks at the 2026 Future Forum\n▲ SK hynix CEO Kwak Noh-Jung delivering the welcoming remarks at the 2026 Future Forum\nThe forum opened with welcoming remarks from SK hynix CEO Kwak Noh-Jung. At the event, CEO Kwak stressed the importance of shifting our perspective “from the outside in,” looking anew at the things we have long taken for granted through the eyes of our customers and partners, and seeking possibilities we have not seen before amid the changes in the AI ecosystem.",
+        "source_scope": {
+          "state": "partial",
+          "unit": "characters",
+          "original": 16077,
+          "delivered": 2142,
+          "omitted": 13935
+        },
+        "metadata": {
+          "title": "SK hynix Charts Its Business and Technology Direction at the 2026 Future Forum—”Now Is the Golden Time to Leap Forward” – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/future-forum-2026/",
+          "published_at": "2026-09-09T00:00:00+09:00",
+          "available_until": "2026-09-10T00:00:00+09:00",
+          "observed_modified_at": "2026-09-09T05:46:16+00:00",
+          "company_codes": [
+            "000660"
+          ],
+          "doc_id": "hynix_future_forum_2026",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      },
+      {
+        "id": "economy:supp:bok_august",
+        "kind": "document",
+        "text": "The Monetary Policy Board of the Bank of Korea decided today to raise the Base Rate by 25 basis points from 2.75% to 3.00%. While the domestic economy has continued to grow at a stronger than expected pace, supported by strong exports and a recovery in domestic demand, inflation is expected to remain above the target level for a considerable time. In this context, it is important to prevent inflationary pressures from becoming widespread through preemptive action, and it is also necessary to continue paying attention to financial stability risks. The Board, therefore, judged that it is appropriate to raise the Base Rate by 25 basis points.\nThe currently available information suggests that the global economy is expected to grow at a moderate pace, driven by robust AI investments, despite continued tensions in the Middle East, while inflation is projected to remain elevated for some time due to the impact of increases in energy prices. In global financial markets, long-term government bond yields rose and the US dollar weakened as concerns about fiscal soundness in major economies grew, amid continued uncertainties surrounding the US Federal Reserve\n’\ns monetary policy and the situation in the Middle East. Stock prices generally rose, reflecting favorable corporate earnings, despite concerns over the profitability of global AI investments. Looking ahead, the global economy and financial markets will be affected by developments in the Middle East, by the AI investment outlook, and by changes in monetary and fiscal policies in major economies and in the trade environment.",
+        "source_scope": {
+          "state": "partial",
+          "unit": "characters",
+          "original": 5493,
+          "delivered": 1594,
+          "omitted": 3899
+        },
+        "metadata": {
+          "title": "★Monetary Policy Decision & Opening Remarks to the Press Conference(August 27, 2026) | Monetary Policy Decisions(상세) | News | News & Publications |  Bank of Korea",
+          "url": "https://www.bok.or.kr/eng/bbs/E0000627/view.do?depth=400007&menuNo=400022&nttId=11064194",
+          "published_at": "2026-08-27T00:00:00+09:00",
+          "available_until": "2026-08-28T00:00:00+09:00",
+          "observed_modified_at": null,
+          "company_codes": [],
+          "doc_id": "bok_august",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      },
+      {
+        "id": "economy:supp:fomc_september",
+        "kind": "document",
+        "text": "Home\nNews & Events\nPress Releases\nPress Release\nPDF\nSeptember 16, 2026\nFederal Reserve issues FOMC statement\nFor release at 2:00 p.m. EDT\nShare\nThe Federal Open Market Committee approved the following statement for release by a 12 – 0 vote:\nThe Committee decided to raise the target range for the federal funds rate by 1/4 percentage point\nto 3-3/4\nto 4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.\nEconomic activity is expanding at a solid pace. While uncertainty remains elevated owing, in part, to geopolitical developments,\ndomestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.\nInflation remains elevated. Today's policy action will support a timelier return to the Committee's 2 percent goal. The Committee will deliver price stability.\nFor media inquiries, please email\n[email protected]\nor call 202-452-2955.\nImplementation Note issued September 16, 2026\nLast Update:\r\n            September 16, 2026",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 1152,
+          "delivered": 1152,
+          "omitted": 0
+        },
+        "metadata": {
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+          "published_at": "2026-09-16T14:00:00-04:00",
+          "available_until": "2026-09-16T14:01:00-04:00",
+          "observed_modified_at": null,
+          "company_codes": [],
+          "doc_id": "fomc_september",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      }
+    ]
+  },
+  "replay": {
+    "code": "000660",
+    "company": "SK하이닉스",
+    "as_of": "2026-09-18",
+    "mode": "replay",
+    "question": "000660 기준일: 2026-09-18, 1/7/30달력일",
+    "analyses": [
+      {
+        "role": "news",
+        "summary": "AI용 고부가 제품 수요가 유지되면 분기 실적을 뒷받침할 수 있습니다. 미국 인디애나 HBM 생산기지는 현지 공급망을 강화할 가능성이 있으며 시장의 발표 전 기대치는 확인되지 않았습니다.",
+        "summary_label": "저장 분석 요약 · 한국어",
+        "findings": [
+          {
+            "text": "If SK hynix continues to leverage high-value product sales amid strong AI demand, it could sustain its record-breaking quarterly performance, potentially enhancing its market position and financial stability.",
+            "counter": "If AI demand weakens or competitors catch up technologically, SK hynix may face challenges in maintaining its current growth trajectory.",
+            "uncertainty": "The sustainability of AI demand and competitive dynamics in the semiconductor industry remain uncertain.",
+            "citations": [
+              {
+                "id": "search:supp:hynix_q2@0",
+                "title": "SK하이닉스 · 2026년 2분기 실적 발표",
+                "quote": "▪ Reports revenues of 79.3187 trillion won, operating profit of 60.5426 trillion won, net profit of 93.9226 trillion won\n▪ Record-Breaking Quarterly Performance Driven by High-Value Product Sales Amid Strong AI Demand; ",
+                "date": "2026-07-29"
+              },
+              {
+                "id": "search:supp:hynix_q2@5",
+                "title": "SK하이닉스 · 2026년 2분기 실적 발표",
+                "quote": "won in revenues, 60.5426 trillion won in operating profit (with an operating margin of 76%), and 93.9226 trillion won in net profit (with a net margin of 118%), marking an all-time high quarterly performance.\n",
+                "date": "2026-07-29"
+              },
+              {
+                "id": "search:supp:hynix_q2@9",
+                "title": "SK하이닉스 · 2026년 2분기 실적 발표",
+                "quote": "Revenue and operating profit increased by 257% and 557% year-over-year, respectively.\n",
+                "date": "2026-07-29"
+              }
+            ]
+          },
+          {
+            "text": "If SK hynix successfully establishes its HBM production base in Indiana, it could strengthen its presence in the U.S. market and enhance its supply chain resilience.",
+            "counter": "Delays or challenges in the construction and operation of the Indiana facility could hinder SK hynix's strategic goals in the U.S. market.",
+            "uncertainty": "The timeline and operational success of the Indiana facility are not yet confirmed.",
+            "citations": [
+              {
+                "id": "search:supp:hynix_indiana@0",
+                "title": "SK하이닉스 · 미국 인디애나 HBM 생산기지 착공",
+                "quote": "▪ Investing over $4 billion in Indiana fab and first ‘Made in USA’ next-generation HBM mass production in U.S. ",
+                "date": "2026-08-28"
+              },
+              {
+                "id": "search:supp:hynix_indiana@5",
+                "title": "SK하이닉스 · 미국 인디애나 HBM 생산기지 착공",
+                "quote": "▲ Groundbreaking ceremony for SK hynix’s AI memory advanced packaging production base is taking place in West Lafayette, Indiana, U.S. ",
+                "date": "2026-08-28"
+              },
+              {
+                "id": "search:supp:hynix_indiana@12",
+                "title": "SK하이닉스 · 미국 인디애나 HBM 생산기지 착공",
+                "quote": "The groundbreaking ceremony was attended by prominent US government and political figures, including Indiana Governor Mike Braun, US Senator Todd Young, Purdue University President Mitch Daniels, and Chairman of the Korea-US Alliance Founda",
+                "date": "2026-08-28"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          "No specific market reaction or analyst consensus data available for SK hynix's recent announcements."
+        ],
+        "withheld_count": 0
+      },
+      {
+        "role": "economy",
+        "summary": "금리 상승은 차입 비용을 높일 수 있고 달러 강세는 달러 매출의 원화 환산액을 늘릴 수 있습니다. 회사의 금리 노출과 환헤지 규모는 확인되지 않았습니다.",
+        "summary_label": "저장 분석 요약 · 한국어",
+        "findings": [
+          {
+            "text": "If the Bank of Korea's rate hike leads to higher borrowing costs, SK하이닉스 may face increased financial expenses, potentially affecting its profitability.",
+            "counter": "If SK하이닉스 has hedged its interest rate exposure or has a strong cash position, the impact of increased borrowing costs may be mitigated.",
+            "uncertainty": "The extent to which SK하이닉스 relies on variable-rate debt is not specified.",
+            "citations": [
+              {
+                "id": "economy:supp:bok_august@0",
+                "title": "한국은행 · 8월 통화정책방향",
+                "quote": "The Monetary Policy Board of the Bank of Korea decided today to raise the Base Rate by 25 basis points from 2.75% to 3.00%. ",
+                "date": "2026-08-27"
+              },
+              {
+                "id": "economy:supp:bok_august@1",
+                "title": "한국은행 · 8월 통화정책방향",
+                "quote": "While the domestic economy has continued to grow at a stronger than expected pace, supported by strong exports and a recovery in domestic demand, inflation is expected to remain above the target level for a considerable time. ",
+                "date": "2026-08-27"
+              },
+              {
+                "id": "economy:supp:bok_august@2",
+                "title": "한국은행 · 8월 통화정책방향",
+                "quote": "In this context, it is important to prevent inflationary pressures from becoming widespread through preemptive action, and it is also necessary to continue paying attention to financial stability risks. ",
+                "date": "2026-08-27"
+              }
+            ]
+          },
+          {
+            "text": "If the US Federal Reserve's rate hike strengthens the USD, SK하이닉스 could benefit from increased export revenues when converted to KRW, assuming its sales are USD-denominated.",
+            "counter": "If SK하이닉스 has significant USD-denominated costs or hedging strategies that offset currency gains, the net benefit may be reduced.",
+            "uncertainty": "The net currency exposure of SK하이닉스 is not detailed.",
+            "citations": [
+              {
+                "id": "economy:supp:fomc_september@0",
+                "title": "미국 연방준비제도 · 9월 FOMC 성명",
+                "quote": "proved the following statement for release by a 12 – 0 vote:\nThe Committee decided to raise the target range for the federal funds rate by 1/4 percentage point\nto 3-3/4\nto 4 percent, in support of the Federal Reserve's dual mandate. ",
+                "date": "2026-09-16"
+              },
+              {
+                "id": "economy:supp:fomc_september@3",
+                "title": "미국 연방준비제도 · 9월 FOMC 성명",
+                "quote": "Economic activity is expanding at a solid pace. ",
+                "date": "2026-09-16"
+              },
+              {
+                "id": "economy:supp:fomc_september@5",
+                "title": "미국 연방준비제도 · 9월 FOMC 성명",
+                "quote": "Productivity growth is strong, and capital investment is robust. ",
+                "date": "2026-09-16"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          "Specific financial strategies of SK하이닉스 regarding interest rate exposure and currency hedging."
+        ],
+        "withheld_count": 0
+      },
+      {
+        "role": "market",
+        "summary": "MACD가 시그널 위에 있고 종가가 20일·30일 이동평균보다 높아 단기 상승 가능성이 제시됐습니다. 최근 외국인·기관 수급은 자료에 없었습니다.",
+        "summary_label": "저장 분석 요약 · 한국어",
+        "findings": [
+          {
+            "text": "If the current volatility level of 0.0342 continues, the fluctuation in SK하이닉스's stock price may remain lower than the historical median, potentially reducing the risk of large price swings.",
+            "counter": "If volatility increases to or above the historical median of 0.0511, the risk of larger price swings may increase.",
+            "uncertainty": "The future volatility level is uncertain and could change due to market conditions.",
+            "citations": [
+              {
+                "id": "market:indicator:000660:Volatility_20D@0",
+                "title": "SK하이닉스 · 20일 변동성",
+                "quote": "{\"indicator\": \"Volatility_20D\", \"value\": 0.0342321139}",
+                "date": "2026-09-17"
+              }
+            ]
+          },
+          {
+            "text": "If the RSI remains between 30 and 70, it may indicate a neutral momentum for SK하이닉스, suggesting neither overbought nor oversold conditions.",
+            "counter": "If the RSI moves above 70 or below 30, it could indicate overbought or oversold conditions, respectively, potentially signaling a reversal.",
+            "uncertainty": "RSI levels can change rapidly with price movements, affecting momentum interpretation.",
+            "citations": [
+              {
+                "id": "market:indicator:000660:RSI14@0",
+                "title": "SK하이닉스 · 14일 상대강도지수(RSI)",
+                "quote": "{\"indicator\": \"RSI14\", \"value\": 57.1207430341}",
+                "date": "2026-09-17"
+              }
+            ]
+          },
+          {
+            "text": "If the MACD remains above the signal line, it may suggest continued bullish momentum for SK하이닉스.",
+            "counter": "If the MACD crosses below the signal line, it could indicate a potential shift to bearish momentum.",
+            "uncertainty": "MACD crossovers are not always reliable indicators of future price movements.",
+            "citations": [
+              {
+                "id": "market:indicator:000660:MACD@0",
+                "title": "SK하이닉스 · MACD",
+                "quote": "{\"indicator\": \"MACD\", \"value\": 13937.7407225359}",
+                "date": "2026-09-17"
+              },
+              {
+                "id": "market:indicator:000660:MACD_Signal@0",
+                "title": "SK하이닉스 · MACD 시그널",
+                "quote": "{\"indicator\": \"MACD_Signal\", \"value\": 5325.9826796699}",
+                "date": "2026-09-17"
+              }
+            ]
+          },
+          {
+            "text": "If SK하이닉스's stock price remains above the 20-day and 30-day moving averages, it may suggest a short-term upward trend.",
+            "counter": "If the stock price falls below these moving averages, it could indicate a potential reversal or weakening of the upward trend.",
+            "uncertainty": "Moving averages are lagging indicators and may not predict future price movements accurately.",
+            "citations": [
+              {
+                "id": "market:price:000660@6",
+                "title": "SK하이닉스 · 종가",
+                "quote": "{\"Date\":\"2026-09-17T00:00:00.000\",\"AssetCode\":\"000660\",\"AssetName\":\"SK Hynix\",\"Close\":1745000,\"Source\":\"KRX_12003_regular_raw\"}",
+                "date": "2026-09-17"
+              },
+              {
+                "id": "market:indicator:000660:MA20@0",
+                "title": "SK하이닉스 · 20일 이동평균",
+                "quote": "{\"indicator\": \"MA20\", \"value\": 1718050.0}",
+                "date": "2026-09-17"
+              },
+              {
+                "id": "market:indicator:000660:MA30@0",
+                "title": "SK하이닉스 · 30일 이동평균",
+                "quote": "{\"indicator\": \"MA30\", \"value\": 1657266.6666666667}",
+                "date": "2026-09-17"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          "Foreign and institutional flow data for recent periods are unavailable, limiting analysis of investor behavior."
+        ],
+        "withheld_count": 0
+      },
+      {
+        "role": "semiconductor",
+        "summary": "AI 인프라 행사에서 공개한 차세대 메모리가 고객 채택으로 이어지면 매출에 도움이 될 수 있습니다. 실제 채택률과 제품별 매출은 자료에서 확인되지 않았습니다.",
+        "summary_label": "저장 분석 요약 · 한국어",
+        "findings": [
+          {
+            "text": "If SK hynix's next-generation AI memory solutions showcased at the AI Infra Summit 2026 lead to increased demand from AI infrastructure developers, it could positively impact the company's sales and market position in the AI sector.",
+            "counter": "If the showcased technologies do not meet the evolving needs of AI infrastructure developers, the anticipated demand increase may not materialize.",
+            "uncertainty": "The actual market adoption of these technologies and their impact on sales remain uncertain.",
+            "citations": [
+              {
+                "id": "technology:supp:hynix_ai_infra_summit_2026@5",
+                "title": "SK하이닉스 · AI 인프라 서밋 기술 발표",
+                "quote": "SK hynix likewise doubled the size of its booth compared to last year and shared an extensive next-generation memory portfolio, reaffirming its leading technological competitiveness in AI infrastructure.\n",
+                "date": "2026-09-17"
+              },
+              {
+                "id": "technology:supp:hynix_ai_infra_summit_2026@6",
+                "title": "SK하이닉스 · AI 인프라 서밋 기술 발표",
+                "quote": "SK hynix Leads in Next-Generation Memory, Too: Presenting ‘New Spectrum’ for AI Infrastructure\n▲ The SK hynix exhibition booth\nUnder the slogan ‘New Spectrum,’ the SK hynix booth focused on showcasing the company’s next-generation AI memory",
+                "date": "2026-09-17"
+              },
+              {
+                "id": "technology:supp:hynix_ai_infra_summit_2026@7",
+                "title": "SK하이닉스 · AI 인프라 서밋 기술 발표",
+                "quote": "ocused on showcasing the company’s next-generation AI memory solutions and its elevated brand presence. ",
+                "date": "2026-09-17"
+              }
+            ]
+          },
+          {
+            "text": "If SK hynix successfully defines a clear path for its memory solutions in the AI era, as discussed in the Future Forum, it could enhance its strategic positioning and innovation capabilities.",
+            "counter": "If the strategic directions outlined do not align with market trends or customer needs, the potential benefits may not be realized.",
+            "uncertainty": "The alignment of SK hynix's strategic directions with future market demands is not yet confirmed.",
+            "citations": [
+              {
+                "id": "technology:supp:hynix_future_forum_2026@3",
+                "title": "SK하이닉스 · 2026 퓨처 포럼",
+                "quote": "The Future Forum is designed to define the path SK hynix should take in the rapidly changing AI era and to help enhance the insight of its employees. ",
+                "date": "2026-09-09"
+              },
+              {
+                "id": "technology:supp:hynix_future_forum_2026@7",
+                "title": "SK하이닉스 · 2026 퓨처 포럼",
+                "quote": "In particular, it focused on examining ‘what we should do’ and on defining ‘the direction in which memory should advance.’\nThe event was made up of three keynote presentations and a panel discussion. ",
+                "date": "2026-09-09"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          "Specific sales figures or market share data for SK hynix's AI memory solutions.",
+          "Detailed customer feedback or adoption rates for the showcased technologies."
+        ],
+        "withheld_count": 0
+      }
+    ],
+    "answer": "SK하이닉스의 주가는 20일 및 30일 이동평균선 위에 있으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있습니다. 그러나 60일 이동평균선 아래에 있어 장기적인 하락 압력이 존재할 수 있습니다.",
+    "answer_citations": [
+      {
+        "id": "market:indicator:000660:MA20@0",
+        "title": "SK하이닉스 · 20일 이동평균",
+        "quote": "{\"indicator\": \"MA20\", \"value\": 1718050.0}",
+        "date": "2026-09-17"
+      },
+      {
+        "id": "market:indicator:000660:MA30@0",
+        "title": "SK하이닉스 · 30일 이동평균",
+        "quote": "{\"indicator\": \"MA30\", \"value\": 1657266.6666666667}",
+        "date": "2026-09-17"
+      },
+      {
+        "id": "market:indicator:000660:MACD@0",
+        "title": "SK하이닉스 · MACD",
+        "quote": "{\"indicator\": \"MACD\", \"value\": 13937.7407225359}",
+        "date": "2026-09-17"
+      },
+      {
+        "id": "market:indicator:000660:MACD_Signal@0",
+        "title": "SK하이닉스 · MACD 시그널",
+        "quote": "{\"indicator\": \"MACD_Signal\", \"value\": 5325.9826796699}",
+        "date": "2026-09-17"
+      },
+      {
+        "id": "market:indicator:000660:MA60@0",
+        "title": "SK하이닉스 · 60일 이동평균",
+        "quote": "{\"indicator\": \"MA60\", \"value\": 1845550.0}",
+        "date": "2026-09-17"
+      }
+    ],
+    "horizons": [
+      {
+        "days": 1,
+        "status": "accepted",
+        "direction": "UP",
+        "percent": 2.8579,
+        "reason": "SK하이닉스의 주가는 현재 20일 및 30일 이동평균선 위에 있으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있습니다. 그러나 60일 이동평균선 아래에 있어 장기적인 하락 압력이 존재할 수 있습니다.",
+        "counter": "주가가 20일 및 30일 이동평균선 아래로 떨어지거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있습니다.",
+        "limits": "단기적인 이동평균선과 MACD의 위치는 과거 데이터를 기반으로 한 것이며, 미래의 가격 변동을 예측하는 데 한계가 있습니다.",
+        "citations": [
+          {
+            "id": "market:indicator:000660:MA20@0",
+            "title": "SK하이닉스 · 20일 이동평균",
+            "quote": "{\"indicator\": \"MA20\", \"value\": 1718050.0}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MA30@0",
+            "title": "SK하이닉스 · 30일 이동평균",
+            "quote": "{\"indicator\": \"MA30\", \"value\": 1657266.6666666667}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MACD@0",
+            "title": "SK하이닉스 · MACD",
+            "quote": "{\"indicator\": \"MACD\", \"value\": 13937.7407225359}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MACD_Signal@0",
+            "title": "SK하이닉스 · MACD 시그널",
+            "quote": "{\"indicator\": \"MACD_Signal\", \"value\": 5325.9826796699}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MA60@0",
+            "title": "SK하이닉스 · 60일 이동평균",
+            "quote": "{\"indicator\": \"MA60\", \"value\": 1845550.0}",
+            "date": "2026-09-17"
+          }
+        ]
+      },
+      {
+        "days": 7,
+        "status": "accepted",
+        "direction": "UP",
+        "percent": 11.2512,
+        "reason": "SK하이닉스의 주가는 20일 및 30일 이동평균선 위에 있으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있습니다. 그러나 60일 이동평균선 아래에 있어 장기적인 하락 압력이 존재할 수 있습니다.",
+        "counter": "주가가 20일 및 30일 이동평균선 아래로 떨어지거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있습니다.",
+        "limits": "단기적인 이동평균선과 MACD의 위치는 과거 데이터를 기반으로 한 것이며, 미래의 가격 변동을 예측하는 데 한계가 있습니다.",
+        "citations": [
+          {
+            "id": "market:indicator:000660:MA20@0",
+            "title": "SK하이닉스 · 20일 이동평균",
+            "quote": "{\"indicator\": \"MA20\", \"value\": 1718050.0}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MA30@0",
+            "title": "SK하이닉스 · 30일 이동평균",
+            "quote": "{\"indicator\": \"MA30\", \"value\": 1657266.6666666667}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MACD@0",
+            "title": "SK하이닉스 · MACD",
+            "quote": "{\"indicator\": \"MACD\", \"value\": 13937.7407225359}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MACD_Signal@0",
+            "title": "SK하이닉스 · MACD 시그널",
+            "quote": "{\"indicator\": \"MACD_Signal\", \"value\": 5325.9826796699}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MA60@0",
+            "title": "SK하이닉스 · 60일 이동평균",
+            "quote": "{\"indicator\": \"MA60\", \"value\": 1845550.0}",
+            "date": "2026-09-17"
+          }
+        ]
+      },
+      {
+        "days": 30,
+        "status": "accepted",
+        "direction": "UP",
+        "percent": 43.2293,
+        "reason": "SK하이닉스의 주가는 20일 및 30일 이동평균선 위에 있으며, MACD가 시그널 라인 위에 있어 상승 모멘텀이 지속될 가능성이 있습니다. 그러나 60일 이동평균선 아래에 있어 장기적인 하락 압력이 존재할 수 있습니다.",
+        "counter": "주가가 20일 및 30일 이동평균선 아래로 떨어지거나 MACD가 시그널 라인 아래로 내려가면 상승 모멘텀이 약화될 수 있습니다.",
+        "limits": "단기적인 이동평균선과 MACD의 위치는 과거 데이터를 기반으로 한 것이며, 미래의 가격 변동을 예측하는 데 한계가 있습니다.",
+        "citations": [
+          {
+            "id": "market:indicator:000660:MA20@0",
+            "title": "SK하이닉스 · 20일 이동평균",
+            "quote": "{\"indicator\": \"MA20\", \"value\": 1718050.0}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MA30@0",
+            "title": "SK하이닉스 · 30일 이동평균",
+            "quote": "{\"indicator\": \"MA30\", \"value\": 1657266.6666666667}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MACD@0",
+            "title": "SK하이닉스 · MACD",
+            "quote": "{\"indicator\": \"MACD\", \"value\": 13937.7407225359}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MACD_Signal@0",
+            "title": "SK하이닉스 · MACD 시그널",
+            "quote": "{\"indicator\": \"MACD_Signal\", \"value\": 5325.9826796699}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:000660:MA60@0",
+            "title": "SK하이닉스 · 60일 이동평균",
+            "quote": "{\"indicator\": \"MA60\", \"value\": 1845550.0}",
+            "date": "2026-09-17"
+          }
+        ]
+      }
+    ]
+  }
+}

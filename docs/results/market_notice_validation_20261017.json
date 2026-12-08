@@ -1,0 +1,26 @@
+{
+  "audit_date_kst": "2026-10-17",
+  "saved_audit_reproduction_equal": true,
+  "source_hashes_matched": 169,
+  "reused_hashes_unchanged": 5,
+  "corrupted_receipt_hash_rejected": true,
+  "existing_output_rejected": true,
+  "output_hash_unchanged": true,
+  "output_sha256": "ab901da9a271673ada76aa36bfd3fafdb8088fa059b3ef905694791bfe5cc8f3",
+  "listing_checks": 3,
+  "confirmed_ex_dates": 8,
+  "cb_time_pair_checks": 3,
+  "cb_daily_price_rows": 6,
+  "queried_company_halt_pages_zero": 8,
+  "local_links_checked": 138,
+  "local_links_missing": 0,
+  "documents": [
+    "docs\\MARKET_NOTICE_AUDIT_20261017.md",
+    "docs\\STATUS.md",
+    "docs\\EVALUATION_HANDOFF_20261016.md",
+    "reports\\README.md",
+    "reports\\graduation\\DAILY_UPDATE_20261017.md"
+  ],
+  "production_code_changed": false,
+  "regression_suite_rerun": false
+}

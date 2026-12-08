@@ -1,0 +1,15 @@
+services:
+  exhibition:
+    build: .
+    ports:
+      - "127.0.0.1:8766:8766"
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    volumes:
+      - ./outputs/exhibition_runs:/app/outputs/exhibition_runs
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8766/api/status', timeout=3).close()"]
+      interval: 30s
+      timeout: 5s
+      start_period: 3s
+    restart: unless-stopped

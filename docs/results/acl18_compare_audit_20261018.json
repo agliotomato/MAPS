@@ -1,0 +1,212 @@
+{
+  "checked_at": "2026-10-18T23:35:11.048888+09:00",
+  "scope": "Post-run local receipt and failure audit; no new model calls; raw-direction diagnostic is post hoc, not a replacement for strict scoring.",
+  "events": {
+    "run_started": 300,
+    "reserved": 3300,
+    "settled": 3300,
+    "run_closed": 300
+  },
+  "http_status": {
+    "200": 3300
+  },
+  "finish_by_variant_phase": {
+    "A:final": {
+      "stop": 300
+    },
+    "B:analysis_news": {
+      "stop": 277,
+      "length": 23
+    },
+    "B:analysis_economy": {
+      "stop": 281,
+      "length": 19
+    },
+    "B:analysis_market": {
+      "stop": 292,
+      "length": 8
+    },
+    "B:analysis_semiconductor": {
+      "stop": 272,
+      "length": 28
+    },
+    "B:final": {
+      "stop": 300
+    },
+    "C:analysis_news": {
+      "stop": 296,
+      "length": 4
+    },
+    "C:analysis_economy": {
+      "stop": 300
+    },
+    "C:analysis_market": {
+      "stop": 300
+    },
+    "C:analysis_semiconductor": {
+      "stop": 299,
+      "length": 1
+    },
+    "C:final": {
+      "stop": 300
+    }
+  },
+  "normalized": {
+    "A": {
+      "valid": 61,
+      "validation_failed": 222,
+      "malformed_report": 17
+    },
+    "B": {
+      "validation_failed": 296,
+      "abstained": 2,
+      "valid": 2
+    },
+    "C": {
+      "validation_failed": 288,
+      "abstained": 3,
+      "valid": 8,
+      "malformed_report": 1
+    }
+  },
+  "final_issues": {
+    "A": {
+      "price_only_forward_horizon_not_established": 219,
+      "reference_price_threshold_not_established": 5,
+      "numeric_price_threshold_not_established": 2
+    },
+    "B": {
+      "price_only_forward_horizon_not_established": 294,
+      "numeric_price_threshold_not_established": 6,
+      "reference_price_threshold_not_established": 46,
+      "counter_condition_supports_forecast": 7
+    },
+    "C": {
+      "price_only_forward_horizon_not_established": 286,
+      "reference_price_threshold_not_established": 31,
+      "counter_condition_supports_forecast": 11,
+      "numeric_price_threshold_not_established": 4
+    }
+  },
+  "outer_errors": {
+    "A": {
+      "Invalid final evidence/text": 17
+    },
+    "B": {},
+    "C": {
+      "Cannot bind unknown, wrong-horizon or contradictory hypothesis": 1
+    }
+  },
+  "analysis_errors": {
+    "A": {},
+    "B": {
+      "Generation failed or truncated": 78
+    },
+    "C": {
+      "Generation failed or truncated": 5
+    }
+  },
+  "note_issues": {
+    "A": {},
+    "B": {
+      "price_only_forward_horizon_not_established": 1116,
+      "counter_condition_supports_forecast": 101,
+      "continuous_price_history_not_established": 1
+    },
+    "C": {
+      "price_only_forward_horizon_not_established": 1170,
+      "counter_condition_supports_forecast": 124,
+      "macro_company_transmission_not_supported": 300,
+      "macro_forecast_timing_not_supported": 300,
+      "reference_price_threshold_not_established": 30,
+      "numeric_price_threshold_not_established": 8
+    }
+  },
+  "final_raw_directions": {
+    "A": {
+      "NON_UP": 270,
+      "UP": 30
+    },
+    "B": {
+      "UP": 115,
+      "ABSTAIN": 3,
+      "NON_UP": 182
+    },
+    "C": {
+      "UP": 114,
+      "NON_UP": 183,
+      "ABSTAIN": 3
+    }
+  },
+  "final_source_kinds": {
+    "A": {
+      "mixed_price_tweet": 63,
+      "price_only": 219,
+      "none": 17,
+      "tweet_only": 1
+    },
+    "B": {
+      "price_only": 297,
+      "mixed_price_tweet": 3
+    },
+    "C": {
+      "price_only": 288,
+      "none": 1,
+      "mixed_price_tweet": 11
+    }
+  },
+  "receipt_assertions": 3300,
+  "provider_model": {
+    "gpt-4o-mini-2024-07-18": 3300
+  },
+  "refusals": 0,
+  "reused": 0,
+  "cost_usd": "4.12763160",
+  "no_cache_cost_usd": "4.49494680",
+  "prompt_tokens": 26680900,
+  "cached_tokens": 4897536,
+  "completion_tokens": 821353,
+  "examples": {
+    "A": [
+      {
+        "case": 11,
+        "id": "aclsm24809",
+        "error": "Invalid final evidence/text"
+      },
+      {
+        "case": 14,
+        "id": "aclsm26938",
+        "error": "Invalid final evidence/text"
+      },
+      {
+        "case": 48,
+        "id": "aclsm24430",
+        "error": "Invalid final evidence/text"
+      }
+    ],
+    "B": [],
+    "C": [
+      {
+        "case": 132,
+        "id": "aclsm24330",
+        "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis"
+      }
+    ]
+  },
+  "started_at_utc": "2026-10-18T11:36:49.145828+00:00",
+  "finished_at_utc": "2026-10-18T14:31:36.823632+00:00",
+  "elapsed_seconds": 10487.677804,
+  "opening_accounted_usd": "0.48615315",
+  "closing_accounted_usd": "4.61378475",
+  "approved_additional_usd": "15",
+  "additional_unused_usd": "10.87236840",
+  "prior_unresolved_reserve_usd": "0.0648615",
+  "new_unknown_requests": 0,
+  "new_blocked_requests": 0,
+  "artifacts_sha256": {
+    "plan.json": "69dbf7f902f0f11194ff9cbcb64d908a3968b25c66d270dad6346e2744578f8d",
+    "inputs.json": "8f2187ed1530e66921faf6d5f62bb17b4ddd5092f5997e0086f796705f99fa2e",
+    "comparison.json": "42e5db57f187b2d762cc824b91944a3ca51ee47880e13307c5acff691fd46b5a",
+    "live/state.json": "bc14a5ff7b23c73f5c47e90a9cf03e7c4a20a41ea00e12e003d566fa4c034071"
+  }
+}

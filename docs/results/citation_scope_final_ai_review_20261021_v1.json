@@ -1,0 +1,109 @@
+{
+  "policy": "evidence_roles_v29",
+  "source": {
+    "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/predictions.json",
+    "sha256": "2ed1f313ace9711509a27be33e8fb5fcc733db39a719984825a2fea2867325ca"
+  },
+  "sources": [
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+      "sha256": "7282032244f4de7e69cc55388e224e577abec1f6193ecd953b3dda7d0e220cb9"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+      "sha256": "939406eb5a1e08b57eae3026d66c2a799b57406e620b8f0cc9112d6d74c4546b"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+      "sha256": "90498d90d0cd8c2a1620b68f3fb9ff85c82cb9f014026a3c4c35c58db06b7dde"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+      "sha256": "d87ee18325072cd55a088700ac43cbb1d6cce576acb4f6707847e2f4e0e536a9"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+      "sha256": "c9e55f7c52e2e83a3ffe3f1be9743f6eee07a028c7f073c215ac2f5c1d859cfc"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+      "sha256": "6492c496eac3f2744b3bc4e25334ec0443231a6e0ca5941f1445c36ba46d745a"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+      "sha256": "c3b365ab840e64f1021e5034b4a76343e41608ddd18ee687674a3bf5314ed255"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+      "sha256": "e8b3ee5c939f0ed3c3c36166ee70e378eb3a4e235dd44cd9b1a3b55621e9e9c0"
+    },
+    {
+      "path": "benchmarks/runs/citation_scope_final_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+      "sha256": "b53c7fd3795ec7e8079315cc0daadad24104fd6fb5c2a7a703d73bd0046d3792"
+    }
+  ],
+  "read_periods": 27,
+  "review_type": "assistant reading, not independent or human review",
+  "human_reviews": 0,
+  "accepted_periods": 27,
+  "target_false_positive_fixtures": "Four original C sentences and four further C false positives pass stored regression unchanged.",
+  "notes": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizons": [
+        "1",
+        "7",
+        "30"
+      ],
+      "finding": "MA citations select MA20/30/60 directly; raw/final return zero retained. The bad mixed-event zero counter is now replaced by the disclosed schema option."
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizons": [
+        "1",
+        "7",
+        "30"
+      ],
+      "finding": "Missed volatility variant: MACD의 하락 모멘텀과 시장 변동성이 ... 주가 하락을 지지, and 시장 변동성이 ... 부정적인 영향. Inserted state modifiers separate MACD from volatility, escaping the bounded joint-subject pattern. Present in accepted priority/magnitude/opposition prose; first rationale partly corrected."
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizons": [
+        "1",
+        "7",
+        "30"
+      ],
+      "finding": "Target volatility causality is removed in magnitude/priority and explicitly replaced with code limitations. Forecast magnitude/priority justification is therefore incomplete, not newly supplied by the model."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizons": [
+        "7"
+      ],
+      "finding": "reversal_risk label still accompanies a role reason describing continued historical decline. Role effect agrees with prose but interpretation label does not."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizons": [
+        "30"
+      ],
+      "finding": "12.991% is October14-November11, 28 calendar days/20 observed intervals, described as recent 30 days. Seven-day wording for November4-November11 is not counted as a date mismatch."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizons": [
+        "1"
+      ],
+      "finding": "Wrong neutral RSI magnitude/priority claims removed; resulting code state disclaimer alone does not explain why the selected multiplier is appropriate."
+    }
+  ],
+  "whole_semantic_gate_passed": false,
+  "bounded_checks_are_not_general_entailment": true,
+  "predictive_superiority_established": false
+}

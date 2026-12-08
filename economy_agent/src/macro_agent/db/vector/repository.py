@@ -16,6 +16,7 @@ import hashlib
 import logging
 from datetime import datetime, timezone
 from typing import Any
+from rag_quality import body_key, usable_body
 
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
@@ -193,10 +194,24 @@ def query_vector_db(
     else:
         fetch_n = min(n_results, total)
 
+    from retrieval_time import cutoff, visible, record, publication_zone
+    query_filter = {}
+    if cutoff() is not None:
+        candidates = collection.get(include=['metadatas'])
+        ids = [ident for ident, meta in zip(candidates['ids'], candidates['metadatas'])
+               if visible((meta or {}).get('published_at') or (meta or {}).get('published_date'),
+                          zone=publication_zone(meta or {}))]
+        record('economy.chroma.candidates', candidate_count=total, eligible_count=len(ids),
+               excluded_count=total-len(ids), ranking_after_cutoff_filter=True)
+        if not ids:
+            return []
+        query_filter['ids'] = ids
+        fetch_n = min(fetch_n, len(ids))
     raw = collection.query(
         query_texts=[query],
         n_results=fetch_n,
         include=["documents", "metadatas", "distances"],
+        **query_filter,
     )
 
     docs  = (raw.get("documents") or [[]])[0]
@@ -204,9 +219,17 @@ def query_vector_db(
     dists = (raw.get("distances") or [[]])[0]
 
     results: list[dict[str, Any]] = []
-    for doc, meta, dist in zip(docs, metas, dists):
+    seen_bodies = set()
+    result_ids = (raw.get("ids") or [[]])[0]
+    for index, (doc, meta, dist) in enumerate(zip(docs, metas, dists)):
+        meta = dict(meta or {})
+        if index < len(result_ids):
+            meta['source_id'] = result_ids[index]
         # ── 길이 필터 ─────────────────────────────────────────────────
-        if len(doc) < min_content_length:
+        if not doc or len(doc) < min_content_length or not usable_body({'content': doc, 'metadata': meta}):
+            continue
+        normalized = body_key(doc)
+        if normalized in seen_bodies:
             continue
 
         # ── source_type 필터 ──────────────────────────────────────────
@@ -222,6 +245,7 @@ def query_vector_db(
             if doc_date and doc_date < published_after:
                 continue
 
+        seen_bodies.add(normalized)
         results.append({
             "content":         doc,
             "metadata":        meta,
@@ -231,6 +255,7 @@ def query_vector_db(
         if len(results) >= n_results:
             break
 
+    record('economy.chroma.selected', results, query=query)
     logger.info(
         "Vector DB 쿼리 완료 — query=%r, 반환=%d건 (source=%s, after=%s)",
         query[:40], len(results), filter_source_type or "all", published_after or "none",

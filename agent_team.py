@@ -23,7 +23,8 @@ def next_speaker(messages):
 
 
 def build_team(model_client, tool_functions, *, extra_instructions="", max_turns=None,
-               final_output_type=None, independent_reasoning=False, peer_review=False):
+               final_output_type=None, independent_reasoning=False, peer_review=False,
+               domain_reasoning=False):
     """Use the same roles with either live or stored tools; no client is created here."""
     from autogen_agentchat.agents import AssistantAgent
     from autogen_agentchat.teams import SelectorGroupChat
@@ -34,6 +35,8 @@ def build_team(model_client, tool_functions, *, extra_instructions="", max_turns
         raise ValueError("Exactly the four production tools are required")
     if peer_review and not independent_reasoning:
         raise ValueError('Peer review requires independent reasoning')
+    if domain_reasoning and peer_review:
+        raise ValueError('Legacy price-hypothesis peer review is not compatible with domain analysis')
     from evidence_contract import ProductionReport, bind_report_type
     selector = next_speaker
     production_output = final_output_type is ProductionReport
@@ -104,7 +107,8 @@ def build_team(model_client, tool_functions, *, extra_instructions="", max_turns
         system_message=(
             "당신은 시장 기술적 분석 전문가입니다.\n"
             "반드시 analyze_market_technicals 도구를 호출하세요. 도구 호출 없이 답변하지 마세요.\n"
-            "Timing Readiness(0-100) 점수와 진입 적합 구간을 보고하세요.\n"
+            "질문에 대상 종목이 있으면 asset_code를 지정하세요. 삼성전자는 005930, SK하이닉스는 000660입니다.\n"
+            "관측한 지표와 자료 부족을 보고하세요. 진입 추천과 주가 예측은 최종 통합에서만 수행합니다.\n"
             "분석 범위: 가격, 거래량, 이동평균, RSI, MACD, 외국인/기관 수급.\n"
             "뉴스, 거시경제, 반도체 기술은 다른 전문가에게 맡기세요."
         ) + EVIDENCE_RULES + extra_instructions,
@@ -117,7 +121,7 @@ def build_team(model_client, tool_functions, *, extra_instructions="", max_turns
         system_message=(
             "당신은 반도체 기술 분석 전문가입니다.\n"
             "반드시 analyze_semiconductor_tech 도구를 호출하세요. 도구 호출 없이 답변하지 마세요.\n"
-            "기댓값(EV score), 시장 반영 여부, 수혜/위협 기업을 보고하세요.\n"
+            "기술·수요·공급의 근거와 기업 영향 조건을 보고하세요. 시장 반영 여부를 관측 없이 단정하지 마세요.\n"
             "뉴스 수집, 거시경제, 시장 기술적 분석은 다른 전문가에게 맡기세요."
         ) + EVIDENCE_RULES + extra_instructions,
     )
@@ -137,7 +141,12 @@ def build_team(model_client, tool_functions, *, extra_instructions="", max_turns
     )
 
 
-    if independent_reasoning:
+    if domain_reasoning:
+        if not production_output:
+            raise ValueError('Domain reasoning requires production evidence receipts')
+        from domain_reasoning import make_integrator, DomainReport
+        integrator = make_integrator(model_client, lambda: list(receipts.values()), lambda: active_task_text)
+    elif independent_reasoning:
         if not production_output:
             raise ValueError('Independent reasoning requires ProductionReport')
         from independent_reasoning import make_integrator
@@ -157,6 +166,7 @@ def build_team(model_client, tool_functions, *, extra_instructions="", max_turns
         termination_condition=termination,
         max_turns=max_turns,
         selector_func=selector,
-        custom_message_types=([StructuredMessage[ProductionReport]] if independent_reasoning else
+        custom_message_types=([StructuredMessage[DomainReport]] if domain_reasoning else
+                              [StructuredMessage[ProductionReport]] if independent_reasoning else
                               [StructuredMessage[final_output_type]] if final_output_type else None),
     )

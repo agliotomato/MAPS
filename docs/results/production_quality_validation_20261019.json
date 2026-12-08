@@ -1,0 +1,13 @@
+{
+  "verified_at": "2026-10-19T15:36:08.849710+09:00",
+  "artifact_hashes_matched": 191,
+  "code_hashes_matched": 15,
+  "json_parsed": 186,
+  "local_links_checked": 132,
+  "missing_local_links": 0,
+  "replacement_characters": 0,
+  "credential_value_matches": 0,
+  "scanned_files": 197,
+  "finben_sources_preserved": 6,
+  "model_api_calls": 0
+}

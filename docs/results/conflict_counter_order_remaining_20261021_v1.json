@@ -1,0 +1,63 @@
+{
+  "source": {
+    "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+    "sha256": "ae88b75361f8405b0ce3c7af57678fd57691c1c883a8a3ddccc9ac86f7692c7a"
+  },
+  "normal_false_corrections": [
+    {
+      "horizon": "d1",
+      "field": "priority_reason",
+      "change": {
+        "original": "과매수 RSI와 MACD의 상승 모멘텀이 상충하며, 조정 위험이 우세하다고 판단했다.",
+        "revised": "코드 제공 관측: RSI는 과매수 상태이며 하방 조정 위험은 미검증 해석입니다. MACD의 현재 관계는 상승 모멘텀을 나타냅니다. 기존 공동 방향 귀속은 제외했으며 선택 부호나 배수를 우선할 새 이유는 만들지 않았습니다.",
+        "removed_sentences": [
+          "과매수 RSI와 MACD의 상승 모멘텀이 상충하며, 조정 위험이 우세하다고 판단했다."
+        ],
+        "preserved_sentences": [],
+        "rule": "bounded_code_explanation_v1"
+      },
+      "checks": {
+        "evidence_roles_v31": [
+          "rsi_and_macd_joint_directional_attribution"
+        ],
+        "evidence_roles_v32": [
+          "rsi_and_macd_joint_directional_attribution"
+        ]
+      },
+      "ai_classification": "Normal opposite-state comparison and subsequent choice removed; prefix 과매수 RSI not recognized as the correctly attributed RSI state."
+    },
+    {
+      "horizon": "d7",
+      "field": "magnitude_assumption",
+      "change": {
+        "original": "과매수 RSI와 MACD의 상승 모멘텀이 상충하므로, 중기적으로 상승 추세가 지속될 가능성을 고려하여 0.5배의 변동성을 예상한다.",
+        "revised": "코드 제공 관측: RSI는 과매수 상태이며 하방 조정 위험은 미검증 해석입니다. MACD의 현재 관계는 상승 모멘텀을 나타냅니다. 기존 공동 방향 귀속은 제외했으며 선택 부호나 배수를 우선할 새 이유는 만들지 않았습니다.",
+        "removed_sentences": [
+          "과매수 RSI와 MACD의 상승 모멘텀이 상충하므로, 중기적으로 상승 추세가 지속될 가능성을 고려하여 0.5배의 변동성을 예상한다."
+        ],
+        "preserved_sentences": [],
+        "rule": "bounded_code_explanation_v1"
+      },
+      "checks": {
+        "evidence_roles_v31": [
+          "rsi_and_macd_joint_directional_attribution"
+        ],
+        "evidence_roles_v32": [
+          "rsi_and_macd_joint_directional_attribution"
+        ]
+      },
+      "ai_classification": "Normal opposite-state comparison and subsequent choice removed; prefix 과매수 RSI not recognized as the correctly attributed RSI state."
+    }
+  ],
+  "missed_joint_attribution": {
+    "horizon": "d30",
+    "field": "rationale",
+    "text": "SK하이닉스의 주가는 MACD의 상승 모멘텀과 과매수 RSI로 인해 중장기적으로 상승 추세가 지속될 가능성이 있다.",
+    "checks": [],
+    "ai_classification": "Actual mixed-direction joint causality: MACD upward momentum and overbought RSI both attributed to continuation of an upward trend; this reversed subject order escapes the checker."
+  },
+  "actual_api_calls": 0,
+  "actual_api_cost_usd": "0",
+  "human_reviews": 0,
+  "limit": "The original five short conflict fixtures are fixed; these distinct fresh paraphrases show normal-prose preservation remains incomplete."
+}

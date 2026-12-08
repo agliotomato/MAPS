@@ -1,0 +1,452 @@
+{
+  "created_at_kst": "2026-10-19T23:44:09.150309+09:00",
+  "scope": "Completed 40-case signed-scalar/period-isolation retrospective rerun",
+  "verification": {
+    "frozen_refs": 26,
+    "code_files": 16,
+    "plan_copy_unchanged": true,
+    "old_v2_artifacts_preserved": 4,
+    "old_v1_artifacts_preserved": 4,
+    "samsung_diagnostic_artifacts_preserved": 8,
+    "source_role_inputs_matching_frozen_and_previous": 320,
+    "single_inputs_matching_previous": 40,
+    "stored_workflows_and_score_recalculation_verified": true,
+    "reservations_and_settlements": 440,
+    "http_200": 440,
+    "raw_normalization_checked_rows": 360,
+    "compact_market_delivery_checks": 80,
+    "compact_facts_per_check": 11
+  },
+  "execution": {
+    "started_at": "2026-10-19T14:04:13.852687+00:00",
+    "last_settled_at": "2026-10-19T14:41:22.667175+00:00",
+    "seconds": 2228.814488,
+    "summary": {
+      "policy_version": "maps_request_runner_v1",
+      "mode": "live",
+      "attempted_requests": 440,
+      "blocked_requests": 0,
+      "max_requests": 440,
+      "reused_requests": 0,
+      "unknown_cost_requests": 0,
+      "opening_accounted_usd": "27.40023023",
+      "known_usage_cost_usd": "8.6461900",
+      "unknown_reserved_usd": "0.00",
+      "accounted_usd": "36.04642023",
+      "max_cost_usd": "181.40023023",
+      "remaining_usd": "145.35381000",
+      "halted_reason": null,
+      "actual_api_calls": 440,
+      "actual_api_cost_usd": "8.6461900",
+      "cost_basis": "usage_times_frozen_rates_not_provider_invoice",
+      "final_evaluation_eligible": false,
+      "workflows_finished": 120,
+      "workflow_failures": 0,
+      "failure_summary": {
+        "workflows": 120,
+        "complete_workflows": 120,
+        "fully_failed_workflows": 0,
+        "partially_failed_workflows": 0,
+        "workflows_with_failures": 0,
+        "horizons": {
+          "1": {
+            "n": 120,
+            "valid_n": 120,
+            "abstained_n": 0,
+            "failed_n": 0,
+            "failure_reasons": {}
+          },
+          "7": {
+            "n": 120,
+            "valid_n": 120,
+            "abstained_n": 0,
+            "failed_n": 0,
+            "failure_reasons": {}
+          },
+          "30": {
+            "n": 120,
+            "valid_n": 120,
+            "abstained_n": 0,
+            "failed_n": 0,
+            "failure_reasons": {}
+          }
+        },
+        "failure_details": []
+      },
+      "by_condition_failures": {
+        "single_llm": {
+          "workflows": 40,
+          "complete_workflows": 40,
+          "fully_failed_workflows": 0,
+          "partially_failed_workflows": 0,
+          "workflows_with_failures": 0,
+          "horizons": {
+            "1": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "7": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "30": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            }
+          },
+          "failure_details": []
+        },
+        "generic_panel": {
+          "workflows": 40,
+          "complete_workflows": 40,
+          "fully_failed_workflows": 0,
+          "partially_failed_workflows": 0,
+          "workflows_with_failures": 0,
+          "horizons": {
+            "1": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "7": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "30": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            }
+          },
+          "failure_details": []
+        },
+        "specialist_panel": {
+          "workflows": 40,
+          "complete_workflows": 40,
+          "fully_failed_workflows": 0,
+          "partially_failed_workflows": 0,
+          "workflows_with_failures": 0,
+          "horizons": {
+            "1": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "7": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "30": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            }
+          },
+          "failure_details": []
+        }
+      },
+      "new_predictions": 360,
+      "reused_model_responses": 0,
+      "scope": "user_authorized_retrospective_reconstruction"
+    },
+    "tokens": {
+      "prompt_tokens": 2668528,
+      "completion_tokens": 204255,
+      "total_tokens": 2872783,
+      "cached_tokens": 54144
+    },
+    "by_condition_costs": {
+      "single_llm": {
+        "workflows": 40,
+        "attempted_requests": 40,
+        "blocked_callbacks": 0,
+        "http_status_counts": {
+          "200": 40
+        },
+        "known_usage_cost_usd": "1.5347000",
+        "unknown_reserved_usd": "0",
+        "tokens": {
+          "prompt_tokens": 499080,
+          "completion_tokens": 33340,
+          "total_tokens": 532420,
+          "cached_tokens": 37120
+        },
+        "sum_request_latency_seconds": 344.42423,
+        "workflow_failures": 0,
+        "failure_summary": {
+          "workflows": 40,
+          "complete_workflows": 40,
+          "fully_failed_workflows": 0,
+          "partially_failed_workflows": 0,
+          "workflows_with_failures": 0,
+          "horizons": {
+            "1": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "7": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "30": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            }
+          },
+          "failure_details": []
+        }
+      },
+      "generic_panel": {
+        "workflows": 40,
+        "attempted_requests": 200,
+        "blocked_callbacks": 0,
+        "http_status_counts": {
+          "200": 200
+        },
+        "known_usage_cost_usd": "3.6047575",
+        "unknown_reserved_usd": "0",
+        "tokens": {
+          "prompt_tokens": 1084143,
+          "completion_tokens": 89440,
+          "total_tokens": 1173583,
+          "cached_tokens": 0
+        },
+        "sum_request_latency_seconds": 966.008768,
+        "workflow_failures": 0,
+        "failure_summary": {
+          "workflows": 40,
+          "complete_workflows": 40,
+          "fully_failed_workflows": 0,
+          "partially_failed_workflows": 0,
+          "workflows_with_failures": 0,
+          "horizons": {
+            "1": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "7": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "30": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            }
+          },
+          "failure_details": []
+        }
+      },
+      "specialist_panel": {
+        "workflows": 40,
+        "attempted_requests": 200,
+        "blocked_callbacks": 0,
+        "http_status_counts": {
+          "200": 200
+        },
+        "known_usage_cost_usd": "3.5067325",
+        "unknown_reserved_usd": "0",
+        "tokens": {
+          "prompt_tokens": 1085305,
+          "completion_tokens": 81475,
+          "total_tokens": 1166780,
+          "cached_tokens": 17024
+        },
+        "sum_request_latency_seconds": 885.090636,
+        "workflow_failures": 0,
+        "failure_summary": {
+          "workflows": 40,
+          "complete_workflows": 40,
+          "fully_failed_workflows": 0,
+          "partially_failed_workflows": 0,
+          "workflows_with_failures": 0,
+          "horizons": {
+            "1": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "7": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            },
+            "30": {
+              "n": 40,
+              "valid_n": 40,
+              "abstained_n": 0,
+              "failed_n": 0,
+              "failure_reasons": {}
+            }
+          },
+          "failure_details": []
+        }
+      }
+    },
+    "cost_delta_usd": "0.0556300",
+    "cost_change_percent": 0.6475712875528488
+  },
+  "readiness": {
+    "path": "docs/results/sign_full40_readiness_20261019.json",
+    "sha256": "3179ec4620bd3671f964cbc3db306808c665c1f08f2798eefab5cc8e3f7c658e"
+  },
+  "comparison": {
+    "path": "docs/results/sign_full40_comparison_20261019.json",
+    "sha256": "553476b4b3dc18d27ec72c43e5759bc8dab8a3d7154203ae4be4f6b31dac7c3f"
+  },
+  "primary_decisions": {
+    "specialist_panel-single_llm": {
+      "statistical_superiority": false,
+      "better_overall_in_cohort": false,
+      "checks": {
+        "full_sample_mcc_defined": true,
+        "all_adjusted_lower_bounds_positive": false,
+        "mcc_gain_at_least_005": false,
+        "accuracy_all_not_lower": true,
+        "coverage_not_lower": true
+      },
+      "block_lower_bound_positive": {
+        "4": false,
+        "2": false,
+        "6": false
+      },
+      "unmet_requirements": [
+        "all_adjusted_lower_bounds_positive",
+        "mcc_gain_at_least_005"
+      ]
+    },
+    "specialist_panel-generic_panel": {
+      "statistical_superiority": false,
+      "better_overall_in_cohort": false,
+      "checks": {
+        "full_sample_mcc_defined": true,
+        "all_adjusted_lower_bounds_positive": false,
+        "mcc_gain_at_least_005": false,
+        "accuracy_all_not_lower": false,
+        "coverage_not_lower": true
+      },
+      "block_lower_bound_positive": {
+        "4": false,
+        "2": false,
+        "6": false
+      },
+      "unmet_requirements": [
+        "all_adjusted_lower_bounds_positive",
+        "mcc_gain_at_least_005",
+        "accuracy_all_not_lower"
+      ]
+    }
+  },
+  "failures": {
+    "workflows": 120,
+    "complete_workflows": 120,
+    "fully_failed_workflows": 0,
+    "partially_failed_workflows": 0,
+    "workflows_with_failures": 0,
+    "horizons": {
+      "1": {
+        "n": 120,
+        "valid_n": 120,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      },
+      "7": {
+        "n": 120,
+        "valid_n": 120,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      },
+      "30": {
+        "n": 120,
+        "valid_n": 120,
+        "abstained_n": 0,
+        "failed_n": 0,
+        "failure_reasons": {}
+      }
+    },
+    "failure_details": []
+  },
+  "limitations": [
+    "Same 40 exposed retrospective cases; no untouched holdout",
+    "Price publication vintages remain unverified; human reviews zero",
+    "Output validation and request accounting are not semantic certification or predictive superiority",
+    "No per-expert ablation or realized strategy profits evaluated",
+    "Cost is usage times frozen rates, not provider billing invoice"
+  ],
+  "artifacts": [
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v3/plan.json",
+      "sha256": "497ffe8c56fd308c17e164d6fdf00c74df8b90af9792d0616fe0798a7726b1e9"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v3/predictions.json",
+      "sha256": "021d29ea1f704a04a292a9e608fba401d7e8aff46d19cc36fbf01befe4cfea32"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v3/scores.json",
+      "sha256": "5a7d6947b4a07c5793d40deaab427828406d2726021cc9089b5f7dd5a34866d8"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v3/analysis.json",
+      "sha256": "96fa9c23343627a484eb83b72b9703a86d99b1aa4184bf9a294779490bf24193"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v3/summary.json",
+      "sha256": "ce1ab3941e1cffd31e9c2d2615f8fde9da0376fd7a761a0b4ed9251371018392"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v3/generation_complete.json",
+      "sha256": "f169934dfc5624a2dde14bd713beea8d78603fdcc50d5614d5f05b63c720dacc"
+    },
+    {
+      "path": "benchmarks/runs/retrospective_full40_live_20261019_v3/transport/requests.jsonl",
+      "sha256": "fa2a970d7920c6478438a97bdd49c8c5e9cdb1b3505d552ebc938666330ea549"
+    }
+  ]
+}

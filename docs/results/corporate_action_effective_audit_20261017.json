@@ -1,0 +1,1799 @@
+{
+  "audit_date_kst": "2026-10-17",
+  "status": "effective_dates_and_carry_in_review_partial_not_release_certificate",
+  "review_range": {
+    "start": "2024-10-18",
+    "end": "2026-06-19"
+  },
+  "codes": [
+    "005930",
+    "000660"
+  ],
+  "date_policy": [
+    "Publication/decision/legal effectiveness/trade execution/settlement/listing/record/payment dates are separate.",
+    "price_effective_session means changed domestic common share unit first trading session, not any event date.",
+    "Plans, year-only or month-only dates remain unconfirmed; do not roll legal dates to trading days.",
+    "Later corrections can establish retrospective facts but must not be backdated into historical model inputs.",
+    "Existing treasury transfers/cancellation, cash dividends, bond contractual repricing, subsidiary changes, preferred DR migrations do not establish a common share split factor."
+  ],
+  "summary": {
+    "full_company_title_rows": 4885,
+    "full_company_search_pages": 52,
+    "targeted_carry_search_pages": 9,
+    "new_notice_bodies": 177,
+    "reused_notice_bodies": 29,
+    "candidate_bodies_total": 206,
+    "new_raw_response_files": 592,
+    "reused_raw_response_files": 87,
+    "carry_in_groups": 8,
+    "original_disposal_tables_reviewed": 13,
+    "repurchase_result_ranges_reviewed": 6,
+    "pending_official_exdates": 4
+  },
+  "queries": [
+    {
+      "name": "all_005930_2024",
+      "from_date": "2024-01-01",
+      "to_date": "2024-12-31",
+      "company": "삼성전자",
+      "term": "",
+      "reported_count": 280,
+      "unique_count": 280,
+      "pages": 3
+    },
+    {
+      "name": "all_005930_2025",
+      "from_date": "2025-01-01",
+      "to_date": "2025-12-31",
+      "company": "삼성전자",
+      "term": "",
+      "reported_count": 822,
+      "unique_count": 822,
+      "pages": 9
+    },
+    {
+      "name": "all_005930_2026",
+      "from_date": "2026-01-01",
+      "to_date": "2026-10-17",
+      "company": "삼성전자",
+      "term": "",
+      "reported_count": 2806,
+      "unique_count": 2806,
+      "pages": 29
+    },
+    {
+      "name": "all_000660_2024",
+      "from_date": "2024-01-01",
+      "to_date": "2024-12-31",
+      "company": "SK하이닉스",
+      "term": "",
+      "reported_count": 139,
+      "unique_count": 139,
+      "pages": 2
+    },
+    {
+      "name": "all_000660_2025",
+      "from_date": "2025-01-01",
+      "to_date": "2025-12-31",
+      "company": "SK하이닉스",
+      "term": "",
+      "reported_count": 397,
+      "unique_count": 397,
+      "pages": 4
+    },
+    {
+      "name": "all_000660_2026",
+      "from_date": "2026-01-01",
+      "to_date": "2026-10-17",
+      "company": "SK하이닉스",
+      "term": "",
+      "reported_count": 441,
+      "unique_count": 441,
+      "pages": 5
+    },
+    {
+      "name": "carry_intel_2020",
+      "from_date": "2020-10-20",
+      "to_date": "2020-10-22",
+      "company": "SK하이닉스",
+      "term": "영업양수",
+      "reported_count": 2,
+      "unique_count": 2,
+      "pages": 1
+    },
+    {
+      "name": "carry_intel_2021",
+      "from_date": "2021-12-30",
+      "to_date": "2021-12-30",
+      "company": "SK하이닉스",
+      "term": "영업양수",
+      "reported_count": 1,
+      "unique_count": 1,
+      "pages": 1
+    },
+    {
+      "name": "carry_eb_2023",
+      "from_date": "2023-04-03",
+      "to_date": "2023-04-12",
+      "company": "SK하이닉스",
+      "term": "교환사채",
+      "reported_count": 2,
+      "unique_count": 2,
+      "pages": 1
+    },
+    {
+      "name": "carry_treasury_2023",
+      "from_date": "2023-04-03",
+      "to_date": "2023-04-12",
+      "company": "SK하이닉스",
+      "term": "자기주식",
+      "reported_count": 3,
+      "unique_count": 3,
+      "pages": 1
+    },
+    {
+      "name": "option_2021",
+      "from_date": "2021-03-30",
+      "to_date": "2021-03-30",
+      "company": "SK하이닉스",
+      "term": "",
+      "reported_count": 6,
+      "unique_count": 6,
+      "pages": 1
+    },
+    {
+      "name": "option_2022",
+      "from_date": "2022-03-30",
+      "to_date": "2022-03-30",
+      "company": "SK하이닉스",
+      "term": "",
+      "reported_count": 7,
+      "unique_count": 7,
+      "pages": 1
+    },
+    {
+      "name": "china_2022",
+      "from_date": "2022-01-27",
+      "to_date": "2022-06-07",
+      "company": "SK하이닉스",
+      "term": "타법인주식",
+      "reported_count": 2,
+      "unique_count": 2,
+      "pages": 1
+    },
+    {
+      "name": "loan_2023",
+      "from_date": "2023-02-14",
+      "to_date": "2023-02-14",
+      "company": "삼성전자",
+      "term": "기타 경영사항",
+      "reported_count": 2,
+      "unique_count": 2,
+      "pages": 1
+    },
+    {
+      "name": "texas_2021",
+      "from_date": "2021-11-24",
+      "to_date": "2021-11-24",
+      "company": "삼성전자",
+      "term": "기타 경영사항",
+      "reported_count": 1,
+      "unique_count": 1,
+      "pages": 1
+    }
+  ],
+  "prior_events_with_date_roles": [
+    {
+      "code": "005930",
+      "type": "treasury_share_cancellation",
+      "krx_first_changed_listed_share_count_date": "2025-03-06",
+      "common_shares": 50144628,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "confirmed_by_prior_market_notice_audit_reused",
+      "price_adjustment": "no_uniform_share_unit_factor",
+      "listing_notice_confirmed": true,
+      "prior_ledger_index": 0,
+      "date_semantics": "legal_cancellation_distinct_from_listing",
+      "price_effective_session": null,
+      "legal_cancellation_date": "2025-02-20",
+      "confirmed_listing_notice": {
+        "acptno": "20250228000236",
+        "title": "변경상장(주식소각)",
+        "published_at_kst_minute": "2025-02-28 17:41",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/02/28/000236/20250228000675/68155.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250228000236_body.html"
+      }
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_cancellation",
+      "krx_first_changed_listed_share_count_date": "2026-04-14",
+      "common_shares": 73359314,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "confirmed_by_prior_market_notice_audit_reused",
+      "price_adjustment": "no_uniform_share_unit_factor",
+      "listing_notice_confirmed": true,
+      "prior_ledger_index": 1,
+      "date_semantics": "legal_cancellation_distinct_from_listing",
+      "price_effective_session": null,
+      "legal_cancellation_date": "2026-04-02",
+      "confirmed_listing_notice": {
+        "acptno": "20260409000375",
+        "title": "변경상장(주식소각)",
+        "published_at_kst_minute": "2026-04-09 16:51",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2026/04/09/000375/20260409000536/68155.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20260409000375_body.html"
+      }
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_cancellation",
+      "krx_first_changed_listed_share_count_date": "2026-02-23",
+      "common_shares": 15300000,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "confirmed_by_prior_market_notice_audit_reused",
+      "price_adjustment": "no_uniform_share_unit_factor",
+      "listing_notice_confirmed": true,
+      "prior_ledger_index": 2,
+      "date_semantics": "legal_cancellation_distinct_from_listing",
+      "price_effective_session": null,
+      "legal_cancellation_date": "2026-02-09",
+      "confirmed_listing_notice": {
+        "acptno": "20260213000951",
+        "title": "변경상장(주식소각)",
+        "published_at_kst_minute": "2026-02-13 18:06",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2026/02/13/000951/20260213002414/68155.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20260213000951_body.html"
+      }
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2024-11-20",
+      "end": "2025-02-13",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "original_result_period_confirmed",
+      "price_adjustment": "none",
+      "prior_ledger_index": 3,
+      "date_semantics": "actual_trade_execution_range_not_settlement",
+      "price_effective_session": null,
+      "sources": [
+        {
+          "acptno": "20250217001201",
+          "url": "https://kind.krx.co.kr/external/2025/02/17/001201/20250217002678/00681.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250217001201_body.html"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2025-02-19",
+      "end": "2025-05-13",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "original_result_period_confirmed",
+      "price_adjustment": "none",
+      "prior_ledger_index": 4,
+      "date_semantics": "actual_trade_execution_range_not_settlement",
+      "price_effective_session": null,
+      "sources": [
+        {
+          "acptno": "20250516000524",
+          "url": "https://kind.krx.co.kr/external/2025/05/16/000524/20250516001159/00681.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250516000524_body.html"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2025-07-09",
+      "end": "2025-09-29",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "original_result_period_confirmed",
+      "price_adjustment": "none",
+      "prior_ledger_index": 5,
+      "date_semantics": "actual_trade_execution_range_not_settlement",
+      "price_effective_session": null,
+      "sources": [
+        {
+          "acptno": "20251002000618",
+          "url": "https://kind.krx.co.kr/external/2025/10/02/000618/20251002001460/00681.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20251002000618_body.html"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2026-01-08",
+      "end": "2026-01-23",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "original_result_period_confirmed",
+      "price_adjustment": "none",
+      "prior_ledger_index": 6,
+      "date_semantics": "actual_trade_execution_range_not_settlement",
+      "price_effective_session": null,
+      "sources": [
+        {
+          "acptno": "20260127000723",
+          "url": "https://kind.krx.co.kr/external/2026/01/27/000723/20260127002001/00681.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260127000723_body.html"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2026-01-30",
+      "end": "2026-03-10",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "original_result_period_confirmed",
+      "price_adjustment": "none",
+      "prior_ledger_index": 7,
+      "date_semantics": "actual_trade_execution_range_not_settlement",
+      "price_effective_session": null,
+      "sources": [
+        {
+          "acptno": "20260312001509",
+          "url": "https://kind.krx.co.kr/external/2026/03/12/001509/20260312003618/00681.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260312001509_body.html"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "type": "treasury_repurchase",
+      "start": "2026-03-23",
+      "end": "2026-04-20",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "original_result_period_confirmed",
+      "price_adjustment": "none",
+      "prior_ledger_index": 8,
+      "date_semantics": "actual_trade_execution_range_not_settlement",
+      "price_effective_session": null,
+      "sources": [
+        {
+          "acptno": "20260424000938",
+          "url": "https://kind.krx.co.kr/external/2026/04/24/000938/20260424002158/00681.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260424000938_body.html"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2025-05-26",
+      "end": "2025-05-26",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 9,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2025-05-26",
+          "common_shares": 5256775
+        }
+      ],
+      "actual_common_shares": 5256775,
+      "actual_dates": [
+        "2025-05-26"
+      ],
+      "sources": [
+        {
+          "acptno": "20250528000614",
+          "url": "https://kind.krx.co.kr/external/2025/05/28/000614/20250528001520/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250528000614_body.html"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2025-07-28",
+      "end": "2025-07-28",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 10,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2025-07-28",
+          "common_shares": 779315
+        }
+      ],
+      "actual_common_shares": 779315,
+      "actual_dates": [
+        "2025-07-28"
+      ],
+      "sources": [
+        {
+          "acptno": "20250731000717",
+          "url": "https://kind.krx.co.kr/external/2025/07/31/000717/20250731001509/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250731000717_body.html"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2025-10-31",
+      "end": "2025-10-31",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2025_annual.pdf",
+        "section": "pp.13–16",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 11,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2025-10-31",
+          "common_shares": 4790
+        }
+      ],
+      "actual_common_shares": 4790,
+      "actual_dates": [
+        "2025-10-31"
+      ],
+      "sources": [
+        {
+          "acptno": "20251105000599",
+          "url": "https://kind.krx.co.kr/external/2025/11/05/000599/20251105001291/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20251105000599_body.html"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2026-01-26",
+      "end": "2026-01-26",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 12,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2026-01-26",
+          "common_shares": 1152022
+        }
+      ],
+      "actual_common_shares": 1152022,
+      "actual_dates": [
+        "2026-01-26"
+      ],
+      "sources": [
+        {
+          "acptno": "20260129001013",
+          "url": "https://kind.krx.co.kr/external/2026/01/29/001013/20260129002557/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260129001013_body.html"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2026-01-30",
+      "end": "2026-01-30",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 13,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2026-01-30",
+          "common_shares": 4169392
+        },
+        {
+          "date": "2026-01-30",
+          "common_shares": 658270
+        },
+        {
+          "date": "2026-01-30",
+          "common_shares": 1829205
+        }
+      ],
+      "actual_common_shares": 6656867,
+      "actual_dates": [
+        "2026-01-30"
+      ],
+      "sources": [
+        {
+          "acptno": "20260204001276",
+          "url": "https://kind.krx.co.kr/external/2026/02/04/001276/20260204003272/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260204001276_body.html"
+        }
+      ]
+    },
+    {
+      "code": "005930",
+      "type": "treasury_share_compensation",
+      "start": "2026-03-20",
+      "end": "2026-03-20",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/samsung_2026_half.pdf",
+        "section": "pp.10–14",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 14,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2026-03-20",
+          "common_shares": 2039151
+        }
+      ],
+      "actual_common_shares": 2039151,
+      "actual_dates": [
+        "2026-03-20"
+      ],
+      "sources": [
+        {
+          "acptno": "20260325001322",
+          "url": "https://kind.krx.co.kr/external/2026/03/25/001322/20260325004187/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260325001322_body.html"
+        }
+      ]
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2025-01-24",
+      "end": "2025-01-24",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2025_annual_shares_body.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 15,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2025-01-24",
+          "common_shares": 325279
+        }
+      ],
+      "actual_common_shares": 325279,
+      "actual_dates": [
+        "2025-01-24"
+      ],
+      "sources": [
+        {
+          "acptno": "20250124001169",
+          "url": "https://kind.krx.co.kr/external/2025/01/24/001169/20250124002714/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250124001169_body.html"
+        }
+      ]
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2025-02-27",
+      "end": "2025-02-28",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2025_annual_shares_body.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 16,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2025-02-27",
+          "common_shares": 762420
+        },
+        {
+          "date": "2025-02-27",
+          "common_shares": 218070
+        },
+        {
+          "date": "2025-02-28",
+          "common_shares": 30
+        }
+      ],
+      "actual_common_shares": 980520,
+      "actual_dates": [
+        "2025-02-27",
+        "2025-02-28"
+      ],
+      "sources": [
+        {
+          "acptno": "20250304000602",
+          "url": "https://kind.krx.co.kr/external/2025/03/04/000602/20250304001667/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250304000602_body.html"
+        }
+      ]
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2025-04-24",
+      "end": "2025-04-25",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2025_annual_shares_body.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 17,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2025-04-24",
+          "common_shares": 66025
+        },
+        {
+          "date": "2025-04-25",
+          "common_shares": 1568
+        }
+      ],
+      "actual_common_shares": 67593,
+      "actual_dates": [
+        "2025-04-24",
+        "2025-04-25"
+      ],
+      "sources": [
+        {
+          "acptno": "20250428000487",
+          "url": "https://kind.krx.co.kr/external/2025/04/28/000487/20250428001308/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250428000487_body.html"
+        }
+      ]
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2025-07-24",
+      "end": "2025-07-24",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2025_annual_shares_body.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 18,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2025-07-24",
+          "common_shares": 43145
+        }
+      ],
+      "actual_common_shares": 43145,
+      "actual_dates": [
+        "2025-07-24"
+      ],
+      "sources": [
+        {
+          "acptno": "20250728000422",
+          "url": "https://kind.krx.co.kr/external/2025/07/28/000422/20250728001158/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250728000422_body.html"
+        }
+      ]
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2025-10-30",
+      "end": "2025-10-30",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2025_annual_shares_body.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 19,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2025-10-30",
+          "common_shares": 8037
+        },
+        {
+          "date": "2025-10-30",
+          "common_shares": 21473
+        }
+      ],
+      "actual_common_shares": 29510,
+      "actual_dates": [
+        "2025-10-30"
+      ],
+      "sources": [
+        {
+          "acptno": "20251031000487",
+          "url": "https://kind.krx.co.kr/external/2025/10/31/000487/20251031001041/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20251031000487_body.html"
+        }
+      ]
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-01-29",
+      "end": "2026-02-05",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 20,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2026-01-29",
+          "common_shares": 6092
+        },
+        {
+          "date": "2026-02-02",
+          "common_shares": 9408
+        },
+        {
+          "date": "2026-02-05",
+          "common_shares": 410807
+        }
+      ],
+      "actual_common_shares": 426307,
+      "actual_dates": [
+        "2026-01-29",
+        "2026-02-02",
+        "2026-02-05"
+      ],
+      "sources": [
+        {
+          "acptno": "20260206002386",
+          "url": "https://kind.krx.co.kr/external/2026/02/06/002386/20260206007378/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260206002386_body.html"
+        }
+      ],
+      "prior_date_superseded": "2026-02-06",
+      "source_conflict": "반기보고서의 상여지급일 02-06과 원 처분결과 표의 01-29/02-02/02-05가 다름. 실제 처분 시계열은 원 표를 채택; 지급일/결제일 차이 원인은 미확인."
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-04-06",
+      "end": "2026-04-06",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "execution_reported_retrospectively",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false,
+      "prior_ledger_index": 21,
+      "date_semantics": "half_report_payment_date_with_original_planned_delivery",
+      "price_effective_session": null,
+      "sources": [
+        {
+          "acptno": "20260330002323",
+          "url": "https://kind.krx.co.kr/external/2026/03/30/002323/20260330005275/11333.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260330002323_body.html"
+        }
+      ],
+      "deemed_disposal_date": "2026-03-30",
+      "planned_delivery_date": "2026-04-06",
+      "planned_common_shares": 9007,
+      "carry_in_grant_date": "2021-03-30"
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-05-04",
+      "end": "2026-05-04",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "original_result_table_reviewed",
+      "price_adjustment": "none",
+      "individual_quantity_verified": true,
+      "prior_ledger_index": 22,
+      "date_semantics": "actual_disposal_table",
+      "price_effective_session": null,
+      "execution_rows": [
+        {
+          "date": "2026-05-04",
+          "common_shares": 12271
+        },
+        {
+          "date": "2026-05-04",
+          "common_shares": 265
+        }
+      ],
+      "actual_common_shares": 12536,
+      "actual_dates": [
+        "2026-05-04"
+      ],
+      "sources": [
+        {
+          "acptno": "20260507000584",
+          "url": "https://kind.krx.co.kr/external/2026/05/07/000584/20260507001456/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260507000584_body.html"
+        }
+      ]
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-05-20",
+      "end": "2026-05-20",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "retrospective_date_reported_original_delivery_reconciliation_pending",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false,
+      "prior_ledger_index": 23,
+      "date_semantics": "half_report_payment_date_only_not_individual_execution_table",
+      "price_effective_session": null,
+      "sources": [
+        {
+          "acptno": "20260513000683",
+          "url": "https://kind.krx.co.kr/external/2026/05/13/000683/20260513001552/11333.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260513000683_body.html"
+        }
+      ],
+      "planned_first_delivery_shares": 191,
+      "total_options_not_delivered_shares": 114209,
+      "carry_in_grant_candidate": "2022-03-30; individual delivery linkage pending"
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-05-22",
+      "end": "2026-05-22",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "retrospective_date_reported_original_delivery_reconciliation_pending",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false,
+      "prior_ledger_index": 24,
+      "date_semantics": "half_report_payment_date_only_not_individual_execution_table",
+      "price_effective_session": null,
+      "carry_in_grant_candidate": "2022-03-30; individual delivery linkage pending"
+    },
+    {
+      "code": "000660",
+      "type": "treasury_share_compensation",
+      "start": "2026-06-05",
+      "end": "2026-06-05",
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "status": "retrospective_date_reported_original_delivery_reconciliation_pending",
+      "price_adjustment": "none",
+      "individual_quantity_verified": false,
+      "prior_ledger_index": 25,
+      "date_semantics": "half_report_payment_date_only_not_individual_execution_table",
+      "price_effective_session": null,
+      "carry_in_grant_candidate": "2022-03-30; individual delivery linkage pending"
+    },
+    {
+      "code": "000660",
+      "type": "exchange_bond_cleanup_fractional_treasury_acquisition",
+      "effective_month": "2026-05",
+      "exact_effective_date": null,
+      "shares": 73,
+      "source": {
+        "path": "outputs/evaluation_input_audit_20261017_v1/hynix_2026_half_shares.html",
+        "section": "I.4 주식의 총수 등",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509"
+      },
+      "price_adjustment": "no_uniform_share_unit_factor",
+      "note": "Treasury exchange is not issuance of uniformly split shares; exact individual bond exchange dates remain uncollected.",
+      "prior_ledger_index": 26,
+      "date_semantics": "reported_month_only",
+      "price_effective_session": null,
+      "status": "exact_day_and_cleanup_completion_evidence_pending"
+    }
+  ],
+  "dividends_reused": [
+    {
+      "code": "005930",
+      "record_date": "2024-12-31",
+      "record_notice": {
+        "acptno": "20250131000130",
+        "title": "현금ㆍ현물 배당 결정",
+        "published_at_kst_minute": "2025-01-31 09:29",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/01/31/000130/20250121000425/61500.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250131000130_body.html"
+      },
+      "official_ex_date": "2024-12-27",
+      "ex_notice": {
+        "acptno": "20241226000709",
+        "title": "배당락 기준가격 안내(12월 결산배당락)",
+        "published_at_kst_minute": "2024-12-26 16:53",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2024/12/26/000709/20241226002458/99342.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20241226000709_body.html"
+      },
+      "ex_date_status": "official_notice_confirmed",
+      "cash_dividend_price_adjustment": false
+    },
+    {
+      "code": "005930",
+      "record_date": "2025-03-31",
+      "record_notice": {
+        "acptno": "20250430000094",
+        "title": "현금ㆍ현물 배당 결정",
+        "published_at_kst_minute": "2025-04-30 09:13",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/04/30/000094/20250424000558/61500.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250430000094_body.html"
+      },
+      "official_ex_date": null,
+      "ex_notice": null,
+      "ex_date_status": "pending_primary_ex_date_evidence",
+      "cash_dividend_price_adjustment": false
+    },
+    {
+      "code": "005930",
+      "record_date": "2025-06-30",
+      "record_notice": {
+        "acptno": "20250731000035",
+        "title": "현금ㆍ현물 배당 결정",
+        "published_at_kst_minute": "2025-07-31 08:56",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/07/31/000035/20250724001174/61500.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250731000035_body.html"
+      },
+      "official_ex_date": null,
+      "ex_notice": null,
+      "ex_date_status": "pending_primary_ex_date_evidence",
+      "cash_dividend_price_adjustment": false
+    },
+    {
+      "code": "005930",
+      "record_date": "2025-09-30",
+      "record_notice": {
+        "acptno": "20251030000075",
+        "title": "현금ㆍ현물 배당 결정",
+        "published_at_kst_minute": "2025-10-30 09:14",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/10/30/000075/20251023000360/61500.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20251030000075_body.html"
+      },
+      "official_ex_date": null,
+      "ex_notice": null,
+      "ex_date_status": "pending_primary_ex_date_evidence",
+      "cash_dividend_price_adjustment": false
+    },
+    {
+      "code": "005930",
+      "record_date": "2025-12-31",
+      "record_notice": {
+        "acptno": "20260129000004",
+        "title": "현금ㆍ현물 배당 결정",
+        "published_at_kst_minute": "2026-01-29 07:32",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2026/01/29/000004/20260121001847/61500.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20260129000004_body.html"
+      },
+      "official_ex_date": "2025-12-29",
+      "ex_notice": {
+        "acptno": "20251226000690",
+        "title": "배당락 기준가격 안내(12월 결산배당락)",
+        "published_at_kst_minute": "2025-12-26 16:58",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/12/26/000690/20251224000848/99342.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20251226000690_body.html"
+      },
+      "ex_date_status": "official_notice_confirmed",
+      "cash_dividend_price_adjustment": false
+    },
+    {
+      "code": "005930",
+      "record_date": "2026-03-31",
+      "record_notice": {
+        "acptno": "20260430000106",
+        "title": "현금ㆍ현물 배당 결정",
+        "published_at_kst_minute": "2026-04-30 08:53",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2026/04/30/000106/20260427000340/61500.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20260430000106_body.html"
+      },
+      "official_ex_date": null,
+      "ex_notice": null,
+      "ex_date_status": "pending_primary_ex_date_evidence",
+      "cash_dividend_price_adjustment": false
+    },
+    {
+      "code": "000660",
+      "record_date": "2025-02-28",
+      "record_notice": {
+        "acptno": "20250123000007",
+        "title": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+        "published_at_kst_minute": "2025-01-23 07:36",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/01/23/000007/20250114000241/91444.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250123000007_body.html"
+      },
+      "official_ex_date": "2025-02-27",
+      "ex_notice": {
+        "acptno": "20250226000877",
+        "title": "배당락 기준가격 안내(결산 배당락)",
+        "published_at_kst_minute": "2025-02-26 16:47",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/02/26/000877/20250226002325/99342.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250226000877_body.html"
+      },
+      "ex_date_status": "official_notice_confirmed",
+      "cash_dividend_price_adjustment": false
+    },
+    {
+      "code": "000660",
+      "record_date": "2025-05-31",
+      "record_notice": {
+        "acptno": "20250423000596",
+        "title": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+        "published_at_kst_minute": "2025-04-23 17:09",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/04/23/000596/20250410001385/91444.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250423000596_body.html"
+      },
+      "official_ex_date": "2025-05-29",
+      "ex_notice": {
+        "acptno": "20250528000380",
+        "title": "중간(분기)배당락 기준가격 안내",
+        "published_at_kst_minute": "2025-05-28 16:10",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/05/28/000380/20250528001029/99335.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250528000380_body.html"
+      },
+      "ex_date_status": "official_notice_confirmed",
+      "cash_dividend_price_adjustment": false
+    },
+    {
+      "code": "000660",
+      "record_date": "2025-08-31",
+      "record_notice": {
+        "acptno": "20250723000548",
+        "title": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+        "published_at_kst_minute": "2025-07-23 17:31",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/07/23/000548/20250709000348/91444.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250723000548_body.html"
+      },
+      "official_ex_date": "2025-08-28",
+      "ex_notice": {
+        "acptno": "20250827000340",
+        "title": "중간(분기)배당락 기준가격 안내",
+        "published_at_kst_minute": "2025-08-27 15:57",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/08/27/000340/20250827001041/99335.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20250827000340_body.html"
+      },
+      "ex_date_status": "official_notice_confirmed",
+      "cash_dividend_price_adjustment": false
+    },
+    {
+      "code": "000660",
+      "record_date": "2025-11-30",
+      "record_notice": {
+        "acptno": "20251029000733",
+        "title": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+        "published_at_kst_minute": "2025-10-29 17:22",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/10/29/000733/20251014000964/91444.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20251029000733_body.html"
+      },
+      "official_ex_date": "2025-11-27",
+      "ex_notice": {
+        "acptno": "20251126000457",
+        "title": "중간(분기)배당락 기준가격 안내",
+        "published_at_kst_minute": "2025-11-26 16:02",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2025/11/26/000457/20251126001153/99335.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20251126000457_body.html"
+      },
+      "ex_date_status": "official_notice_confirmed",
+      "cash_dividend_price_adjustment": false
+    },
+    {
+      "code": "000660",
+      "record_date": "2026-02-28",
+      "record_notice": {
+        "acptno": "20260128000591",
+        "title": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+        "published_at_kst_minute": "2026-01-28 16:03",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2026/01/28/000591/20260114001659/91444.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20260128000591_body.html"
+      },
+      "official_ex_date": "2026-02-26",
+      "ex_notice": {
+        "acptno": "20260225000958",
+        "title": "배당락 기준가격 안내(결산 배당락)",
+        "published_at_kst_minute": "2026-02-25 15:46",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2026/02/25/000958/20260225000502/99342.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20260225000958_body.html"
+      },
+      "ex_date_status": "official_notice_confirmed",
+      "cash_dividend_price_adjustment": false
+    },
+    {
+      "code": "000660",
+      "record_date": "2026-05-31",
+      "record_notice": {
+        "acptno": "20260422000748",
+        "title": "현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정",
+        "published_at_kst_minute": "2026-04-22 17:19",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2026/04/22/000748/20260420002121/91444.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20260422000748_body.html"
+      },
+      "official_ex_date": "2026-05-28",
+      "ex_notice": {
+        "acptno": "20260527000541",
+        "title": "중간(분기)배당락 기준가격 안내",
+        "published_at_kst_minute": "2026-05-27 15:52",
+        "latest_flag_at_retrieval": "Y",
+        "body_url": "https://kind.krx.co.kr/external/2026/05/27/000541/20260527001263/99335.htm",
+        "body_path": "outputs/market_notice_audit_20261017_v1/notice_20260527000541_body.html"
+      },
+      "ex_date_status": "official_notice_confirmed",
+      "cash_dividend_price_adjustment": false
+    }
+  ],
+  "market_interruptions_reference": "docs/results/market_notice_audit_20261017.json#/market_interruptions",
+  "carry_in": [
+    {
+      "id": "hynix_intel_nand",
+      "code": "000660",
+      "title": "인텔 NAND 영업양수",
+      "dates": {
+        "original_decision": "2020-10-20",
+        "first_closing": "2021-12-30",
+        "original_second_closing_plan": "2025-03-15",
+        "actual_second_closing": "2025-03-28"
+      },
+      "sources": [
+        {
+          "acptno": "20201020000049",
+          "url": "https://kind.krx.co.kr/external/2020/10/20/000049/20201020000074/11336.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20201020000049_body.html"
+        },
+        {
+          "acptno": "20201022000239",
+          "url": "https://kind.krx.co.kr/external/2020/10/22/000239/20201022000713/11336.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20201022000239_body.html"
+        },
+        {
+          "acptno": "20211230000008",
+          "url": "https://kind.krx.co.kr/external/2021/12/30/000008/20211230000013/11336.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20211230000008_body.html"
+        },
+        {
+          "acptno": "20250317000688",
+          "url": "https://kind.krx.co.kr/external/2025/03/17/000688/20250317003026/11336.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250317000688_body.html"
+        },
+        {
+          "acptno": "20250328000061",
+          "url": "https://kind.krx.co.kr/external/2025/03/28/000061/20250328000194/11336.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250328000061_body.html"
+        },
+        {
+          "acptno": "20250328000065",
+          "url": "https://kind.krx.co.kr/external/2025/03/28/000065/20250328000212/12000.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250328000065_body.html"
+        }
+      ],
+      "status": "carry_in_execution_confirmed",
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "현금 영업양수, 신주배정 없음. 제목 합병등 종료보고서를 주식 합병으로 처리하지 않음. 종료보고서 주1의 2022.10.20은 본문·일정표·최초원문 2020.10.20과 상충하여 원문 오류 후보로 보존."
+    },
+    {
+      "id": "hynix_exchange_bond",
+      "code": "000660",
+      "title": "2023년 교환사채와 교환가액 조정",
+      "dates": {
+        "original_decision": "2023-04-03",
+        "issue_and_deemed_disposal": "2023-04-11",
+        "original_exchange_start": "2023-05-22",
+        "original_exchange_end": "2030-04-01",
+        "adjustment_2024_effective": "2024-01-01",
+        "adjustment_2024_publication": "2024-03-27",
+        "adjustment_2025_effective": "2025-03-01",
+        "adjustment_2025_publication": "2025-03-27",
+        "cleanup_decision": "2026-04-28",
+        "announced_final_exchange_deadline": "2026-05-18",
+        "planned_cleanup_payment": "2026-05-28",
+        "actual_cleanup_payment": null
+      },
+      "sources": [
+        {
+          "acptno": "20230403000789",
+          "url": "https://kind.krx.co.kr/external/2023/04/03/000789/20230403001936/11326.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20230403000789_body.html"
+        },
+        {
+          "acptno": "20230404000055",
+          "url": "https://kind.krx.co.kr/external/2023/04/04/000055/20230404000092/11326.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20230404000055_body.html"
+        },
+        {
+          "acptno": "20230403000836",
+          "url": "https://kind.krx.co.kr/external/2023/04/03/000836/20230403002043/11333.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20230403000836_body.html"
+        },
+        {
+          "acptno": "20230404000063",
+          "url": "https://kind.krx.co.kr/external/2023/04/04/000063/20230404000101/11333.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20230404000063_body.html"
+        },
+        {
+          "acptno": "20230412000404",
+          "url": "https://kind.krx.co.kr/external/2023/04/12/000404/20230412001247/00683.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20230412000404_body.html"
+        },
+        {
+          "acptno": "20240327000878",
+          "url": "https://kind.krx.co.kr/external/2024/03/27/000878/20240213001864/68109.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20240327000878_body.html"
+        },
+        {
+          "acptno": "20250327001092",
+          "url": "https://kind.krx.co.kr/external/2025/03/27/001092/20250318002866/68109.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250327001092_body.html"
+        },
+        {
+          "acptno": "20260428000513",
+          "url": "https://kind.krx.co.kr/external/2026/04/28/000513/20260428001380/99193.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260428000513_body.html"
+        }
+      ],
+      "status": "carry_in_contract_confirmed_individual_deliveries_pending",
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "2025년 110033→108811원은 교환사채 계약가액 조정, 일봉 분할계수 아님. 공시 전으로 정보 이용 가능일을 소급하지 않음. 기존 자기주식 교환이며 발행일 간주 처분과 실제 인도는 다름. 05-28은 취득결정의 예정일; 실제 상환 확인 전 확정 금지."
+    },
+    {
+      "id": "hynix_options_2021",
+      "code": "000660",
+      "title": "2021년 부여 주식매수선택권",
+      "dates": {
+        "grant": "2021-03-30",
+        "exercise_start": "2023-03-31",
+        "exercise_end": "2026-03-30",
+        "deemed_disposal": "2026-03-30",
+        "planned_delivery": "2026-04-06",
+        "half_report_payment": "2026-04-06"
+      },
+      "sources": [
+        {
+          "acptno": "20210330001747",
+          "url": "https://kind.krx.co.kr/external/2021/03/30/001747/20210330003598/12010.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20210330001747_body.html"
+        },
+        {
+          "acptno": "20210330001829",
+          "url": "https://kind.krx.co.kr/external/2021/03/30/001829/20210330003771/12010.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20210330001829_body.html"
+        },
+        {
+          "acptno": "20260330002323",
+          "url": "https://kind.krx.co.kr/external/2026/03/30/002323/20260330005275/11333.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260330002323_body.html"
+        }
+      ],
+      "status": "carry_in_rights_confirmed_delivery_details_pending",
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "기간 전 부여·자기주식교부/차액보상. 2026 공시는 9007주 예정 및 04-06 교부예정; 실제 수량은 별도 증거 필요. 03-30 공시상 간주 처분을 실제 인도로 바꾸지 않음."
+    },
+    {
+      "id": "hynix_options_2022",
+      "code": "000660",
+      "title": "2022년 부여 주식매수선택권",
+      "dates": {
+        "grant": "2022-03-30",
+        "exercise_start": "2024-03-31",
+        "exercise_end": "2027-03-30",
+        "first_exercise_disclosure": "2026-05-13",
+        "planned_first_delivery": "2026-05-20"
+      },
+      "sources": [
+        {
+          "acptno": "20220330001770",
+          "url": "https://kind.krx.co.kr/external/2022/03/30/001770/20220330003725/12010.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20220330001770_body.html"
+        },
+        {
+          "acptno": "20220330001857",
+          "url": "https://kind.krx.co.kr/external/2022/03/30/001857/20220330003885/12010.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20220330001857_body.html"
+        },
+        {
+          "acptno": "20260513000683",
+          "url": "https://kind.krx.co.kr/external/2026/05/13/000683/20260513001552/11333.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260513000683_body.html"
+        }
+      ],
+      "status": "carry_in_rights_confirmed_delivery_details_pending",
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "공시의 114209주는 미행사분 포함 권리 총량. 최초 행사210주에 대응한 확정 자기주식191주(세금 등 공제 전)와 구별. 05-20/05-22/06-05 반기 지급일의 개별 수량 연결 미완료."
+    },
+    {
+      "id": "hynix_china_investment",
+      "code": "000660",
+      "title": "우시 자회사 분할 출자",
+      "dates": {
+        "board_decision": "2022-01-27",
+        "first_disclosure": "2022-01-28",
+        "revised_first_payment_plan": "2022-06-21",
+        "old_final_payment_plan": "2025-12-31",
+        "extension_disclosure": "2025-12-03",
+        "new_final_payment_plan": "2030-12-01"
+      },
+      "sources": [
+        {
+          "acptno": "20220128000015",
+          "url": "https://kind.krx.co.kr/external/2022/01/28/000015/20220128000017/61381.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20220128000015_body.html"
+        },
+        {
+          "acptno": "20220607000139",
+          "url": "https://kind.krx.co.kr/external/2022/06/07/000139/20220523000909/61381.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20220607000139_body.html"
+        },
+        {
+          "acptno": "20251203000001",
+          "url": "https://kind.krx.co.kr/external/2025/12/03/000001/20251203000001/61381.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20251203000001_body.html"
+        }
+      ],
+      "status": "carry_in_plan_confirmed_actual_installments_pending",
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "2030-12-01은 최종 납입 예정일; 2022-06-21부터 분할 출자. 부모 000660 증자 아님. 검수 기간 실제 회차별 집행은 미확정."
+    },
+    {
+      "id": "samsung_display_loan",
+      "code": "005930",
+      "title": "삼성디스플레이 차입 계약",
+      "dates": {
+        "original_decision": "2023-02-14",
+        "planned_start": "2023-02-17",
+        "old_maturity": "2025-08-16",
+        "extension_decision": "2025-07-31",
+        "extended_rate_start": "2025-08-17",
+        "new_maturity": "2028-02-16"
+      },
+      "sources": [
+        {
+          "acptno": "20230214001201",
+          "url": "https://kind.krx.co.kr/external/2023/02/14/001201/20230210001175/91569.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20230214001201_body.html"
+        },
+        {
+          "acptno": "20250731000710",
+          "url": "https://kind.krx.co.kr/external/2025/07/31/000710/20250730001048/91569.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250731000710_body.html"
+        }
+      ],
+      "status": "carry_in_contract_extension_confirmed",
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "관계사 차입기간 연장. 주식 단위 변경 없음; 기존 만기일을 실제 상환 완료일로 쓰지 않음. 각 집행·상환 여부까지 확인한 것은 아님."
+    },
+    {
+      "id": "samsung_texas_capex",
+      "code": "005930",
+      "title": "텍사스 반도체 공장 투자 계획",
+      "dates": {
+        "original_disclosure": "2021-11-24",
+        "preliminary_agreement_announcement": "2024-04-15",
+        "preliminary_correction_publication": "2024-04-16",
+        "final_agreement_announcement": "2024-12-21",
+        "final_correction_publication": "2024-12-23",
+        "target_operation_year": "2026"
+      },
+      "sources": [
+        {
+          "acptno": "20211124000009",
+          "url": "https://kind.krx.co.kr/external/2021/11/24/000009/20211123000979/91569.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20211124000009_body.html"
+        },
+        {
+          "acptno": "20240416000005",
+          "url": "https://kind.krx.co.kr/external/2024/04/16/000005/20240415000655/91569.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20240416000005_body.html"
+        },
+        {
+          "acptno": "20241223000004",
+          "url": "https://kind.krx.co.kr/external/2024/12/23/000004/20241218000526/91569.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20241223000004_body.html"
+        }
+      ],
+      "status": "carry_in_business_plan_not_verified_operation",
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "2026은 가동 목표 연도. 임의 일자를 부여하거나 가동 완료로 승격하지 않음. 국내 보통주 단위 조정 사건 아님."
+    },
+    {
+      "id": "samsung_return_policy",
+      "code": "005930",
+      "title": "2024~2026 주주환원 정책",
+      "dates": {
+        "policy_publication": "2024-01-31",
+        "policy_start_year": "2024",
+        "policy_end_year": "2026"
+      },
+      "sources": [
+        {
+          "acptno": "20240131000110",
+          "url": "https://kind.krx.co.kr/external/2024/01/31/000110/20240125000179/99621.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20240131000110_body.html"
+        }
+      ],
+      "status": "carry_in_policy_not_individual_execution",
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "정책 기간이 겹치나 배당·자사주 개별 결정/실행을 대체하지 않음. 기존 현금배당 비조정 원칙 유지."
+    }
+  ],
+  "other_scope_decisions": [
+    {
+      "id": "samsung_preferred_dr",
+      "code": "005930",
+      "dates": {
+        "decision": "2024-10-31",
+        "planned_migration": "2025-03-31",
+        "actual_migration": "2025-02-13"
+      },
+      "sources": [
+        {
+          "acptno": "20241031000833",
+          "url": "https://kind.krx.co.kr/external/2024/10/31/000833/20241031001657/11313.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20241031000833_body.html"
+        },
+        {
+          "acptno": "20241031000779",
+          "url": "https://kind.krx.co.kr/external/2024/10/31/000779/20241031001556/11314.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20241031000779_body.html"
+        },
+        {
+          "acptno": "20250213001506",
+          "url": "https://kind.krx.co.kr/external/2025/02/13/001506/20250213003554/11315.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250213001506_body.html"
+        },
+        {
+          "acptno": "20250213001492",
+          "url": "https://kind.krx.co.kr/external/2025/02/13/001492/20250213003538/11316.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250213001492_body.html"
+        }
+      ],
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "우선주 DR 룩셈부르크→런던 이전 상장. 25:1은 DR/원주 비율이며 005930 액면분할 아님."
+    },
+    {
+      "id": "hynix_subsidiary_reorganization",
+      "code": "000660",
+      "dates": {
+        "parent_decision": "2026-01-28",
+        "solidigm_payment_and_closing": "2026-03-01",
+        "other_business_transfer_planned": "2026-03-01",
+        "nps_subscription_start": "2026-03-01",
+        "nps_final_possible_payment": "2030-03-01"
+      },
+      "sources": [
+        {
+          "acptno": "20260303001345",
+          "url": "https://kind.krx.co.kr/external/2026/03/03/001345/20260303000555/91741.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260303001345_body.html"
+        },
+        {
+          "acptno": "20260303001376",
+          "url": "https://kind.krx.co.kr/external/2026/03/03/001376/20260303001013/91765.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260303001376_body.html"
+        },
+        {
+          "acptno": "20260303001392",
+          "url": "https://kind.krx.co.kr/external/2026/03/03/001392/20260303001023/91764.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260303001392_body.html"
+        },
+        {
+          "acptno": "20260303001410",
+          "url": "https://kind.krx.co.kr/external/2026/03/03/001410/20260303001260/91741.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260303001410_body.html"
+        },
+        {
+          "acptno": "20260303001364",
+          "url": "https://kind.krx.co.kr/external/2026/03/03/001364/20260303001187/61381.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260303001364_body.html"
+        }
+      ],
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "Solidigm 03-01 납입/거래종결 명시와 타 종속회사 영업양수도 예정 문구는 구별. NPS 2030-03-01은 최종 가능일. 모회사 보통주 신주발행으로 적용하지 않음."
+    },
+    {
+      "id": "hynix_post_window_adr",
+      "code": "000660",
+      "dates": {
+        "first_decision": "2026-06-24",
+        "actual_payment": "2026-07-14",
+        "issue": "2026-07-15",
+        "listing": "2026-07-29",
+        "dividend_accrual": "2026-01-01"
+      },
+      "sources": [
+        {
+          "acptno": "20260624000795",
+          "url": "https://kind.krx.co.kr/external/2026/06/24/000795/20260624001867/11306.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260624000795_body.html"
+        },
+        {
+          "acptno": "20260624000801",
+          "url": "https://kind.krx.co.kr/external/2026/06/24/000801/20260623000378/61121.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260624000801_body.html"
+        },
+        {
+          "acptno": "20260715000045",
+          "url": "https://kind.krx.co.kr/external/2026/07/15/000045/20260714000490/61373.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260715000045_body.html"
+        },
+        {
+          "acptno": "20260724000133",
+          "url": "https://kind.krx.co.kr/external/2026/07/24/000133/20260724000273/68154.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20260724000133_body.html"
+        }
+      ],
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "17790000주 국내 보통주 증자이나 납입/발행/상장이 모두 검수 종료 뒤. 배당기산일01-01을 효력일로 역산 금지. 기간 확장시 미지원 유상증자 검수 필요."
+    },
+    {
+      "id": "hynix_short_sale_restrictions",
+      "code": "000660",
+      "dates": {
+        "restricted_dates": [
+          "2025-04-01",
+          "2025-04-07",
+          "2025-04-08"
+        ]
+      },
+      "sources": [
+        {
+          "acptno": "20250331004011",
+          "url": "https://kind.krx.co.kr/external/2025/03/31/004011/20250331007999/92010.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250331004011_body.html"
+        },
+        {
+          "acptno": "20250404001205",
+          "url": "https://kind.krx.co.kr/external/2025/04/04/001205/20250404002715/92010.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250404001205_body.html"
+        },
+        {
+          "acptno": "20250407001211",
+          "url": "https://kind.krx.co.kr/external/2025/04/07/001211/20250407002800/92022.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20250407001211_body.html"
+        }
+      ],
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "공매도 금지/연장과 종목 매매 전체 정지는 다름. 일봉/목표일 자동 이동 없음."
+    },
+    {
+      "id": "hynix_agm_record_dates",
+      "code": "000660",
+      "dates": {
+        "agm_record_dates": [
+          "2024-12-31",
+          "2025-12-31"
+        ]
+      },
+      "sources": [
+        {
+          "acptno": "20241216001207",
+          "url": "https://kind.krx.co.kr/external/2024/12/16/001207/20241203000732/68201.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20241216001207_body.html"
+        },
+        {
+          "acptno": "20251215001345",
+          "url": "https://kind.krx.co.kr/external/2025/12/15/001345/20251215002706/68201.htm",
+          "path": "outputs/corporate_action_effective_audit_20261017_v1/notice_20251215001345_body.html"
+        }
+      ],
+      "price_effective_session": null,
+      "price_factor": null,
+      "interpretation": "주총 권리확정 기준일. 원문이 결산 배당기준일은 다음해 별도 결정한다고 명시. 배당락 추정에 사용 금지."
+    }
+  ],
+  "source_issues": [
+    {
+      "id": "hynix_compensation_date",
+      "prior": "2026-02-06 half-report payment summary",
+      "selected_for_disposal_history": [
+        "2026-01-29",
+        "2026-02-02",
+        "2026-02-05"
+      ],
+      "actual_common_shares": 426307,
+      "cause": "different source fields; reconciliation of payment/settlement meaning pending",
+      "original_ledger_preserved": true
+    },
+    {
+      "id": "samsung_planned_vs_actual_quantity",
+      "notice": "20260204001276",
+      "planned": 6729069,
+      "actual": 6656867,
+      "date": "2026-01-30",
+      "reason": "original table explicitly reports change due to stock price movement; top header retains planned amount"
+    },
+    {
+      "id": "intel_contract_year_conflict",
+      "notice": "20250328000065",
+      "main_and_original": "2020-10-20",
+      "footnote": "2022-10-20",
+      "resolution": "use original and main schedule, preserve contradictory footnote for human review"
+    }
+  ],
+  "pending": [
+    {
+      "priority": 1,
+      "type": "ready_for_document_reconciliation",
+      "task": "교환사채 실제 조기상환일 및 개별 교환 인도일, 73주 단수주 취득의 정확한 날짜 확인. 2026-05-28 예정일을 완료로 승격하지 않음."
+    },
+    {
+      "priority": 2,
+      "type": "ready_for_document_reconciliation",
+      "task": "하이닉스 2026-04-06·05-20·05-22·06-05 주식보상 개별 인도 수량·날짜와 2021/2022 부여 권리 연결; 반기 상여지급일02-06과 원 처분일 차이 확인."
+    },
+    {
+      "priority": 3,
+      "type": "coverage_review",
+      "task": "2024년 이전 전체 공시 전수 검색은 수행하지 않음. 이번 8개 이월 묶음 외 미결 권리·계약, 기간 이전 시장 전체 정지·재개와 VI 등 범위의 종료/이월 확인 및 사람 승인."
+    },
+    {
+      "priority": 4,
+      "type": "non_price_business_event_followup",
+      "task": "자회사 분할출자 회차별 실제 납입, 영업양수도 세부 종결, 공장 가동 여부는 계획/실행 분리 상태 유지. 경제 이벤트 보고서로 쓸 때 추가 검수."
+    },
+    {
+      "priority": 5,
+      "type": "external_material_wait_user_deferred",
+      "task": "삼성전자 기준일2025-03-31·06-30·09-30·2026-03-31 배당락 4건 공식 자료 확보 대기. 이번 재조회 없음."
+    },
+    {
+      "priority": 6,
+      "type": "independent_ready_work",
+      "task": "40개 입력의 당시 가격·달력·뉴스/공시/통계 버전과 공개시각, 사후 검수 노출 장부 작성. 완료한252일 길이·변경상장·CB 검사 반복 불필요."
+    }
+  ],
+  "execution_enabled": false,
+  "eligible_packets": 0,
+  "corporate_action_coverage_certified": false,
+  "historical_vintage_verified": false,
+  "human_reviews": 0,
+  "independent_ai_reviews": 0,
+  "model_api_calls": 0,
+  "project_experiment_api_cost_usd": 0,
+  "model_response_reuse": 0,
+  "arima_fits": 0,
+  "real_gold_generation_runs": 0,
+  "forecast_scoring_runs": 0,
+  "evidence_manifest": {
+    "path": "outputs/corporate_action_effective_audit_20261017_v1/evidence_manifest.json",
+    "sha256": "b578b2917968e928102c4fb3d7806e8517c83aef9754c713b8715454edafcd46"
+  },
+  "limitations": [
+    "Title screening is not a semantic review of all 4885 bodies or certification of no actions.",
+    "206 bodies collected/reused include plans, corrections, irrelevant and out-of-window events; not 206 distinct executed actions.",
+    "No new uniform domestic common-stock adjustment factor established. This is not certification that the entire interval is adjustment-free.",
+    "Raw source count excludes copied template and intermediate metadata; not total HTTP attempt count.",
+    "All new evidence is retrospective research and not certified point-in-time model input."
+  ]
+}

@@ -30,7 +30,8 @@ OFFICIAL_RSS_SOURCES: list[dict[str, Any]] = [
     {
         "source": "samsung_global_newsroom",
         "company_code": "005930",
-        "url": "https://news.samsung.com/global/feed",
+        "url": "https://news.samsung.com/global/category/products/semiconductors/feed",
+        "require_body": True,
         "tags": ["official", "samsung", "press_release", "ir"],
         "confidence": 0.92,
     },
@@ -300,7 +301,7 @@ def _ensure_company(company_code: str) -> None:
                 """
                 INSERT INTO companies(company_code, company_name, market, country)
                 VALUES (%s, %s, %s, %s)
-                ON CONFLICT (company_code) DO UPDATE SET company_name=EXCLUDED.company_name
+                ON CONFLICT (company_code) DO NOTHING
                 """,
                 (company_code, names.get(company_code, company_code), "GLOBAL", ""),
             )
@@ -395,6 +396,7 @@ def _upsert_doc_and_chunks(
 
 
 def _collect_rss_source(cfg: dict[str, Any]) -> int:
+    from bs4 import BeautifulSoup
     urls = [cfg["url"]] + list(cfg.get("fallback_urls", []) or [])
     inserted_total = 0
     for url in urls:
@@ -407,18 +409,28 @@ def _collect_rss_source(cfg: dict[str, Any]) -> int:
                 resp = client.get(url)
                 resp.raise_for_status()
             feed = feedparser.parse(resp.text)
+            if cfg.get("raw_dir"):
+                from pathlib import Path
+                Path(cfg["raw_dir"]).mkdir(parents=True, exist_ok=True)
+                Path(cfg["raw_dir"], cfg["source"] + ".xml").write_bytes(resp.content)
         except Exception as ex:
             logger.warning("Official RSS fetch failed source=%s url=%s error=%s", cfg["source"], url, ex)
             continue
 
         entries = getattr(feed, "entries", []) or []
         inserted = 0
-        for e in entries:
+        for e in entries[:cfg.get("max_entries", len(entries))]:
             title = _sanitize(getattr(e, "title", ""))
             link = _sanitize(getattr(e, "link", ""))
-            summary = _sanitize(getattr(e, "summary", "") or getattr(e, "description", ""))
+            content = "\n".join(part.get("value", "") for part in e.get("content", []))
+            summary = _sanitize(BeautifulSoup(content or e.get("summary", "") or e.get("description", ""),
+                                              "html.parser").get_text(" ", strip=True))
             published_raw = _sanitize(getattr(e, "published", "") or getattr(e, "updated", ""))
             published_at = _to_dt(published_raw)
+            if cfg.get("require_body") and (not content or len(summary) < 100 or published_at is None):
+                continue
+            if published_at and published_at > _now_utc():
+                continue
             if not title and not link:
                 continue
             try:
@@ -432,7 +444,9 @@ def _collect_rss_source(cfg: dict[str, Any]) -> int:
                     summary=summary,
                     tags=cfg.get("tags", []),
                     confidence=float(cfg.get("confidence", 0.85)),
-                    extra={"published_raw": published_raw, "feed_url": url},
+                    extra={"published_raw": published_raw, "feed_url": url,
+                           "content_basis": "rss_content" if content else "rss_summary",
+                           "retrieved_body_characters": len(summary)},
                 )
                 if ok:
                     inserted += 1

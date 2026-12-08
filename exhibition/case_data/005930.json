@@ -1,0 +1,932 @@
+{
+  "provenance": {
+    "case_id": "2026-09-18_005930",
+    "condition": "M1",
+    "input_sha256": "827669b56ec27753cf896ffbbc33b7d312f575bdc84d1f05a9dc69e27f6db863",
+    "result_sha256": "71e47c6e6deebe0e2d6336229824c5fd4be46e62067d69ef53cce92f9eea62ae"
+  },
+  "packet": {
+    "case_id": "2026-09-18_005930",
+    "company_code": "005930",
+    "as_of": "2026-09-18T09:00:00+09:00",
+    "task": "005930 기준일: 2026-09-18, 1/7/30달력일",
+    "S1": [
+      {
+        "id": "market:price:005930",
+        "kind": "price",
+        "text": "[{\"Date\":\"2025-09-04T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":70100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-05T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":69500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-08T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":70100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-09T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":71500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-10T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":72600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-11T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":73400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-12T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":75400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-15T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":76500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-16T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":79400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-17T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":78200,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-18T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":80500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-19T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":79700,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-22T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":83500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-23T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":84700,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-24T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":85400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-25T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":86100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-26T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":83300,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-29T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":84200,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-09-30T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":83900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-01T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":86000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-02T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":89000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-10T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":94400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-13T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":93300,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-14T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":91600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-15T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":95000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-16T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":97700,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-17T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":97900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-20T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":98100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-21T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":97500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-22T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":98600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-23T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":96500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-24T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":98800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-27T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":102000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-28T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":99500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-29T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":100500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-30T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":104100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-10-31T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":107500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-03T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":111100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-04T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":104900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-05T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":100600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-06T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":99200,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-07T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":97900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-10T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":100600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-11T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":103500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-12T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":103100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-13T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":102800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-14T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":97200,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-17T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":100600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-18T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":97800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-19T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":96500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-20T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":100600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-21T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":94800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-24T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":96700,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-25T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":99300,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-26T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":102800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-27T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":103500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-11-28T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":100500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-01T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":100800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-02T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":103400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-03T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":104500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-04T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":105100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-05T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":108400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-08T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":109500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-09T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":108400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-10T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":108000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-11T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":107300,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-12T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":108900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-15T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":104800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-16T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":102800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-17T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":107900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-18T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":107600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-19T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":106300,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-22T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":110500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-23T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":111500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-24T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":111100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-26T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":117000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-29T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":119500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2025-12-30T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":119900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-02T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":128500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-05T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":138100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-06T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":138900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-07T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":141000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-08T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":138800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-09T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":139000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-12T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":138800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-13T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":137600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-14T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":140300,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-15T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":143900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-16T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":148900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-19T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":149300,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-20T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":145200,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-21T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":149500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-22T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":152300,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-23T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":152100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-26T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":152100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-27T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":159500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-28T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":162400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-29T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":160700,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-01-30T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":160500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-02T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":150400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-03T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":167500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-04T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":169100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-05T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":159300,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-06T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":158600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-09T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":166400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-10T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":165800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-11T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":167800,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-12T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":178600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-13T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":181200,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-19T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":190000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-20T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":190100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-23T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":193000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-24T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":200000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-25T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":203500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-26T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":218000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-02-27T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":216500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-03T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":195100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-04T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":172200,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-05T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":191600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-06T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":188200,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-09T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":173500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-10T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":187900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-11T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":190000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-12T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":187900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-13T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":183500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-16T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":188700,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-17T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":193900,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-18T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":208500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-19T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":200500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-20T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":199400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-23T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":186300,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-24T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":189700,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-25T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":189000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-26T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":180100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-27T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":179700,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-30T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":176300,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-03-31T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":167200,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-01T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":189600,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-02T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":178400,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-03T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":186200,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-06T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":193100,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-07T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":196500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-08T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":210500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-09T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":204000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-10T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":206000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-13T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":201000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-14T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":206500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-15T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":211000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-16T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":217500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-17T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":216000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-20T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":214500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-21T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":219000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-22T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":217500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-23T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":224500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-24T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":219500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-27T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":224500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-28T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":222000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-29T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":226000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-04-30T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":220500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-04T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":232500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-06T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":266000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-07T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":271500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-08T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":268500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-11T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":285500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-12T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":279000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-13T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":284000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-14T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":296000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-15T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":270500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-18T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":281000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-19T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":275500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-20T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":276000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-21T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":299500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-22T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":292500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-26T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":299000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-27T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":307000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-28T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":299500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-05-29T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":317000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-01T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":349000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-02T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":360500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-04T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":351500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-05T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":329000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-08T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":295500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-09T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":322000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-10T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":302500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-11T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":299000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-12T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":322500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-15T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":337000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-16T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":343000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-17T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":346500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-18T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":362500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-19T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":354000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-22T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":353500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-23T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":310000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-24T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":340500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-25T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":358500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-26T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":339500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-29T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":323000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-06-30T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":334000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-01T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":314500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-02T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":286000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-03T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":309500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-06T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":318000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-07T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":296000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-08T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":277500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-09T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":278000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-10T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":285000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-13T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":254500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-14T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":263000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-15T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":279500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-16T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":255000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-20T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":244000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-21T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":259000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-22T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":260500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-23T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":270000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-24T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":249500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-27T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":254000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-28T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":220000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-29T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":208500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-30T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":207000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-07-31T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":262500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-03T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":239500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-04T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":240000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-05T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":246000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-06T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":230500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-07T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":231000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-10T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":230000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-11T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":239500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-12T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":255500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-13T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":268000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-14T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":274500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-18T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":268500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-19T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":247500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-20T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":271000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-21T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":281500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-24T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":257000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-25T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":257000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-26T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":261500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-27T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":266000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-28T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":257000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-08-31T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":260000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-01T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":261000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-02T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":250500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-03T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":250000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-04T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":255500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-07T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":270000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-08T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":269500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-09T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":269500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-10T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":269000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-11T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":259500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-14T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":249000,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-15T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":248500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-16T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":253500,\"Source\":\"KRX_12003_regular_raw\"},{\"Date\":\"2026-09-17T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":252500,\"Source\":\"KRX_12003_regular_raw\"}]",
+        "source_scope": {
+          "state": "partial",
+          "unit": "rows",
+          "original": 417,
+          "delivered": 253,
+          "omitted": 164
+        },
+        "metadata": {
+          "selection": "latest at most 253 cached rows per requested asset; indicators use full cached history",
+          "citation_policy": "observed_return_endpoints_v1",
+          "valid_price_rows": 253
+        }
+      },
+      {
+        "id": "market:indicator:005930:MA20",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MA20\", \"value\": 259900.0}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 40,
+          "delivered": 40,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:MA30",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MA30\", \"value\": 257133.3333333333}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 49,
+          "delivered": 49,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:MA60",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MA60\", \"value\": 266441.6666666667}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 49,
+          "delivered": 49,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:RSI14",
+        "kind": "metric",
+        "text": "{\"indicator\": \"RSI14\", \"value\": 46.4}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 37,
+          "delivered": 37,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:MACD",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MACD\", \"value\": -1461.0505833168}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 48,
+          "delivered": 48,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:MACD_Signal",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MACD_Signal\", \"value\": -422.778893734}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 53,
+          "delivered": 53,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:MACD_Hist",
+        "kind": "metric",
+        "text": "{\"indicator\": \"MACD_Hist\", \"value\": -1038.2716895828}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 53,
+          "delivered": 53,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:Volume",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Volume\", \"value\": 11414132}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 42,
+          "delivered": 42,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:Volume_Ratio_20D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Volume_Ratio_20D\", \"value\": 0.6443076346}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 56,
+          "delivered": 56,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:Volatility_20D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Volatility_20D\", \"value\": 0.0319814393}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 54,
+          "delivered": 54,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:Foreign_5D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Foreign_5D\", \"value\": null}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 42,
+          "delivered": 42,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:Institution_5D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Institution_5D\", \"value\": null}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 46,
+          "delivered": 46,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:Foreign_20D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Foreign_20D\", \"value\": null}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 43,
+          "delivered": 43,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "market:indicator:005930:Institution_20D",
+        "kind": "metric",
+        "text": "{\"indicator\": \"Institution_20D\", \"value\": null}",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 47,
+          "delivered": 47,
+          "omitted": 0
+        },
+        "metadata": {
+          "as_of": "2026-09-17",
+          "asset_code": "005930",
+          "asset_name": "Samsung Electronics",
+          "source": "KRX_12003_regular_raw",
+          "flow_source": null,
+          "computation": "MarketFeatureBuilder; full cached history",
+          "units": "MA/MACD=price; RSI=0..100; volatility=daily return fraction; volume/flow=shares; volume_ratio=multiple",
+          "limitation": "null is missing; indicators do not establish causes or calibrated forecasts"
+        }
+      },
+      {
+        "id": "search:supp:samsung_q2",
+        "kind": "document",
+        "text": "Samsung Electronics today reported financial results for the second quarter ended June 30, 2026.\nThe Company posted KRW 171.5 trillion in consolidated revenue, another all-time quarterly high, representing a quarter-on-quarter (QoQ) increase of 28%. Operating profit also reached another all-time high, increasing to KRW 89.5 trillion. Earnings per share for both common and preferred shares increased by 52% to KRW 10,849, among the highest levels for global tech companies.\nThe Device Solutions (DS) Division posted a QoQ sales increase of 56%, with the Memory Business setting an all-time high for quarterly revenue and operating profit.\nThe Device eXperience (DX) Division posted a QoQ sales decrease of 9%.\nDS To Maintain Growth Momentum While Advancing Technology Leadership\nThe DS Division posted KRW 127.5 trillion in consolidated revenue and KRW 89.2 trillion in operating profit for the second quarter.\nThe Memory Business achieved another record-breaking quarter by proactively addressing AI demand despite limited capacity with a primary focus on server products. The continued industry-wide upward trend of prices also contributed to the record earnings.\nAdditionally, the Business solidified market competitiveness via industry-leading products, with server revenue achieving a record-high share of the sales mix. The Business scaled up HBM4 sales with industry-leading performance and further strengthened technology competitiveness by shipping the industry’s first HBM4E samples to major customers.\nIn H2 2026, the Memory Business expects robust demand centered on servers stemming from continued AI infrastructure capex and broader adoption of agentic AI. Meanwhile, growth in demand for server DRAM, eSSDs, and HBM is expected to accelerate. This is projected to keep the market undersupplied, despite partial demand moderation in mobile and PCs.\nThe Memory Business also plans to continue setting the pace for the market via technology leadership, seeking to optimize its portfolio in consideration of changes in demand by application and according to customer feedback. Despite efforts to increase production, supply constraints are expected to continue.",
+        "source_scope": {
+          "state": "partial",
+          "unit": "characters",
+          "original": 7652,
+          "delivered": 2174,
+          "omitted": 5478
+        },
+        "metadata": {
+          "title": "Samsung Electronics Announces Second Quarter 2026 Results – Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results",
+          "published_at": "2026-07-30T00:00:00+09:00",
+          "available_until": "2026-07-31T00:00:00+09:00",
+          "observed_modified_at": null,
+          "company_codes": [
+            "005930"
+          ],
+          "doc_id": "samsung_q2",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      },
+      {
+        "id": "search:supp:samsung_q2:metric:0",
+        "kind": "document",
+        "text": "Samsung Electronics 2026Q2 earnings report: revenue = 171.5 trillion KRW = 171500000000000.0 KRW = 1715000.0 억원 (historical reported observation).",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 146,
+          "delivered": 146,
+          "omitted": 0
+        },
+        "metadata": {
+          "title": "Samsung Electronics Announces Second Quarter 2026 Results – Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results",
+          "published_at": "2026-07-30T00:00:00+09:00",
+          "available_until": "2026-07-31T00:00:00+09:00",
+          "observed_modified_at": null,
+          "company_codes": [
+            "005930"
+          ],
+          "doc_id": "samsung_q2",
+          "historical_vintage_verified": false,
+          "normalization": "explicit_earnings_unit_conversion"
+        }
+      },
+      {
+        "id": "search:supp:samsung_q2:metric:1",
+        "kind": "document",
+        "text": "Samsung Electronics 2026Q2 earnings report: operating profit = 89.5 trillion KRW = 89500000000000.0 KRW = 895000.0 억원 (historical reported observation).",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 152,
+          "delivered": 152,
+          "omitted": 0
+        },
+        "metadata": {
+          "title": "Samsung Electronics Announces Second Quarter 2026 Results – Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results",
+          "published_at": "2026-07-30T00:00:00+09:00",
+          "available_until": "2026-07-31T00:00:00+09:00",
+          "observed_modified_at": null,
+          "company_codes": [
+            "005930"
+          ],
+          "doc_id": "samsung_q2",
+          "historical_vintage_verified": false,
+          "normalization": "explicit_earnings_unit_conversion"
+        }
+      },
+      {
+        "id": "technology:supp:samsung_samsung_and_mistral_ai_announce_strategic_partnership_for_intelligence_driven_semiconductor_infrastructure",
+        "kind": "document",
+        "text": "Samsung Electronics today announced it has entered into a strategic partnership with Mistral AI to enhance its semiconductor engineering and manufacturing capabilities that will reinforce its leadership in AI chip technologies.\nThe announcement of the partnership was made during the state summit held in Paris between South Korea and France. Under the agreement, Samsung will integrate Mistral’s AI services and solutions — including its flagship large language model, Mistral Large — across its semiconductor operations to develop customized on-premises AI models optimized for intelligence-driven infrastructure.\nMistral’s powerful AI platform is expected to provide Samsung with a unique stack of tools that will transform how semiconductors are designed and manufactured.\nThe on-premises enterprise solutions will especially ensure security and flexibility required to process highly sensitive technologies and operational data entirely within the boundaries of Samsung’s semiconductor infrastructure, maintaining total control over its mission-critical technologies.\nAs semiconductor processes become more advanced and complex, rapid data analysis in the fab is essential. By applying targeted AI models to defect detection and equipment optimization, Samsung aims to accelerate development cycles, manufacturing precision, and yield stabilization across its advanced memory and logic chips.\n“Increasing complexities involved in AI chip design and manufacturing requires continuous innovation in semiconductor technologies,” said Young Hyun Jun, Vice Chairman & CEO of the Device Solutions (DS) Division at Samsung Electronics. “We look forward to working with Mistral and support the evolving needs of customers, while delivering new breakthroughs across the semiconductor ecosystem essential to the AI era.”\n“AI is reshaping how we build complex technologies, from silicon to software,” said Arthur Mensch, co-founder and CEO of Mistral. “We are proud to support Samsung Electronics with our expertise in electronics and semiconductors, helping to improve how chips are designed and manufactured, and to accelerate technical progress across the global semiconductor and AI value chain.”",
+        "source_scope": {
+          "state": "partial",
+          "unit": "characters",
+          "original": 2734,
+          "delivered": 2194,
+          "omitted": 540
+        },
+        "metadata": {
+          "title": "Samsung and Mistral AI Announce Strategic Partnership for Intelligence-Driven Semiconductor Infrastructure – Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/samsung-and-mistral-ai-announce-strategic-partnership-for-intelligence-driven-semiconductor-infrastructure",
+          "published_at": "2026-09-09T00:00:00+09:00",
+          "available_until": "2026-09-10T00:00:00+09:00",
+          "observed_modified_at": null,
+          "company_codes": [
+            "005930"
+          ],
+          "doc_id": "samsung_samsung_and_mistral_ai_announce_strategic_partnership_for_intelligence_driven_semiconductor_infrastructure",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      },
+      {
+        "id": "technology:supp:samsung_samsung_electronics_and_asml_expand_strategic_collaboration_for_next_generation_semiconductor_manufacturing",
+        "kind": "document",
+        "text": "Samsung Electronics and ASML today announced an expansion of their long-standing strategic partnership, deepening collaboration on High NA EUV lithography and advanced semiconductor manufacturing technologies that will help drive the next generation of innovation in the AI era.\nBuilding on years of successful cooperation, the companies will work together to accelerate the development and deployment of technologies that support the increasing performance and efficiency requirements of advanced semiconductor manufacturing.\nSamsung will join the industry initiative to advance next-generation 12-inch photomask technology for future manufacturing. The semiconductor industry has relied on the 6-inch photomask format for decades. With High NA EUV, the transition to larger, 12-inch masks is expected to further increase fab productivity, lower chipmaking costs and remove stitching constraints. It will enable advanced chip manufacturers to fully leverage the advantages of High NA EUV, making future generations of leading-edge chips more cost-effective.\nDrawing on its leadership in both memory and foundry manufacturing, as well as its extensive experience with advanced EUV lithography, Samsung is positioned to play a critical role in the 12-inch photomask transition. The company will work closely with industry partners to develop the required mask technologies and supporting infrastructure.\nSamsung also plans to introduce ASML’s High NA extreme ultraviolet (EUV) lithography into future DRAM high-volume manufacturing for the first time in the industry by 2028, further demonstrating the readiness of High NA technology to support advanced memory and logic applications. High NA EUV is expected to extend the DRAM scaling roadmap, with improved resolution enabling process simplification and increased efficiency.\nThe announcement reflects a shared commitment to innovation, technology leadership, and long-term partnership. Samsung and ASML expect to continue exploring opportunities for collaboration in areas including advanced memory and innovative manufacturing approaches.",
+        "source_scope": {
+          "state": "partial",
+          "unit": "characters",
+          "original": 4006,
+          "delivered": 2091,
+          "omitted": 1915
+        },
+        "metadata": {
+          "title": "Samsung Electronics and ASML Expand Strategic Collaboration for Next-Generation Semiconductor Manufacturing – Samsung Global Newsroom",
+          "url": "https://news.samsung.com/global/samsung-electronics-and-asml-expand-strategic-collaboration-for-next-generation-semiconductor-manufacturing",
+          "published_at": "2026-09-08T00:00:00+02:00",
+          "available_until": "2026-09-09T00:00:00+02:00",
+          "observed_modified_at": null,
+          "company_codes": [
+            "005930"
+          ],
+          "doc_id": "samsung_samsung_electronics_and_asml_expand_strategic_collaboration_for_next_generation_semiconductor_manufacturing",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      },
+      {
+        "id": "economy:supp:bok_august",
+        "kind": "document",
+        "text": "The Monetary Policy Board of the Bank of Korea decided today to raise the Base Rate by 25 basis points from 2.75% to 3.00%. While the domestic economy has continued to grow at a stronger than expected pace, supported by strong exports and a recovery in domestic demand, inflation is expected to remain above the target level for a considerable time. In this context, it is important to prevent inflationary pressures from becoming widespread through preemptive action, and it is also necessary to continue paying attention to financial stability risks. The Board, therefore, judged that it is appropriate to raise the Base Rate by 25 basis points.\nThe currently available information suggests that the global economy is expected to grow at a moderate pace, driven by robust AI investments, despite continued tensions in the Middle East, while inflation is projected to remain elevated for some time due to the impact of increases in energy prices. In global financial markets, long-term government bond yields rose and the US dollar weakened as concerns about fiscal soundness in major economies grew, amid continued uncertainties surrounding the US Federal Reserve\n’\ns monetary policy and the situation in the Middle East. Stock prices generally rose, reflecting favorable corporate earnings, despite concerns over the profitability of global AI investments. Looking ahead, the global economy and financial markets will be affected by developments in the Middle East, by the AI investment outlook, and by changes in monetary and fiscal policies in major economies and in the trade environment.",
+        "source_scope": {
+          "state": "partial",
+          "unit": "characters",
+          "original": 5493,
+          "delivered": 1594,
+          "omitted": 3899
+        },
+        "metadata": {
+          "title": "★Monetary Policy Decision & Opening Remarks to the Press Conference(August 27, 2026) | Monetary Policy Decisions(상세) | News | News & Publications |  Bank of Korea",
+          "url": "https://www.bok.or.kr/eng/bbs/E0000627/view.do?depth=400007&menuNo=400022&nttId=11064194",
+          "published_at": "2026-08-27T00:00:00+09:00",
+          "available_until": "2026-08-28T00:00:00+09:00",
+          "observed_modified_at": null,
+          "company_codes": [],
+          "doc_id": "bok_august",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      },
+      {
+        "id": "economy:supp:fomc_september",
+        "kind": "document",
+        "text": "Home\nNews & Events\nPress Releases\nPress Release\nPDF\nSeptember 16, 2026\nFederal Reserve issues FOMC statement\nFor release at 2:00 p.m. EDT\nShare\nThe Federal Open Market Committee approved the following statement for release by a 12 – 0 vote:\nThe Committee decided to raise the target range for the federal funds rate by 1/4 percentage point\nto 3-3/4\nto 4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.\nEconomic activity is expanding at a solid pace. While uncertainty remains elevated owing, in part, to geopolitical developments,\ndomestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.\nInflation remains elevated. Today's policy action will support a timelier return to the Committee's 2 percent goal. The Committee will deliver price stability.\nFor media inquiries, please email\n[email protected]\nor call 202-452-2955.\nImplementation Note issued September 16, 2026\nLast Update:\r\n            September 16, 2026",
+        "source_scope": {
+          "state": "complete",
+          "unit": "characters",
+          "original": 1152,
+          "delivered": 1152,
+          "omitted": 0
+        },
+        "metadata": {
+          "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+          "published_at": "2026-09-16T14:00:00-04:00",
+          "available_until": "2026-09-16T14:01:00-04:00",
+          "observed_modified_at": null,
+          "company_codes": [],
+          "doc_id": "fomc_september",
+          "historical_vintage_verified": false,
+          "normalization": "verbatim_prefix_excerpt"
+        }
+      }
+    ]
+  },
+  "replay": {
+    "code": "005930",
+    "company": "삼성전자",
+    "as_of": "2026-09-18",
+    "mode": "replay",
+    "question": "005930 기준일: 2026-09-18, 1/7/30달력일",
+    "analyses": [
+      {
+        "role": "news",
+        "summary": "AI용 메모리 수요와 HBM4 판매 확대는 실적을 뒷받침할 수 있습니다. 발표 전 시장 기대치는 자료에 없어 기대를 웃돌았는지 판단하기 어렵습니다.",
+        "summary_label": "저장 분석 요약 · 한국어",
+        "findings": [
+          {
+            "text": "If Samsung Electronics continues to achieve record-high revenues and operating profits, it could strengthen its market position and potentially attract more investors, enhancing its financial stability and growth prospects.",
+            "counter": "If the market conditions change unfavorably or if Samsung fails to maintain its growth momentum, the positive impact on its market position and investor attraction could be mitigated.",
+            "uncertainty": "The sustainability of record-high financial performance depends on external market conditions and internal strategic execution.",
+            "citations": [
+              {
+                "id": "search:supp:samsung_q2@1",
+                "title": "삼성전자 · 2026년 2분기 실적 발표",
+                "quote": "The Company posted KRW 171.5 trillion in consolidated revenue, another all-time quarterly high, representing a quarter-on-quarter (QoQ) increase of 28%. ",
+                "date": "2026-07-30"
+              },
+              {
+                "id": "search:supp:samsung_q2@2",
+                "title": "삼성전자 · 2026년 2분기 실적 발표",
+                "quote": "Operating profit also reached another all-time high, increasing to KRW 89.5 trillion. ",
+                "date": "2026-07-30"
+              },
+              {
+                "id": "search:supp:samsung_q2@4",
+                "title": "삼성전자 · 2026년 2분기 실적 발표",
+                "quote": "The Device Solutions (DS) Division posted a QoQ sales increase of 56%, with the Memory Business setting an all-time high for quarterly revenue and operating profit.\n",
+                "date": "2026-07-30"
+              }
+            ]
+          },
+          {
+            "text": "If the Device Solutions Division continues to capitalize on AI demand and maintain its technology leadership, it could drive further revenue growth and enhance Samsung's competitive edge in the semiconductor market.",
+            "counter": "If AI demand decreases or competitors catch up technologically, Samsung's revenue growth and competitive edge could be challenged.",
+            "uncertainty": "Future AI demand and competitive dynamics in the semiconductor industry are uncertain.",
+            "citations": [
+              {
+                "id": "search:supp:samsung_q2@4",
+                "title": "삼성전자 · 2026년 2분기 실적 발표",
+                "quote": "The Device Solutions (DS) Division posted a QoQ sales increase of 56%, with the Memory Business setting an all-time high for quarterly revenue and operating profit.\n",
+                "date": "2026-07-30"
+              },
+              {
+                "id": "search:supp:samsung_q2@6",
+                "title": "삼성전자 · 2026년 2분기 실적 발표",
+                "quote": "DS To Maintain Growth Momentum While Advancing Technology Leadership\nThe DS Division posted KRW 127.5 trillion in consolidated revenue and KRW 89.2 trillion in operating profit for the second quarter.\n",
+                "date": "2026-07-30"
+              },
+              {
+                "id": "search:supp:samsung_q2@7",
+                "title": "삼성전자 · 2026년 2분기 실적 발표",
+                "quote": "The Memory Business achieved another record-breaking quarter by proactively addressing AI demand despite limited capacity with a primary focus on server products. ",
+                "date": "2026-07-30"
+              }
+            ]
+          },
+          {
+            "text": "If demand for server DRAM, eSSDs, and HBM accelerates as expected, Samsung's Memory Business could see continued growth, offsetting declines in other divisions like Device eXperience.",
+            "counter": "If demand for these products does not accelerate as expected, the Memory Business may not be able to offset declines in other divisions.",
+            "uncertainty": "The actual demand trajectory for server DRAM, eSSDs, and HBM is uncertain.",
+            "citations": [
+              {
+                "id": "search:supp:samsung_q2@5",
+                "title": "삼성전자 · 2026년 2분기 실적 발표",
+                "quote": "The Device eXperience (DX) Division posted a QoQ sales decrease of 9%.\n",
+                "date": "2026-07-30"
+              },
+              {
+                "id": "search:supp:samsung_q2@11",
+                "title": "삼성전자 · 2026년 2분기 실적 발표",
+                "quote": "In H2 2026, the Memory Business expects robust demand centered on servers stemming from continued AI infrastructure capex and broader adoption of agentic AI. ",
+                "date": "2026-07-30"
+              },
+              {
+                "id": "search:supp:samsung_q2@12",
+                "title": "삼성전자 · 2026년 2분기 실적 발표",
+                "quote": "Meanwhile, growth in demand for server DRAM, eSSDs, and HBM is expected to accelerate. ",
+                "date": "2026-07-30"
+              }
+            ]
+          },
+          {
+            "text": "If Samsung successfully scales up HBM4 sales and addresses supply constraints, it could enhance its market share and profitability in the high-performance memory segment.",
+            "counter": "If supply constraints persist or if competitors introduce superior products, Samsung's market share and profitability in this segment could be adversely affected.",
+            "uncertainty": "The resolution of supply constraints and competitive actions in the high-performance memory market are uncertain.",
+            "citations": [
+              {
+                "id": "search:supp:samsung_q2@10",
+                "title": "삼성전자 · 2026년 2분기 실적 발표",
+                "quote": "The Business scaled up HBM4 sales with industry-leading performance and further strengthened technology competitiveness by shipping the industry’s first HBM4E samples to major customers.\n",
+                "date": "2026-07-30"
+              },
+              {
+                "id": "search:supp:samsung_q2@15",
+                "title": "삼성전자 · 2026년 2분기 실적 발표",
+                "quote": "Despite efforts to increase production, supply constraints are expected to continue.",
+                "date": "2026-07-30"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          "The analysis lacks specific information on market expectations or analyst consensus for Samsung's Q2 2026 performance, making it difficult to assess whether the results exceeded or met market expectations."
+        ],
+        "withheld_count": 0
+      },
+      {
+        "role": "economy",
+        "summary": "국내 금리 인상이 소비와 기업 투자를 위축시키면 삼성전자의 국내 매출에도 영향을 줄 수 있습니다. 환율 노출과 헤지 규모는 확인되지 않았습니다.",
+        "summary_label": "저장 분석 요약 · 한국어",
+        "findings": [
+          {
+            "text": "If the Bank of Korea's decision to raise the base rate leads to higher borrowing costs, it could affect consumer spending and business investment in South Korea, potentially impacting Samsung Electronics' domestic sales and profitability.",
+            "counter": "If consumer spending and business investment remain resilient despite higher borrowing costs, the impact on Samsung Electronics' domestic sales may be limited.",
+            "uncertainty": "The actual impact on Samsung Electronics' sales depends on how sensitive consumers and businesses are to changes in interest rates.",
+            "citations": [
+              {
+                "id": "economy:supp:bok_august@0",
+                "title": "한국은행 · 8월 통화정책방향",
+                "quote": "The Monetary Policy Board of the Bank of Korea decided today to raise the Base Rate by 25 basis points from 2.75% to 3.00%. ",
+                "date": "2026-08-27"
+              },
+              {
+                "id": "economy:supp:bok_august@3",
+                "title": "한국은행 · 8월 통화정책방향",
+                "quote": "The Board, therefore, judged that it is appropriate to raise the Base Rate by 25 basis points.\n",
+                "date": "2026-08-27"
+              }
+            ]
+          },
+          {
+            "text": "If the Federal Reserve's rate hike strengthens the US dollar, it could affect Samsung Electronics by making its exports more expensive in foreign markets, potentially impacting international sales.",
+            "counter": "If Samsung Electronics has effective hedging strategies or if global demand for its products remains strong, the impact of a stronger US dollar on its exports may be mitigated.",
+            "uncertainty": "The extent of the impact depends on currency fluctuations and Samsung Electronics' exposure to foreign exchange risks.",
+            "citations": [
+              {
+                "id": "economy:supp:fomc_september@0",
+                "title": "미국 연방준비제도 · 9월 FOMC 성명",
+                "quote": "proved the following statement for release by a 12 – 0 vote:\nThe Committee decided to raise the target range for the federal funds rate by 1/4 percentage point\nto 3-3/4\nto 4 percent, in support of the Federal Reserve's dual mandate. ",
+                "date": "2026-09-16"
+              },
+              {
+                "id": "economy:supp:fomc_september@1",
+                "title": "미국 연방준비제도 · 9월 FOMC 성명",
+                "quote": "ttee approved the following statement for release by a 12 – 0 vote:\nThe Committee decided to raise the target range for the federal funds rate by 1/4 percentage point\nto 3-3/4\nto 4 percent, in support of the Federal Reserve's dual mandate. ",
+                "date": "2026-09-16"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          "Specific financial performance data for Samsung Electronics as of the current date",
+          "Details on Samsung Electronics' hedging strategies against currency fluctuations",
+          "Current consumer spending and business investment trends in South Korea"
+        ],
+        "withheld_count": 0
+      },
+      {
+        "role": "market",
+        "summary": "MACD가 시그널 아래에 있고 종가가 20일·30일 이동평균보다 낮았습니다. 당시 분석은 단기 약세 가능성을 제시했고 최근 외국인·기관 수급은 확인하지 못했습니다.",
+        "summary_label": "저장 분석 요약 · 한국어",
+        "findings": [
+          {
+            "text": "If the current volatility level of 0.03198 continues, the fluctuation in Samsung Electronics' stock price may remain lower than the prior median volatility of 0.04456, potentially indicating reduced risk in price movements.",
+            "counter": "If volatility increases to or above the prior median level, the risk of larger price fluctuations may rise.",
+            "uncertainty": "The future volatility level is uncertain and may change due to market conditions.",
+            "citations": [
+              {
+                "id": "market:indicator:005930:Volatility_20D@0",
+                "title": "삼성전자 · 20일 변동성",
+                "quote": "{\"indicator\": \"Volatility_20D\", \"value\": 0.0319814393}",
+                "date": "2026-09-17"
+              }
+            ]
+          },
+          {
+            "text": "If the RSI remains between 30 and 70, it may suggest that Samsung Electronics' stock is neither overbought nor oversold, potentially indicating a stable price trend without imminent reversal signals.",
+            "counter": "If the RSI moves outside this range, it could indicate potential overbought or oversold conditions, suggesting possible price reversals.",
+            "uncertainty": "RSI alone does not predict future price movements and should be considered with other indicators.",
+            "citations": [
+              {
+                "id": "market:indicator:005930:RSI14@0",
+                "title": "삼성전자 · 14일 상대강도지수(RSI)",
+                "quote": "{\"indicator\": \"RSI14\", \"value\": 46.4}",
+                "date": "2026-09-17"
+              }
+            ]
+          },
+          {
+            "text": "If the MACD remains below the signal line, it may suggest continued bearish momentum for Samsung Electronics' stock, potentially leading to further price declines.",
+            "counter": "If the MACD crosses above the signal line, it could indicate a shift to bullish momentum, suggesting potential price increases.",
+            "uncertainty": "The timing of any crossover and its impact on price is uncertain.",
+            "citations": [
+              {
+                "id": "market:indicator:005930:MACD@0",
+                "title": "삼성전자 · MACD",
+                "quote": "{\"indicator\": \"MACD\", \"value\": -1461.0505833168}",
+                "date": "2026-09-17"
+              },
+              {
+                "id": "market:indicator:005930:MACD_Signal@0",
+                "title": "삼성전자 · MACD 시그널",
+                "quote": "{\"indicator\": \"MACD_Signal\", \"value\": -422.778893734}",
+                "date": "2026-09-17"
+              }
+            ]
+          },
+          {
+            "text": "If Samsung Electronics' stock price remains below the 20-day and 30-day moving averages, it may indicate a short-term bearish trend, potentially leading to further price declines.",
+            "counter": "If the stock price rises above these moving averages, it could signal a potential reversal to a bullish trend.",
+            "uncertainty": "The persistence of the current trend is uncertain and may change with new market information.",
+            "citations": [
+              {
+                "id": "market:price:005930@6",
+                "title": "삼성전자 · 종가",
+                "quote": "{\"Date\":\"2026-09-17T00:00:00.000\",\"AssetCode\":\"005930\",\"AssetName\":\"Samsung Electronics\",\"Close\":252500,\"Source\":\"KRX_12003_regular_raw\"}",
+                "date": "2026-09-17"
+              },
+              {
+                "id": "market:indicator:005930:MA20@0",
+                "title": "삼성전자 · 20일 이동평균",
+                "quote": "{\"indicator\": \"MA20\", \"value\": 259900.0}",
+                "date": "2026-09-17"
+              },
+              {
+                "id": "market:indicator:005930:MA30@0",
+                "title": "삼성전자 · 30일 이동평균",
+                "quote": "{\"indicator\": \"MA30\", \"value\": 257133.3333333333}",
+                "date": "2026-09-17"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          "삼성전자 · 외국인 5일 수급",
+          "삼성전자 · 기관 5일 수급",
+          "삼성전자 · 외국인 20일 수급",
+          "삼성전자 · 기관 20일 수급"
+        ],
+        "withheld_count": 0
+      },
+      {
+        "role": "semiconductor",
+        "summary": "미스트랄 AI와의 협력은 반도체 설계·제조 개선으로, ASML과의 협력은 생산성 향상으로 이어질 수 있습니다. 매출과 이익에 미칠 구체적인 규모는 자료에 없습니다.",
+        "summary_label": "저장 분석 요약 · 한국어",
+        "findings": [
+          {
+            "text": "If Samsung successfully integrates Mistral AI's services into its semiconductor operations, it could enhance its AI chip technology leadership and improve semiconductor design and manufacturing processes.",
+            "counter": "If the integration of Mistral AI's services faces technical challenges or fails to meet expectations, the anticipated improvements in semiconductor processes may not materialize.",
+            "uncertainty": "The actual impact of the partnership on Samsung's semiconductor capabilities is yet to be observed.",
+            "citations": [
+              {
+                "id": "technology:supp:samsung_samsung_and_mistral_ai_announce_strategic_partnership_for_intelligence_driven_semiconductor_infrastructure@0",
+                "title": "삼성전자 · 미스트랄 AI와 반도체 인프라 협력",
+                "quote": "Samsung Electronics today announced it has entered into a strategic partnership with Mistral AI to enhance its semiconductor engineering and manufacturing capabilities that will reinforce its leadership in AI chip technologies.\n",
+                "date": "2026-09-09"
+              },
+              {
+                "id": "technology:supp:samsung_samsung_and_mistral_ai_announce_strategic_partnership_for_intelligence_driven_semiconductor_infrastructure@2",
+                "title": "삼성전자 · 미스트랄 AI와 반도체 인프라 협력",
+                "quote": "Under the agreement, Samsung will integrate Mistral’s AI services and solutions — including its flagship large language model, Mistral Large — across its semiconductor operations to develop customized on-premises AI models optimized for int",
+                "date": "2026-09-09"
+              },
+              {
+                "id": "technology:supp:samsung_samsung_and_mistral_ai_announce_strategic_partnership_for_intelligence_driven_semiconductor_infrastructure@3",
+                "title": "삼성전자 · 미스트랄 AI와 반도체 인프라 협력",
+                "quote": "Mistral’s powerful AI platform is expected to provide Samsung with a unique stack of tools that will transform how semiconductors are designed and manufactured.\n",
+                "date": "2026-09-09"
+              }
+            ]
+          },
+          {
+            "text": "If Samsung and ASML's collaboration on High NA EUV lithography is successful, it could lead to increased fab productivity and lower chipmaking costs, enhancing Samsung's competitive position in advanced semiconductor manufacturing.",
+            "counter": "If the collaboration does not yield the expected technological advancements or cost reductions, Samsung may not achieve the anticipated competitive edge.",
+            "uncertainty": "The timeline and effectiveness of the High NA EUV lithography implementation remain uncertain.",
+            "citations": [
+              {
+                "id": "technology:supp:samsung_samsung_electronics_and_asml_expand_strategic_collaboration_for_next_generation_semiconductor_manufacturing@0",
+                "title": "삼성전자 · ASML과 차세대 반도체 제조 협력",
+                "quote": "Samsung Electronics and ASML today announced an expansion of their long-standing strategic partnership, deepening collaboration on High NA EUV lithography and advanced semiconductor manufacturing technologies that will help drive the next g",
+                "date": "2026-09-08"
+              },
+              {
+                "id": "technology:supp:samsung_samsung_electronics_and_asml_expand_strategic_collaboration_for_next_generation_semiconductor_manufacturing@3",
+                "title": "삼성전자 · ASML과 차세대 반도체 제조 협력",
+                "quote": "Building on years of successful cooperation, the companies will work together to accelerate the development and deployment of technologies that support the increasing performance and efficiency requirements of advanced semiconductor manufac",
+                "date": "2026-09-08"
+              },
+              {
+                "id": "technology:supp:samsung_samsung_electronics_and_asml_expand_strategic_collaboration_for_next_generation_semiconductor_manufacturing@7",
+                "title": "삼성전자 · ASML과 차세대 반도체 제조 협력",
+                "quote": "With High NA EUV, the transition to larger, 12-inch masks is expected to further increase fab productivity, lower chipmaking costs and remove stitching constraints. ",
+                "date": "2026-09-08"
+              }
+            ]
+          }
+        ],
+        "missing": [
+          "Specific financial impacts of the partnerships on Samsung's revenue or profit margins are not provided."
+        ],
+        "withheld_count": 0
+      }
+    ],
+    "answer": "삼성전자의 실적 발표는 긍정적이지만, MACD가 시그널 아래에 있어 하락 모멘텀이 지속될 가능성이 있습니다. 이는 중기적으로 주가에 부정적인 영향을 미칠 수 있습니다.",
+    "answer_citations": [
+      {
+        "id": "search:supp:samsung_q2@1",
+        "title": "삼성전자 · 2026년 2분기 실적 발표",
+        "quote": "The Company posted KRW 171.5 trillion in consolidated revenue, another all-time quarterly high, representing a quarter-on-quarter (QoQ) increase of 28%. ",
+        "date": "2026-07-30"
+      },
+      {
+        "id": "market:indicator:005930:MACD@0",
+        "title": "삼성전자 · MACD",
+        "quote": "{\"indicator\": \"MACD\", \"value\": -1461.0505833168}",
+        "date": "2026-09-17"
+      },
+      {
+        "id": "market:indicator:005930:MACD_Signal@0",
+        "title": "삼성전자 · MACD 시그널",
+        "quote": "{\"indicator\": \"MACD_Signal\", \"value\": -422.778893734}",
+        "date": "2026-09-17"
+      }
+    ],
+    "horizons": [
+      {
+        "days": 1,
+        "status": "accepted",
+        "direction": "NON_UP",
+        "percent": -2.3584,
+        "reason": "삼성전자의 최근 실적 발표에 따르면, 2026년 2분기 매출과 영업이익이 사상 최고치를 기록했습니다. 이는 시장에서 긍정적으로 해석될 수 있으며, 단기적으로 주가에 긍정적인 영향을 미칠 수 있습니다. 그러나 MACD가 시그널 아래에 있어 하락 모멘텀이 지속될 가능성이 있습니다.",
+        "counter": "MACD가 시그널을 상향 돌파하면 상승 모멘텀이 발생할 수 있습니다.",
+        "limits": "현재 MACD와 시그널의 위치는 하락 모멘텀을 시사하지만, 이는 미래 가격 변동을 확정하지 않습니다.",
+        "citations": [
+          {
+            "id": "search:supp:samsung_q2@1",
+            "title": "삼성전자 · 2026년 2분기 실적 발표",
+            "quote": "The Company posted KRW 171.5 trillion in consolidated revenue, another all-time quarterly high, representing a quarter-on-quarter (QoQ) increase of 28%. ",
+            "date": "2026-07-30"
+          },
+          {
+            "id": "market:indicator:005930:MACD@0",
+            "title": "삼성전자 · MACD",
+            "quote": "{\"indicator\": \"MACD\", \"value\": -1461.0505833168}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:005930:MACD_Signal@0",
+            "title": "삼성전자 · MACD 시그널",
+            "quote": "{\"indicator\": \"MACD_Signal\", \"value\": -422.778893734}",
+            "date": "2026-09-17"
+          }
+        ]
+      },
+      {
+        "days": 7,
+        "status": "accepted",
+        "direction": "NON_UP",
+        "percent": -4.1392,
+        "reason": "삼성전자의 실적 발표는 긍정적이지만, MACD가 시그널 아래에 있어 하락 모멘텀이 지속될 가능성이 있습니다. 이는 중기적으로 주가에 부정적인 영향을 미칠 수 있습니다.",
+        "counter": "MACD가 시그널을 상향 돌파하면 상승 모멘텀이 발생할 수 있습니다.",
+        "limits": "현재 MACD와 시그널의 위치는 하락 모멘텀을 시사하지만, 이는 미래 가격 변동을 확정하지 않습니다.",
+        "citations": [
+          {
+            "id": "search:supp:samsung_q2@1",
+            "title": "삼성전자 · 2026년 2분기 실적 발표",
+            "quote": "The Company posted KRW 171.5 trillion in consolidated revenue, another all-time quarterly high, representing a quarter-on-quarter (QoQ) increase of 28%. ",
+            "date": "2026-07-30"
+          },
+          {
+            "id": "market:indicator:005930:MACD@0",
+            "title": "삼성전자 · MACD",
+            "quote": "{\"indicator\": \"MACD\", \"value\": -1461.0505833168}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:005930:MACD_Signal@0",
+            "title": "삼성전자 · MACD 시그널",
+            "quote": "{\"indicator\": \"MACD_Signal\", \"value\": -422.778893734}",
+            "date": "2026-09-17"
+          }
+        ]
+      },
+      {
+        "days": 30,
+        "status": "accepted",
+        "direction": "NON_UP",
+        "percent": -9.1977,
+        "reason": "삼성전자의 실적 발표는 긍정적이지만, MACD가 시그널 아래에 있어 하락 모멘텀이 지속될 가능성이 있습니다. 이는 장기적으로 주가에 부정적인 영향을 미칠 수 있습니다.",
+        "counter": "MACD가 시그널을 상향 돌파하면 상승 모멘텀이 발생할 수 있습니다.",
+        "limits": "현재 MACD와 시그널의 위치는 하락 모멘텀을 시사하지만, 이는 미래 가격 변동을 확정하지 않습니다.",
+        "citations": [
+          {
+            "id": "search:supp:samsung_q2@1",
+            "title": "삼성전자 · 2026년 2분기 실적 발표",
+            "quote": "The Company posted KRW 171.5 trillion in consolidated revenue, another all-time quarterly high, representing a quarter-on-quarter (QoQ) increase of 28%. ",
+            "date": "2026-07-30"
+          },
+          {
+            "id": "market:indicator:005930:MACD@0",
+            "title": "삼성전자 · MACD",
+            "quote": "{\"indicator\": \"MACD\", \"value\": -1461.0505833168}",
+            "date": "2026-09-17"
+          },
+          {
+            "id": "market:indicator:005930:MACD_Signal@0",
+            "title": "삼성전자 · MACD 시그널",
+            "quote": "{\"indicator\": \"MACD_Signal\", \"value\": -422.778893734}",
+            "date": "2026-09-17"
+          }
+        ]
+      }
+    ]
+  }
+}

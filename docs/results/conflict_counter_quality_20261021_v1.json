@@ -1,0 +1,738 @@
+{
+  "runs": [
+    {
+      "root": "benchmarks\\runs\\conflict_counter_live_20261021_v1",
+      "counts": {
+        "raw_periods": 27,
+        "raw_instruction_echo_roles": 0,
+        "raw_instruction_echo_periods": 0,
+        "raw_citation_error_roles": 0,
+        "accepted_periods": 24,
+        "accepted_numerical_periods": 24,
+        "final_roles": 69,
+        "accepted_explicit_rsi_negative_state_periods": 0
+      },
+      "details": [
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+            "sha256": "2bfe33a2eb76a48c1859303f0d2560eb7ceccd26cd1fb027660dfa927dc6e60d"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 1.6057
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+            "sha256": "2bfe33a2eb76a48c1859303f0d2560eb7ceccd26cd1fb027660dfa927dc6e60d"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 7.6657
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+            "sha256": "2bfe33a2eb76a48c1859303f0d2560eb7ceccd26cd1fb027660dfa927dc6e60d"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 28.2851
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+            "sha256": "1e464195c9fdf8e05a6096d3cad8e2c4d65e37671c171f6979db089eda672a41"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 1.6057
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+            "sha256": "1e464195c9fdf8e05a6096d3cad8e2c4d65e37671c171f6979db089eda672a41"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 7.6657
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__single_llm.json",
+            "sha256": "1e464195c9fdf8e05a6096d3cad8e2c4d65e37671c171f6979db089eda672a41"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 28.2851
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+            "sha256": "c03a12b4b38498ab1b64c087e6e4400d39890c71bb17a941ca17010e10833254"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 1.6057
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+            "sha256": "c03a12b4b38498ab1b64c087e6e4400d39890c71bb17a941ca17010e10833254"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 7.6657
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251103-000660__specialist_panel.json",
+            "sha256": "c03a12b4b38498ab1b64c087e6e4400d39890c71bb17a941ca17010e10833254"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 28.2851
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+            "sha256": "8912dea8c29276ad5a6ac547ec918a802915e70e79fe315bd0d9bf1b3bf2c1d0"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "INVALID",
+            "reason": "validation_failed"
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+            "sha256": "8912dea8c29276ad5a6ac547ec918a802915e70e79fe315bd0d9bf1b3bf2c1d0"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "INVALID",
+            "reason": "validation_failed"
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+            "sha256": "8912dea8c29276ad5a6ac547ec918a802915e70e79fe315bd0d9bf1b3bf2c1d0"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "INVALID",
+            "reason": "validation_failed"
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+            "sha256": "e42011e43e40dc2a6e27def89d507d79caa84a8cc21cf93cb9b1aaceca26e225"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 1.0595
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+            "sha256": "e42011e43e40dc2a6e27def89d507d79caa84a8cc21cf93cb9b1aaceca26e225"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 2.3892
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__single_llm.json",
+            "sha256": "e42011e43e40dc2a6e27def89d507d79caa84a8cc21cf93cb9b1aaceca26e225"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 4.8946
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+            "sha256": "8172df581f12d4cb72c69fe08f71cfb156783fff125e89766c880633bb4cec28"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -1.0595
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+            "sha256": "8172df581f12d4cb72c69fe08f71cfb156783fff125e89766c880633bb4cec28"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -2.3892
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251112-005930__specialist_panel.json",
+            "sha256": "8172df581f12d4cb72c69fe08f71cfb156783fff125e89766c880633bb4cec28"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -4.8946
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+            "sha256": "c701998446840c6281c6263ea59b0308baf38389706ec7eca44ec0f2da8b220c"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -1.6815
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+            "sha256": "c701998446840c6281c6263ea59b0308baf38389706ec7eca44ec0f2da8b220c"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -3.8647
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+            "sha256": "c701998446840c6281c6263ea59b0308baf38389706ec7eca44ec0f2da8b220c"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -9.5258
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+            "sha256": "a6dd37b510fc185d39f153bfa63b60f7a11eb0806197f179e7fa11f5c2db6929"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -1.6815
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+            "sha256": "a6dd37b510fc185d39f153bfa63b60f7a11eb0806197f179e7fa11f5c2db6929"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -3.8647
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__single_llm.json",
+            "sha256": "a6dd37b510fc185d39f153bfa63b60f7a11eb0806197f179e7fa11f5c2db6929"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -9.5258
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+            "sha256": "96516fe0d34024b7885ef523f79a2b89caf6113155138dd33c98f56878fe5151"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -1.6815
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+            "sha256": "96516fe0d34024b7885ef523f79a2b89caf6113155138dd33c98f56878fe5151"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -3.8647
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v1/results/MAPS-V2-20251121-000660__specialist_panel.json",
+            "sha256": "96516fe0d34024b7885ef523f79a2b89caf6113155138dd33c98f56878fe5151"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -9.5258
+          },
+          "initial_echo_roles": []
+        }
+      ]
+    },
+    {
+      "root": "benchmarks\\runs\\conflict_counter_live_20261021_v2",
+      "counts": {
+        "raw_periods": 27,
+        "raw_instruction_echo_roles": 0,
+        "raw_instruction_echo_periods": 0,
+        "raw_citation_error_roles": 0,
+        "accepted_periods": 27,
+        "accepted_numerical_periods": 27,
+        "final_roles": 77,
+        "accepted_explicit_rsi_negative_state_periods": 0
+      },
+      "details": [
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+            "sha256": "ae88b75361f8405b0ce3c7af57678fd57691c1c883a8a3ddccc9ac86f7692c7a"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -1.6057
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+            "sha256": "ae88b75361f8405b0ce3c7af57678fd57691c1c883a8a3ddccc9ac86f7692c7a"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 3.8329
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+            "sha256": "ae88b75361f8405b0ce3c7af57678fd57691c1c883a8a3ddccc9ac86f7692c7a"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 18.8567
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+            "sha256": "fb7db8c3326656d9ffd72ec15f6fc7934ec9f74726492dcbb05f1735cc5a780c"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 1.6057
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+            "sha256": "fb7db8c3326656d9ffd72ec15f6fc7934ec9f74726492dcbb05f1735cc5a780c"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 3.8329
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+            "sha256": "fb7db8c3326656d9ffd72ec15f6fc7934ec9f74726492dcbb05f1735cc5a780c"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 9.4284
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+            "sha256": "d93ef6999db9151644e35b0386fe5e198af3fc6879bf0cb682e70f84b8767e79"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 1.6057
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+            "sha256": "d93ef6999db9151644e35b0386fe5e198af3fc6879bf0cb682e70f84b8767e79"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 3.8329
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251103-000660__specialist_panel.json",
+            "sha256": "d93ef6999db9151644e35b0386fe5e198af3fc6879bf0cb682e70f84b8767e79"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 18.8567
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+            "sha256": "301b07ae95ee277862dec0083f008877cc98c867ada4cfcb6dfc19e35eb0e906"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 1.0595
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+            "sha256": "301b07ae95ee277862dec0083f008877cc98c867ada4cfcb6dfc19e35eb0e906"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 2.3892
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+            "sha256": "301b07ae95ee277862dec0083f008877cc98c867ada4cfcb6dfc19e35eb0e906"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 9.7892
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+            "sha256": "e52e565bec14baf8c81ec8c33f55195bda0cdd972e92037abe871b0a067f520c"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 1.0595
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+            "sha256": "e52e565bec14baf8c81ec8c33f55195bda0cdd972e92037abe871b0a067f520c"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 2.3892
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+            "sha256": "e52e565bec14baf8c81ec8c33f55195bda0cdd972e92037abe871b0a067f520c"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 4.8946
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+            "sha256": "212400d725345197a7d065d97bcedbd53db758023ed18c3d10c4e259a7c0c8f1"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 1.0595
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+            "sha256": "212400d725345197a7d065d97bcedbd53db758023ed18c3d10c4e259a7c0c8f1"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 2.3892
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251112-005930__specialist_panel.json",
+            "sha256": "212400d725345197a7d065d97bcedbd53db758023ed18c3d10c4e259a7c0c8f1"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 4.8946
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+            "sha256": "b1848e5bde1cee845a26701dca156b0337ca3df9869679fe913933ec22d2ac6d"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -1.6815
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+            "sha256": "b1848e5bde1cee845a26701dca156b0337ca3df9869679fe913933ec22d2ac6d"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -3.8647
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__generic_panel.json",
+            "sha256": "b1848e5bde1cee845a26701dca156b0337ca3df9869679fe913933ec22d2ac6d"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -9.5258
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__single_llm.json",
+            "sha256": "0c9edca0c1b27c03c2ea6153c65edc55c8970cc21564b6bd615051e722924339"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -1.6815
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__single_llm.json",
+            "sha256": "0c9edca0c1b27c03c2ea6153c65edc55c8970cc21564b6bd615051e722924339"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -3.8647
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__single_llm.json",
+            "sha256": "0c9edca0c1b27c03c2ea6153c65edc55c8970cc21564b6bd615051e722924339"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "NON_UP",
+            "reason": "valid",
+            "expected_return_pct": -9.5258
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__specialist_panel.json",
+            "sha256": "977b82a3f7086c8d50771ed88767f2078af3bc10c937f247a23c486c2016e77f"
+          },
+          "horizon": "d1",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 1.6815
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__specialist_panel.json",
+            "sha256": "977b82a3f7086c8d50771ed88767f2078af3bc10c937f247a23c486c2016e77f"
+          },
+          "horizon": "d7",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 7.7293
+          },
+          "initial_echo_roles": []
+        },
+        {
+          "source": {
+            "path": "benchmarks/runs/conflict_counter_live_20261021_v2/results/MAPS-V2-20251121-000660__specialist_panel.json",
+            "sha256": "977b82a3f7086c8d50771ed88767f2078af3bc10c937f247a23c486c2016e77f"
+          },
+          "horizon": "d30",
+          "prediction": {
+            "prediction": "UP",
+            "reason": "valid",
+            "expected_return_pct": 28.5773
+          },
+          "initial_echo_roles": []
+        }
+      ]
+    }
+  ],
+  "all_final_code_hashes_match": true,
+  "pinned_files": 26,
+  "source_edits_between_final_pair_and_after": 0,
+  "human_reviews": 0,
+  "scope": "Exact instruction echo and bounded citation guards only; final prose also needs explicit AI reading."
+}

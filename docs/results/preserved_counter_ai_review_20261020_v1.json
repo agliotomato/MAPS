@@ -1,0 +1,98 @@
+{
+  "scope": "AI reading of all 19 accepted periods and 8 failed periods/patches; no human review or source-fact certification",
+  "source": {
+    "path": "benchmarks/runs/preserved_counter_live_20261020_v1/predictions.json",
+    "sha256": "307e626ca96e3ef9976a762f6d82d0d9e0ab8e55fce0ab6bfc07db30546a7f97"
+  },
+  "reviewed_accepted_periods": 19,
+  "reviewed_failed_periods": 8,
+  "flagged_accepted_periods": 5,
+  "findings": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d1",
+      "field": "limitations",
+      "quote": "MACD와 RSI의 상충된 신호로 인해 단기 예측의 불확실성이 존재한다.",
+      "issue": "중립 RSI를 MACD와 상충된 신호라고 설명한다. RSI가 선택 evidence_roles에 없어 새 RSI 검사가 건너뛴다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d7",
+      "field": "limitations",
+      "quote": "MACD와 RSI의 상충된 신호로 인해 중기 예측의 불확실성이 존재한다.",
+      "issue": "중립 RSI를 MACD와 상충된 신호라고 설명한다. RSI가 선택 evidence_roles에 없어 새 RSI 검사가 건너뛴다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d30",
+      "field": "limitations",
+      "quote": "MACD와 RSI의 상충된 신호로 인해 장기 예측의 불확실성이 존재한다.",
+      "issue": "중립 RSI를 MACD와 상충된 신호라고 설명한다. RSI가 선택 evidence_roles에 없어 새 RSI 검사가 건너뛴다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizon": "d7",
+      "field": "rationale",
+      "quote": "삼성전자의 주가는 최근 이동평균선 위에 위치하며 상승 추세를 보이고 있다. 그러나 MACD의 하락 모멘텀과 RSI의 중립 구간은 조정 가능성을 시사한다. 중기적으로는 상승 추세가 지속될 가능성이 높다.",
+      "issue": "중립 RSI와 MACD 하방 모멘텀을 함께 조정 가능성의 근거로 사용한다. 중립 RSI는 방향성 근거가 아니며 선택 역할 누락으로 검사가 건너뛴다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizon": "d30",
+      "field": "rationale",
+      "quote": "최근 30일 동안 삼성전자의 주가는 12.991% 상승했으며, 이는 상승 추세의 지속을 시사합니다. HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문에 긍정적인 영향을 미칠 수 있으며, 이는 주가 상승을 지지합니다.",
+      "issue": "12.991%는 20관측 구간(2025-10-14~11-11, 28달력일)의 수익률인데 최근30일로 바꿨다. 이전에도 기록한 미해결 구간 표현 문제.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizon": "d1",
+      "field": "magnitude_assumption",
+      "quote": "최근 실적 발표의 긍정적인 영향에도 불구하고, MACD와 이동평균선 분석에서 하락 모멘텀이 지속될 가능성이 있어 단기적으로 주가 하락을 예상한다. 변동성 수준이 과거 중앙값보다 높아 하락폭이 클 수 있다.",
+      "issue": "높은 상대 변동성에서 하락폭이 클 수 있다고 도출한다. 부호가 있는 수익률 크기를 상대 변동성만으로 정당화할 수 없고, 현재 검사의 하락폭 표현 누락이다.",
+      "scope": "accepted"
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "d1",
+      "field": "counter_condition",
+      "quote": "삼성전자의 실적이 시장 기대에 미치지 못하거나, MACD가 시그널을 상회하는 방향으로 전환되면 상승 전망이 약화될 수 있다.",
+      "issue": "상승 전망에서 MACD가 시그널을 상회하는 전환은 상승 지지 사건이다. 악재와 OR로 묶인 반박을 검증기가 놓쳐 그대로 고정했다. 다른 변동성 오류로 이 기간 전체는 최종 거절되어 수용 결과에 포함되지 않는다.",
+      "scope": "rejected_patch"
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "d7",
+      "field": "counter_condition",
+      "quote": "HBM3E 판매와 서버 SSD 수요가 감소하거나, MACD가 시그널을 상회하는 방향으로 전환되면 상승 전망이 약화될 수 있다.",
+      "issue": "상승 전망에서 MACD가 시그널을 상회하는 전환은 상승 지지 사건이다. 악재와 OR로 묶인 반박을 검증기가 놓쳐 그대로 고정했다. 다른 변동성 오류로 이 기간 전체는 최종 거절되어 수용 결과에 포함되지 않는다.",
+      "scope": "rejected_patch"
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizon": "d30",
+      "field": "counter_condition",
+      "quote": "HBM3E 판매와 서버 SSD 수요가 감소하거나, MACD가 시그널을 상회하는 방향으로 전환되면 상승 전망이 약화될 수 있다.",
+      "issue": "상승 전망에서 MACD가 시그널을 상회하는 전환은 상승 지지 사건이다. 악재와 OR로 묶인 반박을 검증기가 놓쳐 그대로 고정했다. 다른 변동성 오류로 이 기간 전체는 최종 거절되어 수용 결과에 포함되지 않는다.",
+      "scope": "rejected_patch"
+    }
+  ],
+  "known_target_issue_in_accepted_periods": 3,
+  "missed_counter_issue_in_rejected_periods": 3,
+  "human_reviews": 0,
+  "additional_API_calls": 0,
+  "scoring_modified": false
+}

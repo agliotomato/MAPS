@@ -1,0 +1,16 @@
+{
+  "status": "authorized_and_live_started",
+  "authorization": {
+    "mode": "live",
+    "note": "2026-10-18 사용자 직접 승인: 추가 최대 15 USD 승인 — 실제 비교 실행",
+    "additional_budget_usd": "15",
+    "prepared_plan_sha256": "69dbf7f902f0f11194ff9cbcb64d908a3968b25c66d270dad6346e2744578f8d"
+  },
+  "opening_accounted_usd": "0.48615315",
+  "additional_cap_usd": "15",
+  "overall_cap_usd": "15.48615315",
+  "plan": "benchmarks/runs/acl18_maps_compare_20261018_v2/plan.json",
+  "live_output": "benchmarks\\runs\\acl18_maps_compare_20261018_v2\\live",
+  "approval_source": "Direct user response in this chat on 2026-10-18 Asia/Seoul",
+  "no_new_budget_needed_within_cap": true
+}

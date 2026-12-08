@@ -1,0 +1,473 @@
+{
+  "checked_on": "2026-10-16",
+  "status": "planned_cohort_frozen_execution_blocked",
+  "is_model_input": false,
+  "actual_performance_measured": false,
+  "companies": [
+    "005930",
+    "000660"
+  ],
+  "horizons_calendar_days": [
+    1,
+    7,
+    30
+  ],
+  "primary_horizon_calendar_days": 7,
+  "counts": {
+    "dates": 20,
+    "company_date_packets": 40,
+    "cases_per_horizon": 40,
+    "company_date_horizon_cases": 120,
+    "planned_condition_predictions": 840,
+    "eligible_packets": 0,
+    "base_and_endpoint_checks_with_repetition": 160,
+    "checks_with_numerical_issue": 2,
+    "source_hashes_verified": 19,
+    "gold_labels_generated": 0,
+    "model_calls": 0
+  },
+  "date_selection": "Reuse archived chronological evaluation dates only; reinterpret each as 09:00 KST analysis date. Do not reuse old as_of, anchor close or 7/14/30-session gold. No filtering on direction, predictions or price discrepancies.",
+  "date_rows": [
+    {
+      "analysis_date": "2025-11-03",
+      "as_of": "2025-11-03T09:00:00+09:00",
+      "base_session": "2025-10-31",
+      "targets": {
+        "1": {
+          "nominal_date": "2025-11-04",
+          "session": "2025-11-04"
+        },
+        "7": {
+          "nominal_date": "2025-11-10",
+          "session": "2025-11-10"
+        },
+        "30": {
+          "nominal_date": "2025-12-03",
+          "session": "2025-12-03"
+        }
+      }
+    },
+    {
+      "analysis_date": "2025-11-12",
+      "as_of": "2025-11-12T09:00:00+09:00",
+      "base_session": "2025-11-11",
+      "targets": {
+        "1": {
+          "nominal_date": "2025-11-13",
+          "session": "2025-11-13"
+        },
+        "7": {
+          "nominal_date": "2025-11-19",
+          "session": "2025-11-19"
+        },
+        "30": {
+          "nominal_date": "2025-12-12",
+          "session": "2025-12-12"
+        }
+      }
+    },
+    {
+      "analysis_date": "2025-11-21",
+      "as_of": "2025-11-21T09:00:00+09:00",
+      "base_session": "2025-11-20",
+      "targets": {
+        "1": {
+          "nominal_date": "2025-11-22",
+          "session": "2025-11-24"
+        },
+        "7": {
+          "nominal_date": "2025-11-28",
+          "session": "2025-11-28"
+        },
+        "30": {
+          "nominal_date": "2025-12-21",
+          "session": "2025-12-22"
+        }
+      }
+    },
+    {
+      "analysis_date": "2025-12-02",
+      "as_of": "2025-12-02T09:00:00+09:00",
+      "base_session": "2025-12-01",
+      "targets": {
+        "1": {
+          "nominal_date": "2025-12-03",
+          "session": "2025-12-03"
+        },
+        "7": {
+          "nominal_date": "2025-12-09",
+          "session": "2025-12-09"
+        },
+        "30": {
+          "nominal_date": "2026-01-01",
+          "session": "2026-01-02"
+        }
+      }
+    },
+    {
+      "analysis_date": "2025-12-11",
+      "as_of": "2025-12-11T09:00:00+09:00",
+      "base_session": "2025-12-10",
+      "targets": {
+        "1": {
+          "nominal_date": "2025-12-12",
+          "session": "2025-12-12"
+        },
+        "7": {
+          "nominal_date": "2025-12-18",
+          "session": "2025-12-18"
+        },
+        "30": {
+          "nominal_date": "2026-01-10",
+          "session": "2026-01-12"
+        }
+      }
+    },
+    {
+      "analysis_date": "2025-12-22",
+      "as_of": "2025-12-22T09:00:00+09:00",
+      "base_session": "2025-12-19",
+      "targets": {
+        "1": {
+          "nominal_date": "2025-12-23",
+          "session": "2025-12-23"
+        },
+        "7": {
+          "nominal_date": "2025-12-29",
+          "session": "2025-12-29"
+        },
+        "30": {
+          "nominal_date": "2026-01-21",
+          "session": "2026-01-21"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-01-05",
+      "as_of": "2026-01-05T09:00:00+09:00",
+      "base_session": "2026-01-02",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-01-06",
+          "session": "2026-01-06"
+        },
+        "7": {
+          "nominal_date": "2026-01-12",
+          "session": "2026-01-12"
+        },
+        "30": {
+          "nominal_date": "2026-02-04",
+          "session": "2026-02-04"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-01-14",
+      "as_of": "2026-01-14T09:00:00+09:00",
+      "base_session": "2026-01-13",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-01-15",
+          "session": "2026-01-15"
+        },
+        "7": {
+          "nominal_date": "2026-01-21",
+          "session": "2026-01-21"
+        },
+        "30": {
+          "nominal_date": "2026-02-13",
+          "session": "2026-02-13"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-01-23",
+      "as_of": "2026-01-23T09:00:00+09:00",
+      "base_session": "2026-01-22",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-01-24",
+          "session": "2026-01-26"
+        },
+        "7": {
+          "nominal_date": "2026-01-30",
+          "session": "2026-01-30"
+        },
+        "30": {
+          "nominal_date": "2026-02-22",
+          "session": "2026-02-23"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-02-03",
+      "as_of": "2026-02-03T09:00:00+09:00",
+      "base_session": "2026-02-02",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-02-04",
+          "session": "2026-02-04"
+        },
+        "7": {
+          "nominal_date": "2026-02-10",
+          "session": "2026-02-10"
+        },
+        "30": {
+          "nominal_date": "2026-03-05",
+          "session": "2026-03-05"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-02-12",
+      "as_of": "2026-02-12T09:00:00+09:00",
+      "base_session": "2026-02-11",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-02-13",
+          "session": "2026-02-13"
+        },
+        "7": {
+          "nominal_date": "2026-02-19",
+          "session": "2026-02-19"
+        },
+        "30": {
+          "nominal_date": "2026-03-14",
+          "session": "2026-03-16"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-02-26",
+      "as_of": "2026-02-26T09:00:00+09:00",
+      "base_session": "2026-02-25",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-02-27",
+          "session": "2026-02-27"
+        },
+        "7": {
+          "nominal_date": "2026-03-05",
+          "session": "2026-03-05"
+        },
+        "30": {
+          "nominal_date": "2026-03-28",
+          "session": "2026-03-30"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-03-10",
+      "as_of": "2026-03-10T09:00:00+09:00",
+      "base_session": "2026-03-09",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-03-11",
+          "session": "2026-03-11"
+        },
+        "7": {
+          "nominal_date": "2026-03-17",
+          "session": "2026-03-17"
+        },
+        "30": {
+          "nominal_date": "2026-04-09",
+          "session": "2026-04-09"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-03-19",
+      "as_of": "2026-03-19T09:00:00+09:00",
+      "base_session": "2026-03-18",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-03-20",
+          "session": "2026-03-20"
+        },
+        "7": {
+          "nominal_date": "2026-03-26",
+          "session": "2026-03-26"
+        },
+        "30": {
+          "nominal_date": "2026-04-18",
+          "session": "2026-04-20"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-03-30",
+      "as_of": "2026-03-30T09:00:00+09:00",
+      "base_session": "2026-03-27",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-03-31",
+          "session": "2026-03-31"
+        },
+        "7": {
+          "nominal_date": "2026-04-06",
+          "session": "2026-04-06"
+        },
+        "30": {
+          "nominal_date": "2026-04-29",
+          "session": "2026-04-29"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-04-08",
+      "as_of": "2026-04-08T09:00:00+09:00",
+      "base_session": "2026-04-07",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-04-09",
+          "session": "2026-04-09"
+        },
+        "7": {
+          "nominal_date": "2026-04-15",
+          "session": "2026-04-15"
+        },
+        "30": {
+          "nominal_date": "2026-05-08",
+          "session": "2026-05-08"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-04-17",
+      "as_of": "2026-04-17T09:00:00+09:00",
+      "base_session": "2026-04-16",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-04-18",
+          "session": "2026-04-20"
+        },
+        "7": {
+          "nominal_date": "2026-04-24",
+          "session": "2026-04-24"
+        },
+        "30": {
+          "nominal_date": "2026-05-17",
+          "session": "2026-05-18"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-04-28",
+      "as_of": "2026-04-28T09:00:00+09:00",
+      "base_session": "2026-04-27",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-04-29",
+          "session": "2026-04-29"
+        },
+        "7": {
+          "nominal_date": "2026-05-05",
+          "session": "2026-05-06"
+        },
+        "30": {
+          "nominal_date": "2026-05-28",
+          "session": "2026-05-28"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-05-11",
+      "as_of": "2026-05-11T09:00:00+09:00",
+      "base_session": "2026-05-08",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-05-12",
+          "session": "2026-05-12"
+        },
+        "7": {
+          "nominal_date": "2026-05-18",
+          "session": "2026-05-18"
+        },
+        "30": {
+          "nominal_date": "2026-06-10",
+          "session": "2026-06-10"
+        }
+      }
+    },
+    {
+      "analysis_date": "2026-05-20",
+      "as_of": "2026-05-20T09:00:00+09:00",
+      "base_session": "2026-05-19",
+      "targets": {
+        "1": {
+          "nominal_date": "2026-05-21",
+          "session": "2026-05-21"
+        },
+        "7": {
+          "nominal_date": "2026-05-27",
+          "session": "2026-05-27"
+        },
+        "30": {
+          "nominal_date": "2026-06-19",
+          "session": "2026-06-19"
+        }
+      }
+    }
+  ],
+  "base_or_endpoint_numerical_issues": [
+    {
+      "company_code": "005930",
+      "analysis_date": "2026-03-30",
+      "purpose": "base",
+      "session": "2026-03-27",
+      "issues": [
+        "yahoo:different_close"
+      ]
+    },
+    {
+      "company_code": "000660",
+      "analysis_date": "2026-03-30",
+      "purpose": "base",
+      "session": "2026-03-27",
+      "issues": [
+        "yahoo:different_close"
+      ]
+    }
+  ],
+  "limits": [
+    "Official calendar snapshots verify scheduled sessions, not company-specific suspension or close availability.",
+    "Numerical agreement does not certify adjustment factors, independent provenance or historical availability.",
+    "Document audit reports zero historical-version-verified documents and zero frozen packets.",
+    "Exposure ledger and company-specific corporate actions remain unverified; no fresh-held-out or statistical-power claim.",
+    "Dates and N are the fixed plan, not completed experiments. Resolve all planned cases before execution; any cohort revision requires a new version before predictions."
+  ],
+  "sources": {
+    "candidates": {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_protocol_20261006_v1\\candidates.json",
+      "sha256": "6ce07ea13b0e009741329054d59af0992406c6a7bfc1ca136e2ffb5d94bd9074"
+    },
+    "calendar_2025": {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_price_validation_20261006_v1\\krx_holidays_2025.json",
+      "sha256": "4bd6612a53cf6aa864e6d9951b67bf8079f2845399d862bd5e8c48e7582de17d"
+    },
+    "calendar_2026": {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_readiness_20261007_v1\\krx_holidays_2026.json",
+      "sha256": "e60dc5a3d4f8a02afc842f34544f2edf162836bc124209b75dc7456030858dfe"
+    },
+    "readiness": {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_readiness_20261007_v1\\readiness.json",
+      "sha256": "5bc7f75c55b47ee632e986903724e0530868aca6ba7c699f7702328d4aa3e50c"
+    },
+    "documents": {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_scope_20261008_v1\\summary.json",
+      "sha256": "9c874a3d996d12db9c49300c11c7d84767bffdbd926b07b0936fa3cf4d27c46c"
+    },
+    "price_definitions": {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_prices_20261008_v1\\methodology.json",
+      "sha256": "138468e8845cba6df99f99e294880d683d3b52ddeea3de50fe6250e0fc780436"
+    },
+    "price_audit": {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_prices_20261008_v1\\audit_summary.json",
+      "sha256": "3aa14c9982749eaaa28d96ebf393a6de6f3c5ab999982fd46bfe3115ba70faed"
+    },
+    "price_rows": {
+      "path": "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\domestic_evaluation_prices_20261008_v1\\reference_only\\whole_period.json",
+      "sha256": "a793414e1e21ef757926c6db5c3ca18c012c35ea6a639f21724de85e58ff10d3"
+    }
+  }
+}

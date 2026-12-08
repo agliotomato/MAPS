@@ -13,8 +13,45 @@ import os
 import re
 from collections import Counter
 from typing import Any
+from rag_quality import body_key, usable_body, unique_bodies
 
 logger = logging.getLogger(__name__)
+
+COMPANY_HINTS = {
+    "005930": ["samsung", "삼성전자"], "000660": ["sk hynix", "hynix", "하이닉스"],
+    "042700": ["hanmi", "한미반도체"], "NVDA": ["nvidia"], "TSM": ["tsmc"],
+    "ASML": ["asml"], "AMAT": ["applied materials"], "LRCX": ["lam research"],
+    "KLAC": ["kla"], "MU": ["micron"],
+}
+
+
+def requested_company(query: str) -> str | None:
+    matches = [code for code, names in COMPANY_HINTS.items()
+               if re.search(r'\b' + re.escape(code) + r'\b', query, re.I) or any(name in query.casefold() for name in names)]
+    return matches[0] if len(matches) == 1 else None
+
+
+def company_matches(item: dict, company: str | None) -> bool:
+    if not company:
+        return True
+    declared = str(item.get("company") or "")
+    if declared:
+        return declared == company
+    # An incidental mention in a paper's bibliography does not make it a
+    # company document. Untagged material needs the company in its title.
+    text = str(item.get('title') or '').casefold()
+    return any(name in text for name in COMPANY_HINTS.get(company, [company.casefold()]))
+
+
+def _company_sql(company, body_column):
+    if not company:
+        return "", []
+    parts = ["coalesce(d.extra->>'company_code', d.extra->>'company', '') = %s"]
+    values = [company]
+    for name in COMPANY_HINTS.get(company, [company.casefold()]):
+        parts.append(f"lower(coalesce(d.title,'') || ' ' || coalesce({body_column},'')) LIKE %s")
+        values.append(f"%{name}%")
+    return " AND (" + " OR ".join(parts) + ")", values
 
 _GENERIC_QUERY_TERMS = {
     "memory",
@@ -84,6 +121,10 @@ def _score(query_terms: Counter[str], payload: dict[str, Any]) -> float:
     text = str(payload.get("text", ""))
     tags = " ".join(str(x) for x in payload.get("tags", []) or [])
     hay = f"{title} {title} {tags} {text}".lower()
+    company_terms = {t for code, names in COMPANY_HINTS.items() for name in [code, *names] for t in _terms(name)}
+    topics = set(query_terms) - company_terms - _GENERIC_QUERY_TERMS
+    if topics and not any(term in hay for term in topics):
+        return 0.0
     score = 0.0
     for term, weight in query_terms.items():
         if term in hay:
@@ -94,20 +135,56 @@ def _score(query_terms: Counter[str], payload: dict[str, Any]) -> float:
     return score / length_penalty
 
 
-def search_lexical_payload(query: str, top_k: int = 10, limit: int = 5000) -> list[dict]:
+def select_passage(query_terms, candidates, original, max_chars=1200):
+    """Choose within an eligible document; keep its retrieval score and rank.
+
+    Title matches locate documents but cannot make a caption useful evidence.
+    Bounded body coverage has no short-text bonus. Ties retain the original.
+    Callers must apply company/publication filters before passing candidates.
+    """
+    def coverage(item):
+        text = body_key(item.get('text'))
+        return sum(weight for term, weight in query_terms.items() if term in text)
+
+    key = lambda item: str(item.get('doc_uid') or item.get('doc_id') or item.get('id'))
+    best, best_score = original, coverage(original)
+    budget = max(max_chars, len(original.get('text') or ''))
+    for item in candidates:
+        if key(item) != key(original) or not usable_body(item) or len(item.get('text') or '') > budget:
+            continue
+        score = coverage(item)
+        if score > best_score:
+            best, best_score = item, score
+    return dict(best, score=original['score'], passage_score=best_score,
+                passage_selection='body_query_coverage_v1',
+                ranking_chunk_id=original.get('id', original.get('chunk_index')))
+
+
+def search_lexical_payload(query: str, top_k: int = 10, limit: int = 5000, *, company=None) -> list[dict]:
     hits = _search_qdrant_payload(query, top_k=top_k, limit=limit)
     if os.getenv("RAG_LEXICAL_INCLUDE_POSTGRES", "1").strip().lower() in {"1", "true", "yes", "y"}:
-        hits.extend(_search_postgres_chunks(query, top_k=max(top_k, 50), limit=limit))
+        hits.extend(_search_postgres_chunks(query, top_k=max(top_k, 50), limit=limit, company=company))
 
+    from retrieval_time import eligible
+    hits = eligible(hits, stage='technology.lexical.before_merge')
     dedup: dict[str, dict[str, Any]] = {}
+    passages: dict[str, list[dict]] = {}
     for item in hits:
+        if not usable_body(item) or not company_matches(item, company):
+            continue
         key = str(item.get("doc_uid") or item.get("id"))
+        passages.setdefault(key, []).append(item)
         prev = dedup.get(key)
         if prev is None or float(item.get("score", 0.0)) > float(prev.get("score", 0.0)):
             dedup[key] = item
     out = list(dedup.values())
     out.sort(key=lambda x: -float(x.get("score", 0.0)))
-    return out[:top_k]
+    selected = list(unique_bodies(out))[:top_k]
+    terms = _query_terms(query)
+    # Keep the document list fixed; only choose among already eligible chunks.
+    # Backend candidate limits remain in force; unseen chunks cannot be recovered here.
+    return [select_passage(terms, passages[str(item.get('doc_uid') or item.get('id'))], item)
+            for item in selected]
 
 
 def _search_qdrant_payload(query: str, top_k: int = 10, limit: int = 5000) -> list[dict]:
@@ -120,6 +197,12 @@ def _search_qdrant_payload(query: str, top_k: int = 10, limit: int = 5000) -> li
     if not qterms:
         return []
 
+    from retrieval_time import cutoff
+    temporal = {}
+    if cutoff() is not None:
+        from qdrant_client.http import models
+        temporal['scroll_filter'] = models.Filter(must=[models.FieldCondition(
+            key='published_at', range=models.DatetimeRange(lt=cutoff()))])
     hits: list[dict[str, Any]] = []
     offset = None
     scanned = 0
@@ -131,6 +214,7 @@ def _search_qdrant_payload(query: str, top_k: int = 10, limit: int = 5000) -> li
                 offset=offset,
                 with_payload=True,
                 with_vectors=False,
+                **temporal,
             )
         except Exception as e:
             logger.warning("Qdrant scroll failed, using Postgres fallback only: %s", e)
@@ -151,7 +235,7 @@ def _search_qdrant_payload(query: str, top_k: int = 10, limit: int = 5000) -> li
     return hits[:top_k]
 
 
-def _search_postgres_chunks(query: str, top_k: int = 10, limit: int = 5000) -> list[dict]:
+def _search_postgres_chunks(query: str, top_k: int = 10, limit: int = 5000, *, company=None) -> list[dict]:
     from app.db.postgres import get_pg_conn
 
     terms = _ranked_query_terms(query)
@@ -188,7 +272,14 @@ def _search_postgres_chunks(query: str, top_k: int = 10, limit: int = 5000) -> l
         )
         params.extend([pattern, pattern, pattern, pattern])
 
-    sql += " OR ".join(where_parts)
+    sql += "(" + " OR ".join(where_parts) + ")"
+    clause, values = _company_sql(company, "c.chunk_text")
+    sql += clause + " AND length(trim(coalesce(c.chunk_text,''))) > 0"
+    params.extend(values)
+    from retrieval_time import cutoff, record, postgres_publication_clause
+    if cutoff() is not None:
+        sql += postgres_publication_clause('d.published_at')
+        params.extend([cutoff(), cutoff()])
     sql += """
         ORDER BY COALESCE(d.published_at, d.collected_at) DESC, c.doc_uid, c.chunk_index
         LIMIT %s
@@ -235,7 +326,7 @@ def _search_postgres_chunks(query: str, top_k: int = 10, limit: int = 5000) -> l
         SELECT
             d.doc_uid,
             0 AS chunk_index,
-            COALESCE(d.content, d.summary, d.title, '') AS chunk_text,
+            COALESCE(NULLIF(trim(d.content), ''), NULLIF(trim(d.summary), ''), '') AS chunk_text,
             d.source,
             d.source_type,
             d.title,
@@ -259,7 +350,15 @@ def _search_postgres_chunks(query: str, top_k: int = 10, limit: int = 5000) -> l
             ")"
         )
         doc_params.extend([pattern, pattern, pattern, pattern])
-    doc_sql += " OR ".join(doc_where_parts)
+    doc_sql += "(" + " OR ".join(doc_where_parts) + ")"
+    clause, values = _company_sql(company, "coalesce(nullif(d.content,''),d.summary)")
+    # Chunked documents already participated above. Document fallback is only
+    # for unchunked sources, not a second unbounded full-paper retrieval.
+    doc_sql += clause + " AND NOT EXISTS (SELECT 1 FROM tech_document_chunks c WHERE c.doc_uid=d.doc_uid)"
+    doc_params.extend(values)
+    if cutoff() is not None:
+        doc_sql += postgres_publication_clause('d.published_at')
+        doc_params.extend([cutoff(), cutoff()])
     doc_sql += """
         ORDER BY COALESCE(d.published_at, d.collected_at) DESC, d.doc_uid
         LIMIT %s
@@ -300,21 +399,28 @@ def _search_postgres_chunks(query: str, top_k: int = 10, limit: int = 5000) -> l
     except Exception:
         pass
 
+    hits = [item for item in hits if usable_body(item) and company_matches(item, company)]
     hits.sort(key=lambda x: -float(x.get("score", 0.0)))
-    return hits[:top_k]
+    from retrieval_time import eligible
+    selected = eligible(hits, stage='technology.postgres.before_ranking')
+    selected.sort(key=lambda x: -float(x.get('score', 0.0)))
+    selected = list(unique_bodies(selected))
+    record('technology.postgres.selected', selected[:top_k], query=query,
+           ranking_after_cutoff_filter=cutoff() is not None)
+    return selected[:top_k]
 
 
-def search_multi_query_lexical(queries: list[str], top_k: int = 10) -> list[dict]:
+def search_multi_query_lexical(queries: list[str], top_k: int = 10, *, company=None) -> list[dict]:
     combined: dict[str, dict[str, Any]] = {}
     scores: Counter[str] = Counter()
     for q in queries:
-        for rank, item in enumerate(search_lexical_payload(q, top_k=max(20, top_k * 3)), start=1):
+        for rank, item in enumerate(search_lexical_payload(q, top_k=max(20, top_k * 3), company=company), start=1):
             pid = item["id"]
             scores[pid] += 1.0 / (20 + rank)
             combined.setdefault(pid, item)
     out = []
-    for pid, score in scores.most_common(top_k):
+    for pid, score in scores.most_common():
         item = dict(combined[pid])
         item["score"] = float(score)
         out.append(item)
-    return out
+    return list(unique_bodies(out))[:top_k]

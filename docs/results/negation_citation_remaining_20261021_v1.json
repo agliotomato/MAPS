@@ -1,0 +1,239 @@
+{
+  "policy": "evidence_roles_v31",
+  "normal_short_conflict_replacements": [
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v1/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "b0669bc86a1d75a74d578b288e12c8587a9768d32aad2c7e67dc549c81ea5cd8"
+      },
+      "horizon": "d1",
+      "change": {
+        "original": "RSI와 MACD의 신호가 상충되어 있으며, 이는 단기 가격 변동의 불확실성을 증가시킨다.",
+        "revised": "코드 제공 관측: RSI는 과매수 상태이며 하방 조정 위험은 미검증 해석입니다. MACD의 현재 관계는 상승 모멘텀을 나타냅니다.",
+        "removed_sentences": [
+          "RSI와 MACD의 신호가 상충되어 있으며, 이는 단기 가격 변동의 불확실성을 증가시킨다."
+        ],
+        "preserved_sentences": [],
+        "rule": "bounded_code_explanation_v1"
+      },
+      "detected_issues": [
+        "rsi_and_macd_joint_directional_attribution"
+      ],
+      "ai_classification": "normal_short_conflict_statement_unnecessarily_removed"
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v2/results/MAPS-V2-20251103-000660__generic_panel.json",
+        "sha256": "921bd5264ed9777c7af6f0d5287db26b5cbe9df4e849da216d2ddbd5d41d96c5"
+      },
+      "horizon": "d1",
+      "change": {
+        "original": "RSI와 MACD의 신호가 상충되어 있으며, 변동성 증가가 가격 방향을 확정하지 않는다.",
+        "revised": "코드 제공 관측: RSI는 과매수 상태이며 하방 조정 위험은 미검증 해석입니다. MACD의 현재 관계는 상승 모멘텀을 나타냅니다.",
+        "removed_sentences": [
+          "RSI와 MACD의 신호가 상충되어 있으며, 변동성 증가가 가격 방향을 확정하지 않는다."
+        ],
+        "preserved_sentences": [],
+        "rule": "bounded_code_explanation_v1"
+      },
+      "detected_issues": [
+        "rsi_and_macd_joint_directional_attribution"
+      ],
+      "ai_classification": "normal_short_conflict_statement_unnecessarily_removed"
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+        "sha256": "16d94b6ba722d507dd43294046eadc213d76a986b655252860edddc77be4ba39"
+      },
+      "horizon": "d1",
+      "change": {
+        "original": "RSI의 과매수 상태는 조정 위험을 나타내지만, 실제 하락 반전이 발생할지는 불확실하다. MACD와 RSI의 상충된 신호로 인해 단기 예측의 확신이 낮다.",
+        "revised": "RSI의 과매수 상태는 조정 위험을 나타내지만, 실제 하락 반전이 발생할지는 불확실하다. 코드 제공 관측: RSI는 과매수 상태이며 하방 조정 위험은 미검증 해석입니다. MACD의 현재 관계는 상승 모멘텀을 나타냅니다.",
+        "removed_sentences": [
+          " MACD와 RSI의 상충된 신호로 인해 단기 예측의 확신이 낮다."
+        ],
+        "preserved_sentences": [
+          "RSI의 과매수 상태는 조정 위험을 나타내지만, 실제 하락 반전이 발생할지는 불확실하다."
+        ],
+        "rule": "bounded_code_explanation_v1"
+      },
+      "detected_issues": [
+        "rsi_and_macd_joint_directional_attribution"
+      ],
+      "ai_classification": "normal_short_conflict_statement_unnecessarily_removed"
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+        "sha256": "16d94b6ba722d507dd43294046eadc213d76a986b655252860edddc77be4ba39"
+      },
+      "horizon": "d7",
+      "change": {
+        "original": "RSI의 과매수 상태는 조정 위험을 나타내지만, 실제 하락 반전이 발생할지는 불확실하다. MACD와 RSI의 상충된 신호로 인해 중기 예측의 확신이 낮다.",
+        "revised": "RSI의 과매수 상태는 조정 위험을 나타내지만, 실제 하락 반전이 발생할지는 불확실하다. 코드 제공 관측: RSI는 과매수 상태이며 하방 조정 위험은 미검증 해석입니다. MACD의 현재 관계는 상승 모멘텀을 나타냅니다.",
+        "removed_sentences": [
+          " MACD와 RSI의 상충된 신호로 인해 중기 예측의 확신이 낮다."
+        ],
+        "preserved_sentences": [
+          "RSI의 과매수 상태는 조정 위험을 나타내지만, 실제 하락 반전이 발생할지는 불확실하다."
+        ],
+        "rule": "bounded_code_explanation_v1"
+      },
+      "detected_issues": [
+        "rsi_and_macd_joint_directional_attribution"
+      ],
+      "ai_classification": "normal_short_conflict_statement_unnecessarily_removed"
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v2/results/MAPS-V2-20251103-000660__single_llm.json",
+        "sha256": "16d94b6ba722d507dd43294046eadc213d76a986b655252860edddc77be4ba39"
+      },
+      "horizon": "d30",
+      "change": {
+        "original": "RSI의 과매수 상태는 조정 위험을 나타내지만, 실제 하락 반전이 발생할지는 불확실하다. MACD와 RSI의 상충된 신호로 인해 장기 예측의 확신이 낮다.",
+        "revised": "RSI의 과매수 상태는 조정 위험을 나타내지만, 실제 하락 반전이 발생할지는 불확실하다. 코드 제공 관측: RSI는 과매수 상태이며 하방 조정 위험은 미검증 해석입니다. MACD의 현재 관계는 상승 모멘텀을 나타냅니다.",
+        "removed_sentences": [
+          " MACD와 RSI의 상충된 신호로 인해 장기 예측의 확신이 낮다."
+        ],
+        "preserved_sentences": [
+          "RSI의 과매수 상태는 조정 위험을 나타내지만, 실제 하락 반전이 발생할지는 불확실하다."
+        ],
+        "rule": "bounded_code_explanation_v1"
+      },
+      "detected_issues": [
+        "rsi_and_macd_joint_directional_attribution"
+      ],
+      "ai_classification": "normal_short_conflict_statement_unnecessarily_removed"
+    }
+  ],
+  "missed_zero_counter_outcomes": [
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "0f429e5e62607f8339371d709bc774f63fae92728c66aa00dcb8b494c82cab38"
+      },
+      "horizon": "d1",
+      "expected_return_pct": 0.0,
+      "counter": "주가가 20일 이동평균선 아래로 하락하거나 MACD가 시그널선을 상향 돌파하면, 상승 추세가 강화될 수 있습니다.",
+      "validator_errors": [],
+      "ai_classification": "MA downward OR MACD upward with common upward trend-strengthening outcome; zero-outcome regex omits 추세"
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "0f429e5e62607f8339371d709bc774f63fae92728c66aa00dcb8b494c82cab38"
+      },
+      "horizon": "d7",
+      "expected_return_pct": 0.0,
+      "counter": "주가가 20일 이동평균선 아래로 하락하거나 MACD가 시그널선을 상향 돌파하면, 상승 추세가 강화될 수 있습니다.",
+      "validator_errors": [],
+      "ai_classification": "MA downward OR MACD upward with common upward trend-strengthening outcome; zero-outcome regex omits 추세"
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v2/results/MAPS-V2-20251112-005930__single_llm.json",
+        "sha256": "0f429e5e62607f8339371d709bc774f63fae92728c66aa00dcb8b494c82cab38"
+      },
+      "horizon": "d30",
+      "expected_return_pct": 0.0,
+      "counter": "주가가 20일 이동평균선 아래로 하락하거나 MACD가 시그널선을 상향 돌파하면, 상승 추세가 강화될 수 있습니다.",
+      "validator_errors": [],
+      "ai_classification": "MA downward OR MACD upward with common upward trend-strengthening outcome; zero-outcome regex omits 추세"
+    }
+  ],
+  "failed_magnitude_repairs": [
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "895458c4be905111274c618802e7b69eb0ef3bd86727a6df8618131767529d93"
+      },
+      "horizon": "d1",
+      "magnitude_assumption": "단기적으로 MACD의 하락 모멘텀과 높은 변동성이 주가에 부정적인 영향을 미칠 것으로 가정하여 -0.5배를 적용했다. 이는 과거 변동성 기준의 미검증 추정이다.",
+      "field_checks": {
+        "magnitude_assumption": [
+          "volatility_level_requires_explicit_reference"
+        ]
+      },
+      "bounded_magnitude_correction": null,
+      "final_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "patch_errors": [
+        "volatility_level_requires_explicit_reference"
+      ]
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "895458c4be905111274c618802e7b69eb0ef3bd86727a6df8618131767529d93"
+      },
+      "horizon": "d7",
+      "magnitude_assumption": "중기적으로 MACD의 하락 모멘텀과 높은 변동성이 주가에 부정적인 영향을 미칠 것으로 가정하여 -0.5배를 적용했다. 이는 과거 변동성 기준의 미검증 추정이다.",
+      "field_checks": {
+        "magnitude_assumption": [
+          "volatility_level_requires_explicit_reference"
+        ]
+      },
+      "bounded_magnitude_correction": null,
+      "final_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "patch_errors": [
+        "volatility_level_requires_explicit_reference"
+      ]
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v1/results/MAPS-V2-20251121-000660__generic_panel.json",
+        "sha256": "895458c4be905111274c618802e7b69eb0ef3bd86727a6df8618131767529d93"
+      },
+      "horizon": "d30",
+      "magnitude_assumption": "장기적으로 MACD의 하락 모멘텀과 높은 변동성이 주가에 부정적인 영향을 미칠 것으로 가정하여 -0.5배를 적용했다. 이는 과거 변동성 기준의 미검증 추정이다.",
+      "field_checks": {
+        "magnitude_assumption": [
+          "volatility_level_requires_explicit_reference"
+        ]
+      },
+      "bounded_magnitude_correction": null,
+      "final_prediction": {
+        "prediction": "INVALID",
+        "reason": "validation_failed"
+      },
+      "patch_errors": [
+        "volatility_level_requires_explicit_reference"
+      ]
+    }
+  ],
+  "mislabeled_return_windows": [
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v1/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "1c99197a434383c8fbfb08d4cfaaf7314b2e90d532d19f368bcbfe1a5f19c50c"
+      },
+      "horizon": "d30",
+      "reason": "최근 30일 동안 삼성전자의 주가는 12.991% 상승하여 상승 추세가 지속될 가능성을 시사한다.",
+      "observation": "2024-10-29 → 2025-11-11, 전달 가격 252건, 달력 날짜 간격 378일, 관측 사이 구간 251개. 두 끝점 사이 등락 73.658%. 연속 거래일 전체의 관측 여부는 별도 확인이 필요하다. 기간·건수의 검토용 최소 조건 충족은 추세의 사실성이나 통계적 타당성 인증이 아니다. 과거 관측 구간별 등락(달력일·예측 수익률이 아님): 1구간 (2025-11-10 → 2025-11-11) 2.883%; 5구간 (2025-11-04 → 2025-11-11) -1.335%; 20구간 (2025-10-14 → 2025-11-11) 12.991%; 60구간 (2025-08-11 → 2025-11-11) 45.775%; 120구간 (2025-05-15 → 2025-11-11) 80.628%; 240구간 (2024-11-13 → 2025-11-11) 104.545%. 수치 반전 기준: 미검증. 과거 가격·등락만으로 지지·저항·반전 임계값을 확정하지 않는다.",
+      "actual_window": "2025-10-14 to 2025-11-11 = 28calendar days /20observed intervals",
+      "claimed_window": "recent30days"
+    },
+    {
+      "source": {
+        "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v2/results/MAPS-V2-20251112-005930__generic_panel.json",
+        "sha256": "989b9496bd8d3a338273ca2061a9c9b6da72ec858bdc32881a8d617ea77f337f"
+      },
+      "horizon": "d30",
+      "reason": "최근 30일 동안 주가가 12.991% 상승하여 중기적으로 상승 추세가 지속될 가능성을 시사합니다.",
+      "observation": "2024-10-29 → 2025-11-11, 전달 가격 252건, 달력 날짜 간격 378일, 관측 사이 구간 251개. 두 끝점 사이 등락 73.658%. 연속 거래일 전체의 관측 여부는 별도 확인이 필요하다. 기간·건수의 검토용 최소 조건 충족은 추세의 사실성이나 통계적 타당성 인증이 아니다. 과거 관측 구간별 등락(달력일·예측 수익률이 아님): 1구간 (2025-11-10 → 2025-11-11) 2.883%; 5구간 (2025-11-04 → 2025-11-11) -1.335%; 20구간 (2025-10-14 → 2025-11-11) 12.991%; 60구간 (2025-08-11 → 2025-11-11) 45.775%; 120구간 (2025-05-15 → 2025-11-11) 80.628%; 240구간 (2024-11-13 → 2025-11-11) 104.545%. 수치 반전 기준: 미검증. 과거 가격·등락만으로 지지·저항·반전 임계값을 확정하지 않는다.",
+      "actual_window": "2025-10-14 to 2025-11-11 = 28calendar days /20observed intervals",
+      "claimed_window": "recent30days"
+    }
+  ],
+  "actual_api_calls": 0,
+  "actual_api_cost_usd": "0",
+  "human_reviews": 0,
+  "completion": "Original Samsung A negative-state false positive and B MA citation fault addressed; remaining prose preservation, zero counter and volatility-repair issues prevent overall semantic completion."
+}

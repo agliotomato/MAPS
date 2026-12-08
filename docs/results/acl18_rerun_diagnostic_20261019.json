@@ -1,0 +1,292 @@
+{
+  "checked_at": "2026-10-19T02:26:20.779939+09:00",
+  "scope": "Post-run paired raw-direction diagnostic; no new generation or independent validation",
+  "variants": {
+    "A": {
+      "correctness_transitions": {
+        "previous_True_new_False": 120,
+        "previous_False_new_False": 148,
+        "previous_True_new_True": 31,
+        "previous_False_new_True": 1
+      },
+      "common_direction_subset": {
+        "n": 67,
+        "previous_correct": 33,
+        "new_correct": 32
+      },
+      "new_abstention_previous_status": {
+        "previous_correct": 118,
+        "previous_wrong_or_abstained": 115
+      },
+      "outer_failures": [
+        {
+          "index": 256,
+          "id": "aclsm26266",
+          "error": "Invalid final evidence/text",
+          "raw_direction": "NON_UP",
+          "source_ids": [],
+          "selected_hypotheses": []
+        }
+      ]
+    },
+    "B": {
+      "correctness_transitions": {
+        "previous_False_new_False": 139,
+        "previous_False_new_True": 5,
+        "previous_True_new_True": 148,
+        "previous_True_new_False": 8
+      },
+      "common_direction_subset": {
+        "n": 283,
+        "previous_correct": 150,
+        "new_correct": 152
+      },
+      "new_abstention_previous_status": {
+        "previous_wrong_or_abstained": 8,
+        "previous_correct": 6
+      },
+      "outer_failures": [
+        {
+          "index": 78,
+          "id": "aclsm26649",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-12-18:adj-close"
+          ],
+          "selected_hypotheses": [
+            "news:dtarget",
+            "economy:dtarget"
+          ]
+        },
+        {
+          "index": 119,
+          "id": "aclsm24129",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-10-15:adj-close",
+            "P:2015-10-16:adj-close",
+            "P:2015-10-19:adj-close",
+            "P:2015-10-19:close",
+            "P:2015-10-15:close",
+            "P:2015-10-16:close"
+          ],
+          "selected_hypotheses": [
+            "news:dtarget"
+          ]
+        },
+        {
+          "index": 189,
+          "id": "aclsm23814",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-10-09:close",
+            "P:2015-10-08:close",
+            "P:2015-10-07:close"
+          ],
+          "selected_hypotheses": [
+            "news:dtarget",
+            "economy:dtarget"
+          ]
+        },
+        {
+          "index": 247,
+          "id": "aclsm25294",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-11-17:adj-close",
+            "P:2015-11-16:adj-close",
+            "P:2015-11-17:close",
+            "P:2015-11-16:close"
+          ],
+          "selected_hypotheses": [
+            "economy:dtarget",
+            "semiconductor:dtarget"
+          ]
+        }
+      ]
+    },
+    "C": {
+      "correctness_transitions": {
+        "previous_False_new_False": 140,
+        "previous_True_new_False": 15,
+        "previous_True_new_True": 144,
+        "previous_False_new_True": 1
+      },
+      "common_direction_subset": {
+        "n": 278,
+        "previous_correct": 148,
+        "new_correct": 145
+      },
+      "new_abstention_previous_status": {
+        "previous_correct": 11,
+        "previous_wrong_or_abstained": 8
+      },
+      "outer_failures": [
+        {
+          "index": 14,
+          "id": "aclsm26938",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-12-29:close",
+            "P:2015-12-29:adj-close"
+          ],
+          "selected_hypotheses": [
+            "news:dtarget",
+            "market:dtarget"
+          ]
+        },
+        {
+          "index": 78,
+          "id": "aclsm26649",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-12-18:adj-close"
+          ],
+          "selected_hypotheses": [
+            "news:dtarget",
+            "market:dtarget"
+          ]
+        },
+        {
+          "index": 124,
+          "id": "aclsm23684",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-10-07:adj-close",
+            "P:2015-10-06:adj-close",
+            "P:2015-10-05:adj-close"
+          ],
+          "selected_hypotheses": [
+            "news:dtarget"
+          ]
+        },
+        {
+          "index": 136,
+          "id": "aclsm25655",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-11-23:close",
+            "P:2015-11-24:close",
+            "P:2015-11-25:close",
+            "P:2015-11-27:close"
+          ],
+          "selected_hypotheses": [
+            "market:dtarget"
+          ]
+        },
+        {
+          "index": 179,
+          "id": "aclsm25044",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-11-11:close",
+            "P:2015-11-11:adj-close",
+            "P:2015-11-11:inc-5"
+          ],
+          "selected_hypotheses": [
+            "market:dtarget",
+            "semiconductor:dtarget",
+            "news:dtarget"
+          ]
+        },
+        {
+          "index": 182,
+          "id": "aclsm23466",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-10-02:adj-close",
+            "P:2015-10-01:adj-close",
+            "P:2015-09-30:adj-close"
+          ],
+          "selected_hypotheses": [
+            "news:dtarget",
+            "market:dtarget"
+          ]
+        },
+        {
+          "index": 209,
+          "id": "aclsm25422",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-11-19:adj-close",
+            "T:2015-11-09",
+            "T:2015-11-16"
+          ],
+          "selected_hypotheses": [
+            "market:dtarget",
+            "news:dtarget"
+          ]
+        },
+        {
+          "index": 251,
+          "id": "aclsm24332",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-10-22:close",
+            "P:2015-10-23:close",
+            "P:2015-10-21:close"
+          ],
+          "selected_hypotheses": [
+            "news:dtarget"
+          ]
+        },
+        {
+          "index": 255,
+          "id": "aclsm25021",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-11-10:close",
+            "P:2015-11-10:adj-close",
+            "P:2015-11-10:high"
+          ],
+          "selected_hypotheses": [
+            "semiconductor:dtarget"
+          ]
+        },
+        {
+          "index": 280,
+          "id": "aclsm24013",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-10-15:close",
+            "P:2015-10-15:adj-close",
+            "P:2015-10-15:inc-5"
+          ],
+          "selected_hypotheses": [
+            "news:dtarget",
+            "market:dtarget"
+          ]
+        },
+        {
+          "index": 293,
+          "id": "aclsm25598",
+          "error": "Cannot bind unknown, wrong-horizon or contradictory hypothesis",
+          "raw_direction": "ABSTAIN",
+          "source_ids": [
+            "P:2015-11-24:adj-close",
+            "P:2015-11-24:close",
+            "P:2015-11-24:open"
+          ],
+          "selected_hypotheses": [
+            "news:dtarget",
+            "market:dtarget"
+          ]
+        }
+      ]
+    }
+  }
+}

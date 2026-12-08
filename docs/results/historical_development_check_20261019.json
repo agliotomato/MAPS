@@ -1,0 +1,973 @@
+{
+  "checked_at": "2026-10-19T17:12:06.727810+09:00",
+  "status": "historical_development_path_executed_main_evaluation_pending",
+  "preparation": {
+    "normalized_files": 93,
+    "calendar_drafts": 40,
+    "development_packets": 40,
+    "price_rows_per_case": 252,
+    "document_interval_precision": {
+      "date": 8,
+      "minute": 5
+    },
+    "document_intervals_before_cutoff": true,
+    "price_session_date_matches": 40,
+    "strictly_rejected_unverified_packets": 40,
+    "eligible_cases": 0,
+    "first_price_availability_inferred": false,
+    "historical_vintages_approved": false,
+    "human_reviews": 0,
+    "main_gate_changed": false
+  },
+  "market": {
+    "shared_computation": "MarketFeatureBuilder.add_price_features",
+    "shared_handoff": "integration_tools.market_indicator_sources",
+    "indicators_per_case": 14,
+    "nonnull_per_case": 10,
+    "missing_flows_per_case": 4,
+    "limitation": "Live full-history and historical 252-row EMA warmup differ; no invented flow history."
+  },
+  "case_id": "MAPS-V2-20251103-005930",
+  "selection": "First frozen Samsung case selected before this run predictions and scoring",
+  "runs": {
+    "historical_development_20261019_v1": {
+      "scope": "one-case-development-only",
+      "actual_api_calls": 11,
+      "successful_http": 11,
+      "failed_http_or_transport": 0,
+      "conditions_finished": 3,
+      "condition_failures": 1,
+      "cost_usd": 0.1993475,
+      "unresolved_reserved_usd": 0.0,
+      "opening_accounted_usd": "9.96603773",
+      "closing_accounted_usd": "10.16538523",
+      "case_cap_usd": "1",
+      "main_evaluation_executed": false,
+      "model_analyses_reused": 0,
+      "source_packet_reused_across_conditions": true,
+      "sdk_retries": 0
+    },
+    "historical_development_20261019_arithmetic_replay_v1": {
+      "mode": "saved_response_replay_after_outcome_exposure",
+      "actual_api_calls": 0,
+      "cost_usd": 0,
+      "reused_model_responses": 11,
+      "conditions_finished": 3,
+      "condition_failures": 0,
+      "original_benchmark_replaced": false,
+      "main_evaluation_executed": false
+    },
+    "historical_development_20261019_v2": {
+      "scope": "one-case-development-only",
+      "actual_api_calls": 3,
+      "successful_http": 3,
+      "failed_http_or_transport": 0,
+      "conditions_finished": 3,
+      "condition_failures": 0,
+      "cost_usd": 0.088645,
+      "unresolved_reserved_usd": 0.0,
+      "opening_accounted_usd": "10.16538523",
+      "closing_accounted_usd": "10.25403023",
+      "case_cap_usd": "0.8006525",
+      "main_evaluation_executed": false,
+      "model_analyses_reused": 8,
+      "source_packet_reused_across_conditions": true,
+      "sdk_retries": 0
+    }
+  },
+  "latest_run": "C:\\Users\\skht0\\MAPS\\benchmarks\\runs\\historical_development_20261019_v2",
+  "provisional_observed": {
+    "1": {
+      "target_session": "2025-11-04",
+      "target_raw_close": 104900,
+      "raw_return_pct": -2.4186046511627923
+    },
+    "7": {
+      "target_session": "2025-11-10",
+      "target_raw_close": 100600,
+      "raw_return_pct": -6.418604651162796
+    },
+    "30": {
+      "target_session": "2025-12-03",
+      "target_raw_close": 104500,
+      "raw_return_pct": -2.7906976744186074
+    }
+  },
+  "latest_comparison": {
+    "single_llm": {
+      "predictions": {
+        "1": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.046
+        },
+        "7": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.4008
+        },
+        "30": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.9414
+        }
+      },
+      "metrics": {
+        "1": {
+          "direction": {
+            "n": 1,
+            "correct_n": 1,
+            "valid_n": 1,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction",
+              "single_gold_class"
+            ],
+            "accuracy_all": 1.0,
+            "accuracy_valid": 1.0,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 0,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 0,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 0,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 1,
+            "numeric_n": 1,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 1.3726046511627923,
+            "rmse_percentage_points": 1.3726046511627923,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "7": {
+          "direction": {
+            "n": 1,
+            "correct_n": 1,
+            "valid_n": 1,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction",
+              "single_gold_class"
+            ],
+            "accuracy_all": 1.0,
+            "accuracy_valid": 1.0,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 0,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 0,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 0,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 1,
+            "numeric_n": 1,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 5.017804651162796,
+            "rmse_percentage_points": 5.017804651162796,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "30": {
+          "direction": {
+            "n": 1,
+            "correct_n": 1,
+            "valid_n": 1,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction",
+              "single_gold_class"
+            ],
+            "accuracy_all": 1.0,
+            "accuracy_valid": 1.0,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 0,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 0,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 0,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 1,
+            "numeric_n": 1,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 0.8492976744186074,
+            "rmse_percentage_points": 0.8492976744186074,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      }
+    },
+    "generic_panel": {
+      "predictions": {
+        "1": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.046
+        },
+        "7": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.4008
+        },
+        "30": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.9414
+        }
+      },
+      "metrics": {
+        "1": {
+          "direction": {
+            "n": 1,
+            "correct_n": 1,
+            "valid_n": 1,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction",
+              "single_gold_class"
+            ],
+            "accuracy_all": 1.0,
+            "accuracy_valid": 1.0,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 0,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 0,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 0,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 1,
+            "numeric_n": 1,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 1.3726046511627923,
+            "rmse_percentage_points": 1.3726046511627923,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "7": {
+          "direction": {
+            "n": 1,
+            "correct_n": 1,
+            "valid_n": 1,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction",
+              "single_gold_class"
+            ],
+            "accuracy_all": 1.0,
+            "accuracy_valid": 1.0,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 0,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 0,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 0,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 1,
+            "numeric_n": 1,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 5.017804651162796,
+            "rmse_percentage_points": 5.017804651162796,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "30": {
+          "direction": {
+            "n": 1,
+            "correct_n": 1,
+            "valid_n": 1,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction",
+              "single_gold_class"
+            ],
+            "accuracy_all": 1.0,
+            "accuracy_valid": 1.0,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 0,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 0,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 0,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 1,
+            "numeric_n": 1,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 0.8492976744186074,
+            "rmse_percentage_points": 0.8492976744186074,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      }
+    },
+    "specialist_panel": {
+      "predictions": {
+        "1": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -1.046
+        },
+        "7": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -2.3346
+        },
+        "30": {
+          "prediction": "NON_UP",
+          "reason": "valid",
+          "expected_return_pct": -4.8535
+        }
+      },
+      "metrics": {
+        "1": {
+          "direction": {
+            "n": 1,
+            "correct_n": 1,
+            "valid_n": 1,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction",
+              "single_gold_class"
+            ],
+            "accuracy_all": 1.0,
+            "accuracy_valid": 1.0,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 0,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 0,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 0,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 1,
+            "numeric_n": 1,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 1.3726046511627923,
+            "rmse_percentage_points": 1.3726046511627923,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "7": {
+          "direction": {
+            "n": 1,
+            "correct_n": 1,
+            "valid_n": 1,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction",
+              "single_gold_class"
+            ],
+            "accuracy_all": 1.0,
+            "accuracy_valid": 1.0,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 0,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 0,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 0,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 1,
+            "numeric_n": 1,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 4.084004651162796,
+            "rmse_percentage_points": 4.084004651162796,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        },
+        "30": {
+          "direction": {
+            "n": 1,
+            "correct_n": 1,
+            "valid_n": 1,
+            "mcc_all": null,
+            "mcc_na_reasons": [
+              "constant_prediction",
+              "single_gold_class"
+            ],
+            "accuracy_all": 1.0,
+            "accuracy_valid": 1.0,
+            "coverage": 1.0,
+            "abstention_rate": 0.0,
+            "failure_rate": 0.0,
+            "invalid_counts": {
+              "abstained": 0,
+              "generation_failed": 0,
+              "malformed_report": 0,
+              "validation_failed": 0,
+              "missing_response": 0,
+              "generation_or_validation_failed": 0
+            },
+            "invalid_rates": {
+              "abstained": 0.0,
+              "generation_failed": 0.0,
+              "malformed_report": 0.0,
+              "validation_failed": 0.0,
+              "missing_response": 0.0,
+              "generation_or_validation_failed": 0.0
+            },
+            "gold_counts": {
+              "UP": 0,
+              "NON_UP": 1
+            },
+            "prediction_counts": {
+              "UP": 0,
+              "NON_UP": 1,
+              "INVALID": 0
+            },
+            "confusion": {
+              "UP": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              },
+              "NON_UP": {
+                "UP": 0,
+                "NON_UP": 1,
+                "INVALID": 0
+              },
+              "INVALID": {
+                "UP": 0,
+                "NON_UP": 0,
+                "INVALID": 0
+              }
+            }
+          },
+          "magnitude": {
+            "n": 1,
+            "numeric_n": 1,
+            "numeric_coverage": 1.0,
+            "mae_percentage_points": 2.062802325581393,
+            "rmse_percentage_points": 2.062802325581393,
+            "error_scope": "valid numerical forecasts only; missing forecasts are not zero returns"
+          }
+        }
+      }
+    }
+  },
+  "arithmetic_fix": {
+    "cause": "LLM emitted 7-day product -1.4018 instead of -1.4008 for unchanged -0.3 multiplier; whole single-model result rejected in original run",
+    "fix": "Model provides multiplier/assumption, shared code calculates return. Applied to all A/B/C, old run retained.",
+    "offline_replay_responses": 11,
+    "offline_replay_new_api_calls": 0,
+    "live_new_wire_checks": 3,
+    "original_run_retained": true,
+    "post_outcome_development": true
+  },
+  "execution": {
+    "api_calls": 14,
+    "http200": 14,
+    "http_errors": 0,
+    "first_run_validation_failures": 1,
+    "latest_run_validation_failures": 0,
+    "first_run_new_analyses": 8,
+    "new_integrations": 6,
+    "reused_analyses_live_second_run": 8,
+    "offline_replayed_responses": 11,
+    "new_downloads": 0,
+    "new_db_queries": 0,
+    "model_retries": 0,
+    "cost_usd": "0.2879925",
+    "opening_accounted_usd": "9.96603773",
+    "closing_accounted_usd": "10.25403023",
+    "new_unresolved_reservation_usd": 0,
+    "prior_reservations_preserved": true,
+    "case_cap_usd": "1",
+    "case_remaining_usd": "0.7120075",
+    "cost_basis": "Preserved rates and returned usage; not an invoice"
+  },
+  "tests": {
+    "historical_development": 4,
+    "domain_reasoning": 12,
+    "integration_evidence": 9,
+    "unique_total": 25,
+    "all_passed": true
+  },
+  "interpretation": [
+    "One development case, each horizon n=1; horizons are not independent cases; MCC undefined",
+    "Final v2 all three conditions predicted NON_UP at all horizons and matched provisional raw directions",
+    "One-day magnitude errors tied; specialist smaller at seven days, single/generic smaller at thirty days; no specialist superiority established",
+    "First-run generic abstained, later final predicted after wire revision; preserve both, no best-result selection",
+    "Source vintages, raw-close adjustments and issuer trading status unverified; these are provisional development scores, not approved golds",
+    "News/semiconductor share earnings summaries; source duplication is not independent confirmation",
+    "Remaining semantics: unobserved indicator trend/causal claims and arbitrary magnitude multipliers are not certified by arithmetic/schema checks"
+  ],
+  "main_evaluation_executed": false,
+  "validations": {
+    "original_53_drafts_unchanged": true,
+    "prior_live_artifacts_unchanged": 36,
+    "original_historical_run_hashes_preserved": 33,
+    "json_parsed": 142,
+    "new_live_wire_contains_no_expected_return_field": true
+  },
+  "code_hashes": {
+    "integration_tools.py": "f3a6f257cf6d0675191904d8ced4abc9770a267b725c50ea7207824f687e94d3",
+    "benchmarks/contribution.py": "667284c522665fe06d8bed08090049b099047d50a19366aceee1f79934bcea16",
+    "domain_reasoning.py": "33d568c3bc51999a1876aacc27e5712d81886d57daeea6aca621f28e976bf224",
+    "benchmarks/contribution_protocol_v3.json": "2435752168a65ed354da00d93756c871238a6053a0010a273655f6f97833d3c7",
+    "scripts/prepare_historical_development.py": "c0af439f3e21ffee5cfbf5bf60580f877e0b42fc2e09168142e823004ff7abdc",
+    "scripts/check_historical_development.py": "d8a8b29af27ac8c278152691093d8f4d837dd943fa4062bdfca788217112fb70",
+    "tests/test_historical_development.py": "bcdcbad481b0acd106b2e07c446183f7f945faf65f0899b21669311988e05701",
+    "tests/test_domain_reasoning.py": "42421c46a97a55c6dae2ce07e498fca047b81485ca8a2a49a738c53a19f8140e"
+  },
+  "artifact_hashes": {
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_01_request.json": "5631f35e2988867c60a4a2c59aab099fe731fe3bd2b76d4209b10b5b473bb62b",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_01_response.json": "1d0515da38358edcba8c195c0c68c17fa6897a2eb724bb4a377e8b58f596a181",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_02_request.json": "734e31472e89db95e85e8907e5e61592f6eae7b04c98b7d6ea1f3c51bfde0c4b",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_02_response.json": "5583ae4e4d120aa11cb841f23f863288e935b4261776200cf2ab5e68afa740f4",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_03_request.json": "9f97cea7a13689b6037fc2139da37812d7c42f9c9b1ebe5b197e018fb4fd10cd",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_03_response.json": "239cafc14ed2ddf436c80c287738b52302b042948b684ded573ea57349633c0c",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_04_request.json": "f1c3235c367e7cb7c0ddb3838be67ccad9cd2defcf8462537cc2324a737f3ce8",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_04_response.json": "456360b87ca0ed1af3629ab81574bddc9e54176ebb23bc9b59a276144f4b3b9a",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_05_request.json": "72e61919bc49856ca26f9efad64cff7cc260093c48ee0c04c29c21c4e6bb4d2a",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_05_response.json": "cc9c340057a8b94bec2449d57df235e0884b932605f92689bdc2e5cf6800c578",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_06_request.json": "014b4fb5fc4e0468481af4d4626bac7a1cae30dc150233aacc000d296638d94e",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_06_response.json": "5da59a0522fd840936dbe4808da8ecd8fa17575b658ff304f4af7ead83d83d9c",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_07_request.json": "f4de050dcad9309d142b95b620febd3c17d9d7515c274ab56a261fa44ef81a7e",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_07_response.json": "9339a166184c08b0f484620754a4ab7bc69170e3c3f6c7ca1ac44b4f04316c0d",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_08_request.json": "7838063576aea624d139b41eb70b0d3f118c9cbb4a7c9a33b9c1edc7b154636d",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_08_response.json": "422a6d7212c7f7758d33c7d6b676824fbd6c1915713cd74f732872c0f06d30bb",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_09_request.json": "bdac265874bc28840d7d1f868fd1553f51cce2a2540a13d2dc733463fe15557c",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_09_response.json": "3d2588fc40d19a110551a28bcd2e57f49bc4282d37ac0024fe6014d598ce44f5",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_10_request.json": "22f1c722fb07799dfb4b7333639ef3ca094a2be7cdcc0190064a29077be43f1d",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_10_response.json": "01e0b97d40c9cd6601c5f4004bdaed4c55edcbe925aa8315955dfc1d9571ebcf",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_11_request.json": "304384b50ff6c3dd38115f0ff248f04ea4e0a56356cc747affae595339c2dd10",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_11_response.json": "b6bf41f0d0b2f6b32dd918261210f7e873efe932aedbcd7093b1c4e146a9c407",
+    "benchmarks\\runs\\historical_development_20261019_v1\\api_journal.json": "ddb9b0bd6eae5215a26e0d77cec49890b2414972c7770d8775024142abd32c8b",
+    "benchmarks\\runs\\historical_development_20261019_v1\\calendar.json": "58babbfd1f116533454b48371f936327be6a0c8a1af277a0c173613d6035ec1b",
+    "benchmarks\\runs\\historical_development_20261019_v1\\generation_complete.json": "39572f56b2039a91d0a11bd16ef18fe92cf7b4d53fbcac342aa8e59cc8321363",
+    "benchmarks\\runs\\historical_development_20261019_v1\\generic_panel.json": "e606581b03da8814a9979a5bd3459983bde859ba6825a6c22190ed72724c472b",
+    "benchmarks\\runs\\historical_development_20261019_v1\\input.json": "27bf24298848bba904bbe9556098687f5310730d92b496bc239635d7e1147e12",
+    "benchmarks\\runs\\historical_development_20261019_v1\\plan.json": "262ea742e443e402910b0198f1f059f2017862e9b34f4721631cdc1413444a97",
+    "benchmarks\\runs\\historical_development_20261019_v1\\predictions.json": "827b1d38bd1013285bf5c5842440849d3cb9dc41cbe7448d7216c02cb367a31d",
+    "benchmarks\\runs\\historical_development_20261019_v1\\provisional_scores.json": "e9f9735a811c7a8be3f42508dd8c82405a8f4548a1c4e5ae7b2ee450d687e407",
+    "benchmarks\\runs\\historical_development_20261019_v1\\single_llm.json": "992a5595b39cdadd6e247114b48e275ba066474c1f2602fba740ef17a3bf849e",
+    "benchmarks\\runs\\historical_development_20261019_v1\\specialist_panel.json": "8d827fc0df9fe2e914544ba42a3630a23051e56869abe4f5d55a447bdbf2038e",
+    "benchmarks\\runs\\historical_development_20261019_v1\\summary.json": "f75d51189f4aef4460df111c137a5277daf081a8c1c148aebac5a19d9f9237f0",
+    "benchmarks\\runs\\historical_development_20261019_arithmetic_replay_v1\\calendar.json": "58babbfd1f116533454b48371f936327be6a0c8a1af277a0c173613d6035ec1b",
+    "benchmarks\\runs\\historical_development_20261019_arithmetic_replay_v1\\generation_complete.json": "c6d28396d99f3b2d9fbfaceeacce3b2a393415e82d5ec1676b8a4a296a9366bb",
+    "benchmarks\\runs\\historical_development_20261019_arithmetic_replay_v1\\generic_panel.json": "220f10b8492eba56f3ef6a757240714d924efb6ebda8e71ea8cd053ada51a600",
+    "benchmarks\\runs\\historical_development_20261019_arithmetic_replay_v1\\input.json": "27bf24298848bba904bbe9556098687f5310730d92b496bc239635d7e1147e12",
+    "benchmarks\\runs\\historical_development_20261019_arithmetic_replay_v1\\plan.json": "260d381347d1c589ee502cb4e9a677341e36a4887d2e24dd193bf603c64348ec",
+    "benchmarks\\runs\\historical_development_20261019_arithmetic_replay_v1\\predictions.json": "e4f092619f30407a5b6367529928141f85fc7db5b05d3e7a1f1b3178b034e49d",
+    "benchmarks\\runs\\historical_development_20261019_arithmetic_replay_v1\\provisional_scores.json": "0bc7aa82a8aa5ae32b618c8f4b6e0af217b3042d3b42519639d938c124fb783c",
+    "benchmarks\\runs\\historical_development_20261019_arithmetic_replay_v1\\single_llm.json": "bd53c7b50df9092287afc2e25b0a969cc7fecafd268cf62ef3f8f49bdbd96f72",
+    "benchmarks\\runs\\historical_development_20261019_arithmetic_replay_v1\\specialist_panel.json": "92b22e2d14a26f77116c976801ac6d8753d2b0f24f6cc48501192d434025f49c",
+    "benchmarks\\runs\\historical_development_20261019_arithmetic_replay_v1\\summary.json": "e1edc513fb5b13c637a37a160063c2fa9d30b44ea7504009c441bb7685cc6d21",
+    "benchmarks\\runs\\historical_development_20261019_v2\\api_01_request.json": "274bdae8aea385b2625032350aa4bc9be807a9f73baf98243c85332fc184e78d",
+    "benchmarks\\runs\\historical_development_20261019_v2\\api_01_response.json": "65ecb7c7c5979efe121f82ca5fd80cfcfbd78d0cd5cea909206e5c8b36c72898",
+    "benchmarks\\runs\\historical_development_20261019_v2\\api_02_request.json": "4984239e0b415872f48877f70d58f012c5318bd320e68cc4796301082d3f9b41",
+    "benchmarks\\runs\\historical_development_20261019_v2\\api_02_response.json": "8c18a17ac98c7da19079f976633937aa2ae29fbca0a48b3a8f69422d0fc027a4",
+    "benchmarks\\runs\\historical_development_20261019_v2\\api_03_request.json": "7840a9f7722a6498506bc764af4cee181ecce2ff105d7f6158c4f6583cac7dfe",
+    "benchmarks\\runs\\historical_development_20261019_v2\\api_03_response.json": "bfd3c3db346f5ddc4954bd09c888f081bf8b5d92a29a393506de039b1f0d3478",
+    "benchmarks\\runs\\historical_development_20261019_v2\\api_journal.json": "2afd9957e8db32e8cbf2031f78819602b6e4720781f8a7c49518bb851d01ab5f",
+    "benchmarks\\runs\\historical_development_20261019_v2\\calendar.json": "58babbfd1f116533454b48371f936327be6a0c8a1af277a0c173613d6035ec1b",
+    "benchmarks\\runs\\historical_development_20261019_v2\\generation_complete.json": "4013a30949a6ef994c44623f45235d267c3216f44bbf02f614e642411e78e522",
+    "benchmarks\\runs\\historical_development_20261019_v2\\generic_panel.json": "02933122d07c057dc7e9cd0497b8d5f962db3caa0aaa122434a0c1f200da3d6b",
+    "benchmarks\\runs\\historical_development_20261019_v2\\input.json": "27bf24298848bba904bbe9556098687f5310730d92b496bc239635d7e1147e12",
+    "benchmarks\\runs\\historical_development_20261019_v2\\plan.json": "4109582d1a4883ef9bc4009679d26a64b901f98e1868aa6b408ac550d6c1aeab",
+    "benchmarks\\runs\\historical_development_20261019_v2\\predictions.json": "9bd6cebc165864628d12bf220dd061a3f5d8e4efa9220720262576d30b10501c",
+    "benchmarks\\runs\\historical_development_20261019_v2\\provisional_scores.json": "c4be61a3d81eb95b8ea9b68b6ef59831647514d4bfea3347c0bb8a06236b429f",
+    "benchmarks\\runs\\historical_development_20261019_v2\\single_llm.json": "3ff2c93f23c7bf9e916d358118ae68ff6d4e82860e3724d754721016eeaa3fd3",
+    "benchmarks\\runs\\historical_development_20261019_v2\\specialist_panel.json": "5fb65702017436876001aea7706d577b11a0286b9767a41f26bd7df17c435861",
+    "benchmarks\\runs\\historical_development_20261019_v2\\summary.json": "f561f68c1c1f25187668976c280f79e7aa2f2e3c2938f595465d62ae49b3159b",
+    "outputs\\historical_development_20261019_v1\\input_coverage.json": "703776525bba3db5a0e86e23600a2ff30a47ed8b24c390871e4548a58cf827cf",
+    "outputs\\historical_development_20261019_v1\\manifest.json": "3a1144a4a81c69230f6881aeb57377563cd52c7969e8d1ff665a087823f310a9",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251103-000660.json": "63a8e134b7e2f525529a00fa7a0ca79cf67733e4b6e0a2d0208614b639eab2b1",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251103-005930.json": "27bf24298848bba904bbe9556098687f5310730d92b496bc239635d7e1147e12",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251112-000660.json": "75f3d2e66c633686f32f7d05891c86d91aa6f5169f23d01ef138b85146ddf109",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251112-005930.json": "0e8aeb7e05af16ce052439a7f3c4692677ec99d77699168142c2780a1818ded6",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251121-000660.json": "e70500a90d03b46799d9517e72f29d6139443f52d0339d902cdf8303eabd8f05",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251121-005930.json": "4b7a61432792478863b3c97ba62be9cad454bf608e117182c6e07d4f16777259",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251202-000660.json": "28434459b9d32d20dbebc72bd669ef1ef75d99c4c82cd38c96f8fce25fea6ca4",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251202-005930.json": "4ea580f713ea3c10538aa9efe95079b37bffc1df4a278c1aa3b77844fcdf039a",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251211-000660.json": "2b819a0dd83e19328be53e35c6cb9502503cee2c90bbd89027fdb17f34d2a93e",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251211-005930.json": "9535ce975482b000c2d5729ba64b43f75b263556e1a47f277a78d9bc00b6f4e2",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251222-000660.json": "ed148d92c8ccf7cf4513f3d98a730cb1af6aa550be1d4e969f044f936f7968a7",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20251222-005930.json": "cccafc7fabe7e035ca6737d629701bbef87700f1709bf2af327aaad763ccd9a8",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260105-000660.json": "7053a0b381d2604337b4c628edf3bd9a5fb591b1eb72f1f242ab92630f74f758",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260105-005930.json": "422bc0020a86e720d7acae038419ebaa48b4a1bb27838c85b398c24b8c32bf76",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260114-000660.json": "8a7b5c0357b6e548eb292b87518a376c7b43c0293579dd592a8fb320800671e3",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260114-005930.json": "09080c389a1a5e19c744bd82bca36d827c83749395f790aeee0832194424d974",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260123-000660.json": "4baad1b32c0b915f8b98bcccdace0a01256590350ee382c584e7f5e7e1e14e0e",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260123-005930.json": "e8718969841074af0f5323709fc82b931e7efa89e26eff5fe36461ab3b4f4f76",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260203-000660.json": "e1ae3184147e6e28cb6d0c180ee2f33b77febf228997ced90b6446ff27db959f",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260203-005930.json": "c3dbc340590d404942f9a1f2b8b2c41feed8bad58689e36dd08c192b3787fe80",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260212-000660.json": "ad33c0d81a5bacd4967e9deab8656d62e892ea5369bfa56d9672dad18d37d97f",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260212-005930.json": "b21fc5f19f5eb0d731144fa15d00fc25d76b6fd3215ab76ed1509b48f8df1aee",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260226-000660.json": "41db2fab8eb5d1d659eba5f5053d790933d0a50c0de67650f84e49767b9101b3",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260226-005930.json": "89c5107cede06f5a45c7b0b87bb93e679b0fa1a36be4b47b5cd27d84d9ef2191",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260310-000660.json": "b437df8992bb7de5b30025c306cc129846eeab3b05bf79f747a22431c9f4bfbc",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260310-005930.json": "fb04e8d07326c009f10be7160eb18886bdcabc7f087d09741983ef015920e86c",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260319-000660.json": "59ea37226e7ad517c849b9d10bd7a0d33ff3aa2dbfe95fd34d452a1857c54e7c",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260319-005930.json": "8c4e3620b25a90ba568959d03e509eae74638b1382cb969ad9cae95cd4000725",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260330-000660.json": "9f8ecf70e2082964727df708520b4255363a8147e14c056271b1579d49f2f732",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260330-005930.json": "24f6aa47d03cd2f634087b30f1af9e78792351e7e7b3b8211e8da0f03e187a1c",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260408-000660.json": "f99f279089bb4f7bb5063225d3ca861ea7bff2a13f86250dfac7d435d3577323",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260408-005930.json": "9b5e4ef54890bac1882e752fd6daf62b2bbc381ccbd1158c8c8929ba04651994",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260417-000660.json": "f7a69b289091b3ae3cdc7ff6f65e1b82d245800deb1d73a4ace3e0f028e902bd",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260417-005930.json": "b840a51c4f7684465f046458d56e1b9551653c872258d34bd2a5b5384f289fb2",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260428-000660.json": "e2a1b33f693fcea1be8d5cbf4fb0f39f45d7e5d7588b8deb12f12a2f7478e5aa",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260428-005930.json": "0467c7db4f4143e922ee9d59c854624159e406db6ab2437585925dbbeb8f3731",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260511-000660.json": "d738bc84bbca52fad6880bd17aff9af1d40ae570a3ec3f896273bc3015ddabb8",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260511-005930.json": "b95c6944247055ed1949c099cee95fb6d8616ebe13e9ea8ebae513c5a972eef7",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260520-000660.json": "7bd17088f50704bac021f8750bb3384018fccf496504e36ae02a1ad9cae802dc",
+    "outputs\\historical_development_20261019_v1\\packets\\MAPS-V2-20260520-005930.json": "496914cc9916a06edfbb0d5ef3bafd4599454e585aa7bae3596cf7ed168e7cc3",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251103-000660.json": "aee41ab662778587920074409c623419101ba0db8ac75187df83c68f94febcb1",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251103-005930.json": "58babbfd1f116533454b48371f936327be6a0c8a1af277a0c173613d6035ec1b",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251112-000660.json": "81ed9dd7753303c9bb176252a7cf3afcdce121ae9cb05c7a210413a9373ff94f",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251112-005930.json": "146a30f71e98a0cd78f1e50272c1acc6c7323510fc19436cc372e98f1bbf876d",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251121-000660.json": "73f0588ef9969192330b8f16dca5dc63aa2bc1bba336784962a7007f2b21e1a7",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251121-005930.json": "cdc2e847669cd5c9d5eca7e980a306ef644d1901068323710c207ecc170791c0",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251202-000660.json": "fa66355ed0d1517ffd92bfa24f9ddf615ebec13208ed8449272273355feb9500",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251202-005930.json": "1dbdcfb53b29abcc85a8849415f1a86876fb243473e521aeafd65193c2dbcc99",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251211-000660.json": "01c500ae845f4b153c5e6b72f0836ef40a25e8699f4a8012f23e5a6b77ad4aeb",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251211-005930.json": "ca9a04fe33c5cd4b69dfab5f348db8d0edf12b63d9beeec8e3acdcfd530ed323",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251222-000660.json": "1ab5defe6b0e99023e231b95f7f708466ceae1d058eee07c91f4ee24cdba8aec",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20251222-005930.json": "15124e554cb239b7c6b4d8b0775c62e0073b90c47832126a6d887d5b52aeacf9",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260105-000660.json": "9a2d45954ef29cf637123817462847c8c430df0c40ae92b17b4b24ebccbe0665",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260105-005930.json": "10de8962615e50e91d3f4e9bbc2bbae2a30e28671607bfdfd473c8ecda8706c7",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260114-000660.json": "eb5a75d058d48686bcb1050b78e59441d57262b173c456d5c2c7e5a55a4a68e4",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260114-005930.json": "dabf41420dbe8a2d5245e285dee5a8e6df83a55f5fcf14a62139b384e4f626f9",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260123-000660.json": "b878dc8d7ef1592d50519420c43602def529e055692a86c42d84addff107e298",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260123-005930.json": "f24205a5cfffffc4213659aa0c11cbfecf94a3a3dac39203f012cbff21d6ae8c",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260203-000660.json": "606178d695dde68ad0a8173978d01c3933df165f241184fb391099355ea0ef80",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260203-005930.json": "91d792807e1c3793df06224e45a7c58096166cdb2b739fcc0174152cb8484cd9",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260212-000660.json": "87aea65637f00d26e8a447006a24a579a8bbd3482d211170389df71e34d92970",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260212-005930.json": "be7a1c6e8a81880c96d995d1bbb3a27ef779f13161c0049a19b27ef09776ce6c",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260226-000660.json": "93a6eab17dc6dd3ca47fb84cfd908d7a7f8ccc6f476f37e194e75f41be076c66",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260226-005930.json": "dc811a228842460887170e7fdb1256f5e4c1e9cffe0400bea0bb0e31f9b7254c",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260310-000660.json": "078690a210f7970966caa33dc2206a502689f39e7fb6b6b20fd684864cfb5888",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260310-005930.json": "03c43edd58f6d9afed2c4930b2f00a64be66ae15c41225c61064ca1c1e03b068",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260319-000660.json": "d24bdef5571e6b54f2fce90e9200875f0bb29228258a7b3eaf484fb082a40427",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260319-005930.json": "729c0880fa83e94b244c382ba88afa8d4ef9f5dc878147fc9645bb73c0418757",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260330-000660.json": "4d3b46f75562ccac51022c5b56c64f1eb0f2eff7428830dbf65875fd9a534b62",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260330-005930.json": "f91fafe045f76341ad9893b4351d8bc38d71ac42ffec08f2e8e605adf16e2460",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260408-000660.json": "38c02e0f232d072daa5d1217e4796b3a1171946f06781382723b89fda71df1c9",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260408-005930.json": "c41596815f2a31211a4619f763b23804fb9efee3237dc4a45885f485148095b1",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260417-000660.json": "bcc03b6628166a245bd1f5c3a042d9e5a6509cedb3ba040d6a227dd47baa3498",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260417-005930.json": "8fb42c4fdd053eb4cbb3be82623676992a61c809d6823781e9d51694dd9220ea",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260428-000660.json": "bbe924a692e79d6513d834e3c7b98393366c1af446a6aef6612bc5b2561d8511",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260428-005930.json": "3a56556b744c9ff16ff42b3f494eba0a64f0de74a189863d4baf8cf170c29db4",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260511-000660.json": "e1bdeeef24b66fc5ff8c9ff32b8f36b654219947436aa4f023c949f8769ee9f6",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260511-005930.json": "a49cbec48e593231d1473e7e2c51fd2e045f71991e5cf158777dfb55848bc90e",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260520-000660.json": "e86c74eaf3c0223ad1a5c0527e4ea349538ce3fbddafc7716fe97b642828829b",
+    "outputs\\evaluation_packet_data_20261017_v1\\calendars\\MAPS-V2-20260520-005930.json": "52fe2052f0ce7cbe2e901a184f291853eb41adf06fc298d9d88bd6d7593eede2"
+  }
+}

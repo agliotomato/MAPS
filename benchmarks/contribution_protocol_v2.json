@@ -1,0 +1,320 @@
+{
+  "version": "maps_contribution_v2",
+  "status": "design_rules_frozen_execution_blocked",
+  "created_on_kst": "2026-10-16",
+  "question": "Under the same available information, cutoff, model snapshot and target, do specialist analyses change forecasts and improve performance enough to justify their cost?",
+  "scope": "MAPS 1/7/30-calendar-day design. Eleven adapters implemented; diagnostic_condition_ids preserves the legacy ten-condition suite, primary_condition_ids selects seven evaluation conditions. Metrics, block statistics, final-response policy and ARIMA are implemented for offline validation; bounded request transport is now implemented and tested with SDK MockTransport; eligible inputs and live execution remain pending. Separate price-label generation and scorer recomputation are implemented and synthetic-tested; no actual gold release.",
+  "execution_enabled": false,
+  "execution_disabled_reason": "Historical prices/corporate actions including 252-session ARIMA windows, pre-cutoff calendars/documents, exposure ledger, final live model/pricing and reconciled shared budget are not ready. Bounded transport is implemented but only mock-HTTP verified.",
+  "companies": [
+    "005930",
+    "000660"
+  ],
+  "time": {
+    "cutoff": "09:00:00 Asia/Seoul, equivalent to 00:00:00 UTC, on each selected Korean trading date",
+    "primary_horizon_calendar_days": 7,
+    "secondary_horizons_calendar_days": [
+      1,
+      30
+    ],
+    "base": "Last validated Korean trading-session close strictly before the cutoff date",
+    "endpoint": "First validated Korean trading-session close on or after cutoff local date plus horizon calendar days; save nominal target and realized session separately",
+    "interpretation": "Close-to-close direction from prior close, not an executable return from 09:00",
+    "information_gate": "Require recorded availability strictly before cutoff, with verified source timezone, publication precision and historical version eligibility; same-day date-only items are not eligible",
+    "prices": "Trade date is an observation label, not an availability timestamp. Preserve actual row dates, source, adjustment convention, latest allowed close, missing sessions and corporate-action review",
+    "derived_outcomes": "Any event label or future-return-derived feature requires evidence that its entire underlying observation window and computation were available before cutoff; the new computed_at guard alone does not certify provenance",
+    "macro": "Observation period alone is insufficient; use release availability and contemporary vintage",
+    "same_day_news": "Before-cutoff news may be used if independently verified; news after 09:00 must be excluded"
+  },
+  "cases": {
+    "status": "planned_cohort_frozen_inputs_not_eligible",
+    "candidate_source": "Existing domestic stock/date candidates may inform selection only; their trading-session labels are never reused as calendar-day labels",
+    "exposure_policy": "Legacy report examples and inspected outcomes are development diagnostics only. Record all previously inspected or tuned-on cases before selecting the held-out cohort",
+    "chronological_split": "Development and meta-setting selection end before the first evaluation cutoff, including the longest forecast endpoint; keep the official market calendar and exposure ledger. Frozen ARIMA training-only order selection/refitting is repeated on each case's past window and never reads its target outcomes.",
+    "replacement_policy": "No post-output replacement or deletion. Resolve all 40 planned packets before running; any necessary pre-run cohort revision gets a new protocol and audit reason. N is not reduced silently.",
+    "gold_separation": "Store target closes and labels outside generation packets; no future prices, reviewer findings or another condition's output in model inputs",
+    "manifest": "../docs/results/evaluation_data_audit_20261016.json",
+    "analysis_dates": [
+      "2025-11-03",
+      "2025-11-12",
+      "2025-11-21",
+      "2025-12-02",
+      "2025-12-11",
+      "2025-12-22",
+      "2026-01-05",
+      "2026-01-14",
+      "2026-01-23",
+      "2026-02-03",
+      "2026-02-12",
+      "2026-02-26",
+      "2026-03-10",
+      "2026-03-19",
+      "2026-03-30",
+      "2026-04-08",
+      "2026-04-17",
+      "2026-04-28",
+      "2026-05-11",
+      "2026-05-20"
+    ],
+    "company_date_packets": 40,
+    "cases_per_horizon": 40,
+    "total_horizon_cases": 120,
+    "date_clusters": 20,
+    "eligible_packets": 0
+  },
+  "common_information": {
+    "packet": "Immutable target, cutoff, historical price rows, code-computed price features, eligible news/disclosures, economic and technical evidence, source IDs and limitations",
+    "single_multi_identity": "Single LLM and every full-information panel receive the same union of source IDs and byte-identical evidence payloads and derived features; save full and per-role packet hashes",
+    "panel_partition": "Use the production mapping: news/search, economy, market, semiconductor/technology. Each initial analysis sees only its assigned partition and no peer answer; final integration sees the full common packet and saved analyses",
+    "generic_control": "Same four partitions, calls, per-stage token limits and final input as specialist panel, but generic analyst instructions replace specialist role rules",
+    "news_removal": "Remove all news-origin evidence and derived summaries from every role and final input, including duplicate copies referenced under another source ID; use origin lineage, not only a news label",
+    "role_removal": "Omit the news analyst call, retain its raw evidence in the common final packet. This measures the analyst stage plus its computation; do not call it a pure compute-matched role effect"
+  },
+  "conditions": [
+    {
+      "id": "hold_price",
+      "kind": "deterministic",
+      "calls_per_case": 0,
+      "rule": "Expected return zero; direction NON_UP. Report numerical return error separately"
+    },
+    {
+      "id": "always_up",
+      "kind": "deterministic",
+      "calls_per_case": 0,
+      "rule": "Always UP; do not fabricate a numerical return magnitude"
+    },
+    {
+      "id": "momentum_20",
+      "kind": "deterministic",
+      "calls_per_case": 0,
+      "rule": "UP if latest allowed close exceeds close 20 sessions earlier, otherwise NON_UP; insufficient history is a recorded failure"
+    },
+    {
+      "id": "arima",
+      "kind": "time_series",
+      "calls_per_case": 0,
+      "rule": "maps_arima_v1: latest 252 validated sessions, fixed d=1/no drift, p,q in 0..2 selected by training-only AICc; explicit pre-cutoff trading calendar."
+    },
+    {
+      "id": "engine_price_only",
+      "kind": "deterministic_ablation",
+      "calls_per_case": 0,
+      "rule": "Freeze scenario_v2_outcome_cutoff price calculation and set technical/macro contributions to zero; label this an ablation, not the unchanged full engine"
+    },
+    {
+      "id": "engine_full",
+      "kind": "deterministic",
+      "calls_per_case": 0,
+      "rule": "Frozen scenario_v2_outcome_cutoff calculation, bound to the same eligible packet; preserve event/technical/macro inputs and no runtime retrieval"
+    },
+    {
+      "id": "single_llm",
+      "kind": "llm",
+      "calls_per_case": 1,
+      "input": "full common packet"
+    },
+    {
+      "id": "generic_panel",
+      "kind": "llm",
+      "calls_per_case": 5,
+      "input": "four generic independent analyses of the same partitions used by specialist_panel, then common integration"
+    },
+    {
+      "id": "specialist_panel",
+      "kind": "llm",
+      "calls_per_case": 5,
+      "input": "four specialist independent analyses, then common integration"
+    },
+    {
+      "id": "specialist_without_news_data",
+      "kind": "llm_information_ablation",
+      "calls_per_case": 5,
+      "input": "same four roles and final instructions, with news-origin information removed everywhere"
+    },
+    {
+      "id": "specialist_without_news_role",
+      "kind": "llm_role_ablation",
+      "calls_per_case": 4,
+      "input": "three remaining analyst calls and integration; full raw information retained"
+    }
+  ],
+  "generation": {
+    "model_snapshot": "gpt-4o-mini-2024-07-18",
+    "temperature": 0,
+    "seed": 20260929,
+    "retries": 0,
+    "common_final_schema": "For each horizon: UP, NON_UP or explicit abstention; source IDs, observation, hypothesis, countercondition and limitations",
+    "initial_token_limit": 2200,
+    "final_token_limit": 10000,
+    "comparison_boundary": "A controlled adapter using production role and integration logic; equivalence to main.py must be tested before claiming production-system performance",
+    "current_missing_adapters": [
+      "validated point-in-time packets and reconciled live-run ledger"
+    ],
+    "calls_per_complete_case": 20,
+    "monetary_budget": null,
+    "cost_estimation_gate": "Compute the exact request estimate and bounded execution limit after eligible inputs and adapters are prepared; no live request from this protocol file alone",
+    "diagnostic_calls_per_complete_case": 20,
+    "primary_calls_per_company_date": 11,
+    "planned_primary_calls_without_retries": 440,
+    "call_count_scope": "20 calls is the legacy 10-condition diagnostic suite; seven planned primary conditions require 11 LLM calls per company-date, producing all three horizons, hence 440 for 40 packets. Neither count authorizes a paid run.",
+    "model_settings_status": "Inherited diagnostic defaults, not a frozen production evaluation model or budget."
+  },
+  "final_response_policy": {
+    "version": "maps_final_response_v1",
+    "status": "implemented_offline_only",
+    "llm_scope": "Same final schema, binding and source/claim guards for S1/M0/M1 and diagnostic LLM ablations. A code-valid response does not certify factual/causal correctness.",
+    "envelope": "Completed non-refused transport response, strict JSON with one predictions object; reject duplicate keys, nonfinite JSON constants and unknown horizon keys globally. No fence stripping, JSON repair or fallback parsing.",
+    "rows": "Exactly one final normalized outcome for each 1/7/30 horizon. Missing or schema-invalid rows are INVALID/malformed_report locally. Unknown source/hypothesis, placeholder prose or existing grounding-guard rejection is INVALID/validation_failed locally. Valid ABSTAIN is INVALID/abstained.",
+    "binding": "Only deduplicate source/hypothesis IDs and add the primary source explicitly selected through a known same-horizon, same-direction hypothesis; record before/after. Never change direction, prose or invalid content to abstention.",
+    "partial_failure": "Keep other independently valid final horizons. final contains accepted rows only; predictions always contains all three outcomes. failure is non-null only when the entire workflow/three horizons fail; final_validation records partial failure and per-horizon errors.",
+    "initial_analysis_failure": "Stop at the first transport, schema or evidence-binding failure in any required analysis. Do not integrate a smaller panel or call later phases; all final horizons INVALID with the observed failure reason. Keep successful prefix and every attempted response.",
+    "transport_failure": "Exception, truncation, refusal, non-object response, absent/non-string/empty content or finish_reason other than stop fails the entire workflow as generation_failed. Keep returned response/content; never salvage partial text.",
+    "deterministic": "Per-horizon computation failure is generation_failed; finite numerical return/direction consistency failure is validation_failed. Preserve other horizons. Narrative LLM evidence checks do not fabricate explanations for baselines.",
+    "retries": "Zero automatic retries, one callback per required phase, first attempt only. No correction prompt, token-limit increase, best-answer selection or implicit resume. Nonzero generation.retries is rejected before calls. maps_request_runner_v1 pins SDK/HTTP retries to zero and applies request/cost caps, verified with mock HTTP; arbitrary injected callbacks remain unverified.",
+    "audit": "Preserve raw response, request/payload hashes, phase and attempt=1, finish reason/receipts and validation diagnostics. Unknown cost remains unknown; keep declared replay separate from new calls. Old records and outputs are never rewritten. New retry/cohort/output policy requires an explicitly versioned run before prediction."
+  },
+  "evaluation": {
+    "primary": "7-calendar-day UP/NON_UP generalized MCC over all fixed case IDs; expected or realized zero is NON_UP, never an automatic correct answer",
+    "supporting": [
+      "accuracy with all frozen IDs in denominator",
+      "coverage",
+      "abstention and API/parser failures",
+      "per-company results",
+      "confusion matrix"
+    ],
+    "invalid": "Keep failures and abstentions as INVALID; do not drop them or map them to the observed gold class",
+    "numerical_metrics": "Return MAE only where numerical forecasts exist (hold, engine variants, ARIMA); no invented magnitudes for direction-only conditions. Current common scorer evaluates direction only.",
+    "paired_deltas": [
+      "specialist_panel-single_llm",
+      "specialist_panel-generic_panel"
+    ],
+    "uncertainty": "Use statistics object; legacy bootstrap degenerate-zero convention must not be imported.",
+    "attribution_log": "Per case: each role's hypothesis and cited IDs, final direction and selected basis, changes versus single and each ablation, correctness transitions after unblinding gold",
+    "cost_time": "Record input/output/cached tokens, call count, failed-call reserve and estimated cost; separate API duration sum from measured end-to-end wall time including integration; record concurrency and execution order",
+    "claim_rule": "Positive, null and negative results are valid. News absence is not an established error cause without the paired information ablation; a rationale or retained hypothesis is not evidence of accuracy improvement",
+    "mcc_degenerate": "NA (JSON null) plus reason; INVALID remains one prediction class. Never replace undefined MCC or deltas with zero.",
+    "statistics": {
+      "status": "implemented_synthetic_validation_only_no_real_evaluation",
+      "primary_horizon": 7,
+      "primary_contrasts": [
+        "specialist_panel-single_llm",
+        "specialist_panel-generic_panel"
+      ],
+      "resampling": "Paired circular date-block bootstrap: sort 20 dates; sample block starts uniformly from 0..19 with replacement; include consecutive dates with modulo wrap; concatenate and truncate to 20 dates. Preserve both companies and every condition within each sampled date, including multiplicity.",
+      "replicates": 10000,
+      "seed": 20261016,
+      "main_block_dates": 4,
+      "sensitivity_block_dates": [
+        2,
+        6
+      ],
+      "ci": "Percentile intervals with linear interpolation at (B-1)*q. Primary two-contrast family: each two-sided 97.5% CI (q=.0125,.9875), Bonferroni nominal family alpha=.05. Also report unadjusted 95% descriptive CIs. Bootstrap coverage is approximate, not an exact small-sample guarantee.",
+      "na": "If either full-sample MCC is undefined, delta and MCC CI are NA. If any replicate MCC/delta is undefined, report count/rate and mark that entire MCC CI NA; no zero fill, deletion or replacement draws. Accuracy/Coverage intervals remain available.",
+      "statistical_superiority": "For a named primary contrast, both MCCs and all three block-length adjusted CIs must be defined, with lower bounds strictly above zero. Otherwise superiority is unestablished; do not infer equivalence.",
+      "practical_decision": "Additionally require observed delta MCC >= .05 and observed Accuracy_all and Coverage deltas >= 0 to call the system better overall in this cohort. .05 is a project decision threshold, not a literature-derived or power-validated constant; nonnegative point differences are not statistical noninferiority.",
+      "secondary": "1/30-day, company-level and comparisons against ARIMA/simple baselines are descriptive/exploratory only. No winner selection followed by uncorrected confirmatory claims.",
+      "limitations": "20 dates and correlated companies/horizons are a pilot-sized historical cohort; no power analysis or broad market superiority claim. Circular resampling assumes local dependence and approximate stationarity; structural regime shifts can invalidate coverage."
+    }
+  },
+  "gates_before_execution": [
+    "Exact representative-report and engine versions preserved",
+    "No automatic correctness for zero-return forecasts in any scorer",
+    "Price, document, event-outcome and macro availability verified for every included input",
+    "Original historical source/version uncertainty is resolved or explicitly excluded from eligible evaluation",
+    "Temporal split and inspected-outcome exposure ledger frozen",
+    "Common packets, price adjustment policy, labels and case set frozen separately",
+    "Shared schema, input identity, role isolation and both ablations tested",
+    "Exact requests, code hashes, metrics, uncertainty policy and execution limits frozen"
+  ],
+  "protocol_id": "maps_contribution_v2_20261016",
+  "supersedes": "contribution_protocol_v1.json (preserved historical contract)",
+  "horizons_calendar_days": [
+    1,
+    7,
+    30
+  ],
+  "primary_condition_ids": [
+    "hold_price",
+    "always_up",
+    "momentum_20",
+    "arima",
+    "single_llm",
+    "generic_panel",
+    "specialist_panel"
+  ],
+  "pending_conditions": [],
+  "price_policy": {
+    "currency": "KRW",
+    "estimand": "Split/share-count-adjusted price return excluding cash dividends; not total return.",
+    "source_priority": "Official KRX close plus official corporate-action records is authoritative. Archived Naver/stored/Yahoo prices are audit candidates only until lineage and adjustment are verified. Do not choose a provider per row based on agreement or resulting label.",
+    "input_vintage": "Price input must use a consistent basis reconstructible with actions effective and publicly known strictly before cutoff. No future split or dividend back-adjustment in model inputs.",
+    "gold_adjustment": "Compare base and target on a common share basis using verified share-count adjustment factors effective through target. Cash dividends are excluded. Missing factors or ambiguous rights/merger/spinoff events block release, never guessed.",
+    "rounding": "Compare positive finite Decimal closes after documented adjustment, before percentage rounding: target > base is UP; equality is NON_UP; no tolerance band.",
+    "closed_days": "First scheduled KRX session on/after nominal target. Company suspension may move the endpoint only with official suspension/resumption evidence; record actual session and delay. Provider row missing is not a holiday.",
+    "missing_or_disputed": "No interpolation, forward filling, silent provider substitution or converting missing gold to NON_UP/INVALID. Block evaluation release until resolved; log any versioned cohort change before inference.",
+    "audit_finding": "160 repeated base/endpoint checks; two disputed base rows on 2026-03-27 (Samsung and SK Hynix). Remaining numerical agreement is not provenance approval."
+  },
+  "evidence_references": [
+    "https://arch.readthedocs.io/en/stable/bootstrap/timeseries-bootstraps.html",
+    "https://itl.nist.gov/div898/handbook/prc/section4/prc473.htm"
+  ],
+  "diagnostic_condition_ids": [
+    "hold_price",
+    "always_up",
+    "momentum_20",
+    "engine_price_only",
+    "engine_full",
+    "single_llm",
+    "generic_panel",
+    "specialist_panel",
+    "specialist_without_news_data",
+    "specialist_without_news_role"
+  ],
+  "arima_policy": {
+    "version": "maps_arima_v1",
+    "training_sessions": 252,
+    "d": 1,
+    "p_values": [
+      0,
+      1,
+      2
+    ],
+    "q_values": [
+      0,
+      1,
+      2
+    ],
+    "trend": "n",
+    "maxiter": 200,
+    "selection": "minimum_finite_converged_aicc",
+    "tie_break": "exact_aicc_then_p_plus_q_then_p_then_q",
+    "price_transform": "divide_by_last_training_close",
+    "statsmodels_version": "0.15.0"
+  },
+  "arima_status": "implemented_synthetic_validation_only; 252-session eligible price windows and calendar vintages pending",
+  "arima_setting_selection": "Prespecified reference settings, not empirically optimized: 252 observations, d=1, no drift, p/q 0..2 and training-only AICc. Per-case order/parameter fitting may use only that case's pre-cutoff closes. Development validation is pending. Any window/d/trend/search revision needs eligible pre-evaluation development evidence and a new policy before prediction; never use evaluation outcomes.",
+  "runner_policy": {
+    "version": "maps_request_runner_v1",
+    "status": "implemented_sdk_mock_http_validation_only_no_paid_execution",
+    "implementation": "benchmarks/request_runner.py; serial shared budget across all packets and conditions",
+    "retries": "OpenAI max_retries=0; HTTPTransport retries=0; redirects disabled; one adapter callback per phase; no replay or implicit resume",
+    "request_cap": "Explicit positive max_requests counts attempted HTTP dispatches, including failures. Preflight blocked callbacks count zero dispatched/model calls.",
+    "cost_cap": "Decimal ledger: explicit opening accounted balance + known usage-based charges + unresolved reservations + next reservation must not exceed max_cost_usd.",
+    "reservation": "Frozen gpt-4o-mini-2024-07-18 text rates: reserve 128000 input tokens at uncached rate plus requested max_tokens output. No reliance on a prompt-token estimate or cache discount before dispatch.",
+    "unknown": "Missing/invalid usage, timeout or HTTP error retains full reservation and stops subsequent sends. Never assign zero to unknown actual cost. Complete valid responses may remain usable even when usage is missing.",
+    "audit": "Exclusive output directory; fsync reservation before send; raw provider response, normalized receipt, hashes, balances and blocked reasons. No auth headers/keys persisted. Interrupted runs are not auto-resumed.",
+    "scope": "Per-run declared ledger only; unrelated processes, provider invoice/tax and historical shared-ledger verification are separate. Live mode remains gated by existing protocol input/model/budget release conditions."
+  },
+  "price_label_policy": {
+    "version": "maps_price_labels_v1",
+    "status": "implemented_synthetic_validation_only_actual_gold_pending",
+    "implementation": "benchmarks/price_labels.py; separate frozen identity manifest and reviewed raw-price reference",
+    "base": "Latest scheduled nonsuspended close strictly before analysis date; missing vendor rows never move the base.",
+    "target": "First scheduled session on/after analysis date plus 1/7/30 calendar days; skip only documented suspension sessions with a known resumption. Preserve nominal/scheduled/realized dates and delays.",
+    "adjustment": "Raw KRW closes only. Product of verified new_shares/old_shares for pure proportional split/reverse_split/bonus_issue/stock_dividend actions effective in (base, endpoint]. Divide base close by product; compare to raw target. Exclude cash dividends, block unsupported/ambiguous actions.",
+    "precision": "Decimal source text or integer only; exact Fraction arithmetic for ratios/comparison before rounding. Save exact numerator/denominator, no float gold calculation.",
+    "release": "Any required missing/disputed/unverified price, action factor, calendar or review coverage blocks the whole declared cohort. Keep all IDs; no gold INVALID, fill, provider substitution or reduced N.",
+    "scorer": "CLI/score_labels recompute generated artifacts from preserved reference snapshots. Direct score_run checks generated-case checksums/cohort membership. Preserve ARIMA base/nominal/endpoint matching.",
+    "boundary": "Retrospective gold references never enter model packets or pre-cutoff ARIMA calendars. Verified metadata is a declaration, not source authentication. ready does not grant historical eligibility or live execution."
+  }
+}

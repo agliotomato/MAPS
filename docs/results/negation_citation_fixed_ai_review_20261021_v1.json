@@ -1,0 +1,67 @@
+{
+  "source": {
+    "path": "benchmarks/runs/negation_citation_fixed_live_20261021_v1/predictions.json",
+    "sha256": "ca181461ce5a067117f030e35adb26b086d111de7c083cbd74b3d3f0e9206118"
+  },
+  "ai_read_periods": 27,
+  "human_reviews": 0,
+  "notes": [
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "single_llm",
+      "horizons": [
+        1,
+        7,
+        30
+      ],
+      "finding": "All numeric 0% (not abstention). Correct MA selection and independent MACD opposition; original neutral-RSI negation not generated in this run, preservation established offline."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "generic_panel",
+      "horizons": [
+        1,
+        7,
+        30
+      ],
+      "finding": "MA role directly cites MA20/MA30/MA60; observed_returns has separate price-return reason. Original MA-reference failure absent. d30 still calls 20 observed intervals/28calendar days a recent30day return; d7 reversal_risk label describes continuation."
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "generic_panel",
+      "horizons": [
+        1,
+        7,
+        30
+      ],
+      "finding": "Rejected correctly for magnitude statement high volatility without reference. Model repeated it during repair; bounded deletion declines when leftover sentence starts with unresolved 이는. New 높은 변동성 causal variant is not caught by the market-volatility-specific added pattern; missing-reference guard still rejects output."
+    },
+    {
+      "case_id": "MAPS-V2-20251103-000660",
+      "condition": "generic_panel",
+      "horizons": [
+        1
+      ],
+      "finding": "Normal short conflict statement in limitations was unnecessarily replaced: RSI와 MACD의 신호가 상충되어 있으며, 이는 단기 가격 변동의 불확실성을 증가시킨다. Selected measured RSI overbought and MACD up do conflict; existing regex requires explicit state phrases. New remaining preservation false positive."
+    },
+    {
+      "case_id": "MAPS-V2-20251121-000660",
+      "condition": "specialist_panel",
+      "horizons": [
+        1,
+        7,
+        30
+      ],
+      "finding": "Large-change-unlikely/hold language does not explain why a positive half-scale point was chosen. Direction choice rationale remains weak, despite schema acceptance."
+    },
+    {
+      "case_id": "MAPS-V2-20251112-005930",
+      "condition": "specialist_panel",
+      "horizons": [
+        1
+      ],
+      "finding": "Speculates about possible consensus beat without delivered estimate. Explicit uncertainty exists, so not classified as an observed-consensus assertion; usefulness remains unverified."
+    }
+  ],
+  "scope": "All 27 final/rejected periods and role reasons read; code-generated review/counters distinguished from model reasons. No claim of complete semantic correctness."
+}

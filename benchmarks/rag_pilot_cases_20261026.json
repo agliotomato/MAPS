@@ -1,0 +1,24 @@
+{
+  "version": "rag_reference_pilot_v1",
+  "reviewer": "AI draft; human review pending",
+  "scope": "Known official reference retrieval, not exhaustive relevance gold or forecast accuracy",
+  "default_as_of": "2026-10-08T09:00:00+09:00",
+  "groups": [
+    {"source": "samsung_q2", "split": "development", "family": "samsung_earnings", "quote_contains": "The Company posted", "ko": "삼성전자 2026년 2분기 매출과 영업이익 실적 발표 원문", "en": "Samsung second quarter 2026 financial results revenue operating profit"},
+    {"source": "hynix_hbf", "split": "development", "family": "hynix_hbf", "quote_contains": "first standard specification", "ko": "SK하이닉스 Sandisk HBF 표준 규격 발표 원문", "en": "SK hynix Sandisk first HBF standard specifications announcement"},
+    {"source": "samsung_pm1763", "split": "development", "family": "samsung_pm1763", "quote_contains": "announced mass production", "ko": "삼성전자 PM1763 SSD 양산과 PCIe 6.0 관련 원문", "en": "Samsung PM1763 SSD mass production PCIe 6.0 announcement"},
+    {"source": "fomc_september", "split": "development", "family": "fomc", "quote_contains": "The Committee decided", "ko": "연준 2026년 9월 FOMC 연방기금 금리 결정 성명", "en": "Federal Reserve September 2026 FOMC federal funds target range statement"},
+    {"source": "hynix_indiana", "split": "development", "family": "hynix_indiana", "quote_contains": "Investing over", "ko": "SK하이닉스 인디애나 HBM 공장 착공 투자와 양산 일정 원문", "en": "SK hynix Indiana HBM groundbreaking investment mass production schedule"},
+    {"source": "hynix_share_buyback_and_retirement", "split": "development", "family": "hynix_buyback", "quote_contains": "Board approves", "ko": "SK하이닉스 2026년 8월 자사주 매입 소각 규모와 주주환원 발표", "en": "SK hynix August 2026 share repurchase cancellation shareholder return announcement"},
+    {"source": "hynix_q2", "split": "validation", "family": "hynix_earnings", "quote_contains": "Reports revenues", "ko": "SK하이닉스 2026년 2분기 매출과 영업이익 실적 발표 원문", "en": "SK hynix second quarter 2026 financial results revenue operating profit"},
+    {"source": "samsung_samsung_unveils_industrys_fastest_ufs_5_0_solution_for_next_gen_on_device_ai_applications", "split": "validation", "family": "samsung_ufs", "quote_contains": "Universal Flash Storage", "ko": "삼성전자 UFS 5.0 온디바이스 AI 스토리지 개발 발표 원문", "en": "Samsung UFS 5.0 on-device AI storage development announcement"},
+    {"source": "samsung_samsung_electronics_and_broadcom_expand_strategic_collaboration_across_memory_and_foundry_technologies", "split": "validation", "family": "samsung_broadcom", "quote_contains": "signing of a memorandum", "ko": "삼성전자 브로드컴 메모리 파운드리 협력 MOU 범위 원문", "en": "Samsung Broadcom memory foundry strategic collaboration MOU scope"},
+    {"source": "bok_august", "split": "validation", "family": "bok", "quote_contains": "The Monetary Policy Board", "ko": "한국은행 2026년 8월 기준금리 결정과 결정 이유 원문", "en": "Bank of Korea August 2026 Base Rate monetary policy decision reasons"},
+    {"source": "hynix_fab_facility_investment_2026", "split": "validation", "family": "hynix_y2_m17", "quote_contains": "The company to invest", "ko": "SK하이닉스 용인 Y2 청주 M17 공장 투자 규모와 일정 원문", "en": "SK hynix Yongin Y2 Cheongju M17 fab investment amounts schedule"},
+    {"source": "samsung_fms", "split": "validation", "family": "samsung_fms", "quote_contains": "concept models", "ko": "삼성전자 FMS 2026 zHBM zNAND-O 3D 메모리 개념과 기술 로드맵", "en": "Samsung FMS 2026 zHBM zNAND-O 3D memory concept technology roadmap"},
+    {"source": "samsung_samsung_and_mistral_ai_announce_strategic_partnership_for_intelligence_driven_semiconductor_infrastructure", "split": "development", "family": "samsung_mistral", "negative": "not_yet_published", "as_of": "2026-09-09T09:00:00+09:00", "ko": "삼성전자 Mistral AI 반도체 인프라 협력 발표 원문", "en": "Samsung Mistral AI semiconductor infrastructure partnership announcement"},
+    {"source": "hynix_skhynix_nvidia_partnership_2026", "split": "development", "family": "hynix_nvidia", "negative": "wrong_company", "company": "005930", "ko": "NVIDIA 차세대 메모리 AI 공장 전략적 협력 원문", "en": "NVIDIA next generation memory AI factories strategic partnership announcement"},
+    {"source": "bok_july", "split": "validation", "family": "bok", "negative": "not_yet_published", "as_of": "2026-07-16T09:00:00+09:00", "ko": "한국은행 2026년 7월 기준금리 결정 원문", "en": "Bank of Korea July 2026 Base Rate monetary policy decision"},
+    {"source": "samsung_samsung_unveils_industrys_fastest_ufs_5_0_solution_for_next_gen_on_device_ai_applications", "split": "validation", "family": "samsung_ufs", "negative": "wrong_company", "company": "000660", "ko": "UFS 5.0 온디바이스 AI 스토리지 개발 발표 원문", "en": "UFS 5.0 on-device AI storage development announcement"}
+  ]
+}

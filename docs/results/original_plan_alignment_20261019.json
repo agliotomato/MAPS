@@ -1,0 +1,117 @@
+{
+  "checked_at": "2026-10-19T15:50:26.605549+09:00",
+  "status": "original_user_plan_reconciled; implementation_not_changed; original_design_not_yet_validated",
+  "authority": "User supplied original project plan in this conversation. It is the intended architecture; the current code is implementation evidence, not a replacement requirement.",
+  "intended_flow": [
+    "Each of four experts owns collection/retrieval and field analysis from its own data sources",
+    "Each expert reports observations, source/date/company scope, influence channels, contrary evidence, uncertainty and concise source-linked findings",
+    "Integrator combines all four reports and alone predicts 1/7/30-day price direction and expected return/change magnitude",
+    "Preserve inputs, field reports, final forecast, outcomes and costs as dated snapshots"
+  ],
+  "intended_expert_output": {
+    "required": [
+      "source_ids",
+      "observed_facts",
+      "published_or_observed_at",
+      "company_and_product_scope",
+      "business_or_market_influence",
+      "conditions_and_counterevidence",
+      "uncertainty_and_missing_data"
+    ],
+    "not_required": [
+      "independent final stock-price direction for every horizon",
+      "a source that already states the future stock direction"
+    ],
+    "time_scope": "Evidence-supported timing or unknown; do not invent precise transmission lags."
+  },
+  "mismatches": [
+    {
+      "area": "expert task",
+      "observed": "Analysis d1/d7/d30 each require a Hypothesis.direction; market always abstains for price-only unvalidated rules and unsupported news/technology use a single abstention choice.",
+      "evidence": "independent_reasoning.py:Hypothesis/Analysis/bind_analysis"
+    },
+    {
+      "area": "integration",
+      "observed": "inference_candidates skips abstaining experts and produces directional candidates; final schema is bound to admitted forecast bases. Joint inference from field findings is not the original-plan contract.",
+      "evidence": "independent_reasoning.py:inference_candidates; evidence_contract.py:bind_report_type"
+    },
+    {
+      "area": "compression",
+      "observed": "Current comparison protocol gives final integration the full common source packet plus analyses; it does not isolate the effect of summary compression.",
+      "evidence": "benchmarks/contribution_protocol_v2.json:common_information.panel_partition"
+    },
+    {
+      "area": "magnitude",
+      "observed": "ProductionReport has outlook directions, but no horizon-specific numeric expected-return output. Some baseline computations expose expected_return; this is not completion of the LLM target.",
+      "evidence": "evidence_contract.py:ProductionReport; benchmarks/contribution.py:deterministic"
+    },
+    {
+      "area": "analysis time",
+      "observed": "Original plan lists 16:00/22:00 as scheduling examples; current domestic protocol fixes 09:00 and prior-close targets. Any alignment requires a new explicit cutoff/target version.",
+      "evidence": "User plan; benchmarks/contribution_protocol_v2.json:time"
+    }
+  ],
+  "corrected_interpretation_of_today": "The v6 run proves actual data retrieval, company/body fixes and execution of the current contracts. All-abstention is partly constrained by code and is not a validated outcome of the originally intended specialist-information integration architecture.",
+  "retain": [
+    "Samsung official source collection and correct-company/nonempty-body retrieval",
+    "market and domestic price DB refresh with original preservation",
+    "personal anecdote/materiality limits, citation/company/date/fact checks",
+    "missing data and uncertainty labels, failure/cost/raw-response logs"
+  ],
+  "replace_or_redesign": [
+    "mandatory per-expert price directions and propagation of those directions as the integration contract",
+    "blanket suppression of valid field findings merely for missing direct horizon-specific price support",
+    "unmeasured claims that summary compression or persona automatically improves accuracy"
+  ],
+  "evaluation_alignment": {
+    "primary": "Frozen historical domestic DB cases with point-in-time evidence and separated future prices",
+    "auxiliary": "FinBen ACL18 public price/tweet direction task; not four-domain DB coverage or change-magnitude evaluation",
+    "main_comparison": [
+      "single model with all evidence",
+      "four generic field analyses plus integration",
+      "four specialist field analyses plus integration"
+    ],
+    "contribution": "Remove each of four roles in turn; separate removal of analysis with information retained from removal of the underlying domain data, and report compute changes.",
+    "compression": "Compare full field analysis vs concise source-linked summaries from the same source analyses; measure accuracy, omission errors, tokens and cost.",
+    "regimes": "Predefine volatility/event groups from information known at cutoff; exploratory subgroup results are not a new post hoc main test.",
+    "metrics": {
+      "direction": [
+        "Accuracy",
+        "MCC",
+        "coverage",
+        "abstention/failure"
+      ],
+      "magnitude": [
+        "MAE or RMSE on realized return in consistent units, after output and label definitions are frozen"
+      ]
+    },
+    "same_model_data_policy": true,
+    "claimed_superiority": "Must be tested; not predetermined."
+  },
+  "terminology": "Without teacher/student training, use evidence-linked summarization/compression rather than claiming conventional knowledge distillation. Four input experts, not the original table typo of three.",
+  "next_first_action": "Replace the expert output contract with source-linked domain findings, then redesign integrator basis validation for joint forecasts and mirror it in comparison adapters; keep old run records and version boundaries. Confirm cutoff and magnitude semantics before freezing a new evaluation protocol.",
+  "review_only": true,
+  "runtime_code_changed": false,
+  "protocol_changed": false,
+  "schedules_created": 0,
+  "new_model_api_calls": 0,
+  "new_cost_usd": 0,
+  "gold_labels_read": false,
+  "prior_cumulative_accounted_usd": "9.16218224",
+  "evidence_hashes": {
+    "independent_reasoning.py": "fa994dbe381252a5cf18a3f8d101a19d2f2bfeaad38b6c41385d0a7ce026bf66",
+    "evidence_contract.py": "e46fba8cc8ef49b1692149ce82c402431e60f2bd68baa7bd9bb3d4193590ac9f",
+    "agent_team.py": "61f30f1646551dd7cec6a1a7952fb89ed62177730fa7eafb67a8acd32307611d",
+    "role_prompts.py": "bef46d3903a4fa76acc9295683bdb0360d4f8fa95b0cbf0c3d4329ae61bbd2dd",
+    "benchmarks/contribution.py": "29526b7f1ab66aea6347e59d02e3a58def38d27c65c086f2fb8390b9b8f2aa9b",
+    "benchmarks/contribution_protocol_v2.json": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0",
+    "benchmarks/runs/production_quality_20261019_v6/api_13_request.json": "ae158454d38db4996cb21728add738676026d338792680892fe613b07464e928",
+    "benchmarks/runs/production_quality_20261019_v6/api_16_request.json": "988190ac24ac51c76d6037b0b1e43ef0e192a3da75e9e55602c4510eec3d182c",
+    "benchmarks/runs/production_quality_20261019_v6/final.json": "a43a1dca553b48c1f21c38f3d80e92f5943068a2787eb21ed769f518c0a82fae"
+  },
+  "sources": [
+    "https://dacon.io/competitions/official/236546/overview/description",
+    "https://dacon.io/competitions/official/236565/overview/description",
+    "https://arxiv.org/abs/1503.02531"
+  ]
+}

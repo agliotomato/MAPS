@@ -1,0 +1,114 @@
+{
+  "date_kst": "2026-10-18",
+  "status": "prepared_and_offline_validated_awaiting_added_budget",
+  "prepared_run": "benchmarks\\runs\\acl18_maps_compare_20261018_v2",
+  "plan_sha256": "69dbf7f902f0f11194ff9cbcb64d908a3968b25c66d270dad6346e2744578f8d",
+  "inputs_sha256": "8f2187ed1530e66921faf6d5f62bb17b4ddd5092f5997e0086f796705f99fa2e",
+  "cases": 300,
+  "target_dates": 63,
+  "tickers": 83,
+  "original_source_and_result_hashes": {
+    "benchmarks/plans/graduation_acl18_test300_v1.json": "8abf8165584f564b3bb71690a6016017a3cc22ee593a981564f9d60361fee560",
+    "benchmarks/prepared/inputs/finben_acl18/test.jsonl": "3b08dd4a709f18022068ceef938ccf7b27069e324f5b3de9999a278aeb81d76b",
+    "benchmarks/runs/graduation_acl18_test300_v1/single_direct.jsonl": "f82b3a77bf8900b2ddce8e59badaa55515fa89d04bdc350af8ace664f83a2fcd",
+    "benchmarks/runs/graduation_acl18_test300_v1/single_review_budget_control.jsonl": "2531c89972608e61a7d886530cfdf418d01aa325d7459a39fae042b93786a7b3",
+    "benchmarks/runs/graduation_acl18_test300_v1/adapted_specialist_panel.jsonl": "dc8fd78ac6fbb9cac99edd1f942a2fdaa486f93a2dd4f9d99b8b159d5b701067",
+    "benchmarks/evaluation_results/graduation_acl18_test300_v1.json": "40a7a4b8c31dd93ac8c18291e3ba53d2dfb41bd2a3f65f76b629be622f37b442"
+  },
+  "current_code_sha256": {
+    "benchmarks/acl18_compare.py": "e905cc17f06cca24e86f429a5fc49d645a904221a098cc68fb876c03fe09af17",
+    "benchmarks/request_runner.py": "853108bef4ff2e8a67a51ef134bce7270923edaa0aed9d311fd00ed659bce86d",
+    "benchmarks/contribution.py": "29526b7f1ab66aea6347e59d02e3a58def38d27c65c086f2fb8390b9b8f2aa9b",
+    "benchmarks/score_forecasts.py": "0890dba13f999a1cf8a350e24f999ff137f05c8f4c6757ae3780d9e6c8bcfe4c",
+    "independent_reasoning.py": "a23f39f4698a144967baaaec2c8e19956eaea84b1ca3c753747671f3c1ad1661",
+    "role_prompts.py": "bef46d3903a4fa76acc9295683bdb0360d4f8fa95b0cbf0c3d4329ae61bbd2dd",
+    "evidence_contract.py": "e46fba8cc8ef49b1692149ce82c402431e60f2bd68baa7bd9bb3d4193590ac9f",
+    "evidence_claims.py": "f393dd136d74a9f0c60a00d28dfe7e43d315b1e8869c3ec3957cb93ce4616cee",
+    "financial_claims.py": "5e37a43e0574f5fd675c4a40faf0c51d703419acb1cc93be746c6d2bf6449053",
+    "evidence_time.py": "c54c47e1a1922f89d3f032a6a5b6dc38234a76cf5aa500178f538045c4a044ff"
+  },
+  "tests": {
+    "new_adapter_tests": 8,
+    "new_adapter_tests_passed": 8,
+    "existing_related_tests_passed": 53,
+    "initial_combined_run": {
+      "total": 59,
+      "passed": 58,
+      "failed": 1
+    },
+    "initial_failure_resolution": "Synthetic company-scope fixture mixed target and foreign subjects, but expected a foreign-only error. Corrected fixture to isolate the intended foreign-only scenario; no gate was weakened.",
+    "synthetic_scoring": "300 synthetic labels/results, no original ACL18 gold reads, Fall fallback and strict invalids distinguished"
+  },
+  "final_mock": {
+    "cases": 300,
+    "simulated_sdk_http_requests": 3300,
+    "actual_api_calls": 0,
+    "actual_api_cost_usd": "0",
+    "halted_cases": 0,
+    "normalized_outcomes": {
+      "abstained": 900
+    },
+    "state_sha256": "34ed78b67568d5ea36e710cc4c40ecbe95cc5f6be79a284e84418fc6994250f0",
+    "repeat_command_added_requests": 0,
+    "completed_cases_reused_on_repeat": 300
+  },
+  "superseded_mock": {
+    "run": "benchmarks/runs/acl18_maps_compare_20261018_v1",
+    "cases": 300,
+    "simulated_sdk_http_requests": 3300,
+    "actual_api_calls": 0,
+    "reason": "Preserved before adding durable resume-ledger and mock/live provenance checks"
+  },
+  "model_metadata": {
+    "model": "gpt-4o-mini-2024-07-18",
+    "read_only_retrieve_succeeded": true,
+    "metadata_get_calls": 1,
+    "generation_calls": 0,
+    "evidence": "Observed model retrieve tool result earlier in this chat; not a paid generation or schema-quality test"
+  },
+  "cost_estimate": {
+    "method": "local o200k serialized request estimate; not provider billing or a guarantee",
+    "input_tokens_without_generated_notes": 24385962,
+    "maximum_note_allowance_tokens": 9600000,
+    "maximum_output_tokens": 14280000,
+    "no_cache_estimate_with_max_outputs_usd": "13.6658943",
+    "conservative_transport_reservation_total_usd": "71.92800"
+  },
+  "budget": {
+    "opening_accounted_usd": "0.48615315",
+    "existing_cap_usd": "0.5",
+    "remaining_usd": "0.01384685",
+    "unresolved_prior_reserved_usd": "0.0648615",
+    "prior_journal_cost_usd": "0.00985965",
+    "prior_journal_calls": 6,
+    "source_hashes": {
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_01_request.json": "fc18822017b216fb0c20d1178b1aa5a09305d8d04d485185cc30e2da2796b71b",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_01_response.json": "e4268d1fe48ca1c741300e2bd365369f78aa0b5f6fa5ab2aa9b9f31cd007d9fe",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_02_request.json": "0627df60a82b9e548fb576cf4d217c5fbd78be177a57dd7c3aa60c8345a79b18",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_02_response.json": "ece179a84d9d5de4af1b56fac23735054d15094320647fd128500ae7bd3bbf38",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_03_request.json": "cd67f01a0d6cac4d01c11baa57da049c241adf2d7c622f9162bbd767ed25e067",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_03_response.json": "d195f5e9d1779a23f1efbd82beb7461433d14a324c1219d6700f8596bead3e67",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_04_request.json": "244241f243177a233b5feb60912db3b5ada12c40128cf1d74eb04ee7fb89dba0",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_04_response.json": "bbda31132d867e49028addf02d0b796562ac27c6680dce0577797dc5003ae27e",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_05_request.json": "0dd006dc7fe8b8c99463d4e937cff139d812405149f44e86ab7a5489a69496a4",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_05_response.json": "273c6817006ea27d6b353b808ac499f45f3cfaaa96b4939c354b0bbefe05c2db",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_06_request.json": "f5398f101bcc2eec9b0d0ff31ecd459dc765cd21ccce53cd29573f26e4426751",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_06_response.json": "fb1e2539374a19981d78bbcce1a664a8dcf1a183294c2b328589917066aa70e3",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\api_journal.json": "b29d52def42c9993861023b1c588058d5774a224a141673677988315b60403ff",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\input_manifest.json": "61b0a2c0fd3bf7682ea41b5def286487b66e258ebecafafce42af42ec716e2e7",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\PRICE-CHRONOLOGY-2025-08-04-000660.json": "af890f86420bb0abef439ba8ab531ed49a7c3c1a4082de84a8cb3a0fe7e9f04d",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\PRICE-CHRONOLOGY-2025-08-04-005930.json": "b995ab7b0cafaac4d8873875e89948bc6f566716f7ed46791e8db8a15bdc5cdf",
+      "C:\\Users\\skht0\\All_Agent\\benchmarks\\runs\\peer_review_20261016_live_v2\\summary.json": "f29a7e3fc58f0bd70990a1a14ea96ad3584d530ec03b9b7f2d995ef19034c9c1"
+    },
+    "handoff_sha256": "1e6938cf6396a3bc354872c04c4285e4095199ca4be6b5dafab286fd3dce414a",
+    "reconciliation": "Prior unknown reserves remain charged to the opening balance; no budget reset."
+  },
+  "additional_budget_authorized": false,
+  "actual_new_generation_calls": 0,
+  "actual_new_generation_cost_usd": "0",
+  "human_reviews": 0,
+  "independent_ai_reviews": 0,
+  "original_test_labels_read": false,
+  "source_collections": 0,
+  "next_action": "After explicit added-budget authorization, verify plan/code/receipts and run the documented live command. Score only after all 300 cases complete."
+}

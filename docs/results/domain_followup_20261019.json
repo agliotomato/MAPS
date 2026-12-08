@@ -1,0 +1,231 @@
+{
+  "checked_at": "2026-10-19T16:46:47.123552+09:00",
+  "status": "live_pipeline_completed_known_bad_channels_withheld_semantic_review_still_pending",
+  "runs": {
+    "domain_alignment_20261019_v5": {
+      "completed": true,
+      "check_status": "contract_passed",
+      "issues": [],
+      "actual_api_calls": 5,
+      "cost_usd": 0.24922249999999999,
+      "unresolved_reserved_usd": 0,
+      "prior_case_accounted_usd": 0.06584324,
+      "reused_real_tools": 3,
+      "locally_rebuilt_tools": 1,
+      "original_files_unchanged": true
+    },
+    "domain_alignment_20261019_v6": {
+      "completed": true,
+      "check_status": "contract_passed",
+      "issues": [],
+      "actual_api_calls": 1,
+      "cost_usd": 0.0382775,
+      "unresolved_reserved_usd": 0,
+      "prior_case_accounted_usd": 0.24922249999999999,
+      "reused_real_tools": 4,
+      "locally_rebuilt_tools": 0,
+      "reused_model_analyses": 4,
+      "original_files_unchanged": true
+    }
+  },
+  "latest_run": "C:\\Users\\skht0\\MAPS\\benchmarks\\runs\\domain_alignment_20261019_v6",
+  "market_indicators_delivered": 14,
+  "market_indicators_nonnull": 12,
+  "withheld_findings": {
+    "economy:2": [
+      "fx_decrease_export_competitiveness_channel_unjustified"
+    ],
+    "market:0": [
+      "investor_psychology_not_observed_in_market_inputs"
+    ]
+  },
+  "magnitude_reference": {
+    "1": {
+      "std_return_pct": 4.830828,
+      "n": 252,
+      "first_date": "2025-09-29",
+      "last_date": "2026-10-16",
+      "method": "sample standard deviation of overlapping observed calendar-horizon returns; first observed close on/after target",
+      "limitation": "Descriptive scale only, overlapping samples are not independent; not a calibrated expected return or confidence interval"
+    },
+    "7": {
+      "std_return_pct": 8.539557,
+      "n": 248,
+      "first_date": "2025-09-29",
+      "last_date": "2026-10-16",
+      "method": "sample standard deviation of overlapping observed calendar-horizon returns; first observed close on/after target",
+      "limitation": "Descriptive scale only, overlapping samples are not independent; not a calibrated expected return or confidence interval"
+    },
+    "30": {
+      "std_return_pct": 18.228196,
+      "n": 235,
+      "first_date": "2025-09-29",
+      "last_date": "2026-10-16",
+      "method": "sample standard deviation of overlapping observed calendar-horizon returns; first observed close on/after target",
+      "limitation": "Descriptive scale only, overlapping samples are not independent; not a calibrated expected return or confidence interval"
+    }
+  },
+  "final_forecasts": {
+    "d1": {
+      "direction": "NON_UP",
+      "expected_return_pct": -2.4154,
+      "basis_ids": [
+        "economy:0",
+        "market:2",
+        "market:3"
+      ],
+      "rationale": "한국은행과 미국 연준의 금리 인상은 삼성전자의 자금 조달 비용 증가와 글로벌 금융 시장 변동성을 초래할 수 있다. 또한, MACD 지표가 하락 추세를 나타내고 외국인 투자자의 매도세가 지속되고 있어 단기적으로 주가에 부정적인 영향을 미칠 가능성이 있다.",
+      "counter_condition": "삼성전자가 금리 인상에 대비한 헤지 전략을 마련했거나, 외국인 매도세가 완화될 경우 주가 하락 압력이 줄어들 수 있다.",
+      "limitations": "금리 인상이 삼성전자의 실제 자금 조달 비용에 미치는 영향은 불확실하며, MACD 지표는 추세의 강도를 나타내지만 다른 요인에 의해 영향을 받을 수 있다.",
+      "scale_multiple": -0.5,
+      "magnitude_assumption": "단기적으로 금리 인상과 외국인 매도세가 주가에 부정적인 영향을 미칠 것으로 예상되며, 이는 1일 변동성의 절반 정도의 하락을 초래할 수 있다."
+    },
+    "d7": {
+      "direction": "NON_UP",
+      "expected_return_pct": -4.2698,
+      "basis_ids": [
+        "economy:0",
+        "market:2",
+        "market:3"
+      ],
+      "rationale": "금리 인상과 외국인 매도세가 지속되면서 주가에 부정적인 영향을 미칠 가능성이 있다. MACD 지표가 하락 추세를 나타내고 있어 7일 동안 주가 하락이 지속될 수 있다.",
+      "counter_condition": "금리 인상에 대한 삼성전자의 대응 전략이 효과적이거나, 외국인 매도세가 완화될 경우 주가 하락 압력이 줄어들 수 있다.",
+      "limitations": "금리 인상이 삼성전자의 실제 자금 조달 비용에 미치는 영향은 불확실하며, MACD 지표는 추세의 강도를 나타내지만 다른 요인에 의해 영향을 받을 수 있다.",
+      "scale_multiple": -0.5,
+      "magnitude_assumption": "금리 인상과 외국인 매도세가 주가에 부정적인 영향을 미칠 것으로 예상되며, 이는 7일 변동성의 절반 정도의 하락을 초래할 수 있다."
+    },
+    "d30": {
+      "direction": "NON_UP",
+      "expected_return_pct": -9.1141,
+      "basis_ids": [
+        "economy:0",
+        "market:2",
+        "market:3"
+      ],
+      "rationale": "금리 인상과 외국인 매도세가 지속되면서 주가에 부정적인 영향을 미칠 가능성이 있다. MACD 지표가 하락 추세를 나타내고 있어 30일 동안 주가 하락이 지속될 수 있다.",
+      "counter_condition": "금리 인상에 대한 삼성전자의 대응 전략이 효과적이거나, 외국인 매도세가 완화될 경우 주가 하락 압력이 줄어들 수 있다.",
+      "limitations": "금리 인상이 삼성전자의 실제 자금 조달 비용에 미치는 영향은 불확실하며, MACD 지표는 추세의 강도를 나타내지만 다른 요인에 의해 영향을 받을 수 있다.",
+      "scale_multiple": -0.5,
+      "magnitude_assumption": "금리 인상과 외국인 매도세가 주가에 부정적인 영향을 미칠 것으로 예상되며, 이는 30일 변동성의 절반 정도의 하락을 초래할 수 있다."
+    }
+  },
+  "semantic_review": {
+    "reviewer": "AI only",
+    "improved": [
+      "HBM4E later announcement cited alongside earlier plan",
+      "FX inversion and unsupported psychology excluded from final basis",
+      "Numerical multiplication checked"
+    ],
+    "unresolved": [
+      "Original expert outputs still contain the two withheld errors; no claim model learned correction",
+      "Signed -0.5 multiplier is an uncalibrated model assumption, not statistically justified expected return",
+      "Final mentions Fed effects without selecting economy:3 and does not consistently distinguish past announcement date from new event",
+      "Final chooses macro/market bases without establishing relative contribution or resolving all semiconductor counterevidence",
+      "News material evidence remains zero; no complete financial/yield/DRAM coverage",
+      "Known-pattern filter is not a complete factual checker; no human review or predictive evaluation"
+    ]
+  },
+  "evaluation_preparation": {
+    "files_created": 53,
+    "documents": 13,
+    "price_windows": 40,
+    "rows_per_window": 252,
+    "row_instances": 10080,
+    "calendar_files": 0,
+    "eligible_cases": 0,
+    "planned_cases": 40,
+    "manifest": "outputs/evaluation_packet_data_20261017_v1/DRAFT_MANIFEST.json",
+    "existing_planned_paths": "53/93",
+    "document_text_type": "preserved AI-curated paraphrases, human review pending",
+    "availability_inferred": false,
+    "gold_labels_generated": 0,
+    "historical_model_calls": 0,
+    "historical_market_indicator_adapter": "New live indicator handoff still needs equivalent historical feature/provenance mapping"
+  },
+  "execution": {
+    "api_attempts": 6,
+    "http_success": 6,
+    "api_errors": 0,
+    "workflow_failures": 0,
+    "new_domain_analyses": 4,
+    "new_integrations": 2,
+    "reused_domain_analyses": 4,
+    "tool_receipt_reuse_instances": 7,
+    "local_market_recomputations": 1,
+    "new_db_queries": 0,
+    "new_data_downloads": 0,
+    "sdk_retries": 0,
+    "cost_usd": 0.2875,
+    "opening_accounted_usd": 9.67853773,
+    "closing_accounted_usd": 9.96603773,
+    "new_unresolved_reserved_usd": 0,
+    "prior_reservations_preserved": true,
+    "case_remaining_usd": 0.19614451,
+    "cost_interpretation": "usage priced at preserved rates, not invoice"
+  },
+  "tests": {
+    "domain": 11,
+    "integration_evidence": 9,
+    "production_refresh": 8,
+    "production_report": 7,
+    "unique_total": 35,
+    "all_passed": true,
+    "initial_test_failure": "Wrong synthetic fixture expectation corrected; historical fixture had sufficient observations"
+  },
+  "validation": {
+    "prior_run_artifact_hashes_unchanged": 94,
+    "new_json_parsed": 36,
+    "draft_payloads_hash_checked": 53,
+    "final_request_payload_matches_current_code": true,
+    "post_run_same_day_close_guard_checked_offline": true,
+    "git_diff_check": "pass; CRLF warnings"
+  },
+  "code_hashes": {
+    "domain_reasoning.py": "bbabb52a6bc2e8051302968bcc495a076e16b24154a320396d8e3480707a7695",
+    "integration_tools.py": "a018a9ceefc1d6711f47859b8e13744ee080a150ad21adde61913059eb58c1db",
+    "market_agent/market_agent.py": "13f1d3b7cf62ac70ce03fa8d027bffa0b25d742be592fdee2075f10fd65a1127",
+    "scripts/check_production_connection.py": "684e3c3c9580814990ff221b50524a832c45f6101ff8096c3ed87d27d3c10f24",
+    "scripts/materialize_packet_drafts.py": "78efba57f6f232ccf4b7d8ad68f943eeb5541e0dd00317208e80ba27efc5c818",
+    "tests/test_domain_reasoning.py": "c9c95351017725a3fe8352018228e0bb5885ae1112bcf161281116416edd4978",
+    "tests/test_integration_evidence.py": "2c2c97eb120e8fa24eb78290215881e89e695180677b4089e4a7e0435acd67ad",
+    "benchmarks/contribution_protocol_v3.json": "edc5a8ed7940823bc9dc0aafe2fdee19db2364c4c30f42cb4ee81a1711010af0"
+  },
+  "artifact_hashes": {
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\analyze_macro_economy.json": "58c4e5a27c98686d30f18b14b022c99d071c64791ac3ce36d0f0ab29a0f7c094",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\analyze_market_technicals.json": "ba24b2668f5d7871dc5cba9f88eca3b3a06b9dbed32f697ceb1f4288385e8e3b",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\analyze_semiconductor_tech.json": "1c765ca89a36d3d1ec5b7db266a7045423f541750e0a01b85a00d3fedc119588",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\api_01_request.json": "1c7922d04b9ab1cc8393811805d13271fc250e699cb0a41c25125740f0055381",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\api_01_response.json": "08995f0d808433662b13a0d443c2ab04816a3d34c3e4adf18c24a59615a2b135",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\api_02_request.json": "e49d2245dd5d12c72fc7ba6375ce2f3503f8dca32b32ddbcc9dcebe2b9c39760",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\api_02_response.json": "4a2c8341262557c5b6b75800f0fc24a9b3c9a05949f00429abdd7cbae89f75de",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\api_03_request.json": "a46dfabe5afabc58f125fe2479f47c9a407fbd59f7dc1e5ae3866a5594a142d8",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\api_03_response.json": "eb07ad6746f4ada09a47e8d3c8832dfa64b320b3cdcee2f4ff5dc688940c43b7",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\api_04_request.json": "4581460ccf585857a0433948b1ae48bd378627ddf048400d7ce35371955821a9",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\api_04_response.json": "23e67e7aaeaa4d83a6971c8b8cd827903877eedb79f9b32e2d761d3f0afdbee7",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\api_05_request.json": "9c28666764e98526043151fb2f04bb50d9201ba59a249763b20c8d114163af53",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\api_05_response.json": "7866fe91a91acd9ef905119d0535c5fb9927098e68523c9363183a20758d6c81",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\api_journal.json": "e624b9f29f909650a8e9876c35a0a373242772d5e20441802a9dd0a2cdb28aa0",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\check.json": "7dca5ce52f3c05913937637139ff1640d42761a1a77ede38898f089b6b4638c6",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\final.json": "4998fd4ce0ad30358a481b445d2c5660c754a8e2e8d19289f546e2aefed4654b",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\independent_analyses.json": "10f194be1aff0419702085389e338932aa1db10dc2e4f0b8fa936ef79f097750",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\inventory.json": "590e4a3bff28a60e50078a5a6c389a53c751e0d06048980310283f92a54eaf1b",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\manifest.json": "c01f98e99120529643cf73bc05fefccc22eaad8f9c13cbf3dbe76c17e21cac23",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\messages.json": "b595da2470b86fce79f69605bc1677923624593016281eb0a851d99dc3975a46",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\search_news_and_disclosures.json": "02c5a60136324d1bd8401ce69b9ce669899c753341ad333c7244e3da1ec66b41",
+    "benchmarks\\runs\\domain_alignment_20261019_v5\\summary.json": "dc2f7de1e47499a54bbcd50bb0e203b16ec1dad8a081156a52cf5a559ec504ed",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\analyze_macro_economy.json": "58c4e5a27c98686d30f18b14b022c99d071c64791ac3ce36d0f0ab29a0f7c094",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\analyze_market_technicals.json": "ba24b2668f5d7871dc5cba9f88eca3b3a06b9dbed32f697ceb1f4288385e8e3b",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\analyze_semiconductor_tech.json": "1c765ca89a36d3d1ec5b7db266a7045423f541750e0a01b85a00d3fedc119588",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\api_01_request.json": "279d4d8a8d4718582df1e53c8f3654a944159b8a803f6700412100add582ebf5",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\api_01_response.json": "7e977af7aa3c72f926a007c0a1409bccf392a154a7faa3af8bb5d36a8c471083",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\api_journal.json": "8c11624d58f517577df914b470d5b2b462e28dbf82e901f553c32990a0bb57f7",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\check.json": "7dca5ce52f3c05913937637139ff1640d42761a1a77ede38898f089b6b4638c6",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\final.json": "bc2d142db8189ffd33029161b6380bfe3a610ca6671a289339cd993c7286a6c3",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\independent_analyses.json": "10f194be1aff0419702085389e338932aa1db10dc2e4f0b8fa936ef79f097750",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\inventory.json": "590e4a3bff28a60e50078a5a6c389a53c751e0d06048980310283f92a54eaf1b",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\manifest.json": "0faa6b02b5d97ad13037ba70234c7678b2a41c1b645d9c7f502848028ad75fb9",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\messages.json": "f008fa373276329c397db4a6de49c89dd37b7d99702300c80cf840bd974533ea",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\search_news_and_disclosures.json": "02c5a60136324d1bd8401ce69b9ce669899c753341ad333c7244e3da1ec66b41",
+    "benchmarks\\runs\\domain_alignment_20261019_v6\\summary.json": "41264c888cffe2202440fad0eb7a4c16a33a84451cd2570d6afbdbec61ea2288"
+  }
+}

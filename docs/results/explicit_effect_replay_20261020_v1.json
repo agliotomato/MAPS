@@ -1,0 +1,644 @@
+{
+  "scope": "Offline schema migration with explicit AI effect annotations, not a model rerun or predictive evaluation",
+  "policy": "evidence_roles_v19",
+  "api_calls": 0,
+  "cost_usd": "0",
+  "old_flows_reused": 9,
+  "periods": [
+    {
+      "case_condition": "20251103-000660__generic_panel",
+      "horizon": "d1",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251103-000660__generic_panel",
+      "horizon": "d7",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251103-000660__generic_panel",
+      "horizon": "d30",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251103-000660__single_llm",
+      "horizon": "d1",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251103-000660__single_llm",
+      "horizon": "d7",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251103-000660__single_llm",
+      "horizon": "d30",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251103-000660__specialist_panel",
+      "horizon": "d1",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251103-000660__specialist_panel",
+      "horizon": "d7",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251103-000660__specialist_panel",
+      "horizon": "d30",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251112-005930__generic_panel",
+      "horizon": "d1",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251112-005930__generic_panel",
+      "horizon": "d7",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251112-005930__generic_panel",
+      "horizon": "d30",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d1",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d7",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d30",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d1",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d7",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d30",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251121-000660__generic_panel",
+      "horizon": "d1",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251121-000660__generic_panel",
+      "horizon": "d7",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251121-000660__generic_panel",
+      "horizon": "d30",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251121-000660__single_llm",
+      "horizon": "d1",
+      "before_valid": false,
+      "after_valid": false,
+      "errors": [
+        "volatility_level_requires_explicit_reference"
+      ]
+    },
+    {
+      "case_condition": "20251121-000660__single_llm",
+      "horizon": "d7",
+      "before_valid": false,
+      "after_valid": false,
+      "errors": [
+        "volatility_level_requires_explicit_reference"
+      ]
+    },
+    {
+      "case_condition": "20251121-000660__single_llm",
+      "horizon": "d30",
+      "before_valid": false,
+      "after_valid": false,
+      "errors": [
+        "volatility_level_requires_explicit_reference"
+      ]
+    },
+    {
+      "case_condition": "20251121-000660__specialist_panel",
+      "horizon": "d1",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251121-000660__specialist_panel",
+      "horizon": "d7",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    },
+    {
+      "case_condition": "20251121-000660__specialist_panel",
+      "horizon": "d30",
+      "before_valid": true,
+      "after_valid": true,
+      "errors": []
+    }
+  ],
+  "annotations": [
+    {
+      "case_condition": "20251103-000660__generic_panel",
+      "horizon": "d1",
+      "index": 0,
+      "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251103-000660__generic_panel",
+      "horizon": "d7",
+      "index": 0,
+      "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251103-000660__generic_panel",
+      "horizon": "d30",
+      "index": 0,
+      "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 모두 긍정적으로 나타났다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251103-000660__specialist_panel",
+      "horizon": "d7",
+      "index": 1,
+      "reason": "HBM4 출하 계획이 매출 성장에 긍정적 영향을 미칠 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251103-000660__specialist_panel",
+      "horizon": "d30",
+      "index": 1,
+      "reason": "AI 서버용 제품 수요 증가와 메모리 가격 상승이 긍정적 영향을 미칠 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__generic_panel",
+      "horizon": "d1",
+      "index": 0,
+      "reason": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출에 긍정적인 영향을 미칠 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__generic_panel",
+      "horizon": "d1",
+      "index": 1,
+      "reason": "주가가 주요 이동평균선 위에 있어 상승 추세가 지속될 가능성이 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__generic_panel",
+      "horizon": "d7",
+      "index": 0,
+      "reason": "HBM4 샘플 공급이 주요 고객의 대량 주문으로 이어질 가능성이 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__generic_panel",
+      "horizon": "d7",
+      "index": 1,
+      "reason": "주가가 주요 이동평균선 위에 있어 상승 추세가 지속될 가능성이 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__generic_panel",
+      "horizon": "d30",
+      "index": 0,
+      "reason": "HBM4 양산 계획이 장기적으로 매출 증가에 긍정적인 영향을 미칠 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__generic_panel",
+      "horizon": "d30",
+      "index": 1,
+      "reason": "HBM3E 판매 확대가 장기적으로 매출 증가에 긍정적인 영향을 미칠 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__generic_panel",
+      "horizon": "d30",
+      "index": 2,
+      "reason": "주가가 주요 이동평균선 위에 있어 상승 추세가 지속될 가능성이 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d1",
+      "index": 0,
+      "reason": "주가가 이동평균선 위에 있어 상승 추세가 지속될 가능성이 있습니다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d1",
+      "index": 2,
+      "reason": "연준의 금리 인하가 시장에 긍정적 영향을 미칠 수 있습니다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d1",
+      "index": 3,
+      "reason": "고용의 하방 위험과 높은 물가가 부정적 요인으로 작용할 수 있습니다.",
+      "effect_direction": "down",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d7",
+      "index": 0,
+      "reason": "주가가 이동평균선 위에 있어 상승 추세가 지속될 가능성이 있습니다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d7",
+      "index": 2,
+      "reason": "연준의 금리 인하가 시장에 긍정적 영향을 미칠 수 있습니다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d7",
+      "index": 3,
+      "reason": "고용의 하방 위험과 높은 물가가 부정적 요인으로 작용할 수 있습니다.",
+      "effect_direction": "down",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d30",
+      "index": 0,
+      "reason": "주가가 이동평균선 위에 있어 상승 추세가 지속될 가능성이 있습니다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d30",
+      "index": 2,
+      "reason": "연준의 금리 인하가 시장에 긍정적 영향을 미칠 수 있습니다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__single_llm",
+      "horizon": "d30",
+      "index": 3,
+      "reason": "고용의 하방 위험과 높은 물가가 부정적 요인으로 작용할 수 있습니다.",
+      "effect_direction": "down",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d1",
+      "index": 0,
+      "reason": "삼성전자의 3분기 실적이 시장 기대치를 초과할 경우 주가에 긍정적인 영향을 미칠 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d1",
+      "index": 1,
+      "reason": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출에 기여할 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d1",
+      "index": 3,
+      "reason": "최근 가격 상승 추세가 지속되고 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d7",
+      "index": 0,
+      "reason": "HBM4 샘플 공급이 성공적으로 이루어지고 2026년 양산 계획이 실현될 경우 기술 경쟁력이 강화될 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d7",
+      "index": 1,
+      "reason": "HBM4 샘플 공급이 주요 고객의 대량 주문으로 이어질 경우 반도체 매출 증가에 기여할 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d7",
+      "index": 3,
+      "reason": "최근 가격 상승 추세가 지속되고 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d30",
+      "index": 0,
+      "reason": "연준의 금리 인하가 글로벌 금융 시장에서 자금 조달 비용을 낮출 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d30",
+      "index": 1,
+      "reason": "HBM4 양산 계획이 실현될 경우 기술 경쟁력이 강화될 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d30",
+      "index": 3,
+      "reason": "최근 가격 상승 추세가 지속되고 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__generic_panel",
+      "horizon": "d1",
+      "index": 0,
+      "reason": "SK하이닉스의 높은 매출과 이익 발표는 긍정적인 사업 시나리오로 해석된다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__generic_panel",
+      "horizon": "d1",
+      "index": 2,
+      "reason": "최근 가격 상승 추세가 관측되었다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__generic_panel",
+      "horizon": "d7",
+      "index": 0,
+      "reason": "HBM4 출하가 계획대로 진행되면 매출 성장에 기여할 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__generic_panel",
+      "horizon": "d7",
+      "index": 1,
+      "reason": "AI 서버용 제품 수요 증가와 메모리 가격 상승이 긍정적 영향을 미칠 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__generic_panel",
+      "horizon": "d30",
+      "index": 0,
+      "reason": "HBM4 출하가 계획대로 진행되면 매출 성장에 기여할 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__generic_panel",
+      "horizon": "d30",
+      "index": 1,
+      "reason": "AI 서버용 제품 수요 증가와 메모리 가격 상승이 긍정적 영향을 미칠 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__single_llm",
+      "horizon": "d1",
+      "index": 0,
+      "reason": "주가가 20일 이동평균선 아래에 위치하여 하락 추세가 지속될 가능성이 있다.",
+      "effect_direction": "down",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__single_llm",
+      "horizon": "d7",
+      "index": 0,
+      "reason": "주가가 20일 이동평균선 아래에 위치하여 하락 추세가 지속될 가능성이 있다.",
+      "effect_direction": "down",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__single_llm",
+      "horizon": "d30",
+      "index": 0,
+      "reason": "주가가 20일 이동평균선 아래에 위치하여 하락 추세가 지속될 가능성이 있다.",
+      "effect_direction": "down",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__specialist_panel",
+      "horizon": "d1",
+      "index": 0,
+      "reason": "SK하이닉스의 3분기 실적 발표에서 매출과 이익이 긍정적으로 나타났다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__specialist_panel",
+      "horizon": "d1",
+      "index": 2,
+      "reason": "AI 서버용 제품의 수요 증가와 메모리 가격 상승이 실적에 기여하고 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__specialist_panel",
+      "horizon": "d7",
+      "index": 0,
+      "reason": "HBM4 출하가 계획대로 4분기에 시작되고 다음 해에 판매가 확대될 경우 매출 성장에 기여할 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__specialist_panel",
+      "horizon": "d7",
+      "index": 1,
+      "reason": "AI 서버용 제품의 수요 증가와 메모리 가격 상승이 실적에 기여하고 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__specialist_panel",
+      "horizon": "d30",
+      "index": 0,
+      "reason": "HBM4 출하가 계획대로 진행되고, 다음 해 투자 확대가 성공적으로 이루어진다면 시장 점유율과 기술 경쟁력이 강화될 수 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    },
+    {
+      "case_condition": "20251121-000660__specialist_panel",
+      "horizon": "d30",
+      "index": 1,
+      "reason": "AI 서버용 제품의 수요 증가와 메모리 가격 상승이 실적에 기여하고 있다.",
+      "effect_direction": "up",
+      "provenance": "AI annotation of stored reason; no target labels consulted"
+    }
+  ],
+  "role_corrections": [
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d1",
+      "index": 1,
+      "number": -1.0595,
+      "old_role": "supporting",
+      "new_role": "opposing",
+      "effect": "up",
+      "reason": "HBM3E 판매 확대와 서버 SSD 수요 증가가 DS 부문 매출에 기여할 수 있다."
+    },
+    {
+      "case_condition": "20251112-005930__specialist_panel",
+      "horizon": "d1",
+      "index": 3,
+      "number": -1.0595,
+      "old_role": "supporting",
+      "new_role": "opposing",
+      "effect": "up",
+      "reason": "최근 가격 상승 추세가 지속되고 있다."
+    },
+    {
+      "case_condition": "20251121-000660__specialist_panel",
+      "horizon": "d1",
+      "index": 2,
+      "number": -1.6815,
+      "old_role": "supporting",
+      "new_role": "opposing",
+      "effect": "up",
+      "reason": "AI 서버용 제품의 수요 증가와 메모리 가격 상승이 실적에 기여하고 있다."
+    }
+  ],
+  "unchanged_returns": true,
+  "unchanged_references": true,
+  "human_reviews": 0,
+  "source_files": [
+    {
+      "path": "benchmarks\\runs\\role_consistency_repeat_live_20261020_v5\\results\\MAPS-V2-20251103-000660__generic_panel.json",
+      "sha256": "a64158abb2aa55962c8c578bf2280d452c16b8e8d6ede71f955a01f5e2ef6390"
+    },
+    {
+      "path": "benchmarks\\runs\\role_consistency_repeat_live_20261020_v5\\results\\MAPS-V2-20251103-000660__single_llm.json",
+      "sha256": "52046791ef48e581e8873bb85436e9334807f66f74f28b35dd86d2123ed1df34"
+    },
+    {
+      "path": "benchmarks\\runs\\role_consistency_repeat_live_20261020_v5\\results\\MAPS-V2-20251103-000660__specialist_panel.json",
+      "sha256": "c7a0819d44a9fb5fbea9786acc63e2e02c06cccaacaafb83a784217b79caf8a1"
+    },
+    {
+      "path": "benchmarks\\runs\\role_consistency_repeat_live_20261020_v5\\results\\MAPS-V2-20251112-005930__generic_panel.json",
+      "sha256": "fadf1000d6cf5977013ebb0512c033d7d49f4197105ff546c20605d0a37eec64"
+    },
+    {
+      "path": "benchmarks\\runs\\role_consistency_repeat_live_20261020_v5\\results\\MAPS-V2-20251112-005930__single_llm.json",
+      "sha256": "98253d2da8a6a20fabca512aaf57a60e8f0be36597392b3df7cf1234ff65cd66"
+    },
+    {
+      "path": "benchmarks\\runs\\role_consistency_repeat_live_20261020_v5\\results\\MAPS-V2-20251112-005930__specialist_panel.json",
+      "sha256": "654976069d9e607ae02a0d2a8d5508f53cdefbf8feaf7fb659b1b2dcb6f4f05e"
+    },
+    {
+      "path": "benchmarks\\runs\\role_consistency_repeat_live_20261020_v5\\results\\MAPS-V2-20251121-000660__generic_panel.json",
+      "sha256": "cb92ef2b968bd2b37a50b31b7269d0650932642a4eabeeb692d5734d071698c0"
+    },
+    {
+      "path": "benchmarks\\runs\\role_consistency_repeat_live_20261020_v5\\results\\MAPS-V2-20251121-000660__single_llm.json",
+      "sha256": "a0646fdb80a65b4ddaeaaf12ed72244ca09a19e7ecbc539fa76b8b92e14920fb"
+    },
+    {
+      "path": "benchmarks\\runs\\role_consistency_repeat_live_20261020_v5\\results\\MAPS-V2-20251121-000660__specialist_panel.json",
+      "sha256": "f331f6ea225d0000b4a0f98d238a016c31a2ba8526dcbc716c6266285caabeda"
+    }
+  ],
+  "limitations": [
+    "AI effect annotations are conditional interpretations, not validated stock-price effects",
+    "Three stored volatility failures remain; do not equate role repair with all text being correct",
+    "No target labels read or forecast numbers tuned"
+  ]
+}

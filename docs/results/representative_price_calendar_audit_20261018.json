@@ -1,0 +1,594 @@
+{
+  "format": "maps_representative_price_calendar_audit_v1",
+  "review_date_kst": "2026-10-18",
+  "recorded_at_kst": "2026-10-18T00:33:42.519206+09:00",
+  "case_id": "MAPS-V2-20251103-005930",
+  "cutoff": "2025-11-03T09:00:00+09:00",
+  "is_model_input": false,
+  "execution_enabled": false,
+  "status": "official_notice_links_verified_price_and_calendar_vintage_pending",
+  "eligible_packets": 0,
+  "total_packets": 40,
+  "representative_eligible": false,
+  "human_approved_documents": 0,
+  "total_documents": 13,
+  "supplements": [
+    "docs/results/representative_case_evidence_20261017.json",
+    "docs/results/historical_version_audit_20261018.json"
+  ],
+  "reused_price_window": {
+    "code": "005930",
+    "analysis_date": "2025-11-03",
+    "start": "2024-10-18",
+    "end": "2025-10-31",
+    "expected": 252,
+    "observed": 252,
+    "missing_dates": [],
+    "legacy_valid_rows": 59,
+    "legacy_missing_rows": 193,
+    "raw_date_close_sha256": "c7212931800a94242d7fa80c5aa32b44d7dab557006809693c439d4814be039e",
+    "historical_eligible": false
+  },
+  "reused_target_schedule": [
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 1,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-04",
+      "scheduled_target": "2025-11-04",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 7,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-11-10",
+      "scheduled_target": "2025-11-10",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    },
+    {
+      "code": "005930",
+      "analysis_date": "2025-11-03",
+      "horizon_calendar_days": 30,
+      "base_date": "2025-10-31",
+      "nominal_target": "2025-12-03",
+      "scheduled_target": "2025-12-03",
+      "base_present": true,
+      "target_present": true,
+      "suspension_adjusted": false
+    }
+  ],
+  "calendar_audit_range": {
+    "start": "2024-10-18",
+    "end": "2025-12-03"
+  },
+  "notice_records_ref": "outputs/representative_price_calendar_audit_20261018_v1/official_notice_records.json",
+  "notice_count": 6,
+  "notice_current_official_content_verified": 6,
+  "notice_publication_display_before_cutoff": 6,
+  "notice_archived_same_bytes_verified": 0,
+  "human_approved_notices": 0,
+  "event_crosswalk_ref": "outputs/representative_price_calendar_audit_20261018_v1/calendar_event_crosswalk.json",
+  "event_count": 8,
+  "closure_dates_directly_linked": 4,
+  "retrospective_holiday_dates_in_scope": 19,
+  "session_time_change_dates": 3,
+  "annual_calendars_historical_payload_verified": 0,
+  "annual_calendar_years": 2,
+  "calendar_page_archive_captures_found": 4,
+  "calendar_page_archives_retrieved": 2,
+  "calendar_archive_checks_ref": "outputs/representative_price_calendar_audit_20261018_v1/calendar_snapshot_checks.json",
+  "price_publication": {
+    "current_official_feed_page": "https://openapi.krx.co.kr/contents/OPP/DATA/OPPDATA002.jsp",
+    "current_page_times": [
+      "16:00",
+      "18:10"
+    ],
+    "scope": "current Data feed product description, not screen12003 CSV row availability",
+    "historical_feed_policy_verified": false,
+    "price_row_original_publication_verified": false,
+    "price_revision_history_verified": false,
+    "price_available_at_imputed": false,
+    "raw_price_values_parsed_this_run": false,
+    "pending": "252-day contemporary EOD distribution or screen12003 snapshot with timestamps, revision records and field/venue definition"
+  },
+  "revision_review": {
+    "range": [
+      "2024-10-01",
+      "2026-10-18"
+    ],
+    "title_queries_and_returned_totals": {
+      "휴장": 25,
+      "매매거래시간": 8,
+      "대학수학": 9
+    },
+    "target_notice_revision_found": false,
+    "absence_certified": false,
+    "separate_derivative_revision": "20241031000170 at 2024-10-31 12:11 KST; not a KOSPI equity correction; body not reviewed",
+    "limits": [
+      "Title search and current viewer menus only",
+      "Six original notice URL CDX queries returned no pre-cutoff captures",
+      "No certification against unlabelled edits or alternate notice titles"
+    ]
+  },
+  "pending": [
+    {
+      "item": "remaining_holiday_provenance",
+      "dates": [
+        "2024-12-25",
+        "2025-01-01",
+        "2025-01-28",
+        "2025-01-29",
+        "2025-01-30",
+        "2025-03-03",
+        "2025-05-05",
+        "2025-05-06",
+        "2025-06-06",
+        "2025-08-15",
+        "2025-10-03",
+        "2025-10-06",
+        "2025-10-07",
+        "2025-10-08",
+        "2025-10-09"
+      ]
+    },
+    {
+      "item": "historical_holiday_data_payload_and_initial_or_revision_publication",
+      "years": [
+        2024,
+        2025
+      ]
+    },
+    {
+      "item": "price_publication_revision_and_field_venue_definition",
+      "rows": 252
+    },
+    {
+      "item": "full_session_suspension_resumption_and_corporate_action_scope_approval"
+    },
+    {
+      "item": "human_document_review_and_approved_normalization"
+    },
+    {
+      "item": "existing_external_evidence_waits_and_retrospective_evaluation_decision"
+    }
+  ],
+  "new_exposure_event": {
+    "id": "E13",
+    "record_date": "2026-10-18",
+    "exact_first_exposure_time": null,
+    "category": "representative_price_calendar_publication_and_notice_audit",
+    "case_ids": [
+      "MAPS-V2-20251103-005930"
+    ],
+    "scope": "Reviewed prior audit metadata, current official KOSPI notices and timestamps, historical calendar page shells, current feed policy, title search results including post-cutoff and other-market notices and unrelated web snippets. No raw CSV value parsing or new forecasts. Historical source retrieval does not restore unseen status.",
+    "raw_csv_content_parsed": false,
+    "model_payload_loaded": false,
+    "old_ledgers_modified": false
+  },
+  "execution": {
+    "direct_requests": 43,
+    "http_successes": 41,
+    "http_failures": 2,
+    "http403_failures": 2,
+    "automatic_retries": 0,
+    "resolved_local_encoding_extraction_errors": 6,
+    "web_tool_calls": 6,
+    "web_search_queries": 20,
+    "web_open_requests": 2,
+    "web_internal_request_count": null,
+    "web_service_cost": null,
+    "model_experiment_api_calls": 0,
+    "arima_fits": 0,
+    "new_predictions": 0,
+    "new_gold_labels": 0,
+    "new_scoring_runs": 0,
+    "project_experiment_api_cost_usd": 0,
+    "experiment_failures": 0,
+    "experiments_run": false,
+    "human_reviews": 0,
+    "independent_ai_reviews": 0,
+    "external_messages": 0,
+    "reuse": "Prior 252-session numerical audit, existing CSV/calendar bytes, prior target schedule; no repeated numerical tests"
+  },
+  "input_files": [
+    {
+      "path": "benchmarks/contribution_protocol_v2.json",
+      "bytes": 24439,
+      "sha256": "f00d4026366825faaa8e6a8f01eaba2727049979ab923d79c3b826c9f04122d0"
+    },
+    {
+      "path": "docs/results/evaluation_input_provenance_20261017.json",
+      "bytes": 157027,
+      "sha256": "95e759a9fc2150f72ab99b44b766df91990150657117a07bb6ea89d4d3fd92d1"
+    },
+    {
+      "path": "docs/results/packet_source_crosswalk_20261017.json",
+      "bytes": 423089,
+      "sha256": "a0458032c8e5b646f6ae09fbfda7cddcb1f82b974c9ff5c70dabd8328a8d5f45"
+    },
+    {
+      "path": "docs/results/document_human_checklist_20261017.json",
+      "bytes": 143042,
+      "sha256": "f9c2b437faf3906924ca3ff0338d37a9cbfdc87e704e37d5a890d7dc523a9b6d"
+    },
+    {
+      "path": "docs/results/representative_case_evidence_20261017.json",
+      "bytes": 19646,
+      "sha256": "a43059fde9600ee57e901f1a1f75cc5d7a7b41f3f987290b59f0e7c92fdf3c7c"
+    },
+    {
+      "path": "docs/results/evaluation_input_audit_20261017.json",
+      "bytes": 64735,
+      "sha256": "7b4e1402c1fb68819509dc9c3fb2239e55c1eb28fe594ddc0555f740e4ba432c"
+    },
+    {
+      "path": "docs/results/historical_version_audit_20261018.json",
+      "bytes": 30118,
+      "sha256": "53d3f130a0c39fcd0c4989808dbb2dc5aa7a97d532f2ad946ba98a9b869f583b"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_005930_20240901_20260619_unadjusted.csv",
+      "bytes": 66821,
+      "sha256": "473ec2e79e527abdde12f3246cde8cc32bdec73551e0df66b14697eb56bf109e"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_price_receipts.json",
+      "bytes": 1479,
+      "sha256": "b4159859a6f2a628f10fb4537df7ff019b6735085f19446de0af462bd458e560"
+    },
+    {
+      "path": "outputs/evaluation_input_audit_20261017_v1/krx_holidays_2024.json",
+      "bytes": 2351,
+      "sha256": "dd343d48ba84b7bd6f2491b5aa8f954165097556681813d8ea614d25022a9eef"
+    },
+    {
+      "path": "C:/Users/skht0/All_Agent/benchmarks/runs/domestic_price_validation_20261006_v1/krx_holidays_2025.json",
+      "bytes": 2496,
+      "sha256": "4bd6612a53cf6aa864e6d9951b67bf8079f2845399d862bd5e8c48e7582de17d"
+    }
+  ],
+  "network_receipts": [
+    "outputs/representative_price_calendar_audit_20261018_v1/search_receipts.json",
+    "outputs/representative_price_calendar_audit_20261018_v1/official_receipts.json",
+    "outputs/representative_price_calendar_audit_20261018_v1/archive_receipts.json",
+    "outputs/representative_price_calendar_audit_20261018_v1/data_policy_receipts.json",
+    "outputs/representative_price_calendar_audit_20261018_v1/revision_search_receipts.json",
+    "outputs/representative_price_calendar_audit_20261018_v1/calendar_archive_receipt.json",
+    "outputs/representative_price_calendar_audit_20261018_v1/calendar_snapshot_receipts.json"
+  ],
+  "validation_ref": "docs/results/representative_price_calendar_validation_20261018.json",
+  "new_evidence_files": [
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241031000086_body.html",
+      "bytes": 8942,
+      "sha256": "4fbdbacf6444ae3ee70a0b1c317ddf85bfca33275a5b6d7521acdff938700cf0"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241031000086_body.txt",
+      "bytes": 1708,
+      "sha256": "206eac82be8b91f0bff7428b109cb4c5d2cbe3e975e70ecbfdc1e000445f5ab2"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241031000086_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241031000086_mapping.html",
+      "bytes": 968,
+      "sha256": "3897c779ca72d52e689f3e945ae26827270cf826d4eeb7a3da61606f1833184d"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241031000086_viewer.html",
+      "bytes": 24394,
+      "sha256": "f481e5458e8ebdb2cb913e21cd7e907b82285d5da90667d209bbaa6b74e3f4f8"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241217000106_body.html",
+      "bytes": 6469,
+      "sha256": "9b1ed2bf7114d958fb931c4408a5a37d8ffecd9801abdd97ea65c85ced57bb31"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241217000106_body.txt",
+      "bytes": 1191,
+      "sha256": "e9b6d128ab6498e530a3a597111d117e47cf08721447b3abdbf94e29bac84860"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241217000106_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241217000106_mapping.html",
+      "bytes": 968,
+      "sha256": "8372771f9a2494cd01715a3881e1e311e67dd1753b1f3b8c6f7036a8c8b87430"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20241217000106_viewer.html",
+      "bytes": 24394,
+      "sha256": "65dae078cefcf5c375f033d2682b42c84ec1a2cafc15e706271a654b6b152b30"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250116000061_body.html",
+      "bytes": 2850,
+      "sha256": "ef717cd901a5016f6ae6d3291b33c09ffcc7b806f1b495a8c95a29dc4b0889f7"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250116000061_body.txt",
+      "bytes": 277,
+      "sha256": "b398ca761b6af78eaddd9ebb6b740f54427e40a0e3234ec8517488769a6afd79"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250116000061_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250116000061_mapping.html",
+      "bytes": 968,
+      "sha256": "111e48c9761ccfcfb5b2d26c25db4e1f0317279ef8aff56a05022082fb929521"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250116000061_viewer.html",
+      "bytes": 24430,
+      "sha256": "d869e0012c3e591293faef869015129b4a55b22e2fc4815683004ac48029dffa"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250430000149_body.html",
+      "bytes": 2843,
+      "sha256": "f93270cf62a607c0881169f8cc2486f906b3a9ff32ba5e7627c4333fd70e06cf"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250430000149_body.txt",
+      "bytes": 270,
+      "sha256": "5bdae43a3598712e1cffab9dfe85549ac25c9951968d3782b74ccf915cf34c4e"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250430000149_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250430000149_mapping.html",
+      "bytes": 968,
+      "sha256": "04faf799d073c78f85e7d9139117e86fd0e18a6501c8d76f8ff226c15c6b0e75"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250430000149_viewer.html",
+      "bytes": 24430,
+      "sha256": "3030b75796c2ac6c6cf48bd56ba364d7f867e7e7d7d91e8628b09819ecb1200e"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250520000110_body.html",
+      "bytes": 2870,
+      "sha256": "445afe9a8812078b308a447c1cb4da9e2e922a7410597f003e2bde6d734956ba"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250520000110_body.txt",
+      "bytes": 297,
+      "sha256": "6556b1cf61495655d96a28cfe59b8518f937b971976d7246228e0035d5e5f9bc"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250520000110_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250520000110_mapping.html",
+      "bytes": 968,
+      "sha256": "1f77db90bc9af12c4946a3061950b675644d8de8162d5b3b6ba5029555cbe4e5"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20250520000110_viewer.html",
+      "bytes": 24430,
+      "sha256": "69eb64fea8123faac619d88b6094a1ea084c8de036aea0ac1d5be155c147dfd2"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20251030000102_body.html",
+      "bytes": 9072,
+      "sha256": "f34bd2f0873506c767e4a1985c9885b0be0920bf564564d87460f61b5395df3d"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20251030000102_body.txt",
+      "bytes": 1710,
+      "sha256": "46ab28ec90765cdf54aafca53ae9546af84249627a427e03ef888c92b2090b19"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20251030000102_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20251030000102_mapping.html",
+      "bytes": 968,
+      "sha256": "cf51457e21ccc1c8902daf0ed62e19dc3752190857a8a465c95a9b955c44e4e5"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/20251030000102_viewer.html",
+      "bytes": 24394,
+      "sha256": "420fa121571097175bae0d21da09aa1480006dc4250abdefb85774be2ee2e77f"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/archive_receipts.json",
+      "bytes": 5690,
+      "sha256": "084ae490b8a119fdc445f32c8e7c35342b6de226253c79c05f8fb891b894fdc4"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_20241215124149.decoded.html",
+      "bytes": 144581,
+      "sha256": "50bc7ad4c9f7180dfc449c98b140316120a0f052c37372dadb16dada769117b5"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_20241215124149.raw.html",
+      "bytes": 19802,
+      "sha256": "921b0f8ef0323f35db463b5b88324201bba61e29c84011b06951669406b900ad"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_20241215124149.txt",
+      "bytes": 12984,
+      "sha256": "c41b369fd68e0350b83aa4dcb4b369eb58750ba25a2c83a2af91fdd4a9bd4927"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_20251018202229.decoded.html",
+      "bytes": 144193,
+      "sha256": "1dc10f1d0761170c5819057690df2dbf0508b9c822733e8ec921f2af673da9c8"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_20251018202229.raw.html",
+      "bytes": 144193,
+      "sha256": "1dc10f1d0761170c5819057690df2dbf0508b9c822733e8ec921f2af673da9c8"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_20251018202229.txt",
+      "bytes": 12930,
+      "sha256": "cb541224263d33c74a6570da8e4226ced1dd7fbb82e1f53e26cafbb4660847e0"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_archive_receipt.json",
+      "bytes": 1730,
+      "sha256": "f2c0ee57b769d1906ff17a89552eaf2bcc552c247b531ad39997785d30012a8f"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_event_crosswalk.json",
+      "bytes": 8602,
+      "sha256": "271f194cf0f1054ee993fc580b783d75732dfd260c59f1868b91dd178f0c4f42"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_snapshot_checks.json",
+      "bytes": 677,
+      "sha256": "1d0efc6b2fb71b8c7231c82be9b62de3f4b61f8d7903633e360fee652ef91900"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/calendar_snapshot_receipts.json",
+      "bytes": 28397,
+      "sha256": "b6fa9de533b5caa99ac7372bb9fd1f641936a3c935a05a22443e66a8cbad4981"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/csat2024_search.html",
+      "bytes": 89479,
+      "sha256": "8327d7fbf53f956779c6d900b7e11cca09a83007314012efe54a28b6e2c27e0a"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/csat2025_search.html",
+      "bytes": 85331,
+      "sha256": "8729998996edbea722bf135e436e0f12e06e36d3a7cdab6a063aac32a3c899e6"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/csat_all_search.html",
+      "bytes": 6632,
+      "sha256": "366b7ac530660282f1330cfe0df264eb1899c2c9f073ea4df669d0abc53df4e2"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/data_policy_receipts.json",
+      "bytes": 639,
+      "sha256": "fd5f512ced887c83fb3f1ed5bc1712583b8fd9fffca2738a925a26c51845b5ae"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/holiday_all_search.html",
+      "bytes": 8708,
+      "sha256": "562972b2f8faac0e47f9dac476a38dbcbcda82ef6faed61fc56c0f61c3ea136b"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/hours_all_search.html",
+      "bytes": 4240,
+      "sha256": "a68960d3ae2e87c7781f617f35d1061e4f0c77bbb882916012d90d09a76dc486"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/input_preservation_snapshot.json",
+      "bytes": 2112,
+      "sha256": "ffff7b73939e1fd8adbff65e7a796e80fca7b46f084e2d5a3f65fba813c68037"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/jan2025_search.html",
+      "bytes": 105392,
+      "sha256": "fb3895c2abf0ebedc9302ace0dc5bbdde0158fd35b91426ef0479d8bb0a610f9"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/june2025_search.html",
+      "bytes": 93287,
+      "sha256": "3b042128daba7d401b8e3e5d5c2e89e0104c8f1057ce890beba763ecf2d4903c"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/krx_calendar_page_cdx.json",
+      "bytes": 660,
+      "sha256": "9fe41ecc5e605a907636d13b4935f2901d338d790b5d944f00040f6cf47ea440"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/krx_data_feed.html",
+      "bytes": 24741,
+      "sha256": "7677a4ce12c5182eeef28ee431c9e29796649ff64366bd5168276c884642e8d1"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/krx_data_feed_cdx.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/official_notice_records.json",
+      "bytes": 8086,
+      "sha256": "0bf2c388481ae82825a65899128d784e5291fb44e616935f6765e431368abd94"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/official_receipts.json",
+      "bytes": 13767,
+      "sha256": "ac19d11e1afa68dbb347dd44fb86ee9b1ba4abba7d64efb8b9093866f8666fd4"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/revision_csat.html",
+      "bytes": 6632,
+      "sha256": "57d148c9ebf50dddc7fd5491f394172df4988871f883a6b10ab411591e570e35"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/revision_holidays.html",
+      "bytes": 13622,
+      "sha256": "ee41695012d6b5f2d16528adfc450de9c59b6d05c7a0ae478e7fbca9213fe3b2"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/revision_hours.html",
+      "bytes": 6500,
+      "sha256": "7ddb93fa004fe0391ca8c6b7c72faa1d8d5c8e749e68b1b91c755af49790c368"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/revision_search_receipts.json",
+      "bytes": 6802,
+      "sha256": "f4f8c49a00cf83f9deaad0ac6f324f4839fd0d9f98d6a4cb891a9653328a7600"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/revision_search_results.json",
+      "bytes": 13176,
+      "sha256": "90d50104d68e6fce7da775e13898b500af851059749be53fa458ad051b35fba1"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/search_receipts.json",
+      "bytes": 20769,
+      "sha256": "2440ce18e732d9650d54f1a6d9ab67a42f9ee516457b23eead5c6a17c1091842"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/search_results.json",
+      "bytes": 180823,
+      "sha256": "5895b8f2493ef999d2afa3455a98bd874b8a4f7373f1790d5476e30c337c3c3e"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/web_search_log.json",
+      "bytes": 1725,
+      "sha256": "b7791960113a74f1ba932f442da600b653950956f6012c0a76da4249823fc2f0"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/yearend2024_search.html",
+      "bytes": 93684,
+      "sha256": "c2d6acf42641e97dad3f7fabb0327a89de1d9cd370ecc5ddf7ce73272891040a"
+    },
+    {
+      "path": "outputs/representative_price_calendar_audit_20261018_v1/yearend_day_search.html",
+      "bytes": 8892,
+      "sha256": "65bd2c157f31d85ff905a9d3424ee737fab62cbf2145b928ca8d51d1ea3afd91"
+    }
+  ]
+}
